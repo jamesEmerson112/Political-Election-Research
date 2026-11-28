@@ -77,5 +77,56 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:j-ken-diaz",
+        "votes": 439198
+      },
+      {
+        "person": "person:mitchell-t-tracy",
+        "votes": 269880
+      },
+      {
+        "person": "person:tim-j-tj-ferreira",
+        "votes": 16778
+      }
+    ],
+    "winners": [
+      "person:j-ken-diaz"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "COUNTY TREASURER VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - DIAZ, J. \"KEN\" 439,198 60.51%",
+        "locator": "COUNTY TREASURER"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "LPN - FERREIRA, TIM J. \"TJ\" 16,778 2.31%",
+        "locator": "COUNTY TREASURER"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - TRACY, MITCHELL T. 269,880 37.18%",
+        "locator": "COUNTY TREASURER"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
