@@ -52,5 +52,47 @@
     }
   ],
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:veronica-barisich",
+        "votes": 321832
+      },
+      {
+        "person": "person:tracy-hibbetts",
+        "votes": 236085
+      }
+    ],
+    "winners": [
+      "person:veronica-barisich"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DISTRICT COURT JUDGE DEPARTMENT 5 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - BARISICH, VERONICA 321,832 57.68%",
+        "locator": "DISTRICT COURT JUDGE DEPARTMENT 5"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - HIBBETTS, TRACY 236,085 42.32%",
+        "locator": "DISTRICT COURT JUDGE DEPARTMENT 5"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
