@@ -45,6 +45,42 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "born, raised, grew up, native, hometown",
+          "where": "Candidate's own pages: https://www.jennifer-isso.com (home; /about returns Not Found), https://lowestpricelawyers.com/ (firm home page), Cake resume profile https://www.cake.me/jenniferisso; https://issoandhugheslawfirm.com (listed on Our Nevada Judges) returned HTTP 502"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "born, raised, grew up, native",
+          "where": "Voter guides: The Nevada Independent Dept. P race pages (https://thenevadaindependent.com/elections/2026/general/judicial/180, /primary/judicial/180), Las Vegas Review-Journal 2026 voter guide (cached copy of https://www.reviewjournal.com/voter-guide-2026/), Our Nevada Judges candidate page (https://ournevadajudges.com/candidates/jennifer-isso)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "born, raised, grew up, native, moved to Las Vegas",
+          "where": "News: Nevada Current 'Drama rules in Family Court race for Dept. P' (2026-04-21) and 'Disciplined judge defends family court seat against challenge from disciplined attorney' (2026-10-16); Las Vegas Review-Journal articles of 2026-05-04, 2026-06-09, 2026-10-06 and 2026-11-04 (cached copies; reviewjournal.com now returns HTTP 403)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "place of birth",
+          "where": "Nevada Secretary of State candidate list and contact information (nvsos.gov) and Nevada courts site (nvcourts.gov, In re Discipline of Jennifer Isso, Case No. 91972): hosts blocked from this research environment (bot check / HTTP 403), not readable"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "place of birth",
+          "where": "Attorney directories (Justia, Cornell LII, Avvo, Martindale, lawyer.com) and goodparty.org candidate page: all blocked from this environment (HTTP 403 bot checks / HTTP 429)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Jennifer Isso attorney Las Vegas biography born education; \"Jennifer Isso\" judge candidate Department P 2026",
+          "where": "Web search (2 queries)"
+        }
+      ]
+    },
     "career": {
       "as_of": "2026-11-09",
       "items": [
