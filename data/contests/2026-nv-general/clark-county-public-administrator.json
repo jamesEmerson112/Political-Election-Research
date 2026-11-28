@@ -54,5 +54,47 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:stephanie-itkin-goodman",
+        "votes": 439419
+      },
+      {
+        "person": "person:michael-murphy",
+        "votes": 283879
+      }
+    ],
+    "winners": [
+      "person:stephanie-itkin-goodman"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "PUBLIC ADMINISTRATOR VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - ITKIN-GOODMAN, STEPHANIE 439,419 60.75%",
+        "locator": "PUBLIC ADMINISTRATOR"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - MURPHY, MICHAEL 283,879 39.25%",
+        "locator": "PUBLIC ADMINISTRATOR"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
