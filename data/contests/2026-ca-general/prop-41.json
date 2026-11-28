@@ -259,19 +259,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 5529690,
-    "yes_votes": 4607308,
+    "no_votes": 7121789,
+    "yes_votes": 5766490,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Prohibits New State Taxes That Exclude Revenues From State Spending Limit. Requires Audits For New State Special Taxes. Initiative Constitutional Amendment.\", \"Number\": \"41\", \"yesVotes\": \"4607308\", \"yesPercent\": \"45.5\", \"noVotes\": \"5529690\", \"noPercent\": \"54.5\"",
+        "quote": "\"Name\": \"Prohibits New State Taxes That Exclude Revenues From State Spending Limit. Requires Audits For New State Special Taxes. Initiative Constitutional Amendment.\", \"Number\": \"41\", \"yesVotes\": \"5766490\", \"yesPercent\": \"44.7\", \"noVotes\": \"7121789\", \"noPercent\": \"55.3\"",
         "locator": "ballot-measures, Number 41"
       }
     ]
@@ -286,5 +286,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
