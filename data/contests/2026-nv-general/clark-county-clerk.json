@@ -77,5 +77,56 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:lynn-marie-goya",
+        "votes": 444061
+      },
+      {
+        "person": "person:howell-shaw",
+        "votes": 268569
+      },
+      {
+        "person": "person:george-stamper",
+        "votes": 13946
+      }
+    ],
+    "winners": [
+      "person:lynn-marie-goya"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "COUNTY CLERK VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - GOYA, LYNN MARIE 444,061 61.12%",
+        "locator": "COUNTY CLERK"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - SHAW, HOWELL 268,569 36.96%",
+        "locator": "COUNTY CLERK"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "LPN - STAMPER, GEORGE 13,946 1.92%",
+        "locator": "COUNTY CLERK"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
