@@ -194,19 +194,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 8246686,
-    "yes_votes": 1804827,
+    "no_votes": 10475418,
+    "yes_votes": 2298241,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Requires Community Health Clinics Spend 90% Of Revenue On Program Services. Initiative Statute.\", \"Number\": \"44\", \"yesVotes\": \"1804827\", \"yesPercent\": \"18.0\", \"noVotes\": \"8246686\", \"noPercent\": \"82.0\"",
+        "quote": "\"Name\": \"Requires Community Health Clinics Spend 90% Of Revenue On Program Services. Initiative Statute.\", \"Number\": \"44\", \"yesVotes\": \"2298241\", \"yesPercent\": \"18.0\", \"noVotes\": \"10475418\", \"noPercent\": \"82.0\"",
         "locator": "ballot-measures, Number 44"
       }
     ]
@@ -221,5 +221,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
