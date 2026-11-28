@@ -222,6 +222,47 @@
           "where": "nvsos.gov and silverstateelection.nv.gov (not reachable: bot check)"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "city of residence (says only that he is a '33 year resident of Clark County, Nevada', a county, and that he moved to Clark County after law school; the address shown is the firm's office)",
+          "where": "Kainen Law Group attorney biography (https://www.kainenlawgroup.com/attorneys/paul-m-gaudet/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "city of residence (names Las Vegas only as the place of his law practice)",
+          "where": "Office of the Governor of Nevada, appointment press release, 2023-03-09 (https://www.gov.nv.gov/press-releases/governor-lombardo-announces-two-new-judicial-appointments/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "city of residence, lives, resident",
+          "where": "The Nevada Independent 2026 voter guide race page (judicial/137) and 2024 candidate profile (8th-dc-dept-n/paul-gaudet); Our Nevada Judges candidate page; 2024 campaign site gaudetforjudge.com (domain parked)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "city of residence (says he moved to Las Vegas after law school in 1992; no current residence; 2026 campaign has no website)",
+          "where": "Las Vegas Review-Journal, 2024-10-07 race article (previously cached copy; reviewjournal.com blocked today); Nevada Current, 'Family Court race features rematch between Maxey and Gaudet' (2026-09-14)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate address on the filing list (prints name and NP only)",
+          "where": "Clark County Election Department, Notice of General Election, November 3, 2026 (Notice-Gen-Election-26G.pdf, PDF page 11)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Paul Gaudet judge Las Vegas Sun OR KNPR family court appointed Lombardo native; \"Michel Gaudet\" Nevada judge 2026",
+          "where": "Web search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate filing (declaration of candidacy) and judicial financial disclosure",
+          "where": "nvsos.gov (bot check), nvcourts.gov (403), disclosures.nvcourts.nv.gov (bot check): not reachable"
+        }
+      ]
     }
   },
   "ids": [],
