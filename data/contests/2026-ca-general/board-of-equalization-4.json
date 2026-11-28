@@ -57,16 +57,16 @@
   "level": "state",
   "office_ref": "office:california-board-of-equalization-member",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:tom-umberg",
-        "votes": 1419777
+        "votes": 1961392
       },
       {
         "person": "person:denis-bilodeau",
-        "votes": 1064922
+        "votes": 1369995
       }
     ],
     "winners": [
@@ -75,21 +75,21 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-0c55789d70",
-        "quote": "\"Reporting\": \"100% (7,198 of 7,198) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (7,198 of 7,198) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-0c55789d70",
-        "quote": "\"Name\": \"Tom Umberg\", \"Party\": \"Dem\", \"Votes\": \"1,419,777\", \"Percent\": \"57.1\"",
+        "quote": "\"Name\": \"Tom Umberg\", \"Party\": \"Dem\", \"Votes\": \"1,961,392\", \"Percent\": \"58.9\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-0c55789d70",
-        "quote": "\"Name\": \"Denis Bilodeau\", \"Party\": \"Rep\", \"Votes\": \"1,064,922\", \"Percent\": \"42.9\"",
+        "quote": "\"Name\": \"Denis Bilodeau\", \"Party\": \"Rep\", \"Votes\": \"1,369,995\", \"Percent\": \"41.1\"",
         "locator": "candidates[1]"
       }
     ]
   },
   "vote_for": 1,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
