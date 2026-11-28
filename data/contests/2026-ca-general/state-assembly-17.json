@@ -57,16 +57,16 @@
   "level": "state",
   "office_ref": "office:california-assembly-member",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:matt-haney",
-        "votes": 156304
+        "votes": 160227
       },
       {
         "person": "person:manuel-noris-barrera",
-        "votes": 17031
+        "votes": 17501
       }
     ],
     "winners": [
@@ -75,20 +75,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-d17764534f",
-        "quote": "\"Reporting\": \"100% (298 of 298) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (298 of 298) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-d17764534f",
-        "quote": "\"Name\": \"Matt Haney\", \"Party\": \"Dem\", \"Votes\": \"156,304\", \"Percent\": \"90.2\"",
+        "quote": "\"Name\": \"Matt Haney\", \"Party\": \"Dem\", \"Votes\": \"160,227\", \"Percent\": \"90.2\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-d17764534f",
-        "quote": "\"Name\": \"Manuel Noris-Barrera\", \"Party\": \"Rep\", \"Votes\": \"17,031\", \"Percent\": \"9.8\"",
+        "quote": "\"Name\": \"Manuel Noris-Barrera\", \"Party\": \"Rep\", \"Votes\": \"17,501\", \"Percent\": \"9.8\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
