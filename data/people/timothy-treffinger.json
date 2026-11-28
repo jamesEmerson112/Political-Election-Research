@@ -204,6 +204,52 @@
           "locator": "PDF page 1, Abbreviations"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "lives in, resides, resident of, city",
+          "where": "The Nevada Independent 2026 voter guide, Family Division Dept. E race page (thenevadaindependent.com/elections/2026/general/judicial/64): no residence; he has no campaign website"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence",
+          "where": "Las Vegas Review-Journal, Oct. 6, 2026 race article (cached copy): mentions only a residence he maintained in Pahrump in January-May 2015 (per a 2017 State Bar reprimand), not a current one"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence",
+          "where": "Las Vegas Review-Journal, Oct. 6, 2022, 'Wolfson facing challenge in bid for re-election': 'private practice in Las Vegas' (place of work, not residence)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence",
+          "where": "Veterans In Politics interview write-up, March 24, 2022 (veteransinpolitics.org/?p=9754): describes going 'back and forth from Pahrump to Las Vegas' at the time of the 2015 case, not a current residence"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence",
+          "where": "Nevada Current, Oct. 13, 2026 and Oct. 21, 2022 articles; Our Nevada Judges candidate page (ournevadajudges.com/candidates/timothy-treffinger/overview)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate address / city",
+          "where": "Clark County Election Department 2026 candidate lists (Contests-Candidates-All-26, Notice of General Election 26G) and 2022 list (contests-candidates-22g): no addresses"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "campaign site",
+          "where": "treffinger4nevada.com (2022 campaign site): unreachable here (tunnel connection failed)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "declaration of candidacy, 2023 judicial application",
+          "where": "Nevada Secretary of State (nvsos.gov) and Commission on Judicial Selection public application (nvcourts.gov): hosts blocked from this environment"
+        }
+      ]
     }
   },
   "ids": [],
