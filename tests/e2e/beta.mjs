@@ -661,7 +661,7 @@ async function openAll(p, route) {
   const has = (list, t) => list.some((x) => (t instanceof RegExp ? t.test(x) : x.includes(t)));
   // Shares change with every count; the check holds the leader and a one-decimal share, not the number.
   check(
-    "9e. results come first: statewide leaders and props, district results on request; My ballot narrows them; none on a Nevada ballot",
+    "9e. results come first: statewide leaders and props, district results on request; My ballot narrows them; a Nevada ballot shows only Nevada's results",
     !!all &&
       all.before &&
       all.head.startsWith("Leading · Semi-official count") &&
@@ -675,8 +675,11 @@ async function openAll(p, route) {
       has(sf.tiles, "CA-11") &&
       !has(sf.tiles, "District 19") &&
       !has(sf.tiles, "CA-15") &&
-      nv === null,
-    `${all?.tiles.length} tiles, ${all?.props.length} props; opened ${open?.tiles.length}; 94110 ${sf?.tiles.length}; Nevada ${nv === null ? "none" : nv.tiles.length}`,
+      !!nv &&
+      has(nv.tiles, "Dina Titus") &&
+      !has(nv.tiles, "Becerra") &&
+      nv.props.length === 0,
+    `${all?.tiles.length} tiles, ${all?.props.length} props; opened ${open?.tiles.length}; 94110 ${sf?.tiles.length}; Nevada ${nv === null ? "none" : `${nv.tiles.length} tiles, ${nv.props.length} props`}`,
   );
   await c.close();
 }
