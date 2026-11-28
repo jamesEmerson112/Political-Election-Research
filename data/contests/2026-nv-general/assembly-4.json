@@ -70,5 +70,47 @@
   ],
   "district": 4,
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:eileen-eady",
+        "votes": 15688
+      },
+      {
+        "person": "person:lisa-cole",
+        "votes": 13714
+      }
+    ],
+    "winners": [
+      "person:eileen-eady"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "STATE ASSEMBLY DISTRICT 4 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - COLE, LISA 13,714 46.64%",
+        "locator": "STATE ASSEMBLY DISTRICT 4"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - EADY, EILEEN 15,688 53.36%",
+        "locator": "STATE ASSEMBLY DISTRICT 4"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
