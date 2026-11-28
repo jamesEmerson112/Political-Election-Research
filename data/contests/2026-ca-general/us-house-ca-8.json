@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-8",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 8",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:john-garamendi",
+      "ballot_designation": "Member of Congress",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 8\nJohn Garamendi Democratic\nMember of Congress",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 8"
+        },
+        {
+          "source": "src:clerk-house-gov-7be0f192b8",
+          "quote": "California (CA) – 8th, Democrat",
+          "locator": "Member profile header for John Garamendi"
+        }
+      ]
+    },
+    {
+      "person": "person:rudy-recile",
+      "ballot_designation": "Business Owner/Consultant",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Rudy Recile Republican\nBusiness Owner/Consultant",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 8"
+        },
+        {
+          "source": "src:clerk-house-gov-7be0f192b8",
+          "quote": "California (CA) – 8th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 8 seat is John Garamendi, another person"
+        }
+      ]
+    }
+  ],
+  "district": 8,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
