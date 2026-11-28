@@ -265,19 +265,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 5596088,
-    "yes_votes": 4426191,
+    "no_votes": 7195025,
+    "yes_votes": 5542143,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Modifies Environmental Review For Certain Projects. Initiative Statute.\", \"Number\": \"45\", \"yesVotes\": \"4426191\", \"yesPercent\": \"44.2\", \"noVotes\": \"5596088\", \"noPercent\": \"55.8\"",
+        "quote": "\"Name\": \"Modifies Environmental Review For Certain Projects. Initiative Statute.\", \"Number\": \"45\", \"yesVotes\": \"5542143\", \"yesPercent\": \"43.5\", \"noVotes\": \"7195025\", \"noPercent\": \"56.5\"",
         "locator": "ballot-measures, Number 45"
       }
     ]
@@ -292,5 +292,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
