@@ -52,5 +52,47 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:brenda-zamora",
+        "votes": 31017
+      },
+      {
+        "person": "person:david-gomez",
+        "votes": 16432
+      }
+    ],
+    "winners": [
+      "person:brenda-zamora"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "TRUSTEE CLARK COUNTY SCHOOL DISTRICT D VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - GOMEZ, DAVID 16,432 34.63%",
+        "locator": "TRUSTEE CLARK COUNTY SCHOOL DISTRICT D"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - ZAMORA, BRENDA 31,017 65.37%",
+        "locator": "TRUSTEE CLARK COUNTY SCHOOL DISTRICT D"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
