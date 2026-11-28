@@ -168,19 +168,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 3973821,
-    "yes_votes": 6193210,
+    "no_votes": 5013260,
+    "yes_votes": 7912420,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Authorizes Bonds For Housing Affordability Programs. Legislative Statute.\", \"Number\": \"01\", \"yesVotes\": \"6193210\", \"yesPercent\": \"60.9\", \"noVotes\": \"3973821\", \"noPercent\": \"39.1\"",
+        "quote": "\"Name\": \"Authorizes Bonds For Housing Affordability Programs. Legislative Statute.\", \"Number\": \"01\", \"yesVotes\": \"7912420\", \"yesPercent\": \"61.2\", \"noVotes\": \"5013260\", \"noPercent\": \"38.8\"",
         "locator": "ballot-measures, Number 01"
       }
     ]
@@ -195,5 +195,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
