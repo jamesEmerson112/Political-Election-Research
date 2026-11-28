@@ -230,19 +230,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 4059211,
-    "yes_votes": 6185737,
+    "no_votes": 5099510,
+    "yes_votes": 7933707,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Provides Permanent Funding For Schools And Health Care By Extending Existing Tax On High Incomes. Initiative Constitutional Amendment.\", \"Number\": \"03\", \"yesVotes\": \"6185737\", \"yesPercent\": \"60.4\", \"noVotes\": \"4059211\", \"noPercent\": \"39.6\"",
+        "quote": "\"Name\": \"Provides Permanent Funding For Schools And Health Care By Extending Existing Tax On High Incomes. Initiative Constitutional Amendment.\", \"Number\": \"03\", \"yesVotes\": \"7933707\", \"yesPercent\": \"60.9\", \"noVotes\": \"5099510\", \"noPercent\": \"39.1\"",
         "locator": "ballot-measures, Number 03"
       }
     ]
@@ -257,5 +257,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
