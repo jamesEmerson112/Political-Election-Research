@@ -65,5 +65,47 @@
   ],
   "district": 37,
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:shea-m-backus",
+        "votes": 18067
+      },
+      {
+        "person": "person:jill-m-douglass",
+        "votes": 13302
+      }
+    ],
+    "winners": [
+      "person:shea-m-backus"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "STATE ASSEMBLY DISTRICT 37 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - BACKUS, SHEA M. 18,067 57.60%",
+        "locator": "STATE ASSEMBLY DISTRICT 37"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - DOUGLASS, JILL M. 13,302 42.40%",
+        "locator": "STATE ASSEMBLY DISTRICT 37"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
