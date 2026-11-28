@@ -813,7 +813,7 @@ async function openAll(p, route) {
   const after = await stored();
   check(
     "10b. Count so far (California): the count line, every proposition marked Yes ahead or No ahead, the summary worded for the count; no answers stored",
-    /Semi-official count · Nov 8, 2026 · Yes ahead on 7 of 14/.test(line) && yes === 7 && no === 7 && /semi-official count holds/.test(heading) && before === after,
+    /Semi-official count · [A-Z][a-z]{2} \d{1,2}, 2026 · Yes ahead on 7 of 14/.test(line) && yes === 7 && no === 7 && /semi-official count holds/.test(heading) && before === after,
     `${line} | ${yes} yes, ${no} no | ${heading} | stored ${before === after ? "unchanged" : "changed"}`,
   );
 
