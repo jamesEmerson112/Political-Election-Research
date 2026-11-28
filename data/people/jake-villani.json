@@ -101,6 +101,26 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "institution": "UNLV Boyd School of Law",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-4bc48d075f",
+              "quote": "Villani is also a graduate of Boyd School of Law.",
+              "locator": "paragraph on Villani's background"
+            },
+            {
+              "source": "src:develop-reviewjournal-com-71c03bb309",
+              "quote": "Villani, who graduated from the UNLV Boyd School of Law, has been licensed in the state since 2009.",
+              "locator": "paragraph on Villani's background"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Chief Deputy District Attorney, Clark County District Attorney's Office",
       "citations": [
@@ -238,5 +258,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
