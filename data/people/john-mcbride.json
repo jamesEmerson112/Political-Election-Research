@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "john-mcbride",
+  "name": "John McBride",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H4CA09101",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {},
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}

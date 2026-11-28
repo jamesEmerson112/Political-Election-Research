@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "josh-harder",
+  "name": "Josh Harder",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA10126",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://harderforcongress.com/",
+    "official_site": "https://harder.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-9",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 9",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:josh-harder",
+      "ballot_designation": "Father/Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 9\nJosh Harder Democratic\nFather/Representative",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 9"
+        },
+        {
+          "source": "src:clerk-house-gov-617165dc13",
+          "quote": "California (CA) – 9th, Democrat",
+          "locator": "Member profile header for Josh Harder"
+        }
+      ]
+    },
+    {
+      "person": "person:john-mcbride",
+      "ballot_designation": "Athletic Performance Coach",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "John McBride Republican\nAthletic Performance Coach",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 9"
+        },
+        {
+          "source": "src:clerk-house-gov-617165dc13",
+          "quote": "California (CA) – 9th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 9 seat is Josh Harder, another person"
+        }
+      ]
+    }
+  ],
+  "district": 9,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
