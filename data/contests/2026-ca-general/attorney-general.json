@@ -54,16 +54,16 @@
   "level": "state",
   "office_ref": "office:california-attorney-general",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:rob-bonta",
-        "votes": 6729613
+        "votes": 8578620
       },
       {
         "person": "person:michael-e-gates",
-        "votes": 3553357
+        "votes": 4515331
       }
     ],
     "winners": [
@@ -72,20 +72,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-12df9d4d2e",
-        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-12df9d4d2e",
-        "quote": "\"Name\": \"Rob Bonta\", \"Party\": \"Dem\", \"Votes\": \"6,729,613\", \"Percent\": \"65.4\"",
+        "quote": "\"Name\": \"Rob Bonta\", \"Party\": \"Dem\", \"Votes\": \"8,578,620\", \"Percent\": \"65.5\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-12df9d4d2e",
-        "quote": "\"Name\": \"Michael E. Gates\", \"Party\": \"Rep\", \"Votes\": \"3,553,357\", \"Percent\": \"34.6\"",
+        "quote": "\"Name\": \"Michael E. Gates\", \"Party\": \"Rep\", \"Votes\": \"4,515,331\", \"Percent\": \"34.5\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
