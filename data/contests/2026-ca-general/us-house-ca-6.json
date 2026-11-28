@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-6",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 6",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:richard-pan",
+      "ballot_designation": "Doctor/Health Advocate",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 6\nRichard Pan Democratic\nDoctor/Health Advocate",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 6"
+        },
+        {
+          "source": "src:clerk-house-gov-7b4e651021",
+          "quote": "California (CA) – 6th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 6 seat is Ami Bera, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:kevin-kiley",
+      "ballot_designation": "United States Representative",
+      "incumbent": false,
+      "party": "No Party Preference",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Kevin Kiley No Party Preference\nUnited States Representative",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 6"
+        },
+        {
+          "source": "src:clerk-house-gov-7b4e651021",
+          "quote": "California (CA) – 6th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 6 seat is Ami Bera, another person"
+        },
+        {
+          "source": "src:clerk-house-gov-212948af42",
+          "quote": "California (CA) – 3rd, Independent",
+          "locator": "Member profile header for Kevin Kiley: he currently represents district 3"
+        }
+      ]
+    }
+  ],
+  "district": 6,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
