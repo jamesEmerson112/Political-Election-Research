@@ -43,5 +43,47 @@
   ],
   "district": 2,
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:shannon-nordstrom",
+        "votes": 16541
+      },
+      {
+        "person": "person:luke-mccarthy",
+        "votes": 16398
+      }
+    ],
+    "winners": [
+      "person:shannon-nordstrom"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "CITY OF LAS VEGAS COUNCILMAN WARD 2 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - MCCARTHY, LUKE 16,398 49.78%",
+        "locator": "CITY OF LAS VEGAS COUNCILMAN WARD 2"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - NORDSTROM, SHANNON 16,541 50.22%",
+        "locator": "CITY OF LAS VEGAS COUNCILMAN WARD 2"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
