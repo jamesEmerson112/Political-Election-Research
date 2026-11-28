@@ -47,16 +47,16 @@
   "level": "state",
   "office_ref": "office:california-assembly-member",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:catherine-stefani",
-        "votes": 139669
+        "votes": 154352
       },
       {
         "person": "person:philip-louis-wing",
-        "votes": 27227
+        "votes": 30284
       }
     ],
     "winners": [
@@ -65,20 +65,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-c4033415d3",
-        "quote": "\"Reporting\": \"100% (261 of 261) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (261 of 261) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-c4033415d3",
-        "quote": "\"Name\": \"Catherine Stefani\", \"Party\": \"Dem\", \"Votes\": \"139,669\", \"Percent\": \"83.7\"",
+        "quote": "\"Name\": \"Catherine Stefani\", \"Party\": \"Dem\", \"Votes\": \"154,352\", \"Percent\": \"83.6\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-c4033415d3",
-        "quote": "\"Name\": \"Philip Louis Wing\", \"Party\": \"Rep\", \"Votes\": \"27,227\", \"Percent\": \"16.3\"",
+        "quote": "\"Name\": \"Philip Louis Wing\", \"Party\": \"Rep\", \"Votes\": \"30,284\", \"Percent\": \"16.4\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
