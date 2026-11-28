@@ -52,16 +52,16 @@
   "level": "state",
   "office_ref": "office:california-board-of-equalization-member",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:sally-j-lieber",
-        "votes": 1319406
+        "votes": 1828948
       },
       {
         "person": "person:john-pimentel",
-        "votes": 883396
+        "votes": 1245928
       }
     ],
     "winners": [
@@ -70,20 +70,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-8fdcfab0b6",
-        "quote": "\"Reporting\": \"100% (6,558 of 6,558) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (6,558 of 6,558) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-8fdcfab0b6",
-        "quote": "\"Name\": \"Sally J. Lieber\", \"Party\": \"Dem\", \"Votes\": \"1,319,406\", \"Percent\": \"59.9\"",
+        "quote": "\"Name\": \"Sally J. Lieber\", \"Party\": \"Dem\", \"Votes\": \"1,828,948\", \"Percent\": \"59.5\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-8fdcfab0b6",
-        "quote": "\"Name\": \"John Pimentel\", \"Party\": \"Dem\", \"Votes\": \"883,396\", \"Percent\": \"40.1\"",
+        "quote": "\"Name\": \"John Pimentel\", \"Party\": \"Dem\", \"Votes\": \"1,245,928\", \"Percent\": \"40.5\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
