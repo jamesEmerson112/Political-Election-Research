@@ -197,19 +197,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 4912543,
-    "yes_votes": 5323821,
+    "no_votes": 6357083,
+    "yes_votes": 6657034,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Prohibits New State Personal Property Taxes And Certain Retroactive State Taxes. Initiative Constitutional Amendment.\", \"Number\": \"42\", \"yesVotes\": \"5323821\", \"yesPercent\": \"52.0\", \"noVotes\": \"4912543\", \"noPercent\": \"48.0\"",
+        "quote": "\"Name\": \"Prohibits New State Personal Property Taxes And Certain Retroactive State Taxes. Initiative Constitutional Amendment.\", \"Number\": \"42\", \"yesVotes\": \"6657034\", \"yesPercent\": \"51.2\", \"noVotes\": \"6357083\", \"noPercent\": \"48.8\"",
         "locator": "ballot-measures, Number 42"
       }
     ]
@@ -224,5 +224,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
