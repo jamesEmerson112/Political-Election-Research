@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "jeff-frese",
+  "name": "Jeff Frese",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA10187",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://freseforcongress.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
