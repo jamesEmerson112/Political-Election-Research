@@ -118,6 +118,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "degree": "J.D.",
+          "institution": "North Carolina Central University School of Law",
+          "year": 2011,
+          "citations": [
+            {
+              "source": "src:files-lasvegasnevada-gov-ae70cdcea8",
+              "quote": "Norlli Carolina Ceniial University Sdiool ol Law\n1. I 8/2008-5/201I , J.D",
+              "locator": "PDF page 5, Education and Employment, row 1 (OCR of the scanned form: 'North Carolina Central University School of Law', attended 8/2008-5/2011, J.D.)"
+            },
+            {
+              "source": "src:special-delta-library-unlv-edu-23df610fa7",
+              "quote": "attending law school at North Carolina Central University",
+              "locator": "Abstract"
+            }
+          ]
+        },
+        {
+          "degree": "B.A.",
+          "institution": "University of North Carolina at Chapel Hill",
+          "year": 2008,
+          "citations": [
+            {
+              "source": "src:files-lasvegasnevada-gov-ae70cdcea8",
+              "quote": "University of North Carolina at Chapel Hill\n2. 2 8/2004-5/2008 I, B.A.",
+              "locator": "PDF page 5, Education and Employment, row 2 (attended 8/2004-5/2008, B.A.)"
+            },
+            {
+              "source": "src:special-delta-library-unlv-edu-23df610fa7",
+              "quote": "majoring in African American studies at the University of North Carolina Chapel Hill",
+              "locator": "Abstract"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Deputy City Attorney, City of Las Vegas (Criminal Division)",
       "citations": [
