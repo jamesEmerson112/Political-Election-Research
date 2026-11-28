@@ -109,10 +109,46 @@
           ]
         }
       ]
+    },
+    "party_registration": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "party for Gaudet, Michel: the list prints only 'NP' for this nonpartisan office (NONPARTISAN OFFICES section), an office label, not the candidate's voter registration",
+          "where": "Clark County Election Department, Notice of General Election, November 3, 2026 (https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:dde8b423-5fd3-4635-a9e5-653e57b5491d/original/as/Notice-Gen-Election-26G.pdf, PDF page 11) and Current Listing of All Offices up for Election in 2026 (officesup-all-2026.pdf)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "party, Republican, Democrat, registered (race shown as Nonpartisan; no party for either candidate)",
+          "where": "The Nevada Independent 2026 voter guide, Family Division Dept. N race page (https://thenevadaindependent.com/elections/2026/general/judicial/137) and its 2024 profile (https://thenevadaindependent.com/elections/2024/races/judicial/8th-dc-dept-n/paul-gaudet)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "party registration (states only that a PAC endorsing him is funded by a party club, which says nothing about his own registration)",
+          "where": "Nevada Current, 'Family Court race features rematch between Maxey and Gaudet' (2026-09-14)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "party, registration",
+          "where": "Kainen Law Group attorney biography (https://www.kainenlawgroup.com/attorneys/paul-m-gaudet/); Our Nevada Judges candidate page (https://ournevadajudges.com/judges/paul-mitch-gaudet/candidate, lists '(NP)' for the office only); 2024 campaign site gaudetforjudge.com (domain parked, no content)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Gaudet Maxey family court 2026 Republican registered party Third Branch PAC",
+          "where": "Web search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Nevada Secretary of State candidate filing / voter records",
+          "where": "nvsos.gov and silverstateelection.nv.gov (not reachable: bot check)"
+        }
+      ]
     }
   },
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
