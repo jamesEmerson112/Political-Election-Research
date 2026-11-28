@@ -75,5 +75,47 @@
   ],
   "district": 7,
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:cameron-c-h-miller",
+        "votes": 16086
+      },
+      {
+        "person": "person:anthony-scott-red-willett",
+        "votes": 3701
+      }
+    ],
+    "winners": [
+      "person:cameron-c-h-miller"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "STATE ASSEMBLY DISTRICT 7 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - MILLER, CAMERON \"C.H.\" 16,086 81.30%",
+        "locator": "STATE ASSEMBLY DISTRICT 7"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "LPN - WILLETT, ANTHONY SCOTT \"RED\" 3,701 18.70%",
+        "locator": "STATE ASSEMBLY DISTRICT 7"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
