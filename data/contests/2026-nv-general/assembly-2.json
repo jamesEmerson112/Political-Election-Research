@@ -65,5 +65,47 @@
   ],
   "district": 2,
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:kamilah-bywaters",
+        "votes": 15596
+      },
+      {
+        "person": "person:drew-teitelbaum",
+        "votes": 14104
+      }
+    ],
+    "winners": [
+      "person:kamilah-bywaters"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "STATE ASSEMBLY DISTRICT 2 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - BYWATERS, KAMILAH 15,596 52.51%",
+        "locator": "STATE ASSEMBLY DISTRICT 2"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - TEITELBAUM, DREW 14,104 47.49%",
+        "locator": "STATE ASSEMBLY DISTRICT 2"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
