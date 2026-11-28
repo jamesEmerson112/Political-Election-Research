@@ -5,7 +5,10 @@
  * through `put` (docs/RESEARCH_GUIDE.md "Contest results"). Fetched with plain curl.
  *
  *   node tools/research/ca-sos-results.mjs [--dry] [--commit --trailers <file>]
+ *   node tools/research/ca-sos-results.mjs --list    (the endpoint -> contest map as JSON; nothing fetched)
  *
+ * U.S. House: every district (us-rep/district/1-52) is mapped; a district whose contest record doesn't exist yet
+ * is skipped (listed as "skipped"), so the same run picks it up once the contest is recorded.
  * For each contest: register the source, merge `result` (certified: false, as_of, winners, tallies or
  * yes/no votes; every citation quotes the served text), validate, and with --commit make one commit
  * per contest. Names must match the contest's candidates exactly and proposition titles must match,
@@ -44,6 +47,13 @@ const OFFICES = {
   "state-assembly/district/17": "state-assembly-17",
   "state-assembly/district/19": "state-assembly-19",
 };
+// Every U.S. House district (the 52 seats of the 2021 map); districts without a contest record are skipped below.
+for (let n = 1; n <= 52; n++) OFFICES[`us-rep/district/${n}`] = `us-house-ca-${n}`;
+const recorded = (slug) => fs.existsSync(path.join(REPO, "data", "contests", "2026-ca-general", `${slug}.json`));
+if (process.argv.includes("--list")) {
+  console.log(JSON.stringify(Object.entries(OFFICES).map(([api, slug]) => ({ api, contest: `2026-ca-general/${slug}`, recorded: recorded(slug) }))));
+  process.exit(0);
+}
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 function isoOf(reportingTime) {
@@ -87,9 +97,14 @@ function commit(contestId, line) {
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(REPO, "data", rel), "utf8"));
 
 const done = [];
+const skipped = [];
 // ---------------------------------------------------------------- offices
 for (const [api, slug] of Object.entries(OFFICES)) {
   const id = `2026-ca-general/${slug}`;
+  if (!recorded(slug)) {
+    skipped.push(slug);
+    continue;
+  }
   const contest = readJson(`contests/${id}.json`);
   const { json, flat } = fetchJson(api, slug);
   const asOf = isoOf(json.ReportingTime);
@@ -161,3 +176,4 @@ for (const [api, slug] of Object.entries(OFFICES)) {
   }
 }
 console.log(done.join("\n"));
+if (skipped.length) console.log(`skipped (no contest record yet): ${skipped.join(", ")}`);

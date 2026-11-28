@@ -183,6 +183,8 @@ Link each candidate to the committee(s) raising money for **this contest** with 
 
 - **State:** the candidate's page on CAL-ACCESS / CARS lists controlled committees. The committee's Statement of Organization (Form 410) names the candidate and office.
 - **Federal:** FEC candidate page. The principal campaign committee is designated on Form 2, and authorized committees on Form 1.
+- **San Francisco (local offices):** candidates file with the Ethics Commission, whose filings are published on DataSF (`data.sf.gov`): "Campaign Finance - Transactions" (`pitq-e56w`) holds every row of Forms 460, 461, 496, 497 and 450 (`filing_id_number`, `form_type`, `transaction_id`, `fppc_id`, `filer_name`, `filer_type`, and on Form 496 the candidate supported or opposed), and "Campaign Finance - Summary Totals" (`9ggq-m8hp`) has each filing's totals. Query it with SoQL and read the query URL with `fetch-text` (it returns JSON), e.g. `https://data.sf.gov/resource/pitq-e56w.json?filer_name=Kim%20for%20School%20Board%202026&$limit=50`. The candidate's committee is the filer whose `filer_type` is "Candidate or Officeholder" and whose rows name the candidate and the office; quote one row's JSON verbatim and record its `fppc_id` in `ids`. (sfelections.org and the NetFile portal refuse automated requests.)
+- **Nevada (state and local offices):** reports are filed with the Secretary of State (nvsos.gov), which refuses automated requests: skip the task and name the host. Nevada's U.S. House candidates use the FEC.
 - Also record other committees the candidate controls (officeholder accounts, leadership PACs, ballot measure committees) with their own roles. They show up in the data but are **excluded** from contest funding totals.
 - Create the committee as an `organization` (`org_type: candidate_committee`, exact registered name, `ids` with the filer id).
 
@@ -194,7 +196,7 @@ Link the committees primarily formed to support or oppose a measure (`committee_
 <a id="task-finance-cutoff"></a>
 ## Task: finance cutoff
 
-Choose **one** filing-period end date for the whole contest and set `targets.finance_cutoff` in the agenda (`npm run -s put -- agenda --merge`). Use the latest reporting period that **every** candidate's committee has already filed for (for example, the end of the second pre-election period). Then all money data is pulled through that same date, which keeps candidates comparable.
+Choose **one** filing-period end date for the whole contest and set `targets.finance_cutoff` in the agenda (`npm run -s put -- agenda --merge`). Use the latest reporting period that **every** candidate's committee has already filed for (for example, the end of the second pre-election period). Then all money data is pulled through that same date, which keeps candidates comparable. San Francisco: read each committee's filed periods from the `end_date` of its Form 460 rows on DataSF (`pitq-e56w`).
 
 <a id="task-contributions"></a>
 ## Task: contributions
@@ -203,6 +205,7 @@ Record the top contributors (agenda target) to each counted committee, aggregate
 
 - **State:** Form 460 Schedule A (itemized monetary contributions) and Schedule C (in-kind), for the periods ending on or before the cutoff. Late contribution reports (Form 497) **repeat** money that later appears on the 460. Use them only for days the 460 does not cover yet, and never add both.
 - **Federal:** FEC Schedule A (itemized receipts) through the cutoff.
+- **San Francisco:** the committee's Form 460 Schedule A (`form_type` "A") and Schedule C ("C") rows on DataSF (`pitq-e56w`) for periods ending on or before the cutoff. Register one `campaign_finance_filing` source per filing, its URL the dataset query for that `filing_id_number`, and cite each row with `locator` "Form 460 Schedule A, transaction <transaction_id>". Form 497 rows repeat money as above: never add both.
 - **One record per donor × recipient × election designation × form**, with `money.period.end` = the cutoff and `basis: aggregated_by_project` when you summed several filings. Cite every filing you summed, each with a schedule/line `locator`.
 - **Ranking:** rank by aggregate amount, breaking ties alphabetically by donor name. Use the same ranking for every candidate.
 - **Conduits (ActBlue, WinRed, ...):** the donor is the original contributor. Set `conduit` to the platform organization (`org_type: conduit`). Never record the platform as the donor.
@@ -217,6 +220,7 @@ Record outside spending supporting or opposing the candidate (or measure) as `in
 
 - **State:** CAL-ACCESS / CARS independent expenditure search (Forms 496 and 465; also Form 461 for major donors and IE committees). As with contributions, the late reports (496) and the supplemental reports (465) cover the same spending, so don't add them together.
 - **Federal:** FEC Schedule E and 24/48-hour reports.
+- **San Francisco:** Form 496 and 465 rows on DataSF (`pitq-e56w`) whose candidate fields name the candidate, with `support_oppose_code` giving the side; the spender is the filer (`filer_name`, `fppc_id`). Cite as for contributions (filing source, `locator` with the form, part and transaction id).
 - The spender must be a committee organization. If no independent expenditures exist, close the task with an `exhausted` entry.
 
 ---
