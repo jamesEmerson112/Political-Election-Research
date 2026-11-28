@@ -149,6 +149,47 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [],
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "elected or appointed public office held (the Nevada Independent deep dive lists prior job titles only: 'Owner/litigator at Lowest Price Lawyers; litigation attorney at unknown firm for three years before starting her own firm'; Our Nevada Judges lists only her 2026 candidacy)",
+          "where": "Voter guides: The Nevada Independent Dept. P race pages (https://thenevadaindependent.com/elections/2026/general/judicial/180, /primary/judicial/180), Las Vegas Review-Journal 2026 voter guide (cached copy of https://www.reviewjournal.com/voter-guide-2026/), Our Nevada Judges candidate page (https://ournevadajudges.com/candidates/jennifer-isso)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "public office, appointed, elected, judge pro tem, hearing master, commissioner (only private law practice is described)",
+          "where": "Candidate's own pages: https://www.jennifer-isso.com (home; /about returns Not Found), https://lowestpricelawyers.com/ (firm home page), Cake resume profile https://www.cake.me/jenniferisso; https://issoandhugheslawfirm.com (listed on Our Nevada Judges) returned HTTP 502"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "public office, appointed, elected (she is described only as an attorney and candidate)",
+          "where": "News: Nevada Current 'Drama rules in Family Court race for Dept. P' (2026-04-21) and 'Disciplined judge defends family court seat against challenge from disciplined attorney' (2026-10-16); Las Vegas Review-Journal articles of 2026-05-04, 2026-06-09, 2026-10-06 and 2026-11-04 (cached copies; reviewjournal.com now returns HTTP 403)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Isso, Jennifer: listed only as a 2026 candidate for Family Division Department P, not as an incumbent of any office",
+          "where": "Clark County Election Department candidate lists: Contests and Candidates in the 2026 Elections (Contests-Candidates-All-26.pdf), All Contests and Candidates, November 3, 2026 General Election (officesup-26g.pdf) and Notice of General Election (notice-general-election-26g.pdf)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Isso (not listed as a judge)",
+          "where": "Eighth Judicial District Court, Judicial Departments list (https://www.clarkcountycourts.us/departments/judicial/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "public offices held",
+          "where": "Nevada Secretary of State candidate list and contact information (nvsos.gov) and Nevada courts site (nvcourts.gov, In re Discipline of Jennifer Isso, Case No. 91972): hosts blocked from this research environment (bot check / HTTP 403), not readable"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Jennifer Isso attorney Las Vegas biography born education; \"Jennifer Isso\" judge candidate Department P 2026",
+          "where": "Web search (2 queries)"
+        }
+      ]
+    },
     "party_registration": {
       "status": "not_found",
       "as_of": "2026-11-28",
