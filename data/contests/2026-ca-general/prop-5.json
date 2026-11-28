@@ -206,19 +206,19 @@
     ]
   },
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
-    "no_votes": 4741774,
-    "yes_votes": 5119403,
+    "no_votes": 6021316,
+    "yes_votes": 6511167,
     "citations": [
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100.0% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-83752f26ab",
-        "quote": "\"Name\": \"Changes Recall Election Process For Statewide Officers. Legislative Constitutional Amendment.\", \"Number\": \"05\", \"yesVotes\": \"5119403\", \"yesPercent\": \"51.9\", \"noVotes\": \"4741774\", \"noPercent\": \"48.1\"",
+        "quote": "\"Name\": \"Changes Recall Election Process For Statewide Officers. Legislative Constitutional Amendment.\", \"Number\": \"05\", \"yesVotes\": \"6511167\", \"yesPercent\": \"52.0\", \"noVotes\": \"6021316\", \"noPercent\": \"48.0\"",
         "locator": "ballot-measures, Number 05"
       }
     ]
@@ -233,5 +233,5 @@
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
