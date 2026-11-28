@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-10",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 10",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:mark-desaulnier",
+      "ballot_designation": "United States Congressman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 10\nMark DeSaulnier Democratic\nUnited States Congressman",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 10"
+        },
+        {
+          "source": "src:clerk-house-gov-7661b5b2a6",
+          "quote": "California (CA) – 10th, Democrat",
+          "locator": "Member profile header for Mark DeSaulnier"
+        }
+      ]
+    },
+    {
+      "person": "person:jeff-frese",
+      "ballot_designation": "Small Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jeff Frese Republican\nSmall Business Owner",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 10"
+        },
+        {
+          "source": "src:clerk-house-gov-7661b5b2a6",
+          "quote": "California (CA) – 10th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 10 seat is Mark DeSaulnier, another person"
+        }
+      ]
+    }
+  ],
+  "district": 10,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
