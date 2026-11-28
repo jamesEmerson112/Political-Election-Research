@@ -77,5 +77,56 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:minja-yan",
+        "votes": 64328
+      },
+      {
+        "person": "person:heidi-kasama",
+        "votes": 46129
+      },
+      {
+        "person": "person:becky-harris",
+        "votes": 8935
+      }
+    ],
+    "winners": [
+      "person:minja-yan"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "COUNTY COMMISSION DISTRICT F VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NPP - HARRIS, BECKY 8,935 7.48%",
+        "locator": "COUNTY COMMISSION DISTRICT F"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - KASAMA, HEIDI 46,129 38.64%",
+        "locator": "COUNTY COMMISSION DISTRICT F"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - YAN, MINJA 64,328 53.88%",
+        "locator": "COUNTY COMMISSION DISTRICT F"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
