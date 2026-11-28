@@ -101,5 +101,65 @@
   ],
   "district": 1,
   "level": "federal",
-  "last_verified": "2026-11-04"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:dina-titus",
+        "votes": 142035
+      },
+      {
+        "person": "person:carrie-ann-buck",
+        "votes": 90024
+      },
+      {
+        "person": "person:steven-chap-st-john",
+        "votes": 4146
+      },
+      {
+        "person": "person:afzal-bobby-khan",
+        "votes": 3283
+      }
+    ],
+    "winners": [
+      "person:dina-titus"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REPRESENTATIVE IN CONGRESS DISTRICT 1 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - BUCK, CARRIE ANN 90,024 37.59%",
+        "locator": "REPRESENTATIVE IN CONGRESS DISTRICT 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NPP - KHAN, AFZAL \"BOBBY\" 3,283 1.37%",
+        "locator": "REPRESENTATIVE IN CONGRESS DISTRICT 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NPP - ST JOHN, STEVEN \"CHAP\" 4,146 1.73%",
+        "locator": "REPRESENTATIVE IN CONGRESS DISTRICT 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - TITUS, DINA 142,035 59.31%",
+        "locator": "REPRESENTATIVE IN CONGRESS DISTRICT 1"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
