@@ -108,5 +108,56 @@
   ],
   "district": 13,
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:daniel-andrews",
+        "votes": 16611
+      },
+      {
+        "person": "person:brian-hibbetts",
+        "votes": 14194
+      },
+      {
+        "person": "person:gage-c-beck",
+        "votes": 506
+      }
+    ],
+    "winners": [
+      "person:daniel-andrews"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "STATE ASSEMBLY DISTRICT 13 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DEM - ANDREWS, DANIEL 16,611 53.05%",
+        "locator": "STATE ASSEMBLY DISTRICT 13"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "LPN - BECK, GAGE C. 506 1.62%",
+        "locator": "STATE ASSEMBLY DISTRICT 13"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "REP - HIBBETTS, BRIAN 14,194 45.33%",
+        "locator": "STATE ASSEMBLY DISTRICT 13"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
