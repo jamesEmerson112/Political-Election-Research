@@ -46,16 +46,16 @@
   "level": "state",
   "office_ref": "office:california-lieutenant-governor",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:fiona-ma",
-        "votes": 6743756
+        "votes": 8606194
       },
       {
         "person": "person:gloria-romero",
-        "votes": 3557925
+        "votes": 4518425
       }
     ],
     "winners": [
@@ -64,20 +64,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-8810af0dc6",
-        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-8810af0dc6",
-        "quote": "\"Name\": \"Fiona Ma\", \"Party\": \"Dem\", \"Votes\": \"6,743,756\", \"Percent\": \"65.5\"",
+        "quote": "\"Name\": \"Fiona Ma\", \"Party\": \"Dem\", \"Votes\": \"8,606,194\", \"Percent\": \"65.6\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-8810af0dc6",
-        "quote": "\"Name\": \"Gloria Romero\", \"Party\": \"Rep\", \"Votes\": \"3,557,925\", \"Percent\": \"34.5\"",
+        "quote": "\"Name\": \"Gloria Romero\", \"Party\": \"Rep\", \"Votes\": \"4,518,425\", \"Percent\": \"34.4\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
