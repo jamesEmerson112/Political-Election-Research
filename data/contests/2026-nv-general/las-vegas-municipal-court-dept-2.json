@@ -52,5 +52,47 @@
     }
   ],
   "level": "local",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:jessica-a-green",
+        "votes": 84883
+      },
+      {
+        "person": "person:allycia-murphy",
+        "votes": 66710
+      }
+    ],
+    "winners": [
+      "person:jessica-a-green"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "CITY OF LAS VEGAS MUNICIPAL COURT JUDGE DEPARTMENT 2 VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - GREEN, JESSICA A. 84,883 55.99%",
+        "locator": "CITY OF LAS VEGAS MUNICIPAL COURT JUDGE DEPARTMENT 2"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - MURPHY, ALLYCIA 66,710 44.01%",
+        "locator": "CITY OF LAS VEGAS MUNICIPAL COURT JUDGE DEPARTMENT 2"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
