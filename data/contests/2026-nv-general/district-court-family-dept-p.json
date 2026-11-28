@@ -52,5 +52,47 @@
     }
   ],
   "level": "state",
-  "last_verified": "2026-11-09"
+  "result": {
+    "certified": true,
+    "certified_date": "2026-11-13",
+    "tallies": [
+      {
+        "person": "person:mary-perry",
+        "votes": 272254
+      },
+      {
+        "person": "person:jennifer-isso",
+        "votes": 254302
+      }
+    ],
+    "winners": [
+      "person:mary-perry"
+    ],
+    "citations": [
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "2026 General Election Official Results Updated 11/13/26 01:39 PM"
+      },
+      {
+        "source": "src:clark-legistar-com-431ca8d688",
+        "quote": "canvass the returns of the 2026 General Election held on November 3, 2026",
+        "locator": "Item 26-2402"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "DISTRICT COURT JUDGE FAMILY DIVISION DEPARTMENT P VOTE FOR 1"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - ISSO, JENNIFER 254,302 48.30%",
+        "locator": "DISTRICT COURT JUDGE FAMILY DIVISION DEPARTMENT P"
+      },
+      {
+        "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+        "quote": "NP - PERRY, MARY 272,254 51.70%",
+        "locator": "DISTRICT COURT JUDGE FAMILY DIVISION DEPARTMENT P"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
 }
