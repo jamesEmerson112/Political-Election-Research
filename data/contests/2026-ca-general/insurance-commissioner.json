@@ -46,16 +46,16 @@
   "level": "state",
   "office_ref": "office:california-insurance-commissioner",
   "result": {
-    "as_of": "2026-11-08",
+    "as_of": "2026-11-27",
     "certified": false,
     "tallies": [
       {
         "person": "person:jane-kim",
-        "votes": 4791924
+        "votes": 6197784
       },
       {
         "person": "person:ben-allen",
-        "votes": 4173481
+        "votes": 5206904
       }
     ],
     "winners": [
@@ -64,20 +64,20 @@
     "citations": [
       {
         "source": "src:api-sos-ca-gov-9936806c0d",
-        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 8, 2026, 4:21 p.m.\"",
+        "quote": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
         "locator": "Reporting, ReportingTime"
       },
       {
         "source": "src:api-sos-ca-gov-9936806c0d",
-        "quote": "\"Name\": \"Ben Allen\", \"Party\": \"Dem\", \"Votes\": \"4,173,481\", \"Percent\": \"46.6\"",
+        "quote": "\"Name\": \"Ben Allen\", \"Party\": \"Dem\", \"Votes\": \"5,206,904\", \"Percent\": \"45.7\"",
         "locator": "candidates[0]"
       },
       {
         "source": "src:api-sos-ca-gov-9936806c0d",
-        "quote": "\"Name\": \"Jane Kim\", \"Party\": \"Dem\", \"Votes\": \"4,791,924\", \"Percent\": \"53.4\"",
+        "quote": "\"Name\": \"Jane Kim\", \"Party\": \"Dem\", \"Votes\": \"6,197,784\", \"Percent\": \"54.3\"",
         "locator": "candidates[1]"
       }
     ]
   },
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
