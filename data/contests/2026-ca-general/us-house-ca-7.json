@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-7",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 7",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:doris-matsui",
+      "ballot_designation": "U.S. Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 7\nDoris Matsui Democratic\nU.S. Representative",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 7"
+        },
+        {
+          "source": "src:clerk-house-gov-4e3c0bebb2",
+          "quote": "California (CA) – 7th, Democrat",
+          "locator": "Member profile header for Doris O. Matsui"
+        }
+      ]
+    },
+    {
+      "person": "person:mai-vang",
+      "ballot_designation": "Teacher/City Councilmember",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mai Vang Democratic\nTeacher/City Councilmember",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 7"
+        },
+        {
+          "source": "src:clerk-house-gov-4e3c0bebb2",
+          "quote": "California (CA) – 7th, Democrat",
+          "locator": "Member profile header: the current holder of California's district 7 seat is Doris O. Matsui, another person"
+        }
+      ]
+    }
+  ],
+  "district": 7,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}

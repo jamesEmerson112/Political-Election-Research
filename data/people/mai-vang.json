@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mai-vang",
+  "name": "Mai Vang",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA07175",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.maiforus.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
