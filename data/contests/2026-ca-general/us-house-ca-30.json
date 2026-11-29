@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-30",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 30",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:laura-friedman",
+      "ballot_designation": "Member, United States House of Representatives",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 30\nLaura Friedman Democratic\nMember, United States House of Representatives",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 30"
+        },
+        {
+          "source": "src:clerk-house-gov-9f6152f6ee",
+          "quote": "California (CA) – 30th, Democrat",
+          "locator": "Member profile header for Laura Friedman"
+        }
+      ]
+    },
+    {
+      "person": "person:scott-alan-meyers",
+      "ballot_designation": "Small Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Scott Alan Meyers Republican\nSmall Business Owner",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 30"
+        },
+        {
+          "source": "src:clerk-house-gov-9f6152f6ee",
+          "quote": "California (CA) – 30th, Democrat",
+          "locator": "Member profile header: the current holder of California's 30th district seat is Laura Friedman, another person"
+        }
+      ]
+    }
+  ],
+  "district": 30,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
