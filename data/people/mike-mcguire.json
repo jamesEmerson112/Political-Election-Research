@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mike-mcguire",
+  "name": "Mike McGuire",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA01269",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.votemikemcguire.com/",
+    "official_site": "https://sd02.senate.ca.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
