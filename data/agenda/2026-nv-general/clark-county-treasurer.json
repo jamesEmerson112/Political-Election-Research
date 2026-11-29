@@ -88,6 +88,32 @@
           "where": "nvsos.gov, silverstateelection.nv.gov (bot check) and web.archive.org (timeout) not reachable from this session"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/clark-county-treasurer|legislation|person:mitchell-t-tracy",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "legislative office held; bills",
+          "where": "mitchelltracy.com campaign site (opened): no elected or legislative office"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Mitchell Tracy",
+          "where": "Nevada Independent 2026-09-19 Clark County offices article (opened): describes him as an accountant who ran for treasurer in 2022 and lost; no office held"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Mitchell Tracy",
+          "where": "Las Vegas Review-Journal 2022-10-06 treasurer race article (cached copy; reviewjournal.com now returns 403): ran for local office four times since 2010 and 'has yet to be elected in Southern Nevada'"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "blocked hosts",
+          "where": "nvsos.gov, silverstateelection.nv.gov (bot check) and web.archive.org (timeout) not reachable from this session"
+        }
+      ]
     }
   ],
   "measures": [],
