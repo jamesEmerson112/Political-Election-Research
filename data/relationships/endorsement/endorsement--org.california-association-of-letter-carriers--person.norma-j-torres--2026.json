@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-association-of-letter-carriers--person.norma-j-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:norma-j-torres",
+  "endorser": "org:california-association-of-letter-carriers",
+  "citations": [
+    {
+      "source": "src:normatorres-com-c0d72056d4",
+      "quote": "California Association of Letter Carriers",
+      "locator": "Endorsements page, Labor & Advocacy Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

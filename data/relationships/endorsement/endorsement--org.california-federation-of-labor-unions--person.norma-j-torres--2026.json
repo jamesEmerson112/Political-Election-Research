@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.norma-j-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-04",
+  "endorsee": "person:norma-j-torres",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "Oakland, August 4, 2026",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "35 Norma Torres (D)",
+      "locator": "p. 2, United States Representatives in Congress (District, Candidate)"
+    },
+    {
+      "source": "src:normatorres-com-c0d72056d4",
+      "quote": "California Federation of Labor",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.alex-padilla--person.norma-j-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:norma-j-torres",
+  "endorser": "person:alex-padilla",
+  "citations": [
+    {
+      "source": "src:normatorres-com-c0d72056d4",
+      "quote": "ELECTED LEADERS Alex Padilla U.S. SENATOR",
+      "locator": "Endorsements page, Elected Leaders"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
