@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.national-union-of-healthcare-workers--person.mai-vang--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mai-vang",
+  "endorser": "org:national-union-of-healthcare-workers",
+  "citations": [
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Councilmember Vang has received an unprecedented amount of support from labor unions for a candidate challenging an incumbent member of Congress, including endorsements from United Auto Workers Region 6, California Nurses Association, and National Union of Healthcare Workers."
+    },
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Sal Rosselli, NUHW President Emeritus: “Mai has tapped into a hunger we hear everyday from our members for a new type of political leadership that is by and for working class Californians."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.mai-vang--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-03-18",
+  "endorsee": "person:mai-vang",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Sacramento City Councilmember Mai Vang has earned the endorsement of the California Federation of Labor Unions, who made the decision to issue a dual endorsement of Councilmember Vang and Rep. Doris Matsui."
+    },
+    {
+      "source": "src:maiforus-com-6838f32390",
+      "quote": "Press Release - Mai Vang Receives California Federation of Labor Unions Endorsement March 18, 2026",
+      "locator": "Press Statements & Releases"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "A dual endorsement: the release says the federation endorsed both Vang and Matsui."
+}

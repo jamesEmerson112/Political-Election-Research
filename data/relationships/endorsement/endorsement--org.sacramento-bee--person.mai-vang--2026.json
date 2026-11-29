@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.sacramento-bee--person.mai-vang--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-04-22",
+  "endorsee": "person:mai-vang",
+  "endorser": "org:sacramento-bee",
+  "citations": [
+    {
+      "source": "src:maiforus-com-da89be3fab",
+      "quote": "The Sacramento Bee Editorial Board has endorsed Sacramento City Councilmember Mai Vang in the race for California's 7th Congressional District"
+    },
+    {
+      "source": "src:maiforus-com-da89be3fab",
+      "quote": "FOR IMMEDIATE RELEASE - April 22, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Editorial board endorsement before the June primary, as described in the Vang campaign's release; the Bee's own editorial could not be opened here."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.uaw-region-6--person.mai-vang--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mai-vang",
+  "endorser": "org:uaw-region-6",
+  "citations": [
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Councilmember Vang has received an unprecedented amount of support from labor unions for a candidate challenging an incumbent member of Congress, including endorsements from United Auto Workers Region 6, California Nurses Association, and National Union of Healthcare Workers."
+    },
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Mike Miller, UAW Region 6 Director: “Mai Vang has been a fierce ally for working people on the Sacramento City Council and we are proud to support her as she seeks to take that fight to Washington, D.C."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-nurses-association--person.mai-vang--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mai-vang",
+  "endorser": "org:california-nurses-association",
+  "citations": [
+    {
+      "source": "src:maiforus-com-4d498233c5",
+      "quote": "Councilmember Vang has received an unprecedented amount of support from labor unions for a candidate challenging an incumbent member of Congress, including endorsements from United Auto Workers Region 6, California Nurses Association, and National Union of Healthcare Workers."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
