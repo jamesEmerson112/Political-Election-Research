@@ -3,6 +3,23 @@
   "id": "sandra-van-scotter",
   "name": "Sandra Van Scotter",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Sandra Van Scotter Democratic",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 20 (party preference)"
+        },
+        {
+          "source": "src:kget-com-9e383b1a95",
+          "quote": "Party registration: Democrat since 2025",
+          "locator": "Sandra Van Scotter's answers (she also lists No Party Preference in California 2014-2025 and Democrat in Illinois 2008-2014)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA20228",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
