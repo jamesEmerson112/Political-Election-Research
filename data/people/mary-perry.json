@@ -159,6 +159,44 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "District Court Judge, Family Division, Department P",
+          "current": true,
+          "first_elected": "2020",
+          "jurisdiction": "Eighth Judicial District",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-cda1f2fcc1",
+              "quote": "District Court Judge, Eighth Judicial District, Family Division, Dept. P",
+              "locator": "Race page header (the race in which Perry is listed as INCUMBENT)"
+            },
+            {
+              "source": "src:thenevadaindependent-com-cda1f2fcc1",
+              "quote": "Perry was a domestic and family law attorney in her own law firm until she was elected to the Department P seat in 2020.",
+              "locator": "The Candidates, Mary Perry (INCUMBENT)"
+            },
+            {
+              "source": "src:clarkcountycourts-us-9d049f181d",
+              "quote": "She was a sole practioner in her own law firm from 2004 until joining the District Court bench department P in the Family Division.",
+              "locator": "Department P page, Biography"
+            },
+            {
+              "source": "src:clarkcountycourts-us-583c1aca04",
+              "quote": "The Eighth Judicial District Court is served by 58 elected judges.",
+              "locator": "Judges page, introduction"
+            },
+            {
+              "source": "src:clarkcountycourts-us-583c1aca04",
+              "quote": "P FAMILY 23 Mary Perry",
+              "locator": "Judges page, judicial departments table, DEPT# P row (dept, location, courtroom, judge)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "status": "not_found",
       "as_of": "2026-11-09",
@@ -240,5 +278,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
