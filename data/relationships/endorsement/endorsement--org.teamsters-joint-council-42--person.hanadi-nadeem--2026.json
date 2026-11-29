@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.teamsters-joint-council-42--person.hanadi-nadeem--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:hanadi-nadeem",
+  "endorser": "org:teamsters-joint-council-42",
+  "citations": [
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "NEVADA TEAMSTERS ENDORSEMENTS\nGENERAL ELECTION\nTuesday, November 3, 2026"
+    },
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "AD 34\nHanadi Nadeem",
+      "locator": "Nevada Teamsters Endorsements, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
