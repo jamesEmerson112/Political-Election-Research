@@ -134,6 +134,61 @@
       ]
     },
     {
+      "subject": "q:public-health/end-drug-use-supply-distribution",
+      "stance": "declined_to_answer",
+      "as_of": "2026-09-30",
+      "cycle": 2026,
+      "evidence_type": "questionnaire",
+      "summary": "GrowSF's questionnaire asked McCoy whether he supports distribution of pipes, foil or other supplies, and the page says he declined to fill out the questionnaire. Asked by Mission Local about restricting access to drug paraphernalia, he said he supports keeping syringe services and naloxone distribution; that answer did not mention pipes or foil.",
+      "citations": [
+        {
+          "source": "src:growsf-org-143cb45771",
+          "quote": "GrowSF sent a questionnaire to Gary McCoy. The candidate declined to fill it out."
+        },
+        {
+          "source": "src:growsf-org-143cb45771",
+          "quote": "The City has attempted to restrict public-space distribution of pipes, foils and other safe-smoking supplies. Do you support distribution of pipes, foil, or other supplies? Why or why not?",
+          "locator": "District-Specific Questions"
+        },
+        {
+          "source": "src:growsf-org-143cb45771",
+          "quote": "Would you continue or change the city's harm reduction policies that distribute drug use paraphernalia beyond clean needles, such as pipes, foil, etc.?",
+          "locator": "The Issues: Substance Abuse"
+        },
+        {
+          "source": "src:missionlocal-org-cf9b3d9003",
+          "quote": "This week’s question: Do you support Mayor Daniel Lurie’s efforts to restrict access to drug paraphernalia? What harm-reduction services do you support continuing versus cutting?"
+        },
+        {
+          "source": "src:missionlocal-org-cf9b3d9003",
+          "quote": "I support keeping syringe services and naloxone distribution so that people can stay alive until they get connected to treatment.",
+          "locator": "Gary McCoy answer"
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "pipes, foil, paraphernalia, supplies",
+          "where": "GrowSF November 2026 questionnaire page for Gary McCoy (undated): both pipes/foil questions marked 'Candidate refused to answer'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "pipe, foil, syringe, paraphernalia, drug, harm reduction",
+          "where": "League of Pissed Off Voters questionnaire PDF, D8_Supervisor_Gary_McCoy.pdf (assets.nationbuilder.com): no answer on supply distribution"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Do you support Mayor Daniel Lurie's efforts to restrict access to drug paraphernalia?",
+          "where": "Mission Local District 8 candidate question, Sept. 30, 2026: answer covers syringe services and naloxone only"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "drug, harm reduction, syringe, naloxone, pipe, foil",
+          "where": "Campaign site garymccoysf.com/priorities (earlier pass): no statement on supply distribution"
+        }
+      ]
+    },
+    {
       "subject": "q:public-safety/police-license-plate-cameras",
       "stance": "oppose",
       "as_of": "2026-09-09",
