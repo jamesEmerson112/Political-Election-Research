@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.hilda-solis--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:hilda-solis",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 38 - Hilda Solis",
+      "locator": "U.S. Congress"
+    },
+    {
+      "source": "src:hildasolis-com-e192ed9e29",
+      "quote": "California Democratic Party (CADEM)",
+      "locator": "Supporters list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

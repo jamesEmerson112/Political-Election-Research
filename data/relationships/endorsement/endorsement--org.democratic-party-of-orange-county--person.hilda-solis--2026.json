@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democratic-party-of-orange-county--person.hilda-solis--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:hilda-solis",
+  "endorser": "org:democratic-party-of-orange-county",
+  "citations": [
+    {
+      "source": "src:hildasolis-com-e192ed9e29",
+      "quote": "Democratic Party of Orange County",
+      "locator": "Supporters list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
