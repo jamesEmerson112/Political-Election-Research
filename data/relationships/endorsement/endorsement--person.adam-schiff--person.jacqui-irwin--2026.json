@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-schiff--person.jacqui-irwin--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jacqui-irwin",
+  "endorser": "person:adam-schiff",
+  "citations": [
+    {
+      "source": "src:jacquiirwin-com-d5cc584a1a",
+      "quote": "U.S. Senator Adam Schiff",
+      "locator": "Key Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
