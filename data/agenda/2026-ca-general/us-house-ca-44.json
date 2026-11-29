@@ -53,6 +53,47 @@
           "where": "candidate's person record (offices_held, researched 2026-11-29)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-44|endorsements|person:genevieve-angel",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "no endorsements listed",
+          "where": "angelforcongress.com home, Meet Genevieve and Priorities pages (campaign site, opened); /endorsements returns 404"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 44 listed (recorded)",
+          "where": "California Republican Party 2026 endorsements page (cagop.org/endorsements, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Republican and American Independent lists name her (recorded); no other party",
+          "where": "Los Angeles County Registrar, party endorsements for voter-nominated offices (lavote.gov, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 44: not listed",
+          "where": "Howard Jarvis Taxpayers Association 2026 voting guide (hjta.org/2026votingguide, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no endorsements reported",
+          "where": "Asian Journal, 2026-10-30 profile of the candidate (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Angel not listed",
+          "where": "California Federation of Labor Unions, CFT and CTA 2026 lists (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "blocked (403) from the research environment",
+          "where": "ballotpedia.org"
+        }
+      ]
     }
   ],
   "measures": [],

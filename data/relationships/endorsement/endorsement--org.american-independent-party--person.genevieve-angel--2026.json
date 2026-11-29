@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.american-independent-party--person.genevieve-angel--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:genevieve-angel",
+  "endorser": "org:american-independent-party",
+  "citations": [
+    {
+      "source": "src:lavote-gov-0c32143f7a",
+      "quote": "Mitch Clemmons 41 Brian Burley 42 Cristian Morales 43 Genevieve Angel 44 Democratic",
+      "locator": "United States Representative, American Independent party endorsements (list filed under Elections Code 13302(b))"
+    },
+    {
+      "source": "src:lavote-gov-0c32143f7a",
+      "quote": "Pursuant to Elections Code 13302(b) any qualified political party may submit to the county elections official a list of all candidates for voter-nominated office who will appear on any ballot in the county, and who have been endorsed by the party.",
+      "locator": "page footnote"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
