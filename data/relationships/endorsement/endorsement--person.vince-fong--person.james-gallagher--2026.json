@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.vince-fong--person.james-gallagher--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:james-gallagher",
+  "endorser": "person:vince-fong",
+  "citations": [
+    {
+      "source": "src:electjamesgallagher-com-4b1ec9bd6b",
+      "quote": "Congressman Vince Fong",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
