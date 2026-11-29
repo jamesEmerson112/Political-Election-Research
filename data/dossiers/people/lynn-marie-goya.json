@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lynn-marie-goya",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Goya\"",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"Goya\"): 3 results (2021 wedding and domestic violence story, 2023 SB 211 marriage certificate name change story, 2024 commentary); none reports a controversy involving Goya"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Goya\"",
+        "where": "KNPR site search (knpr.org/search): results are mostly unrelated (Goya Foods, Goya Awards); 2021 story on pandemic weddings quoting Goya; no controversy"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lynn Marie Goya",
+        "where": "The Nevada Independent 2026-09-19 Clark County offices preview and its 2026 general election guides (Clark County; local Southern Nevada): no controversy reported"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lynn Marie Goya",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search and /news/search returned HTTP 410/404, not searchable); Las Vegas Review-Journal (www.reviewjournal.com blocked, HTTP 403); The Nevada Independent site search (?s=) returns the same page for every query, not usable"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Goya",
+        "where": "Las Vegas Review-Journal 2022-10-06 'Veteran county clerk facing challenge for another term' (cached copy) and Boulder City Review 2019 'Goya's innovation recognized': no controversy reported"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "criticism",
+        "where": "opponent Howell Shaw's comments in The Nevada Independent 2026-09-19 (paper-based officiant certificate process, 'running out of ideas') are campaign criticism reported by one publisher, not a documented controversy"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
