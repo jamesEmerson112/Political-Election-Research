@@ -45,6 +45,47 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "irwin.asmdc.org/biography (official Assembly biography)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "jacquiirwin.com/about-jacqui (campaign biography)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "assembly.ca.gov/assemblymembers/42 (Assembly member page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "womenscaucus.legislature.ca.gov/node/391 (Women's Legislative Caucus member page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography",
+          "where": "calmatters.digitaldemocracy.org/legislators/jacqui-irwin-16 and justfacts.votesmart.org/candidate/biography/70919 (both HTTP 403 here; bioguide.congress.gov and ballotpedia.org blocked)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jacqui Irwin born birthplace Assemblymember (reference works disagree: Encino, Tarzana, Woodland Hills; no primary or news source found)",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jacqui Irwin grew up Woodland Hills Van Egmond swimmer Acorn profile congress",
+          "where": "web search"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
