@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:raul-ruiz",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fec-complaint-over-2013-house-majority-pac-video",
+        "date": "2013-02-05",
+        "resolution": {
+          "summary": "The FEC's case record shows the Commission voted 6-0 to find no reason to believe that Ruiz, his committee or its treasurer violated 2 U.S.C. § 441b with respect to the videos, and closed the file (certification dated February 25, 2014).",
+          "citations": [
+            {
+              "source": "src:fec-gov-4d4723600f",
+              "quote": "The Commission decided by a vote of 6-0 to take the following actions:",
+              "locator": "Summary, Disposition"
+            },
+            {
+              "source": "src:fec-gov-4d4723600f",
+              "quote": "In MUR 6722, find no reason to believe that Dr. Raul Ruiz for Congress and Greg Lucas Rodriguez in his official capacity as treasurer and Rep. Raul Ruiz violated 2 U.S.C. § 441b with respect to the production and dissemination of the videos referenced in the complaint.",
+              "locator": "Summary, Disposition, item 2"
+            },
+            {
+              "source": "src:fec-gov-4d4723600f",
+              "quote": "In MUR 6722 and MUR 6723, close the files.",
+              "locator": "Summary, Disposition, item 7"
+            },
+            {
+              "source": "src:fec-gov-4d4723600f",
+              "quote": "Certifications\t02/25/2014",
+              "locator": "Documents"
+            }
+          ]
+        },
+        "response": {
+          "summary": "In an April 22, 2013 response, counsel for Ruiz and his committee told the FEC that the complaint failed to state a violation and should be dismissed, noting that the video carried a disclaimer that Ruiz was not asking for funds or donations.",
+          "citations": [
+            {
+              "source": "src:fec-gov-f1965d963f",
+              "quote": "Campaign Act, 2 U.S.C. § 431 et seq., and should be dismissed immediately.",
+              "locator": "p. 1"
+            },
+            {
+              "source": "src:fec-gov-f1965d963f",
+              "quote": "A clear and conspicuous disclaimer accompanies Representative Ruiz's appearance in the web video, reading: \"CONGRESSMAN RUIZ IS NOT ASKING FOR FUNDS OR DONATIONS.\"",
+              "locator": "p. 2"
+            }
+          ]
+        },
+        "summary": "A February 5, 2013 complaint to the Federal Election Commission (MUR 6722), on California Republican Party letterhead and listed by the FEC as filed by Tom Del Beccaro, alleged that a House Majority PAC video in which Ruiz appeared was a prohibited in-kind contribution to Ruiz and his campaign committee.",
+        "title": "FEC complaint over his appearance in a 2013 House Majority PAC video",
+        "citations": [
+          {
+            "source": "src:fec-gov-4d4723600f",
+            "quote": "RESPONDENTS: Dr. Raul Ruiz for Congress; House Majority PAC; Roche, Shannon; Rodriguez, Greg Lucas; Ruiz, Raul",
+            "locator": "Summary"
+          },
+          {
+            "source": "src:fec-gov-4d4723600f",
+            "quote": "COMPLAINANT: Beccaro, Tom Del",
+            "locator": "Summary"
+          },
+          {
+            "source": "src:fec-gov-d46697c2f7",
+            "quote": "value to Raul Ruiz and his campaign coinmittee. Thus, because it is a contribution, the cost ofcreating the Video is an in-kind contribution to the Campaign.",
+            "locator": "p. 2"
+          },
+          {
+            "source": "src:fec-gov-d46697c2f7",
+            "quote": "contribution to Raul Ruiz and the Campaign.",
+            "locator": "p. 2"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Ruiz",
+        "where": "FEC enforcement search, closed MURs by respondent (https://www.fec.gov/data/legal/search/enforcement/?case_respondents=Ruiz): 5 results, of which only MUR 6722 names Raul Ruiz or his committee"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Raul Ruiz",
+        "where": "FEC enforcement keyword search (https://www.fec.gov/data/legal/search/enforcement/?search=Raul+Ruiz)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ruiz",
+        "where": "House Committee on Ethics site search (ethics.house.gov answered HTTP 403)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Rep. Raul Ruiz ethics complaint, investigation, lawsuit",
+        "where": "Web search (no further documented matter found before the session's search budget ran out)"
+      }
+    ]
+  }
+}
