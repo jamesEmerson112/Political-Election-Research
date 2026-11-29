@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:melissa-hernandez",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for Congress",
+        "where": "melissahernandez2026.com/issues/ (lists eight headings: Cost of Living, Crime & Public Safety, Housing Affordability, Childcare, Access to Healthcare, Immigration, Climate Change, Innovation & Emerging Technology; the heading links open icon images, so no issue text could be read)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issue pages",
+        "where": "melissahernandez2026.com/issues/<topic>/ paths (cost-of-living and crime-public-safety 404; the others redirect to .svg icons) and /priorities/ (404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "melissahernandez2026.com home and Meet Melissa pages (biography and record, no proposals for the office)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "Patch candidate questionnaire (2026-05-04) and Bay Area News Group questionnaire (2026-05-22) carry her proposals, but they are outside the campaign site the brief names, and the matching Wahab entries could not be read; not recorded, so both candidates are held to the same source"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
