@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-3665",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-03-14",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-641f7b937d",
+        "quote": "<actionDate>2022-03-14</actionDate> <text>Became Public Law No: 117-98.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To designate the medical center of the Department of Veterans Affairs in San Diego, California, as the Jennifer Moreno Department of Veterans Affairs Medical Center, and to support the designation of a component of such medical center in honor of Kathleen Bruyere.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-641f7b937d",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To designate the medical center of the Department of Veterans Affairs in San Diego, California, as the Jennifer Moreno Department of Veterans Affairs Medical Center, and to support the designation of a component of such medical center in honor of Kathleen Bruyere.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "To designate the medical center of the Department of Veterans Affairs in San Diego, California, as the Jennifer Moreno Department of Veterans Affairs Medical Center, and to support the designation of a component of such medical center in honor of Kathleen Bruyere.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-641f7b937d",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the medical center of the Department of Veterans Affairs in San Diego, California, as the Jennifer Moreno Department of Veterans Affairs Medical Center, and to support the designation of a component of such medical center in honor of Kathleen Bruyere.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-levin--us-116-hr-1812--cosponsored--2019-03-18",
+  "type": "legislative_action",
+  "person": "person:mike-levin",
+  "action": "cosponsored",
+  "bill": "us-116-hr-1812",
+  "cycle": 2026,
+  "date": "2019-03-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-640cc1bc20",
+      "quote": "<bioguideId>L000593</bioguideId> <fullName>Rep. Levin, Mike [D-CA-49]</fullName> <firstName>Mike</firstName> <lastName>Levin</lastName> <party>D</party> <state>CA</state> <district>49</district> <sponsorshipDate>2019-03-18</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sponsored by Rep. David P. Roe (R-TN-1); Levin is listed as an original cosponsor."
+}

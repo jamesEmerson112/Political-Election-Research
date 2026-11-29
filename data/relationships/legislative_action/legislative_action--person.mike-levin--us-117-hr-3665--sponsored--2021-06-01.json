@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-levin--us-117-hr-3665--sponsored--2021-06-01",
+  "type": "legislative_action",
+  "person": "person:mike-levin",
+  "action": "sponsored",
+  "bill": "us-117-hr-3665",
+  "cycle": 2026,
+  "date": "2021-06-01",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-641f7b937d",
+      "quote": "<sponsors> <item> <bioguideId>L000593</bioguideId> <fullName>Rep. Levin, Mike [D-CA-49]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-641f7b937d",
+      "quote": "<introducedDate>2021-06-01</introducedDate>",
+      "locator": "bill (introducedDate)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Dated by the bill's introduction date (introducedDate 2021-06-01)."
+}

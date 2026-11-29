@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-levin--us-116-hr-3504--cosponsored--2019-06-26",
+  "type": "legislative_action",
+  "person": "person:mike-levin",
+  "action": "cosponsored",
+  "bill": "us-116-hr-3504",
+  "cycle": 2026,
+  "date": "2019-06-26",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-fbd392c679",
+      "quote": "<bioguideId>L000593</bioguideId> <fullName>Rep. Levin, Mike [D-CA-49]</fullName> <firstName>Mike</firstName> <lastName>Levin</lastName> <party>D</party> <state>CA</state> <district>49</district> <sponsorshipDate>2019-06-26</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sponsored by Rep. Gus M. Bilirakis (R-FL-12); Levin is listed as an original cosponsor."
+}
