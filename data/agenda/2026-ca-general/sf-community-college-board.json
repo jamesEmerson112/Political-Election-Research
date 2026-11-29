@@ -567,6 +567,27 @@
           "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows whose candidate first-name field is ROME (none)"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-community-college-board|independent_expenditures|person:lisa-p-wynn-ii",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "$where=form_type in('F496','F465P3') AND filing_date>'2026-07-01'",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): all Form 496 rows filed after 2026-07-01 (485 rows; no Form 465 rows filed in that time)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "$where=upper(candidate_last_name) like '%WYNN%'",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows of every form whose candidate name field contains WYNN (only Jill Wynns, 2008-2017)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "$where=upper(candidate_first_name) in('LISA',...)",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows whose candidate first-name field is LISA (none for Wynn)"
+        }
+      ]
     }
   ],
   "measures": [],
