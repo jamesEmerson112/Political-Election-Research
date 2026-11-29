@@ -39,6 +39,191 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 8th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 8th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 8th District for the 118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:clerk-house-gov-7be0f192b8",
+              "quote": "California (CA) – 8th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 3rd Congressional District",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 3rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 3d District for the 113th Congress on November 6, 2012; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 10th Congressional District",
+          "current": false,
+          "first_elected": "2009-11-03",
+          "jurisdiction": "California's 10th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 10th District, by special election, to fill the vacancy caused by the resignation of U.S. Representative Ellen Tauscher, for the 111th Congress on November 3, 2009; reelected to the 112th Congress on November 2, 2010;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "Garamendi was first elected to the U.S. House of Representatives in a special election in 2009, where he has served ever since."
+            }
+          ]
+        },
+        {
+          "office": "Lieutenant Governor of California",
+          "end": "2009",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-lieutenant-governor",
+          "start": "2007",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "lieutenant governor, California, 2007–09;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "Deputy Secretary, U.S. Department of the Interior",
+          "end": "1998",
+          "jurisdiction": "United States",
+          "start": "1995",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "deputy secretary, U.S. Department of the Interior, 1995–98;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "Appointed Deputy Secretary of the Interior in 1995 by President Clinton,"
+            }
+          ]
+        },
+        {
+          "office": "California Insurance Commissioner",
+          "current": false,
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-insurance-commissioner",
+          "start": "1991",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "California Insurance Commissioner, 1991–94 and 2002– 06;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35) (first tenure; the printed line breaks \"2002–06\")"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "From 1991 to 1995, and again from 2003 to 2006, Garamendi served as the California Insurance Commissioner,",
+              "locator": "Early Work in Government (first tenure; the two sources differ on its end year, 1994 or 1995)"
+            }
+          ]
+        },
+        {
+          "office": "California Insurance Commissioner",
+          "current": false,
+          "end": "2006",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-insurance-commissioner",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "California Insurance Commissioner, 1991–94 and 2002– 06;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35) (second tenure; the printed line breaks \"2002–06\")"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "From 1991 to 1995, and again from 2003 to 2006, Garamendi served as the California Insurance Commissioner,",
+              "locator": "Early Work in Government (second tenure; the two sources differ on its start year, 2002 or 2003)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "1990",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-state-senator",
+          "start": "1976",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mem- ber, California State Senate, 1976–90;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35); the printed line breaks \"mem-ber\""
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "Garamendi subsequently served four terms in the California State Senate,"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "1976",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-assembly-member",
+          "start": "1974",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1974–76;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "In 1974, Garamendi was elected to the California State Legislature,"
+            }
+          ]
+        },
+        {
+          "office": "Regent, University of California",
+          "current": false,
+          "jurisdiction": "State of California",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "regent, University of California; trustee, California State University;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "Trustee, California State University",
+          "current": false,
+          "jurisdiction": "State of California",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "regent, University of California; trustee, California State University;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
