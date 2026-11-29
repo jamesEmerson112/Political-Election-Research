@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:marty-odonnell",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "elected office",
+        "where": "Nevada Current, \"Who is Marty O'Donnell?\", August 13, 2026 (says he has never held elected office)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "government record",
+        "where": "The Nevada Independent, October 18, 2026 profile (composer and businessman; no public office)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "O'Donnell",
+        "where": "Nevada Legislature current Assembly and Senate member lists: not listed"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "martyforcongress.vote (About, Priorities, Endorsements pages): connection refused through the research proxy on 2026-11-28; only the home page text cached on 2026-11-04 was readable (general values, no specific proposals)"
+      }
+    ]
+  }
+}
