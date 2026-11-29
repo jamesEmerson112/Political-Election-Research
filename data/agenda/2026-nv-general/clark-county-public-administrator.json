@@ -38,6 +38,37 @@
           "where": "Same articles: he says Clark County proposed a change in the law to allow large counties to appoint the public administrator, but no bill number or position of his own is named; the 2013 and 2015 Nevada Legislature lobbyist pages tried on NELIS (leg.state.nv.us/App/NELIS/REL/77th2013/Lobbyists, 78th2015/Lobbyists) returned 404, so no record of his testimony on specific bills was found"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/clark-county-public-administrator|legislation|person:stephanie-itkin-goodman",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Itkin-Goodman offices held",
+          "where": "person record offices_held: Clark County Law Library Board of Trustees (appointed 2024-12-17, Clark County Commission File 24-1676) and the City of Las Vegas Department of Public Safety Chief's Advisory Board; neither is a legislative body, and no ordinance or bill is credited to her in either record"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Itkin-Goodman biography",
+          "where": "campaign site goodman4nv.com (home, Meet Stephanie, Issues, 2026 candidate profile): deputy attorney general, former Bronx assistant district attorney, civil litigation; no legislative office"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Itkin-Goodman biography",
+          "where": "Nevada Current 2026-05-08 and 2026-10-16; The Nevada Independent 2026-05-16, 2026-09-19 and 2026-10-28: no legislative office"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Itkin; Itkin-Goodman",
+          "where": "Clark County Legistar Web API matter titles (webapi.legistar.com/v1/clark/matters): only the 2024 law library trustee appointment names her"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills publicly supported or opposed",
+          "where": "Nevada Current 2026-05-08 and 2026-10-16: she says she would support changing the law to let county commissions in large counties appoint the public administrator, but names no bill"
+        }
+      ]
     }
   ],
   "measures": [],
