@@ -26,6 +26,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.S., electrical engineering",
+          "institution": "Massachusetts Institute of Technology",
+          "year": 1995,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.S., electrical engineering, Massachusetts Institute of Technology,\nCambridge, MA, 1995;",
+              "locator": "California, Representatives, Twenty-ninth District, page 31 (PDF page 42)"
+            },
+            {
+              "source": "src:rivas-house-gov-9487aa8e6b",
+              "quote": "Rep. Rivas attended the Massachusetts Institute of Technology where she graduated with a Bachelor of Science in Electrical Engineering.",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "Master of Education",
+          "institution": "Harvard University",
+          "year": 2003,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Master of Education, Harvard University, Cambridge, MA, 2003;",
+              "locator": "California, Representatives, Twenty-ninth District, page 31 (PDF page 42)"
+            },
+            {
+              "source": "src:rivas-house-gov-9487aa8e6b",
+              "quote": "Her passion to get kids interested in engineering led her to pursue a Master of Education degree from Harvard University.",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative (ballot designation: Congresswoman)",
       "citations": [
