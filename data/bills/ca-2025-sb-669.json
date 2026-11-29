@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2025-sb-669",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-10-11",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-1040aa1b40",
+        "quote": "Senator Mike McGuire (D-North Coast) – Rural hospitals: standby perinatal services.",
+        "locator": "Full list of bills the Governor signed (SB 669)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Rural hospitals: standby perinatal services",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-1040aa1b40",
+        "quote": "Senator Mike McGuire (D-North Coast) – Rural hospitals: standby perinatal services.",
+        "locator": "Full list of bills the Governor signed (SB 669)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

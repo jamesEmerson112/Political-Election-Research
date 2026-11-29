@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-mcguire--ca-2023-sb-946--authored--undated",
+  "type": "legislative_action",
+  "person": "person:mike-mcguire",
+  "action": "authored",
+  "bill": "ca-2023-sb-946",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-950e59e4f5",
+      "quote": "SB 946 by Senator Mike McGuire (D-North Coast) – Personal Income Tax Law: Corporation Tax Law: exclusions: wildfire mitigation payments.",
+      "locator": "List of bills the Governor announced he signed"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
