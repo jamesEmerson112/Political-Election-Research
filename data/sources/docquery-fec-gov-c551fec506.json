@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-c551fec506",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00914804",
+    "filing_id": "FEC-1979996",
+    "form": "F3N",
+    "period": {
+      "end": "2026-05-20",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-05-28",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Pre-Primary 2026 report, original, Carrie Buck for Congress (FEC-1979996), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1979996.fec"
+}

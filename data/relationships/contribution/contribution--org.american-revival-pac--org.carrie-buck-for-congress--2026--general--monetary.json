@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-revival-pac--org.carrie-buck-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-revival-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:carrie-buck-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-05cb6f09da",
+      "locator": "FEC-2023507 Schedule A, line 11c, transaction IA3050 (2026-08-31, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing names the donor \"AMERICAN REVIVAL PAC\" without an FEC committee id; matched here to committee C00639229 by name and address in the FEC committee summary file (committee_summary_2026.csv)."
+}

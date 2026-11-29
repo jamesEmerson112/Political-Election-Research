@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "value-in-electing-women-political-action-committee",
+  "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+  "aliases": [
+    "VALUE IN ELECTING WOMEN"
+  ],
+  "ids": [
+    {
+      "id": "C00327189",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

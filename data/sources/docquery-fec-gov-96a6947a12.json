@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-96a6947a12",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00914804",
+    "filing_id": "FEC-1993794",
+    "form": "F3N",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-05-21"
+    },
+    "system": "fec"
+  },
+  "published": "2026-07-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, July Quarterly 2026 report, original, Carrie Buck for Congress (FEC-1993794), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1993794.fec"
+}
