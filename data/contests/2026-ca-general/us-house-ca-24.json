@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-24",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 24",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:salud-carbajal",
+      "ballot_designation": "Member of Congress",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 24\nSalud Carbajal Democratic\nMember of Congress",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 24"
+        },
+        {
+          "source": "src:clerk-house-gov-cd12bc2560",
+          "quote": "Salud O. Carbajal\n\nCalifornia (CA) – 24th, Democrat",
+          "locator": "Member profile header for Salud O. Carbajal"
+        }
+      ]
+    },
+    {
+      "person": "person:bob-smith",
+      "ballot_designation": "Defense Systems Engineer",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Bob Smith Republican\nDefense Systems Engineer",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 24"
+        },
+        {
+          "source": "src:clerk-house-gov-cd12bc2560",
+          "quote": "Salud O. Carbajal\n\nCalifornia (CA) – 24th, Democrat",
+          "locator": "Member profile header: the current holder of California's 24th district seat is Salud O. Carbajal, another person"
+        }
+      ]
+    }
+  ],
+  "district": 24,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
