@@ -65,6 +65,43 @@
         }
       ]
     },
+    "career": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "role": "Manufacturing executive",
+          "citations": [
+            {
+              "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+              "quote": "Cristian Morales Republican\nManufacturing Executive",
+              "locator": "PDF page 12, United States Representative District 43; ballot designation (the candidate's self-description)"
+            },
+            {
+              "source": "src:forallvoices-com-cbf1677a7f",
+              "quote": "His 20+ year career in manufacturing including Automotive, Aerospace, and Defense leading multicultural teams across every demographic and age group",
+              "locator": "Meet Cristian, Background (no employers or dates named)"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "employer, company, title, years",
+          "where": "campaign site forallvoices.com (home page and Meet Cristian page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Cristian Morales\" Triark OR \"Northern Triangle\" nonprofit Torrance founder",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cristian Morales career (both refused automated requests: 403 / bot check)",
+          "where": "Ballotpedia and Vote Smart candidate pages"
+        }
+      ]
+    },
     "occupation": {
       "value": "Manufacturing Executive",
       "citations": [
