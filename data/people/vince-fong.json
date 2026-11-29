@@ -49,6 +49,55 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 20th Congressional District",
+          "current": true,
+          "first_elected": "2024-05-21",
+          "jurisdiction": "California's 20th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:fong-house-gov-52986d7c2e",
+              "quote": "Vince Fong was elected to serve in the United States House of Representatives on May 21, 2024, with great pride to serve the 20th Congressional District of California",
+              "locator": "About page, first paragraph"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 39 (directory page 28), California, Twentieth District, election history"
+            },
+            {
+              "source": "src:clerk-house-gov-b3ed62fefa",
+              "quote": "California (CA) – 20th, Republican",
+              "locator": "Member profile header (current member roster)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "end": "2024",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "California State Assembly, 2016–24;",
+              "locator": "PDF page 39 (directory page 28), California, Twentieth District, professional history"
+            },
+            {
+              "source": "src:fong-house-gov-52986d7c2e",
+              "quote": "In 2016, Vince was elected to the California State Assembly, where he served until 2024.",
+              "locator": "About page, third paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
