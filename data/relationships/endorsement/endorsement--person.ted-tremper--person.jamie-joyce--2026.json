@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ted-tremper--person.jamie-joyce--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jamie-joyce",
+  "endorser": "person:ted-tremper",
+  "citations": [
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Professional Endorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:jamiejoyce-com-a8a64206c3",
+      "quote": "one of the producers of the film, Ted Tremper, has endorsed Jamie Joyce’s congressional candidacy for her work in AI.",
+      "locator": "post body"
+    },
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Ted Tremper Ted Tremper is interim executive director of The Creators Coalition on AI",
+      "locator": "endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's endorsements page; the endorser's own announcement was not found (web search unavailable in this run)."
+}

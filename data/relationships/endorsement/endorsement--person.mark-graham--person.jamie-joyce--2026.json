@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.mark-graham--person.jamie-joyce--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jamie-joyce",
+  "endorser": "person:mark-graham",
+  "citations": [
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Professional Endorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Mark Graham Mark Graham is the Director of the Wayback Machine",
+      "locator": "endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's endorsements page; the endorser's own announcement was not found (web search unavailable in this run)."
+}

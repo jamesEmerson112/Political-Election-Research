@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.brewster-kahle--person.jamie-joyce--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jamie-joyce",
+  "endorser": "person:brewster-kahle",
+  "citations": [
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Professional Endorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Brewster Kahle Brewster Kahle is founder of the Internet Archive - a nonprofit dedicated to preserving the world’s knowledge.",
+      "locator": "endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's endorsements page; the endorser's own announcement was not found (web search unavailable in this run)."
+}

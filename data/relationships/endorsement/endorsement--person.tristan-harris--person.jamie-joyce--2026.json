@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.tristan-harris--person.jamie-joyce--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jamie-joyce",
+  "endorser": "person:tristan-harris",
+  "citations": [
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Professional Endorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:jamiejoyce-com-a8a64206c3",
+      "quote": "You can view other endorsements here, including by famous tech ethicist Tristan Harris.",
+      "locator": "post body"
+    },
+    {
+      "source": "src:jamiejoyce-com-a5cb4efc42",
+      "quote": "Tristan Harris Tristan Harris is a globally recognized tech ethicist who is leading the charge on stopping AI harms.",
+      "locator": "endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's endorsements page; the endorser's own announcement was not found (web search unavailable in this run)."
+}
