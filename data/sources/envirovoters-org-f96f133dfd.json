@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "envirovoters-org-f96f133dfd",
+  "kind": "voter_guide",
+  "accessed": "2026-11-29",
+  "publisher": "California Environmental Voters",
+  "title": "2026 California Election Results: EnviroVoters’ Endorsed Candidates (page text via the site's WordPress API; the rendered page at https://envirovoters.org/2026-endorsements/ shows the Board of Equalization list in a collapsed tab)",
+  "url": "https://envirovoters.org/wp-json/wp/v2/pages?slug=2026-endorsements"
+}
