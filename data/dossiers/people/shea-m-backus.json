@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:shea-m-backus",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Shea Backus\"",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=), quoted and unquoted name, first results page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Shea Backus\"",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search), quoted and unquoted name, first results page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate coverage",
+        "where": "The Nevada Independent AD37 preview (2026-08-28) and 2026 Clark State Assembly voter guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate entry",
+        "where": "Las Vegas Review-Journal 2026 voter guide and RJ endorsement editorial (www.reviewjournal.com answers 403; cached pages only)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "opinions index",
+        "where": "Nevada Commission on Ethics opinions page (ethics.nv.gov/Opinions/Opinions/): no matching name on the index page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "site search",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search) answered HTTP 410; KNPR not searched (no site search reachable); nvcourts.gov blocked (403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Backus, Shea",
+        "where": "State Bar of Nevada lawyer search (nvbar.org): the listing for Shea A. Backus, Arizona State University law school, admitted 2003, shows \"Disciplinary Actions: None.\""
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
