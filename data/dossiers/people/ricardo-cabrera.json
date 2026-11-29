@@ -1,6 +1,75 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:ricardo-cabrera",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "term-limits-for-members-of-congress",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "KPBS listed implementing term limits for members of Congress among his top three priorities.",
+        "title": "Term limits for members of Congress",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "Lowering the cost of living\nImplementing term limits for members of the Congress",
+            "locator": "District 51, Ricardo Cabrera candidate overview, Top three priorities"
+          }
+        ]
+      },
+      {
+        "id": "reduce-federal-spending-to-lower-inflation",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "KPBS reported that he proposes reducing federal spending to help lower inflation; he said state-level policies would be most effective in lowering the cost of living and that at the federal level he would approach the issue with fiscal restraint.",
+        "title": "Reduce federal spending to lower inflation",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "He proposes reducing federal spending to help lower inflation and cutting waste and inefficiency in agencies such as the Internal Revenue Service and the Department of Education.",
+            "locator": "District 51, The issues, Cost of living"
+          },
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "Cabrera says state-level policies would be most effective in lowering the cost of living. At the federal level, however, he says he would approach the issue with fiscal restraint.",
+            "locator": "District 51, The issues, Cost of living"
+          }
+        ]
+      },
+      {
+        "id": "cut-waste-at-the-irs-and-the-department-of-education",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "KPBS reported that he proposes cutting waste and inefficiency in agencies such as the Internal Revenue Service and the Department of Education.",
+        "title": "Cut waste and inefficiency at the IRS and the Department of Education",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "He proposes reducing federal spending to help lower inflation and cutting waste and inefficiency in agencies such as the Internal Revenue Service and the Department of Education.",
+            "locator": "District 51, The issues, Cost of living"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues page",
+        "where": "https://www.cabreraforcongress2026.com/ (campaign site linked from KPBS): HTTP 404, a Wix \"Reconnect Your Domain\" page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "District 51 candidates' proposals",
+        "where": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-us-congressional-races-explainer-districts-48-49-50-51-52 (KPBS explainer, District 51)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ricardo Cabrera",
+        "where": "https://timesofsandiego.com/wp-json/wp/v2/posts?search=Ricardo%20Cabrera&per_page=50 (Times of San Diego article search: results and voter-guide items only)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
