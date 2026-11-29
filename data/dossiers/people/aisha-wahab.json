@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:aisha-wahab",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for Congress (the page lists past work and general goals: \"Tackling real issues. Delivering real results.\")",
+        "where": "www.aishawahab.com home page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues, platform, plan",
+        "where": "www.aishawahab.com/about (Meet Aisha) and /endorsements; the site menu has no Issues or platform page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "platform",
+        "where": "www.aishawahab.com/meet-aisha (404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "Bay Area News Group primary questionnaire, eastbaytimes.com and mercurynews.com (2026-05-22): the open article page shows only the headline, not the answers; not used"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Aisha Wahab questionnaire",
+        "where": "Patch candidate questionnaire for CA-14 (Wahab entry not found at patch.com Hayward, Dublin, Pleasanton, Livermore, Fremont or Castro Valley paths: 404)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
