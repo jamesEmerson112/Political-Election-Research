@@ -1,6 +1,75 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lori-lane",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "review-mandatory-fees-funding-and-audits",
+        "as_of": "2026-05-05",
+        "summary": "Lane listed as a first-year priority reducing the financial impact on students while keeping the COLA deadline, by reviewing each school's mandatory fees, finding alternate funding and reviewing audits for expense savings.",
+        "title": "Review mandatory fees, alternate funding and audits to reduce students' costs",
+        "citations": [
+          {
+            "source": "src:sierranevadaally-org-879c105033",
+            "quote": "Finding ways to help decrease financial impact on the students while making sure we keep the deadline for COLA and cost of living expenses. That includes reviewing mandatory fees at each school, finding alternate means to boost funding, and reviewing audits to see where we can shore up expenses.",
+            "locator": "What would be your top three priorities in your first year in office, and why?"
+          }
+        ]
+      },
+      {
+        "id": "streamline-new-class-and-degree-approvals",
+        "as_of": "2026-05-05",
+        "summary": "Lane listed as a first-year priority streamlining approvals of new classes and degree programs, which she said average about two years, and said she is proposing legislation for an educational alternative program with transferable credits.",
+        "title": "Streamline approvals of new classes and degree programs",
+        "citations": [
+          {
+            "source": "src:sierranevadaally-org-879c105033",
+            "quote": "Working toward streamlining new class and degree program approvals. The current timeline averages at about two years.",
+            "locator": "What would be your top three priorities in your first year in office, and why?"
+          },
+          {
+            "source": "src:sierranevadaally-org-879c105033",
+            "quote": "Regarding legislation, I’m proposing an educational alternative program to provide transferable credits.",
+            "locator": "What would be your top three priorities in your first year in office, and why?"
+          }
+        ]
+      },
+      {
+        "id": "system-wide-class-offerings-study",
+        "as_of": "2026-05-05",
+        "summary": "Lane listed as a first-year priority following through on the results of an earlier NSHE-commissioned study of expanding certain classes into system-wide offerings.",
+        "title": "Act on the NSHE study of system-wide class offerings",
+        "citations": [
+          {
+            "source": "src:sierranevadaally-org-879c105033",
+            "quote": "Following through with the results of the previous NSHE commissioned study into expanding certain classes into system wide offerings.",
+            "locator": "What would be your top three priorities in your first year in office, and why?"
+          }
+        ]
+      },
+      {
+        "id": "post-meeting-recaps-and-votes",
+        "as_of": "2026-05-05",
+        "summary": "Lane said that if elected she would post updates on her website with recaps of board decisions, how and why she voted, and the resolutions.",
+        "title": "Post recaps of board decisions and her votes",
+        "citations": [
+          {
+            "source": "src:sierranevadaally-org-879c105033",
+            "quote": "If I am elected to the board, I plan to post updates on my website, and give a recap of decisions made during the meetings, how and why I voted on issues, and what the resolutions were, if any.",
+            "locator": "What steps would you take to make your office more transparent and responsive to residents?"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals for the Board of Regents",
+        "where": "Sierra Nevada Ally candidate questionnaire (2026-05-05); candidate website lorilovesnevada.com (home, The-TLDR, Lori-Lane-FAQ, About-Me-Lori-Lane, Lori-Lane-Endorsements-Donations): the site's film office and FLUX/FANS items are state legislation she seeks an Assembly sponsor for, not recorded as regent promises"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
