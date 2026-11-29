@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-119-hr-1902--sponsored--2025-03-06",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "sponsored",
+  "bill": "us-119-hr-1902",
+  "cycle": 2026,
+  "date": "2025-03-06",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-fcc768fe27",
+      "quote": "<sponsors>\n<item>\n<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-6]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-fcc768fe27",
+      "quote": "<introducedDate>2025-03-06</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

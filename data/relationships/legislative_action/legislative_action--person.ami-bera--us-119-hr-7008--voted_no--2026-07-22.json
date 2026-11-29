@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-119-hr-7008--voted_no--2026-07-22",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "voted_no",
+  "bill": "us-119-hr-7008",
+  "cycle": 2026,
+  "date": "2026-07-22",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-5335a48f69",
+      "quote": "<rollcall-num>280</rollcall-num>\n<legis-num>H R 7008</legis-num>\n<vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-5335a48f69",
+      "quote": "<legislator name-id=\"B001287\" sort-field=\"Bera\" unaccented-name=\"Bera\" party=\"D\" state=\"CA\" role=\"legislator\">Bera</legislator>\n<vote>Nay</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 280). The bill is also named in his opponent Robb Tucker's campaign platform."
+}

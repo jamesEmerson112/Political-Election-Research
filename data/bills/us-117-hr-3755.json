@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-3755",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2022-02-28",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-9d63a05810",
+        "quote": "<actionDate>2021-09-24</actionDate>\n<actionTime>11:56:17</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 211 (Roll no. 295).</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-9d63a05810",
+        "quote": "<latestAction>\n<actionDate>2022-02-28</actionDate>\n<text>Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 46 - 48. Record Vote Number: 65. (CR S826)</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To protect a person’s ability to determine whether to continue or end a pregnancy, and to protect a health care provider’s ability to provide abortion services.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-9d63a05810",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<title>To protect a person’s ability to determine whether to continue or end a pregnancy, and to protect a health care provider’s ability to provide abortion services.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Women's Health Protection Act of 2021",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-9d63a05810",
+        "quote": "<titleType>Display Title</titleType>\n<title>Women's Health Protection Act of 2021</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

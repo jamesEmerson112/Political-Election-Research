@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1902",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-03-06",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fcc768fe27",
+        "quote": "<latestAction>\n<actionDate>2025-03-06</actionDate>\n<text>Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fcc768fe27",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "HERO Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fcc768fe27",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>HERO Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

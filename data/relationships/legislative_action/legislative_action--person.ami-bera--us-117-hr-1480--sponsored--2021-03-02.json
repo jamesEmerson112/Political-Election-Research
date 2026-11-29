@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-117-hr-1480--sponsored--2021-03-02",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "sponsored",
+  "bill": "us-117-hr-1480",
+  "cycle": 2026,
+  "date": "2021-03-02",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-c261d0b99a",
+      "quote": "<sponsors>\n<item>\n<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-7]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-c261d0b99a",
+      "quote": "<introducedDate>2021-03-02</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-c261d0b99a",
+      "quote": "<actionDate>2021-05-12</actionDate>\n<actionTime>17:39:15</actionTime>\n<text>Passed/agreed to in House: Pursuant to section 6 of H. Res. 380, and the motion offered by Mr. Hoyer, the following bills passed under suspension of the rules: H.R. 297; H.R. 433; H.R. 478; H.R. 586; H.R. 721, as amended; H.R. 768; H.R. 810; H.R. 1205; H.R. 1260, as amended; H.R. 1324; H.R. 1448, as amended; H.R. 1475, as amended; H.R. 1480, as amended; H.R. 2862, as amended; H.R. 2955; and H.R. 2981.(consideration: CR H2235-2246; text: CR H2242-2243)</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

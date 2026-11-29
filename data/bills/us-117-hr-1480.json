@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-1480",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2021-05-13",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c261d0b99a",
+        "quote": "<actionDate>2021-05-12</actionDate>\n<actionTime>17:39:15</actionTime>\n<text>Passed/agreed to in House: Pursuant to section 6 of H. Res. 380, and the motion offered by Mr. Hoyer, the following bills passed under suspension of the rules: H.R. 297; H.R. 433; H.R. 478; H.R. 586; H.R. 721, as amended; H.R. 768; H.R. 810; H.R. 1205; H.R. 1260, as amended; H.R. 1324; H.R. 1448, as amended; H.R. 1475, as amended; H.R. 1480, as amended; H.R. 2862, as amended; H.R. 2955; and H.R. 2981.(consideration: CR H2235-2246; text: CR H2242-2243)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-c261d0b99a",
+        "quote": "<latestAction>\n<actionDate>2021-05-13</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c261d0b99a",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<title>To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "HERO Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c261d0b99a",
+        "quote": "<titleType>Display Title</titleType>\n<title>HERO Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

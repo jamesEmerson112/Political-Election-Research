@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-117-hr-3755--voted_yes--2021-09-24",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "voted_yes",
+  "bill": "us-117-hr-3755",
+  "cycle": 2026,
+  "date": "2021-09-24",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-57f3eb222f",
+      "quote": "<rollcall-num>295</rollcall-num>\n<legis-num>H R 3755</legis-num>\n<vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-57f3eb222f",
+      "quote": "<legislator name-id=\"B001287\" sort-field=\"Bera\" unaccented-name=\"Bera\" party=\"D\" state=\"CA\" role=\"legislator\">Bera</legislator>\n<vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 295)."
+}

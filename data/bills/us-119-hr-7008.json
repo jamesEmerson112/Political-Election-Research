@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-7008",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-09-30",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bf16bc41bf",
+        "quote": "<actionDate>2026-07-22</actionDate>\n<actionTime>16:52:10</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 232 - 198 (Roll no. 280).</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-bf16bc41bf",
+        "quote": "<latestAction>\n<actionDate>2026-09-30</actionDate>\n<text>Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bf16bc41bf",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Stop Insider Trading Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bf16bc41bf",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Stop Insider Trading Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

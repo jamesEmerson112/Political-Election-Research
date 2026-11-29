@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-117-hr-3755--cosponsored--2021-06-08",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "cosponsored",
+  "bill": "us-117-hr-3755",
+  "cycle": 2026,
+  "date": "2021-06-08",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-9d63a05810",
+      "quote": "<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-7]</fullName>\n<firstName>Ami</firstName>\n<lastName>Bera</lastName>\n<party>D</party>\n<state>CA</state>\n<district>7</district>\n<sponsorshipDate>2021-06-08</sponsorshipDate>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
