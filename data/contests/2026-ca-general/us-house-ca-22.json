@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-22",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 22",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:randy-villegas",
+      "ballot_designation": "Teacher/Business Owner",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 22\nRandy Villegas Democratic\nTeacher/Business Owner",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 22"
+        },
+        {
+          "source": "src:clerk-house-gov-36d4ebca7c",
+          "quote": "California (CA) – 22nd, Republican",
+          "locator": "Member profile header: the current holder of California's 22nd district seat is David G. Valadao, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:david-g-valadao",
+      "ballot_designation": "Congressman/Dairy Farmer",
+      "incumbent": true,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 22\nRandy Villegas Democratic\nTeacher/Business Owner\nDavid G. Valadao Republican\nCongressman/Dairy Farmer",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 22"
+        },
+        {
+          "source": "src:clerk-house-gov-36d4ebca7c",
+          "quote": "California (CA) – 22nd, Republican",
+          "locator": "Member profile header for David G. Valadao"
+        }
+      ]
+    }
+  ],
+  "district": 22,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
