@@ -1,6 +1,80 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:andy-matthews",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "delayed-annual-comprehensive-financial-reports",
+        "date": "2025",
+        "response": {
+          "summary": "The Nevada Independent reported that the latest report was filed about 50 days faster, the first decrease in six years, which Matthews attributed to his work with the Legislature to add staffing, with support from the governor's office and the Legislature.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-e95ea9d1fb",
+              "quote": "The latest report did shave off about 50 days, marking the first time in six years that the filing time decreased. Matthews has said it is because of his work with the Legislature to bolster staffing."
+            },
+            {
+              "source": "src:thenevadaindependent-com-e95ea9d1fb",
+              "quote": "\"This couldn't have been done without my efforts, but also couldn't have been done without the support of the governor's office, couldn't have been done without the support of the Legislature,\" he said."
+            }
+          ]
+        },
+        "summary": "The Nevada Independent reported that a think tank criticized the state for taking 777 days to file its financial report for fiscal year 2023, against a usual target of nine months after the fiscal year ends; the Nevada Current reported that Matthews released the Annual Comprehensive Financial Report more than two years after the fiscal year ended. His 2026 opponent, Michael MacDougall, criticized the delays, which The Nevada Independent reported had become the center of his campaign.",
+        "title": "Delays in the state's annual comprehensive financial report",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "Last year, a think tank criticized the state for taking 777 days to file its financial report for fiscal year 2023. The state typically wants to submit the report within nine months of the end of the fiscal year."
+          },
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "One headache of Matthews' tenure has become the center of MacDougall's campaign."
+          },
+          {
+            "source": "src:nevadacurrent-com-6b2a4dc64e",
+            "quote": "MacDougall criticized Matthews for delaying the release of the state mandated Nevada Annual Comprehensive Financial Report, a report that details the state’s financial position and is required by law. Matthews released the report more than two years after the fiscal year ended."
+          },
+          {
+            "source": "src:nevadacurrent-com-5fa4ac81d0",
+            "quote": "Both Blackstock and MacDougall are first-time candidates and said they were pushed to run for the little known office after the first term incumbent, Matthews, released the state mandated Nevada Annual Comprehensive Financial Report over two years after the fiscal year ended."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "nevadacurrent.com site search (all results; the WordPress API returns 403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "thenevadaindependent.com site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "knpr.org site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "MacDougall",
+        "where": "nevadacurrent.com, thenevadaindependent.com and knpr.org site searches (MacDougall searched the same way)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "controller race coverage",
+        "where": "The Nevada Independent, Oct. 2, 2026; Nevada Current, Apr. 23 and Sept. 25, 2026; Our Town Reno, May 20, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked or unavailable",
+        "where": "reviewjournal.com (403), lasvegassun.com search (410/404), nvcourts.gov (403) and nvsos.gov (bot check) not reachable; no court or ethics-commission record checked"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
