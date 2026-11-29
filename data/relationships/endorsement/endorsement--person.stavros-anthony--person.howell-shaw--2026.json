@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.stavros-anthony--person.howell-shaw--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:howell-shaw",
+  "endorser": "person:stavros-anthony",
+  "citations": [
+    {
+      "source": "src:howellshaw-pages-dev-d442c15ab1",
+      "quote": "Lt. Governor Stavros Anthony endorses Dr. Howell Shaw.",
+      "locator": "Latest Endorsement"
+    },
+    {
+      "source": "src:howellshaw-pages-dev-d442c15ab1",
+      "quote": "Official endorsement for Clark County Clerk",
+      "locator": "Latest Endorsement"
+    },
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "He has been endorsed by Lt. Gov. Stavros Anthony (R), as well as Mesquite Conservatives.",
+      "locator": "Clerk section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Campaign news page dates the announcement July 2026."
+}

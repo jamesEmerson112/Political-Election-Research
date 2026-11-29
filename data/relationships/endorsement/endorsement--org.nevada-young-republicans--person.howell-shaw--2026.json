@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-young-republicans--person.howell-shaw--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:howell-shaw",
+  "endorser": "org:nevada-young-republicans",
+  "citations": [
+    {
+      "source": "src:howellshaw-pages-dev-d442c15ab1",
+      "quote": "Endorsed by the Nevada Young Republicans.",
+      "locator": "More Support"
+    },
+    {
+      "source": "src:howellshaw-pages-dev-3b304d4c8d",
+      "quote": "The Nevada Young Republicans have endorsed Dr. Howell Shaw for Clark County Clerk",
+      "locator": "Latest Updates"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
