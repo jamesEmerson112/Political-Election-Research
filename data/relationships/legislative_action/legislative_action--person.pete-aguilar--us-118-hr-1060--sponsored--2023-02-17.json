@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.pete-aguilar--us-118-hr-1060--sponsored--2023-02-17",
+  "type": "legislative_action",
+  "person": "person:pete-aguilar",
+  "action": "sponsored",
+  "bill": "us-118-hr-1060",
+  "cycle": 2026,
+  "date": "2023-02-17",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-964ff2f8f9",
+      "quote": "<sponsors> <item> <bioguideId>A000371</bioguideId> <fullName>Rep. Aguilar, Pete [D-CA-33]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-964ff2f8f9",
+      "quote": "<introducedDate>2023-02-17</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

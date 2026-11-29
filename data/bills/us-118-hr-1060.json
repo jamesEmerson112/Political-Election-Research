@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-1060",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-11-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-964ff2f8f9",
+        "quote": "<actionDate>2024-11-25</actionDate> <text>Became Public Law No: 118-110.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 1663 East Date Place in San Bernardino, California, as the \"Dr. Margaret B. Hill Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-964ff2f8f9",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>To designate the facility of the United States Postal Service located at 1663 East Date Place in San Bernardino, California, as the \"Dr. Margaret B. Hill Post Office Building\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
