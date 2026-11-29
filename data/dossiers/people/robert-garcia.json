@@ -1,6 +1,103 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:robert-garcia",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "censure-resolution-h-res-132-over-remarks-about-elon-musk",
+        "date": "2025-02-13",
+        "resolution": {
+          "date": "2025-02-27",
+          "summary": "The official bill status shows no action on H.Res. 132 after its referral to the House Committee on Ethics on February 13, 2025; The Downey Patriot, printing a statement from Garcia's office, reported that no Republicans cosponsored it and that Mace did not force a floor vote.",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-0d83c44d0a",
+              "quote": "<latestAction> <actionDate>2025-02-13</actionDate> <text>Referred to the House Committee on Ethics.</text> </latestAction>",
+              "locator": "latestAction"
+            },
+            {
+              "source": "src:thedowneypatriot-com-b7a6b4768a",
+              "quote": "No Republicans joined her effort or cosponsored her resolution and she chose not to force a vote on the floor.",
+              "locator": "article"
+            }
+          ]
+        },
+        "response": {
+          "date": "2025-02-27",
+          "summary": "Garcia told the Long Beach Post that he was using a figure of speech and called the resolution \"pretty silly\" and \"ironic\"; a later statement from his office, printed by The Downey Patriot, said Mace could not find enough Republican colleagues to support a censure vote.",
+          "citations": [
+            {
+              "source": "src:lbpost-com-6fd58c5296",
+              "quote": "“Obviously, I was using a figure of speech,” Garcia said",
+              "locator": "article"
+            },
+            {
+              "source": "src:lbpost-com-6fd58c5296",
+              "quote": "In response, Garcia called the censure resolution “pretty silly” and “ironic,”",
+              "locator": "article"
+            },
+            {
+              "source": "src:thedowneypatriot-com-b7a6b4768a",
+              "quote": "After making numerous threats to try to censure me for criticizing Elon Musk, it’s clear the Congresswoman could not find enough Republican colleagues to support her, forcing her to back down from bringing a censure vote to the floor.",
+              "locator": "statement from Garcia's office"
+            }
+          ]
+        },
+        "summary": "On February 13, 2025, Rep. Nancy Mace (R-SC) submitted H.Res. 132, titled as censuring Garcia for inciting violence against a special government employee; the official bill status shows it was referred to the House Committee on Ethics. The Long Beach Post reported that it followed Garcia's remark on CNN, after a hearing of the DOGE oversight subcommittee, about bringing \"actual weapons to this bar fight\" in opposing Elon Musk.",
+        "title": "Censure resolution over remarks about Elon Musk (H.Res. 132)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-0d83c44d0a",
+            "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Censuring Representative Robert Garcia of California for inciting violence against a special government employee.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-0d83c44d0a",
+            "quote": "<sponsors> <item> <bioguideId>M000194</bioguideId> <fullName>Rep. Mace, Nancy [R-SC-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-0d83c44d0a",
+            "quote": "<introducedDate>2025-02-13</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:lbpost-com-6fd58c5296",
+            "quote": "Rep. Robert Garcia of Long Beach faces a possible censure by House Republicans in the coming weeks following comments he made about Elon Musk and his role leading the Trump Administration’s Department of Government Efficiency.",
+            "locator": "article, paragraph 1"
+          },
+          {
+            "source": "src:lbpost-com-6fd58c5296",
+            "quote": "In the CNN interview after the hearing, Garcia elaborated, saying, “What I think is really important and what the American public want is for us to bring actual weapons to this bar fight.",
+            "locator": "article"
+          },
+          {
+            "source": "src:lbpost-com-6fd58c5296",
+            "quote": "Garcia’s comments caught the attention of South Carolina Republican Rep. Nancy Mace, who introduced a censure resolution saying “violence, threats of violence, or attempts to incite violence against Federal employees should not be tolerated in the House of Representatives.”",
+            "locator": "article"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Robert Garcia censure, ethics complaint, investigation or criticism (2023-2026)",
+        "where": "web search; govinfo BILLSTATUS for H.Res. 132 (119th Congress); Long Beach Post; The Downey Patriot"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Long Beach financial disclosure and ethics training audit from his mayoral years",
+        "where": "web search summary of a Daily Signal article (one publisher, not opened; no official record opened), so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Robert Garcia",
+        "where": "House Committee on Ethics and congress.gov records not searched directly: www.congress.gov answers 403 from this environment"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
