@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "robin-littau",
+  "name": "Robin Littau",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA02309",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.littauforcongress.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
