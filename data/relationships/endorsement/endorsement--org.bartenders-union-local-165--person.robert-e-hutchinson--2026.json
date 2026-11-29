@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.bartenders-union-local-165--person.robert-e-hutchinson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:robert-e-hutchinson",
+  "endorser": "org:bartenders-union-local-165",
+  "citations": [
+    {
+      "source": "src:nevadacurrent-com-bc20fd52bf",
+      "quote": "Hutchinson has been endorsed by Culinary Union Local 226, SEIU Local 1107, the Education Support Employees Association, Bartenders Local 165, and the Progressive Leadership Alliance of Nevada.",
+      "locator": "District F"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to news reporting: no announcement by Bartenders Union Local 165 itself was found (the Culinary Union's 2026 primary endorsement release names only Culinary), and the logos on Hutchinson's campaign site carry no readable text."
+}
