@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-4346",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-08-09",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7b15555772",
+        "quote": "<actionDate>2022-08-09</actionDate> <text>Became Public Law No: 117-167.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-7b15555772",
+        "quote": "<laws> <item> <type>Public Law</type> <number>117-167</number> </item> </laws>",
+        "locator": "laws"
+      }
+    ]
+  },
+  "area": "tech",
+  "title": {
+    "value": "Chips and Science Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7b15555772",
+        "quote": "<titleType>Display Title</titleType> <title>Chips and Science Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-7b15555772",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 4346, 117th Congress (Chips and Science Act)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/117/hr/BILLSTATUS-117hr4346.xml",
+  "notes": "Opened with tools/research/fetch-text.mjs on 2026-11-29; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

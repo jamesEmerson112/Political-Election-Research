@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.doris-matsui--us-116-hr-7178--cosponsored--2020-06-11",
+  "type": "legislative_action",
+  "person": "person:doris-matsui",
+  "action": "cosponsored",
+  "bill": "us-116-hr-7178",
+  "cycle": 2026,
+  "date": "2020-06-11",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-c85a7bc065",
+      "quote": "<bioguideId>M001163</bioguideId> <fullName>Rep. Matsui, Doris O. [D-CA-6]</fullName> <firstName>Doris</firstName> <lastName>Matsui</lastName> <party>D</party> <state>CA</state> <middleName>O.</middleName> <district>6</district> <sponsorshipDate>2020-06-11</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:matsui-house-gov-df1019e371",
+      "quote": "She authored the CHIPS for America Act, legislation that invested $52 billion to reassert American leadership in the strategically important semiconductor industry."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor of record is Rep. Michael T. McCaul (R-TX-10). Her House biography describes her as the bill's author."
+}

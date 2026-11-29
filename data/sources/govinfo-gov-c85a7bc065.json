@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-c85a7bc065",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 7178, 116th Congress (CHIPS for America Act)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/116/hr/BILLSTATUS-116hr7178.xml",
+  "notes": "Opened with tools/research/fetch-text.mjs on 2026-11-29; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

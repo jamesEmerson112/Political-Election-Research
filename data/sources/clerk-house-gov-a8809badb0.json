@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-house-gov-a8809badb0",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2022-07-28",
+  "publisher": "Office of the Clerk, U.S. House of Representatives",
+  "title": "Roll Call 404, 117th Congress, 2nd Session: H R 4346, On Motion to Concur in the Senate Adt to the House Adt to the Senate Adt (July 28, 2022)",
+  "url": "https://clerk.house.gov/evs/2022/roll404.xml",
+  "notes": "Official roll call vote XML. Opened with tools/research/fetch-text.mjs on 2026-11-29; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

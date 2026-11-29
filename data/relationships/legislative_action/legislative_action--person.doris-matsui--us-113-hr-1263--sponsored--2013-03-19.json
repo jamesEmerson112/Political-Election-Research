@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.doris-matsui--us-113-hr-1263--sponsored--2013-03-19",
+  "type": "legislative_action",
+  "person": "person:doris-matsui",
+  "action": "sponsored",
+  "bill": "us-113-hr-1263",
+  "cycle": 2026,
+  "date": "2013-03-19",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-64e6123140",
+      "quote": "<sponsors> <item> <bioguideId>M001163</bioguideId> <fullName>Rep. Matsui, Doris O. [D-CA-6]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-64e6123140",
+      "quote": "<introducedDate>2013-03-19</introducedDate>",
+      "locator": "introducedDate"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
