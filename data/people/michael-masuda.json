@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "michael-masuda",
+  "name": "Michael Masuda",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA05377",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.votemasuda.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
