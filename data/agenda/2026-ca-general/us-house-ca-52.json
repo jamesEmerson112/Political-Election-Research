@@ -12,6 +12,39 @@
       "name": "Jeff Belle"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-52|endorsements|person:jeff-belle",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements: none listed",
+          "where": "belleforcongress.com (campaign site, single page, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 52: no entry (the list goes from CD 51 to the next section)",
+          "where": "California Republican Party endorsements page (cagop.org/endorsements, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Belle endorsements: the article says he \"is running as a Republican but has not been endorsed by the party\"",
+          "where": "Times of San Diego, 2026-09-27 voter guide (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle: not listed",
+          "where": "Endorsement lists opened for other California House races: California Democratic Party, California Federation of Labor Unions, California Federation of Teachers, AFSCME California PEOPLE, California Environmental Voters, Teamsters Joint Council 42"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle endorsements",
+          "where": "San Diego County Republican Party (sandiegogop.com did not connect; sdrp.org answered 502); ballotpedia.org (403); web search was unavailable in this session"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
