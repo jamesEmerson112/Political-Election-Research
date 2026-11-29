@@ -12,6 +12,39 @@
       "name": "Brenda Zamora"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/ccsd-trustee-d|legislation|person:david-gomez",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "legislative office: iVoterGuide lists 'POLITICAL OFFICES HELD None'; he sought State Senate District 2 in the 2022 primary (not elected)",
+          "where": "iVoterGuide candidate profile https://ivoterguide.com/candidate/66593/race/32980/election/1472"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "bills named in the candidate's own materials: the campaign site names Nevada SB243 (2023, catalytic converters) and says he provided evidence that helped it advance",
+          "where": "Campaign website https://www.d-gomezfortrustee.com/ (Key Accomplishment & Roles)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "S.B. 243 (82nd Session, 2023): Gomez testified at the March 23, 2023 Senate Judiciary hearing as 'DAVID GOMEZ (Nevada Peace Alliance)', describing a catalytic converter theft and proposing a tag system; the minutes do not state a support or opposition position. Bill history: approved by the Governor May 31, 2023, Chapter 119. Not recorded as a legislative_action: the format's bill refs have no form for Nevada Legislature bills (format request); recorded in the track record instead",
+          "where": "Nevada Legislature: Senate Committee on Judiciary minutes, March 23, 2023 (archive.leg.state.nv.us/Session/82nd2023/Minutes/Senate/JUD/Final/553.pdf) and S.B. 243 bill history (archive.leg.state.nv.us/Session/82nd2023/Reports/history@ID=578.html)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Gomez as legislator, sponsor or member: none",
+          "where": "Nevada Legislature (leg.state.nv.us) S.B. 243 sponsor list; Nevada Current and The Nevada Independent 2026 District D coverage"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "local legislative body votes: he holds no seat on the CCSD Board, the Clark County Commission or the Las Vegas City Council",
+          "where": "CCSD Board of School Trustees roster (www.ccsd.net/about/school-board/); Clark County Election Department 2026 candidate lists"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
