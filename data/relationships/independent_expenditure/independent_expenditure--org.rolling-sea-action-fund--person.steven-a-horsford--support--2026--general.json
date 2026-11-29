@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.rolling-sea-action-fund--person.steven-a-horsford--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 15000000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:rolling-sea-action-fund",
+  "target": "person:steven-a-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-8a02f25d53",
+      "quote": "150000.00 09 14 Horsford, Steven, , , 150000.00 2026",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2024619), Schedule E (line 24), image 202610159909222554, transaction 500857199: $150,000.00 to Symmetry Media LLC, media production and placement, disbursed 09/14/2026, disseminated 10/06/2026"
+    },
+    {
+      "source": "src:fec-gov-ce9de4552b",
+      "quote": "ROLLING SEA ACTION FUND Support HORSFORD, STEVEN MEDIA PRODUCTION AND PLACEMENT. SYMMETRY MEDIA LLC 09/14/2026 $150,000.00",
+      "locator": "FEC independent expenditures table, regularly scheduled reports (support/oppose column)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "One Schedule E item (calendar year-to-date per election $150,000.00). The FEC's 24-hour table lists four $150,000.00 Rolling Sea entries for Horsford dated 10/06/2026, the dissemination date of this expenditure; they are notices of it, not added. The Pre-General 2026 report (FEC-2032455, 10/01-10/14/2026) has no Schedule E item naming Horsford. General election: spent after the June 9, 2026 primary."
+}

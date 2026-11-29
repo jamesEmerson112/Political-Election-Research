@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-9f38a4b5f5",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00612820",
+    "filing_id": "FEC-2026503",
+    "form": "F3X",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, October Quarterly 2026 report, Community Change Voters (C00612820), FEC-2026503, image 202610159914613084",
+  "url": "https://docquery.fec.gov/pdf/084/202610159914613084/202610159914613084.pdf"
+}

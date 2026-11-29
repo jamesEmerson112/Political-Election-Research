@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.fairshake--person.steven-a-horsford--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 101501900,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:fairshake",
+  "target": "person:steven-a-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-403ee0a6fb",
+      "quote": "IE-Horsford-Media Buy 004 10 02 Horsford, Steven, , Rep., 1015019.00 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2038960), Schedule E (line 24), image 202610229944802434, transaction V4B037D022DF9D99E504: $1,000,000.00 to Targeted Platform Media, disbursed 10/02/2026"
+    },
+    {
+      "source": "src:docquery-fec-gov-403ee0a6fb",
+      "quote": "Transaction ID : V16C532BB1D4078967C5 15019.00 10 14 Horsford, Steven, , Rep., 1015019.00 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2038960), Schedule E (line 24), image 202610229944802434, transaction V16C532BB1D4078967C5: $15,019.00 to Dockside Strategies, media production"
+    },
+    {
+      "source": "src:fec-gov-4b2a7f86e0",
+      "quote": "FAIRSHAKE Support HORSFORD, STEVEN REP. IE-HORSFORD-MEDIA BUY TARGETED PLATFORM MEDIA 10/02/2026 $1,000,000.00",
+      "locator": "FEC independent expenditures table, 24- and 48-hour reports (support/oppose column)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the two Schedule E items naming Horsford in Fairshake's Pre-General 2026 report (10/01-10/14/2026); the filing's calendar year-to-date per-election figure is $1,015,019.00. Fairshake's monthly reports before October list no Horsford items in the FEC's processed table. General election: spent after the June 9, 2026 primary."
+}

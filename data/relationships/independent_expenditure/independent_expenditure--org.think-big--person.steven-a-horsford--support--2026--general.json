@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.think-big--person.steven-a-horsford--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 32131889,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:think-big",
+  "target": "person:steven-a-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-a2b515f99c",
+      "quote": "DIGITAL / STREAMING ADVERTISING 09 24 HORSFORD, STEVEN ALEXZANDER, , , 277802.78 2026",
+      "locator": "Form 3X October Monthly 2026 (FEC-2033002), Schedule E (line 24), image 202610209916422322, transaction SE.4773: $277,802.78 to Lantern Production Consultants LLC"
+    },
+    {
+      "source": "src:docquery-fec-gov-a2b515f99c",
+      "quote": "5000.00 09 25 HORSFORD, STEVEN ALEXZANDER, , , 282802.78 2026",
+      "locator": "Form 3X October Monthly 2026 (FEC-2033002), Schedule E (line 24), image 202610209916422324, transaction SE.4781: $5,000.00 to Manhattan Strategies LLC, media production"
+    },
+    {
+      "source": "src:docquery-fec-gov-c1fd0ad531",
+      "quote": "34664.50 Transaction ID : SE.4801 DIRECT MAIL PRODUCTION / DISTRIBUTION 10 07 HORSFORD, STEVEN ALEXZANDER, , , 317467.28 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2039499), Schedule E (line 24), image 202610229944917995, transaction SE.4801: $34,664.50 to Manhattan Strategies LLC"
+    },
+    {
+      "source": "src:docquery-fec-gov-c1fd0ad531",
+      "quote": "3851.61 10 07 HORSFORD, STEVEN ALEXZANDER, , , 321318.89 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2039499), Schedule E (line 24), image 202610229944917992, transaction SE.4803: $3,851.61 to Lantern Production Consultants LLC, media placement fee"
+    },
+    {
+      "source": "src:fec-gov-ce9de4552b",
+      "quote": "THINK BIG Support HORSFORD, STEVEN ALEXZANDER DIGITAL / STREAMING ADVERTISING LANTERN PRODUCTION CONSULTANTS LLC 09/24/2026 $277,802.78",
+      "locator": "FEC independent expenditures table, regularly scheduled reports (support/oppose column)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of four Schedule E items naming Horsford (09/24-10/07/2026); matches the $321,318.89 calendar year-to-date per-election figure on the last item. General election: spent after the June 9, 2026 primary."
+}

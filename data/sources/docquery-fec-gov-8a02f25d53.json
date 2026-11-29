@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-8a02f25d53",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00844530",
+    "filing_id": "FEC-2024619",
+    "form": "F3X",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, October Quarterly 2026 report, Rolling Sea Action Fund (C00844530), FEC-2024619, image 202610159909222419",
+  "url": "https://docquery.fec.gov/pdf/419/202610159909222419/202610159909222419.pdf"
+}

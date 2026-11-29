@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-a2b515f99c",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00923417",
+    "filing_id": "FEC-2033002",
+    "form": "F3X",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-09-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, October Monthly 2026 report, Think Big (C00923417), FEC-2033002, image 202610209916422311",
+  "url": "https://docquery.fec.gov/pdf/311/202610209916422311/202610209916422311.pdf"
+}
