@@ -60,6 +60,62 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth, born, native, education, university, degree, elected or appointed office",
+          "where": "Campaign site cohenforcongressca50.com: home page and About (Meet Steve) page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, graduated, university, college, degree, served, elected, council, board",
+          "where": "Campaign site cohenforcongressca50.com: all three posts in the WordPress post sitemap (campaign announcement, CAGOP endorsement, primary result release) and the endorsements page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate name, address, party, district (the form has no birth, education or office-history fields)",
+          "where": "FEC Form 2 Statement of Candidacy, image 202603059837890979 (docquery.fec.gov), and FEC candidate overview H6CA50324"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography: gives his age (79) and KUSI career only; no birth date, birthplace, schools or offices",
+          "where": "Times of San Diego, 'MarketInk: Longtime TV news director Steve Cohen reflects on congressional campaign' (2026-11-01)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Steve Cohen candidate overview: party, professional background, priorities only",
+          "where": "KPBS Voter Hub, 'Meet the candidates for US House of Representatives' (updated 2026-10-20), District 50"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cohen biography (KUSI career only)",
+          "where": "KPBS, 'What are the important issues in District 50?' (2026-09-03); FOX 5 San Diego, 'Former KUSI news director Steve Cohen announces run for Congress'; The Coast News, 'Election 2026: Five San Diego County congressional seats on the ballot'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Education, Political offices held (both 'Candidate did not provide')",
+          "where": "iVoterGuide candidate profile 92428"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Steve Cohen\" KUSI news director born OR graduated OR university Congress CA-50",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Steve Cohen\" Republican 50th Congressional District San Diego Union-Tribune OR \"Voice of San Diego\" 2026",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Steve Cohen California 50th District candidate page",
+          "where": "Ballotpedia (blocked: HTTP 403); Congress Bioguide not applicable (never a member of Congress)"
+        }
+      ]
+    },
     "career": {
       "as_of": "2026-11-29",
       "items": [
