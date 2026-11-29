@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-review-journal--person.tick-segerblom--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tick-segerblom",
+  "endorser": "org:las-vegas-review-journal",
+  "citations": [
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "-District F: Tick Segerblom",
+      "locator": "Clark County Commission list"
+    },
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "“Our politics don’t always align, but Tick Segerblom is a good fit for his district.”",
+      "locator": "Clark County Commission list"
+    },
+    {
+      "source": "src:reviewjournal-com-c402fb9754",
+      "quote": "\"Tick\" Segerblom\nDEMOCRATIC PARTY\n✔ Endorsed by RJ",
+      "locator": "CLARK COUNTY COMMISSION DISTRICT E"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Editorial board endorsement. The Review-Journal's endorsement list labels the Segerblom entry 'District F' (and lists Becky Harris under 'District E'); the Review-Journal voter guide marks Segerblom 'Endorsed by RJ' under CLARK COUNTY COMMISSION DISTRICT E."
+}

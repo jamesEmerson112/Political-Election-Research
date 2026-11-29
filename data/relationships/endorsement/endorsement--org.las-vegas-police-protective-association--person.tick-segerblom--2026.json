@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-police-protective-association--person.tick-segerblom--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tick-segerblom",
+  "endorser": "org:las-vegas-police-protective-association",
+  "citations": [
+    {
+      "source": "src:cdn-prod-website-files-com-d62a2b8b0e",
+      "quote": "Dist. E: Tick Segerblom",
+      "locator": "page 1, LVPPA Endorsement List 2026"
+    },
+    {
+      "source": "src:thenevadaindependent-com-1f258aa16e",
+      "quote": "Las Vegas Police Protective Association",
+      "locator": "County Commissioner, District E, \"Tick\" Segerblom, ENDORSEMENTS list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
