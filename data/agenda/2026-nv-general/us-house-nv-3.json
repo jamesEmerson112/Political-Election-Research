@@ -145,6 +145,37 @@
           "where": "Las Vegas Review-Journal 2026 endorsements (cited copy src:reviewjournal-com-c4460777e8): endorsed Marty O'Donnell in this race; www.reviewjournal.com itself is blocked here (403)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-3|independent_expenditures|person:jon-kamerath",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "independent expenditures 2025-2026 supporting or opposing KAMERATH, JON: \"We don't have independent expenditures for 2025–2026.\"",
+          "where": "FEC candidate profile H4NV03241, Spending by others to support or oppose tab (https://www.fec.gov/data/candidate/H4NV03241/?cycle=2026&election_full=true&tab=other-spending)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "0 results",
+          "where": "FEC independent expenditures, processed, regularly scheduled reports (Schedule E), candidate H4NV03241, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "1 result: Principled Patriots PAC, Support, text messaging, 10/30/2026, $1,305.30; after the 2026-10-14 finance cutoff, so not recorded",
+          "where": "FEC independent expenditures, processed, 24- and 48-hour reports, candidate H4NV03241, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2 rows, both Principled Patriots PAC (C00960781), support: $4,054.37 digital advertising disseminated 25-OCT-26 (file 2042489, SE.4201) and $1,305.30 text messaging disseminated 30-OCT-26 (file 2045186); both after the 2026-10-14 finance cutoff, so not recorded",
+          "where": "FEC bulk file independent_expenditure_2026.csv (www.fec.gov/files/bulk-downloads/2026/), rows naming Kamerath"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "first 10 of 16 spender rows shown (Lee, O'Donnell and Anderson only; the other 6 rows were not displayed); communication costs: 1 row, Lee",
+          "where": "FEC election page, Nevada House District 03, 2026 (https://www.fec.gov/data/elections/house/NV/03/2026/), independent expenditures table (regular reports only)"
+        }
+      ]
     }
   ],
   "measures": [],
