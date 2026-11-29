@@ -39,6 +39,101 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 37th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 118th Congress on November 8, 2022;\nreelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 45 (directory page 34), California, Thirty-Seventh District, Sydney Kamlager-Dove biography"
+            },
+            {
+              "source": "src:clerk-house-gov-59e9cbcb37",
+              "quote": "California (CA) – 37th, Democrat",
+              "locator": "Member profile header for Sydney Kamlager-Dove"
+            },
+            {
+              "source": "src:kamlager-dove-house-gov-dc540303d1",
+              "quote": "Congresswoman Sydney Kamlager-Dove proudly represents California’s vibrant, diverse 37th Congressional District in Los Angeles County.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2022",
+          "office_ref": "office:california-state-senator",
+          "start": "2021",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California\nState Senate, 2021–22",
+              "locator": "PDF page 45 (directory page 34), California, Thirty-Seventh District, Sydney Kamlager-Dove biography"
+            },
+            {
+              "source": "src:kamlager-dove-house-gov-dc540303d1",
+              "quote": "She successfully ran for California State Assembly in 2018 and California State Senate in 2021.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2021",
+          "office_ref": "office:california-assembly-member",
+          "start": "2018",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2018–21",
+              "locator": "PDF page 45 (directory page 34), California, Thirty-Seventh District, Sydney Kamlager-Dove biography"
+            },
+            {
+              "source": "src:kamlager-dove-house-gov-dc540303d1",
+              "quote": "She successfully ran for California State Assembly in 2018 and California State Senate in 2021.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Board member, Los Angeles Community College Board",
+          "end": "2018",
+          "start": "2015",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "board member, Los Angeles Commu-\nnity College, 2015–2018",
+              "locator": "PDF page 45 (directory page 34), California, Thirty-Seventh District, Sydney Kamlager-Dove biography"
+            },
+            {
+              "source": "src:kamlager-dove-house-gov-dc540303d1",
+              "quote": "in 2015, she was elected to the Los Angeles Community College Board",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Commissioner, Los Angeles County Commission on Children and Families",
+          "current": false,
+          "jurisdiction": "Los Angeles County",
+          "start": "2013",
+          "citations": [
+            {
+              "source": "src:kamlager-dove-house-gov-dc540303d1",
+              "quote": "In 2013, Congresswoman Kamlager-Dove was appointed to the Los Angeles County Commission on Children and Families",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
