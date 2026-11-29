@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.carrie-buck-for-congress-gtm-nominee-fund-nv-01--person.carrie-ann-buck--authorized--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:carrie-ann-buck",
+  "committee": "org:carrie-buck-for-congress-gtm-nominee-fund-nv-01",
+  "cycle": 2026,
+  "role": "authorized",
+  "citations": [
+    {
+      "source": "src:fec-gov-49bccc1b73",
+      "quote": "ACTIVE - QUARTERLY HOUSE - AUTHORIZED BY A CANDIDATE ID: C00919456 REGISTRATION DATE: SEPTEMBER 11, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-49bccc1b73",
+      "quote": "BUCK, CARRIE Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-5c7a5c8031",
+      "quote": "Buck, Carrie, , , NV REP 01",
+      "locator": "Form 1 (FEC-1987134), page 2, line 5 (candidate, state, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

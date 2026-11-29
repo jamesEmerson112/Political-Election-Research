@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.carrie-buck-for-congress-emb-nominee-fund-nv-01--person.carrie-ann-buck--authorized--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:carrie-ann-buck",
+  "committee": "org:carrie-buck-for-congress-emb-nominee-fund-nv-01",
+  "cycle": 2026,
+  "role": "authorized",
+  "citations": [
+    {
+      "source": "src:fec-gov-84dabc2679",
+      "quote": "TERMINATED HOUSE - AUTHORIZED BY A CANDIDATE ID: C00934802 REGISTRATION DATE: JANUARY 15, 2026",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-84dabc2679",
+      "quote": "BUCK, CARRIE Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:fec-gov-84dabc2679",
+      "quote": "TERMINATION REPORT 2026 | Original",
+      "locator": "FEC committee profile, regularly filed reports (FEC-1991821, coverage 04/01/2026 to 06/30/2026)"
+    },
+    {
+      "source": "src:docquery-fec-gov-68da2bac9d",
+      "quote": "BUCK, CARRIE, , , NV REP 01",
+      "locator": "Form 1 (FEC-1979804), page 2, line 5 (candidate, state, party, district)"
+    },
+    {
+      "source": "src:docquery-fec-gov-b3bef2fcbf",
+      "quote": "CARRIE BUCK FOR CONGRESS - EMB NOMINEE FUND NV-01 824 S. MILLEDGE AVE. STE. 101",
+      "locator": "Form 2 (FEC-1986785), page 2 (Form 2S), line 8 (Designation of Other Authorized Committees)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Terminated: its termination report (FEC-1991821) covers 04/01/2026 to 06/30/2026."
+}

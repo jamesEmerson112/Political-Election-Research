@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.carrie-buck-for-congress--person.carrie-ann-buck--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:carrie-ann-buck",
+  "committee": "org:carrie-buck-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-79b1aebeaf",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00914804 REGISTRATION DATE: AUGUST 05, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-79b1aebeaf",
+      "quote": "BUCK, CARRIE Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-b3bef2fcbf",
+      "quote": "Carrie Buck for Congress 9070 Irvine Center Drive #150",
+      "locator": "Form 2 (FEC-1986785), page 1, line 7 (Designation of Principal Campaign Committee)"
+    },
+    {
+      "source": "src:docquery-fec-gov-b3bef2fcbf",
+      "quote": "2026 NV 01 House REPUBLICAN PARTY",
+      "locator": "Form 2 (FEC-1986785), page 1, lines 4-6 (year of election, state and district, office, party)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
