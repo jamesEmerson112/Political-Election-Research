@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1139",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-29",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1139 837 Kamlager . . . . . . . . . . . Prisons: visitation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1037, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Approved by the Governor.",
+        "locator": "PDF page 564, history entry for S.B. No. 1139"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Chaptered by Secretary of State. Chapter 837, Statutes of 2022.",
+        "locator": "PDF page 564, history entry for S.B. No. 1139"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Prisons: visitation",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1139 837 Kamlager . . . . . . . . . . . Prisons: visitation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1037, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

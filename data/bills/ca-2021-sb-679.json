@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-679",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-28",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "679 661 Kamlager . . . . . . . . . . . Los Angeles County: affordable housing. . . . . . . . . . . . . . . . . . . . Sep. 28, 2022",
+        "locator": "PDF page 1031, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 28—Approved by the Governor.",
+        "locator": "PDF page 262, history entry for S.B. No. 679"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 28—Chaptered by Secretary of State. Chapter 661, Statutes of 2022.",
+        "locator": "PDF page 262, history entry for S.B. No. 679"
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Los Angeles County: affordable housing",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "679 661 Kamlager . . . . . . . . . . . Los Angeles County: affordable housing. . . . . . . . . . . . . . . . . . . . Sep. 28, 2022",
+        "locator": "PDF page 1031, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

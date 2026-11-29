@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-5982",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2023-10-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a8582b73d8",
+        "quote": "<latestAction> <actionDate>2023-10-25</actionDate> <text>Referred to the House Committee on the Judiciary.</text> </latestAction>",
+        "locator": "latestAction"
+      },
+      {
+        "source": "src:govinfo-gov-a8582b73d8",
+        "quote": "<title>National Defense Authorization Act for Fiscal Year 2024</title> <congress>118</congress> <number>2670</number> <type>HR</type> <latestAction> <actionDate>2023-12-22</actionDate> <text>Became Public Law No: 118-31.</text> </latestAction>",
+        "locator": "relatedBills (H.R. 2670, related bill identified by CRS)"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To provide visa availability for the Government Employee Immigrant Visa program, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a8582b73d8",
+        "quote": "<title>To provide visa availability for the Government Employee Immigrant Visa program, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "GRATEFUL Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a8582b73d8",
+        "quote": "<titleType>Short Title(s) as Introduced</titleType> <titleTypeCode>101</titleTypeCode> <title>GRATEFUL Act</title>",
+        "locator": "titles (short title as introduced)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

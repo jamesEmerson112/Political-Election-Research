@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1187",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-27",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1187 616 Kamlager . . . . . . . . . . . Fabric recycling: pilot project. . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 27, 2022",
+        "locator": "PDF page 1037, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 27—Approved by the Governor.",
+        "locator": "PDF page 599, history entry for S.B. No. 1187"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 27—Chaptered by Secretary of State. Chapter 616, Statutes of 2022.",
+        "locator": "PDF page 599, history entry for S.B. No. 1187"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Fabric recycling: pilot project",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1187 616 Kamlager . . . . . . . . . . . Fabric recycling: pilot project. . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 27, 2022",
+        "locator": "PDF page 1037, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

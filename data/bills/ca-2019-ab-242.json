@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-ab-242",
+  "status": {
+    "value": "enacted",
+    "as_of": "2019-10-02",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "242 418 Kamlager . . . . . . . . . . . Courts: attorneys: implicit bias: training. . . . . . . . . . . . . . . . . . . . . . Oct. 2, 2019",
+        "locator": "PDF page 1007, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "(Chaptered − Chapter 418, Statutes of 2019.)",
+        "locator": "PDF page 110, history entry for A.B. No. 242"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "title": {
+    "value": "Courts: attorneys: implicit bias: training",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "242 418 Kamlager . . . . . . . . . . . Courts: attorneys: implicit bias: training. . . . . . . . . . . . . . . . . . . . . . Oct. 2, 2019",
+        "locator": "PDF page 1007, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

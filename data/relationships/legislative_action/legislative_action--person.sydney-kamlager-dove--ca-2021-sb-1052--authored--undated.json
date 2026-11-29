@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sydney-kamlager-dove--ca-2021-sb-1052--authored--undated",
+  "type": "legislative_action",
+  "person": "person:sydney-kamlager-dove",
+  "action": "authored",
+  "bill": "ca-2021-sb-1052",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "S.B. No. 1052—Kamlager (Coauthor: Senator Stern) (Coauthor: Assembly",
+      "locator": "PDF page 495, history entry for S.B. No. 1052"
+    },
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "1052 714 Kamlager . . . . . . . . . . . Baldwin Hills Conservancy: urban watersheds conservancy\nexpansion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 28, 2022",
+      "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+    },
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "Kamlager, Sydney . . . . . Full−time Legislator . . . . D 30",
+      "locator": "PDF page 1080, roster of Senators (name, occupation, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Senate history names the author by surname (Kamlager); the volume's roster lists one Senator of that name, Kamlager, Sydney, D, District 30."
+}

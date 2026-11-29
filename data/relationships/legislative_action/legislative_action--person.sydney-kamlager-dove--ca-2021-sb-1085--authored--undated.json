@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sydney-kamlager-dove--ca-2021-sb-1085--authored--undated",
+  "type": "legislative_action",
+  "person": "person:sydney-kamlager-dove",
+  "action": "authored",
+  "bill": "ca-2021-sb-1085",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "S.B. No. 1085—Kamlager.",
+      "locator": "PDF page 522, history entry for S.B. No. 1085"
+    },
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "1085 832 Kamlager . . . . . . . . . . . Juveniles: dependency: jurisdiction of the juvenile court. . . . . . . . Sep. 29, 2022",
+      "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+    },
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "Kamlager, Sydney . . . . . Full−time Legislator . . . . D 30",
+      "locator": "PDF page 1080, roster of Senators (name, occupation, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Senate history names the author by surname (Kamlager); the volume's roster lists one Senator of that name, Kamlager, Sydney, D, District 30."
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sydney-kamlager-dove--ca-2019-ab-1254--authored--undated",
+  "type": "legislative_action",
+  "person": "person:sydney-kamlager-dove",
+  "action": "authored",
+  "bill": "ca-2019-ab-1254",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "A.B. No. 1254—Kamlager—Bobcats: take prohibition: hunting season:",
+      "locator": "PDF page 312, history entry for A.B. No. 1254"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "1254 766 Kamlager . . . . . . . . . . . Bobcats: take prohibition: hunting season: management plan. . . . . Oct. 12, 2019",
+      "locator": "PDF page 1016, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "Kamlager, Sydney . . . . . . Full−time Legislator . . . . . . . . . . . . . . . . . . D 54",
+      "locator": "PDF page 4, roster of Assembly Members (name, occupation, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Assembly history names the author by surname (Kamlager); the volume's roster lists one member of that name, Kamlager, Sydney, D, District 54."
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1085",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-29",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1085 832 Kamlager . . . . . . . . . . . Juveniles: dependency: jurisdiction of the juvenile court. . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Approved by the Governor.",
+        "locator": "PDF page 522, history entry for S.B. No. 1085"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Chaptered by Secretary of State. Chapter 832, Statutes of 2022.",
+        "locator": "PDF page 522, history entry for S.B. No. 1085"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Juveniles: dependency: jurisdiction of the juvenile court",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1085 832 Kamlager . . . . . . . . . . . Juveniles: dependency: jurisdiction of the juvenile court. . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

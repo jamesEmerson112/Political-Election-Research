@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1055",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-29",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1055 830 Kamlager . . . . . . . . . . . Child support enforcement: license suspensions. . . . . . . . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Approved by the Governor.",
+        "locator": "PDF page 497, history entry for S.B. No. 1055"
+      },
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "Sep. 29—Chaptered by Secretary of State. Chapter 830, Statutes of 2022.",
+        "locator": "PDF page 497, history entry for S.B. No. 1055"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Child support enforcement: license suspensions",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "1055 830 Kamlager . . . . . . . . . . . Child support enforcement: license suspensions. . . . . . . . . . . . . . Sep. 29, 2022",
+        "locator": "PDF page 1036, table of Senate bills approved by the Governor, chaptered and filed with the Secretary of State, 2022 (bill, chapter, author, subject, date)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
