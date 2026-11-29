@@ -43,6 +43,37 @@
           "where": "Person record offices_held search log (empty list: no elected or appointed office found)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-5|endorsements|person:tom-mcclintock",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "https://www.tommcclintock.com/ (campaign site: no endorsements page; the news page lists only 2022-cycle endorsement posts, not counted for 2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 5",
+          "where": "https://cagop.org/endorsements/ (California Republican Party 2026 endorsements: recorded)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "statewide and federal elected officials endorsing McClintock 2026",
+          "where": "Fox News 2026-06-02 report and the 2026-02-27 CA-05 race memo hosted by Punchbowl News (President Donald Trump: recorded; the memo names no other official and says only that unnamed county parties endorsed)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "statewide labor and business associations, newspaper editorial boards",
+          "where": "web search for 2026 McClintock endorsements; calaborfed.org/endorsements (2022 list link only); no statewide labor, statewide business or editorial-board endorsement of McClintock found"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "other organizations",
+          "where": "clubforgrowth.org and uschamber.com endorsement releases (recorded); a National Right to Life Victory Fund listing seen only in a search summary and not confirmed for 2026 (not recorded); ballotpedia.org blocked (403)"
+        }
+      ]
     }
   ],
   "measures": [],

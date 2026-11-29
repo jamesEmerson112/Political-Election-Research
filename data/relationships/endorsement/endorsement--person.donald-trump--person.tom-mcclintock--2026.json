@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.donald-trump--person.tom-mcclintock--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tom-mcclintock",
+  "endorser": "person:donald-trump",
+  "citations": [
+    {
+      "source": "src:foxnews-com-d1abf3a37f",
+      "quote": "Others in California who received endorsements include Reps. Tom McClintock, Jay Obernolte and Vince Fong",
+      "locator": "Article body (report of President Donald Trump's June 1-2, 2026 endorsements)"
+    },
+    {
+      "source": "src:punchbowl-news-bdf04773c2",
+      "quote": "President\nTrump has given McClintock his full endorsement.",
+      "locator": "PDF page 1"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

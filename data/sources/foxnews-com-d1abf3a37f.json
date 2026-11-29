@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "foxnews-com-d1abf3a37f",
+  "kind": "news_report",
+  "accessed": "2026-11-29",
+  "published": "2026-06-02",
+  "publisher": "Fox News",
+  "title": "Trump makes late-night endorsements in six states ahead of Tuesday primaries, including California",
+  "url": "https://www.foxnews.com/us/trump-makes-late-night-endorsements-six-states-ahead-tuesday-primaries-including-california",
+  "notes": "Read 2026-11-29 through tools/research/fetch-text.mjs. Not archived: web.archive.org was unreachable from the research environment."
+}

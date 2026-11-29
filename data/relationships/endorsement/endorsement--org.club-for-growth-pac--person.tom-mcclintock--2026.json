@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.club-for-growth-pac--person.tom-mcclintock--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tom-mcclintock",
+  "endorser": "org:club-for-growth-pac",
+  "citations": [
+    {
+      "source": "src:clubforgrowth-org-c21d2f2045",
+      "quote": "Club for Growth PAC endorsed Rep. Tom McClintock (CfGF Lifetime Rating: 95%) in California’s 5th Congressional District.",
+      "locator": "First paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
