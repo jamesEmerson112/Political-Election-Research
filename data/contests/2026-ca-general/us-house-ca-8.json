@@ -46,5 +46,39 @@
   "district": 8,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:john-garamendi",
+        "votes": 192693
+      },
+      {
+        "person": "person:rudy-recile",
+        "votes": 68960
+      }
+    ],
+    "winners": [
+      "person:john-garamendi"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-2b8c3f756b",
+        "quote": "\"Reporting\": \"100% (396 of 396) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2b8c3f756b",
+        "quote": "\"Name\": \"John Garamendi\", \"Party\": \"Dem\", \"Votes\": \"192,693\", \"Percent\": \"73.6\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2b8c3f756b",
+        "quote": "\"Name\": \"Rudy Recile\", \"Party\": \"Rep\", \"Votes\": \"68,960\", \"Percent\": \"26.4\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
