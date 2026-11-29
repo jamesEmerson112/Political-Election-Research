@@ -49,6 +49,54 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "1990",
+          "jurisdiction": "California",
+          "office_ref": "office:us-representative-california",
+          "start": "1991-01-03",
+          "citations": [
+            {
+              "source": "src:history-house-gov-46e31d7ab4",
+              "quote": "elected as a Democrat to the One Hundred Second and to the seventeen succeeding Congresses (January 3, 1991-present);",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 29th District for the 102nd Congress on November 6, 1990;",
+              "locator": "California, Representatives, Forty-third District, page 36 (PDF page 47)"
+            },
+            {
+              "source": "src:clerk-house-gov-25fac4a07a",
+              "quote": "California (CA) – 43rd, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "citations": [
+            {
+              "source": "src:history-house-gov-46e31d7ab4",
+              "quote": "member of the California state assembly, 1977-1991;",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1976–90;",
+              "locator": "California, Representatives, Forty-third District, page 36 (PDF page 47); the two official sources give different years (1977-1991 and 1976-90), so no start or end is recorded"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
