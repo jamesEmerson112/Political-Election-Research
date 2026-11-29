@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.juanita-more--person.alex-behrend--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:alex-behrend",
+  "endorser": "person:juanita-more",
+  "citations": [
+    {
+      "source": "src:assets-nationbuilder-com-fb22081058",
+      "quote": "I've been endorsed by Juanita More",
+      "locator": "p. 4, answer to \"What three endorsements are you most proud of?\""
+    },
+    {
+      "source": "src:missionlocal-org-8580b116d6",
+      "quote": "He qualified for Meet the Candidates coverage after receiving endorsements from former District 5 Supervisor Dean Preston; Juanita More, an activist and drag queen; and Arab Resource and Organizing Center Action, an advocacy group for Arab communities.",
+      "locator": "introduction"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
