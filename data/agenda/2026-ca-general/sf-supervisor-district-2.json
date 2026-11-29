@@ -215,6 +215,37 @@
           "where": "San Francisco Voter Information Pamphlet, November 2026 (media.api.sf.gov/documents/N26_EN_VIP.pdf), candidate statement, Board of Supervisors District 2, printed p. 40"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-2|committee|person:guy-mccoy",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "McCoy",
+          "where": "San Francisco Ethics Commission filers dataset on DataSF (data.sf.gov/resource/4c8t-ngau.json?$q=McCoy): only 'Gary Mc Coy for Supervisor 2026' (FPPC 1484080, candidate McCoy, Gary) and 'Gary McCoy for SFDCCC Member 2016' (FPPC 1381741); no committee for Guy McCoy"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Mc Coy",
+          "where": "San Francisco Ethics Commission filers dataset on DataSF (data.sf.gov/resource/4c8t-ngau.json?$q=Mc Coy): only 'Gary Mc Coy for Supervisor 2026' (FPPC 1484080)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Guy",
+          "where": "San Francisco Ethics Commission filers dataset on DataSF (data.sf.gov/resource/4c8t-ngau.json?$q=Guy): only 'Arevalo, Guy [Mayor - 2011]' and 'Guy Vaillancourt'; no Guy McCoy"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Supervisor 2026",
+          "where": "San Francisco Ethics Commission filers dataset on DataSF (data.sf.gov/resource/4c8t-ngau.json?$q=Supervisor 2026): District 2 candidates' committees listed for Sherrill, Berg and Ratanapakdee; none for Guy McCoy"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "filer_name like MCCOY / MC COY / GUY",
+          "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w): filers 'Gary McCoy for SFDCCC Member 2016' and 'Gary Mc Coy for Supervisor 2026' only"
+        }
+      ]
     }
   ],
   "measures": [],
