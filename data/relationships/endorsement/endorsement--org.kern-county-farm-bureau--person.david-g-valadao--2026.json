@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.kern-county-farm-bureau--person.david-g-valadao--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-09",
+  "endorsee": "person:david-g-valadao",
+  "endorser": "org:kern-county-farm-bureau",
+  "citations": [
+    {
+      "source": "src:uschamber-com-3b0ae1d3aa",
+      "quote": "“Kern County Farm Bureau is proud to endorse Congressman David Valadao for reelection,” said Todd Snider, President of the Kern County Farm Bureau."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Stated by the Farm Bureau's president in the U.S. Chamber of Commerce's endorsement release; no announcement by the Farm Bureau itself was found."
+}

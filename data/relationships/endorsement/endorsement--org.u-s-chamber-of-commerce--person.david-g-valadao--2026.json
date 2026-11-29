@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.u-s-chamber-of-commerce--person.david-g-valadao--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-09",
+  "endorsee": "person:david-g-valadao",
+  "endorser": "org:u-s-chamber-of-commerce",
+  "citations": [
+    {
+      "source": "src:uschamber-com-3b0ae1d3aa",
+      "quote": "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Rep. David Valadao for California’s Twenty-Second Congressional District."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

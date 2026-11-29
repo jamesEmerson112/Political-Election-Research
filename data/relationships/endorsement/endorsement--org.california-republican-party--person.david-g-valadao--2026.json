@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-party--person.david-g-valadao--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:david-g-valadao",
+  "endorser": "org:california-republican-party",
+  "citations": [
+    {
+      "source": "src:cagop-org-2ab566d531",
+      "quote": "CD 22: DAVID VALADAO",
+      "locator": "2026 CRP Endorsements, U.S. HOUSE"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
