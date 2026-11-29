@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-5141",
+  "status": {
+    "value": "stalled",
+    "as_of": "2022-09-28",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-032938bda1",
+        "quote": "<latestAction> <actionDate>2022-09-28</actionDate> <text>Placed on the Union Calendar, Calendar No. 384.</text>",
+        "locator": "latestAction (no later action in the 117th Congress; the identical Senate bill S. 958 became law)"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend the Public Health Service Act to expand the allowable use criteria for new access points grants for community health centers.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-032938bda1",
+        "quote": "<title>To amend the Public Health Service Act to expand the allowable use criteria for new access points grants for community health centers.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Maximizing Outcomes through Better Investments in Lifesaving Equipment for (MOBILE) Health Care Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-032938bda1",
+        "quote": "<title>Maximizing Outcomes through Better Investments in Lifesaving Equipment for (MOBILE) Health Care Act</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

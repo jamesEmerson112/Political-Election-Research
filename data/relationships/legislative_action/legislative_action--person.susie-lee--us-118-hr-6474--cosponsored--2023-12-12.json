@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.susie-lee--us-118-hr-6474--cosponsored--2023-12-12",
+  "type": "legislative_action",
+  "person": "person:susie-lee",
+  "action": "cosponsored",
+  "bill": "us-118-hr-6474",
+  "cycle": 2026,
+  "date": "2023-12-12",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-b7e965e54a",
+      "quote": "<fullName>Rep. Lee, Susie [D-NV-3]</fullName> <firstName>Susie</firstName> <lastName>Lee</lastName> <party>D</party> <state>NV</state> <district>3</district> <sponsorshipDate>2023-12-12</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:susielee-house-gov-37cdd4cc2e",
+      "quote": "H.R.6474 to expedite geothermal exploration and development",
+      "locator": "118th Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

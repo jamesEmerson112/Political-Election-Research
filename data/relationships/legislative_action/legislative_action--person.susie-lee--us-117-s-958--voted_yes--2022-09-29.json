@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.susie-lee--us-117-s-958--voted_yes--2022-09-29",
+  "type": "legislative_action",
+  "person": "person:susie-lee",
+  "action": "voted_yes",
+  "bill": "us-117-s-958",
+  "cycle": 2026,
+  "date": "2022-09-29",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-1a712ebcd2",
+      "quote": "<rollcall-num>465</rollcall-num> <legis-num>S 958</legis-num> <vote-question>On Motion to Suspend the Rules and Pass</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-1a712ebcd2",
+      "quote": "<action-date>29-Sep-2022</action-date>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-1a712ebcd2",
+      "quote": "<legislator name-id=\"L000590\" sort-field=\"Lee (NV)\" unaccented-name=\"Lee (NV)\" party=\"D\" state=\"NV\" role=\"legislator\">Lee (NV)</legislator> <vote>Yea</vote>",
+      "locator": "recorded-vote, Lee (NV)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

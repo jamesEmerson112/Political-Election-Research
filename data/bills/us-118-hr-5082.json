@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-5082",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2024-03-21",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4de5eafa1b",
+        "quote": "<latestAction> <actionDate>2024-03-21</actionDate> <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 23 - 0.</text>",
+        "locator": "latestAction (the related Senate bill S. 474 became law)"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To amend title 18, United States Code, to strengthen reporting to the CyberTipline related to online sexual exploitation of children, to modernize liabilities for such reports, to preserve the contents of such reports for 1 year, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4de5eafa1b",
+        "quote": "<title>To amend title 18, United States Code, to strengthen reporting to the CyberTipline related to online sexual exploitation of children, to modernize liabilities for such reports, to preserve the contents of such reports for 1 year, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "REPORT Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4de5eafa1b",
+        "quote": "<title>REPORT Act</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

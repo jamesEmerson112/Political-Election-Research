@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-s-474",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-05-07",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-069523ee45",
+        "quote": "<latestAction> <actionDate>2024-05-07</actionDate> <text>Became Public Law No: 118-59.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "A bill to amend title 18, United States Code, to strengthen reporting to the CyberTipline related to online sexual exploitation of children, to modernize liabilities for such reports, to preserve the contents of such reports for 1 year, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-069523ee45",
+        "quote": "<title>A bill to amend title 18, United States Code, to strengthen reporting to the CyberTipline related to online sexual exploitation of children, to modernize liabilities for such reports, to preserve the contents of such reports for 1 year, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "REPORT Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-069523ee45",
+        "quote": "<title>REPORT Act</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

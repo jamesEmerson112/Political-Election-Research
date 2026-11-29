@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.susie-lee--us-117-hr-5141--sponsored--undated",
+  "type": "legislative_action",
+  "person": "person:susie-lee",
+  "action": "sponsored",
+  "bill": "us-117-hr-5141",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:govinfo-gov-032938bda1",
+      "quote": "<sponsors> <item> <bioguideId>L000590</bioguideId> <fullName>Rep. Lee, Susie [D-NV-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:susielee-house-gov-37cdd4cc2e",
+      "quote": "Maximizing Outcomes through Better Investments in Lifesaving Equipment (MOBILE) Health Care Act",
+      "locator": "117th Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

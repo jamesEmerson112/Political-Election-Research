@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.susie-lee--us-119-hr-755--cosponsored--2025-01-28",
+  "type": "legislative_action",
+  "person": "person:susie-lee",
+  "action": "cosponsored",
+  "bill": "us-119-hr-755",
+  "cycle": 2026,
+  "date": "2025-01-28",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-cb0e73bcfb",
+      "quote": "<fullName>Rep. Lee, Susie [D-NV-3]</fullName> <firstName>Susie</firstName> <lastName>Lee</lastName> <party>D</party> <state>NV</state> <district>3</district> <sponsorshipDate>2025-01-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:susieleeforcongress-com-b95a129ba4",
+      "quote": "Congresswoman Susie Lee and Congressman Juan Ciscomani’s bipartisan Critical Mineral Consistency Act (H.R. 755) passed the U.S. House of Representatives unanimously."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

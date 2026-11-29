@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.susie-lee--us-118-hr-5082--cosponsored--2023-07-28",
+  "type": "legislative_action",
+  "person": "person:susie-lee",
+  "action": "cosponsored",
+  "bill": "us-118-hr-5082",
+  "cycle": 2026,
+  "date": "2023-07-28",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-4de5eafa1b",
+      "quote": "<fullName>Rep. Lee, Susie [D-NV-3]</fullName> <firstName>Susie</firstName> <lastName>Lee</lastName> <party>D</party> <state>NV</state> <district>3</district> <sponsorshipDate>2023-07-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:susielee-house-gov-37cdd4cc2e",
+      "quote": "Revising Existing Procedures On Reporting via Technology (REPORT) Act",
+      "locator": "118th Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

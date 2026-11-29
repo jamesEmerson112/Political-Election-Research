@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-6474",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2024-09-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b7e965e54a",
+        "quote": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5733)",
+        "locator": "actions, 2024-09-24"
+      },
+      {
+        "source": "src:govinfo-gov-b7e965e54a",
+        "quote": "<latestAction> <actionDate>2024-09-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "To amend the Energy Policy Act of 2005 to expedite geothermal exploration and development in previously studied or developed areas.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b7e965e54a",
+        "quote": "<title>To amend the Energy Policy Act of 2005 to expedite geothermal exploration and development in previously studied or developed areas.</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

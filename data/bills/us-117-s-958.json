@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-s-958",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-10-17",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-300e3b999a",
+        "quote": "<latestAction> <actionDate>2022-10-17</actionDate> <text>Became Public Law No: 117-204.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "A bill to amend the Public Health Service Act to expand the allowable use criteria for new access points grants for community health centers.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-300e3b999a",
+        "quote": "<title>A bill to amend the Public Health Service Act to expand the allowable use criteria for new access points grants for community health centers.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Maximizing Outcomes through Better Investments in Lifesaving Equipment for (MOBILE) Health Care Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-300e3b999a",
+        "quote": "<title>Maximizing Outcomes through Better Investments in Lifesaving Equipment for (MOBILE) Health Care Act</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
