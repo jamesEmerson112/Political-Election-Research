@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:james-ohrenschall",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, plans, issues",
+        "where": "Campaign site jamesohrenschall.com home page (cached 2026-11-09; the site and its other pages now fail with an expired SSL certificate): says he is focused on protecting voting rights, lowering costs and opposing President Donald Trump, and lists past votes; no specific proposal for the coming term"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "James Ohrenschall, State Senate District 21",
+        "where": "The Nevada Independent 2026 Clark State Senate and primary legislative voter guides: biography and endorsements only (links an SD21 primary preview whose URL is not in the page text)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ohrenschall",
+        "where": "Nevada Current site search, results pages 1-2 (articles on past bills: death penalty, gender-affirming care shield law, antitrust, camping bans; no 2026 campaign proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ohrenschall",
+        "where": "KNPR site search (results on past legislation; no 2026 campaign proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate questionnaire (host blocked from the research environment)",
+        "where": "Las Vegas Review-Journal 2026 voter guide (www.reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "web search unavailable (session search budget used up)",
+        "where": "Web search"
+      }
+    ]
+  }
+}
