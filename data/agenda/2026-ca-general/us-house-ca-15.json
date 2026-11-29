@@ -79,6 +79,32 @@
           "where": "https://www.fec.gov/data/elections/house/CA/15/2026/ (FEC election page, Candidate financial totals; the table shows only candidates who registered and filed a financial report): Hoelter not listed"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/us-house-ca-15|independent_expenditures|person:charles-hoelter",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "candidate_id H6CA15194, 2025-2026, processed, regularly scheduled reports",
+          "where": "https://www.fec.gov/data/independent-expenditures/?data_type=processed&is_notice=false&candidate_id=H6CA15194&cycle=2026 (FEC Schedule E browse): \"Viewing 0 filtered results\""
+        },
+        {
+          "date": "2026-11-28",
+          "query": "H6CA15194 / HOELTER",
+          "where": "https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv (FEC bulk file of 24- and 48-hour independent expenditure reports, 2026 cycle): no rows"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "California House District 15, 2026, Independent expenditures",
+          "where": "https://www.fec.gov/data/elections/house/CA/15/2026/ (FEC election page): the three spenders listed all support Kevin Mullin; none supports or opposes Hoelter"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Schedule E lines naming Hoelter",
+          "where": "Schedule E of the 2026 reports of the committees that reported spending in this race (FEC-1978443, FEC-1994308, FEC-2027466, FEC-2035251, FEC-2017570, FEC-1994171, FEC-1994182, FEC-2024643, FEC-1978781, FEC-1996634, FEC-2026386, FEC-2039331, FEC-1967946 and the Sierra Club Independent Action May-October monthly and pre-general reports), docquery.fec.gov/dcdev/posted: none"
+        }
+      ]
     }
   ],
   "measures": [],
