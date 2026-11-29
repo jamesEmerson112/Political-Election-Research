@@ -20,6 +20,39 @@
       "name": "Dina Titus"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|legislation|person:carrie-ann-buck",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Buck: listed as a member of the Nevada Senate",
+          "where": "Nevada Legislature, Senate member list, current (www.leg.state.nv.us/App/Legislator/A/Senate/Current, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Buck's 2023 bills: found (for example S.B. 79, 84, 93, 122, 154, 206, 255, 256 and 295, each sponsored by Buck alone, ended under Joint Standing Rule No. 14.3.1 or with no further action); not recorded as bill or legislative_action records because the record format's BillRef has no Nevada bill form (format request); two 2023 bills are in her track_record instead",
+          "where": "Nevada Legislature, Senate History, Eighty-second Session, 2023, Final Volume (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills tab: loads by script and holds no text here",
+          "where": "Nevada Legislature member page, Senate District 5 (www.leg.state.nv.us/App/Legislator/A/Senate/Current/5, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "federal bills: none she authored or voted on (she has not served in Congress); state votes they report (A.B. 540 and S.B. 28 of 2025) cannot be recorded as bill records for the same BillRef reason",
+          "where": "The Nevada Independent, 2026-09-27 candidate profile and 2025-08-05 launch article; Nevada Current, 2026-07-29 article on her housing votes (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills named on the campaign site: none",
+          "where": "carriebuckforcongress.com (home and about pages, opened; /issues returns 404)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
