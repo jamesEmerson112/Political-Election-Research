@@ -46,5 +46,39 @@
   "district": 34,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:angela-gonzales-torres",
+        "votes": 108818
+      },
+      {
+        "person": "person:jimmy-gomez",
+        "votes": 66121
+      }
+    ],
+    "winners": [
+      "person:angela-gonzales-torres"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-f715a9b140",
+        "quote": "\"Reporting\": \"100% (116 of 116) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-f715a9b140",
+        "quote": "\"Name\": \"Jimmy Gomez\", \"Party\": \"Dem\", \"Votes\": \"66,121\", \"Percent\": \"37.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-f715a9b140",
+        "quote": "\"Name\": \"Angela Gonzales-Torres\", \"Party\": \"Dem\", \"Votes\": \"108,818\", \"Percent\": \"62.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
