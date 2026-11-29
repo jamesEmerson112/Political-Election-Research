@@ -220,6 +220,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "Professor of German, University of California, Irvine",
+      "citations": [
+        {
+          "source": "src:faculty-uci-edu-f5818fdb20",
+          "quote": "DAVID TSE-CHIEN PAN Professor of German, German School of Humanities",
+          "locator": "Profile header"
+        },
+        {
+          "source": "src:davidpan4congress-com-e0acd5bab7",
+          "quote": "I have worked at Washington University in St. Louis, Stanford University, Pennsylvania State University, and, since 2006, at UC Irvine as a professor of German.",
+          "locator": "Bio page, second paragraph"
+        },
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 46 Lou Correa Democratic United States Congressmember David Pan Republican Professor",
+          "locator": "PDF page 13 (list page 12 of 41): ballot designation (the candidate's self-description) \"Professor\""
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
