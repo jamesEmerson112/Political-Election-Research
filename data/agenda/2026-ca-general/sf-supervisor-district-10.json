@@ -1165,6 +1165,27 @@
           "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403); not retried"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-supervisor-district-10|contributions|person:deandra-bryant",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1490347 Form 460 all schedules",
+          "where": "San Francisco Ethics Commission Form 460 transactions on DataSF (data.sfgov.org/resource/pitq-e56w), Deandra Bryant for Supervisor 2026 (FPPC 1490347), filings 217568209 (2026-01-01 to 2026-09-19, amendment), 217728162 (2026-09-20 to 2026-10-17) and 217860762 (2026-10-18 to 2026-10-28): no itemized rows at all; every summary line (Schedule A line 2, B1, C, D, E, F, H, I) is 0.0. 0 recordable donors."
+        },
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1311218 Schedule D, BRYANT",
+          "where": "DataSF pitq-e56w, United Educators of San Francisco Candidate PAC Form 460 filing 217856448 (2026-09-20 to 2026-10-17): Schedule D row icq4GJoqsLkc reports a $500 contribution to 'BRYANT FOR SUPERVISOR 2026; DEANDRA' on 2026-10-02, which the recipient's own statements do not report; not recorded because the guide takes San Francisco contributions from the recipient committee's Schedules A and C"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Form 460 Schedule A and C",
+          "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403); not retried"
+        }
+      ]
     }
   ],
   "measures": [],
