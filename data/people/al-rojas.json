@@ -157,6 +157,42 @@
           "locator": "p. 1, Nevada State Senate Candidates, District 21 (names and parties listed in matching order)"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "residence, city",
+          "where": "Campaign site alrojasfornevada.com, About Al Rojas page: \"I’m on my 9th year as a resident of Nevada’s Clark County\" (county only, no city)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence, city",
+          "where": "Campaign site alrojasfornevada.com home page: the Committee to Elect Al Rojas mailing address in Las Vegas NV 89156 (the committee's address, not stated as his residence); Contact/Volunteer page: phone only"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Rojas, Al",
+          "where": "Clark County Election Department 2026 candidate lists (All Contests and Candidates; Contests-Candidates-All-26; Notice of General Election): names, party and term only, no addresses"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Al Rojas",
+          "where": "The Nevada Independent 2026 Clark State Senate and Clark County voter guides; Nevada Current site search (2024-03-29, 2026-05-20 articles); KNPR site search (no results): no city of residence"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "declaration of candidacy (host blocked from the research environment)",
+          "where": "Nevada Secretary of State candidate filings (nvsos.gov)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "web search unavailable (session search budget used up)",
+          "where": "Web search"
+        }
+      ]
     }
   },
   "ids": [],
