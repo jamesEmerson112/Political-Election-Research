@@ -46,5 +46,39 @@
   "district": 39,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:mark-takano",
+        "votes": 138270
+      },
+      {
+        "person": "person:steve-manos",
+        "votes": 60688
+      }
+    ],
+    "winners": [
+      "person:mark-takano"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-a21d0c5068",
+        "quote": "\"Reporting\": \"100% (210 of 210) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-a21d0c5068",
+        "quote": "\"Name\": \"Mark Takano\", \"Party\": \"Dem\", \"Votes\": \"138,270\", \"Percent\": \"69.5\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-a21d0c5068",
+        "quote": "\"Name\": \"Steve Manos\", \"Party\": \"Rep\", \"Votes\": \"60,688\", \"Percent\": \"30.5\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
