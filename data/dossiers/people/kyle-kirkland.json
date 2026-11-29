@@ -1,6 +1,97 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kyle-kirkland",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "bureau-of-gambling-control-filing-seeking-denial-of-club-one-license-renewals",
+        "date": "2025-12",
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "Club One license / Kirkland",
+              "where": "The San Joaquin Valley Sun site search (sjvsun.com/?s=Club+One+license and ?s=Kirkland): no article on the 2025 Statement of Reasons"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Kirkland Messina Club One gambling license Bureau of Gambling Control deny renewal response statement; Kirkland Club One Casino license renewal Gambling Control Commission hearing 2026",
+              "where": "web search: only Commission documents returned, no statement by Kirkland"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "license, Gambling Control, SEC",
+              "where": "Campaign site kirkland2026.com; Marek Warszawski column (AOL, 2024-02-01); San Joaquin Valley Sun 2025-11-19; Fox News 2024-01-21: no mention"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Kirkland",
+              "where": "gvwire.com (bot check), ballotpedia.org (403), cdcgaming.com (blocked): not readable from this environment"
+            }
+          ]
+        },
+        "summary": "In a Statement of Reasons filed with the California Gambling Control Commission in December 2025 (Case No. CGCC-2025-0508-14A), the Department of Justice's Bureau of Gambling Control asks the Commission to deny the license renewal applications of Club One Casino, Inc. and its two 50-percent owners, Kirkland and Dana Messina. The Bureau alleges, among other things, that an arbitrator and a judge found the owners less than honest and that they misled the Commission, and it cites a 2001 SEC settlement order under which Kirkland accepted a three-year securities industry bar and a $30,000 fine. The Commission states that a pleading's facts are allegations, not established or proven.",
+        "title": "State Bureau of Gambling Control filing seeking denial of Club One Casino license renewals",
+        "citations": [
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "Case No. CGCC-2025-0508-14A",
+            "locator": "PDF page 2, caption"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "By CGCC Legal Division at 9:23 am, Dec 23, 2025",
+            "locator": "PDF page 2, file stamp"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "Respondent Kyle Kirkland (Respondent Kirkland) is an officer, director, and a 50-",
+            "locator": "PDF page 3, paragraph 3"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "19. This proceeding seeks to deny Respondents’ renewal applications.",
+            "locator": "PDF page 6, paragraph 19"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "c. Was found by an arbitrator to be less than honest; d. Was found by an arbitrator to have given false testimony; e. Was found by a judge to be less than honest;",
+            "locator": "PDF page 6, paragraph 19"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "f. Misled or misrepresented information to the Commission; and",
+            "locator": "PDF page 7, paragraph 19"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "There, pursuant to a settlement, the SEC found that Respondent Kirkland provided misleading market values of securities to a mutual fund and an offshore fund. He accepted a three-year bar from the securities industry and agreed to pay a $30,000 fine.",
+            "locator": "PDF page 7, paragraph 21"
+          },
+          {
+            "source": "src:cgcc-ca-gov-cb7a367fea",
+            "quote": "The facts contained in the pleadings should not be taken as established or proven.",
+            "locator": "PDF page 1, Commission notice"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Kyle Kirkland Club One Casino fine OR lawsuit OR penalty OR Gambling Control Commission OR FinCEN",
+        "where": "web search; California Gambling Control Commission pending administrative actions (cgcc.ca.gov) Statement of Reasons opened; no Commission decision on the matter found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kirkland",
+        "where": "The San Joaquin Valley Sun site search (43 posts listed, 2023-2026): campaign and business coverage, no other documented matter"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
