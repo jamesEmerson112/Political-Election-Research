@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:russell-best",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Russell Best 2026 platform",
+        "where": "Independent American Party of Nevada site (iapn.org): candidate list only, no platform for him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Russell Best\"",
+        "where": "The Nevada Independent article search (wp-json API): no 2026 article on his proposals; its 2026-09-08 NV-4 issues survey covers only Horsford and Whipple"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Russell Best",
+        "where": "Nevada Current site search: no results; KNPR site search: only a 2018 governor questionnaire (a different office) and a 2014 item"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign website",
+        "where": "FEC candidate page H0NV02167: no 2025-2026 committee data or website found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate profile",
+        "where": "Las Vegas Review-Journal 2026 voter guide profile: www.reviewjournal.com blocked (HTTP 403)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
