@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-0996f9f53d",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00952994",
+    "filing_id": "FEC-2034944",
+    "form": "F3X",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-21",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, Pre-General 2026, American Majority Action PAC (FEC-2034944), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2034944.fec"
+}

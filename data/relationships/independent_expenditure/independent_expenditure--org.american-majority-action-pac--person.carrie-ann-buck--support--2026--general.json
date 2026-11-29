@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.american-majority-action-pac--person.carrie-ann-buck--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 24442375,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:american-majority-action-pac",
+  "target": "person:carrie-ann-buck",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "Form 3X Schedule E (line 24), support H6NV01331, G2026: tx 5BA287F5DCF09C1F74A5 ($2,401.03), 24D1B2215BD88356C84F ($196.59), 62E29EA8E15F6E027E96 ($1,519.79), C021ADED8EF5111CDEAF ($163.56), 97CC89A6685921F5B2DA ($5,065.08)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "Form 3X Schedule E (line 24), support H6NV01331, G2026: tx D83E8C4F1958A6688112 ($14.95), AC8BBAFF663AF5FA4F22 ($6,726.67), 615C8DBAA51ACFF03B1D ($77,450.98), D030BAFBDA2EF1B7881E ($4,920.10), AFF1B44CCBF10BE674BE ($49,715.00), 8C5B9269105A71FB8208 ($96,250.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of 11 Schedule E lines disbursed 2026-09-09 to 2026-10-14 ($9,346.05 in the October Quarterly, $235,077.70 in the Pre-General); the last line's calendar YTD for the office is $244,423.75. 24-hour reports filed after the cutoff are not included."
+}
