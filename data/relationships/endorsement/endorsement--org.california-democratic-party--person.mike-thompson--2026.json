@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.mike-thompson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-thompson",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:mikethompsonforcongress-com-d374b8125f",
+      "quote": "Endorsement List 2025-2026",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:mikethompsonforcongress-com-d374b8125f",
+      "quote": "California Democratic Party",
+      "locator": "'Organizations' list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

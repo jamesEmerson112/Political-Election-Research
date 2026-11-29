@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-gray--person.mike-thompson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-thompson",
+  "endorser": "person:adam-gray",
+  "citations": [
+    {
+      "source": "src:mikethompsonforcongress-com-d374b8125f",
+      "quote": "Endorsement List 2025-2026",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:mikethompsonforcongress-com-d374b8125f",
+      "quote": "U.S. Representative Adam Gray",
+      "locator": "'Elected Officials' list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
