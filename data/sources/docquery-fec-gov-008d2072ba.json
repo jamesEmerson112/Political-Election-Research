@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-008d2072ba",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H2CA39151",
+    "filing_id": "202602189834340545",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2026-02-18",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy, Eric J. Ching (H2CA39151), image 202602189834340545",
+  "url": "https://docquery.fec.gov/pdf/545/202602189834340545/202602189834340545.pdf",
+  "notes": "Statement of Candidacy for the 2026 election, CA district 31. Opened via tools/research/fetch-text.mjs. Not archived: web.archive.org was unreachable from the research environment."
+}

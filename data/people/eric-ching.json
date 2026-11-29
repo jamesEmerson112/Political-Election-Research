@@ -28,6 +28,16 @@
           "locator": "Home page, header"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Walnut",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-008d2072ba",
+          "quote": "Ching, Eric, J, ,\nWALNUT 91789",
+          "locator": "FEC Form 2, page 1, item 1 (candidate name and city, state, ZIP)"
+        }
+      ]
     }
   },
   "ids": [
