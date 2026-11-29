@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-18",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 18",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:zoe-lofgren",
+      "ballot_designation": "Congresswoman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 18\nZoe Lofgren Democratic\nCongresswoman",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 18"
+        },
+        {
+          "source": "src:clerk-house-gov-31e5346f82",
+          "quote": "California (CA) – 18th, Democrat",
+          "locator": "Member profile header for Zoe Lofgren"
+        }
+      ]
+    },
+    {
+      "person": "person:shane-lewis",
+      "ballot_designation": "Electrical Test Engineer",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 18\nZoe Lofgren Democratic\nCongresswoman\nShane Lewis Republican\nElectrical Test Engineer",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 18"
+        },
+        {
+          "source": "src:clerk-house-gov-31e5346f82",
+          "quote": "California (CA) – 18th, Democrat",
+          "locator": "Member profile header: the current holder of California's 18th district seat is Zoe Lofgren, another person"
+        }
+      ]
+    }
+  ],
+  "district": 18,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
