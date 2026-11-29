@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.heidi-kasama--person.drew-teitelbaum--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:drew-teitelbaum",
+  "endorser": "person:heidi-kasama",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-5313f6f6aa",
+      "quote": "He's also earned the endorsements of Kasama and Republican Gov. Joe Lombardo."
+    },
+    {
+      "source": "src:thenevadaindependent-com-56f3fe7dbb",
+      "quote": "Teitelbaum was endorsed by Lombardo and Kasama.",
+      "locator": "Assembly District 2 - Swing"
+    },
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS\nGov. Joe Lombardo\nVegas Chamber of Commerce\nHeidi Kasama (incumbent)",
+      "locator": "State Assembly, District 2, Drew Teitelbaum"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
