@@ -44,6 +44,73 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2004-11-02",
+          "jurisdiction": "California's 21st Congressional District (earlier the 20th and 16th districts)",
+          "office_ref": "office:us-representative-california",
+          "start": "2005",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 20th District for the 109th Congress on November 2, 2004; reelected to each\nsucceeding Congress; elected to the 16th District for the 113th Congress on November 6, 2012;\nreelected to each succeeding Congress; elected to the 21st District for the 118th Congress on\nNovember 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 39 (directory page 28), California, Twenty-first District, Jim Costa biography"
+            },
+            {
+              "source": "src:costa-house-gov-4cc0c46373",
+              "quote": "James Manuel (Jim) Costa has represented the San Joaquin Valley in the United States House of Representatives since 2005.",
+              "locator": "Biography page, first paragraph"
+            },
+            {
+              "source": "src:clerk-house-gov-9cf8018412",
+              "quote": "California (CA) – 21st, Democrat",
+              "locator": "Member profile header for Jim Costa"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2002",
+          "office_ref": "office:california-state-senator",
+          "start": "1994",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California\nState Senate, 1994–2002",
+              "locator": "PDF page 39 (directory page 28), California, Twenty-first District, Jim Costa biography"
+            },
+            {
+              "source": "src:costa-house-gov-4cc0c46373",
+              "quote": "serving in the California State Assembly (1978–1994) and California State Senate (1994–2002)",
+              "locator": "Biography page"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "1994",
+          "first_elected": "1978",
+          "office_ref": "office:california-assembly-member",
+          "start": "1978",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1978–94",
+              "locator": "PDF page 39 (directory page 28), California, Twenty-first District, Jim Costa biography"
+            },
+            {
+              "source": "src:costa-house-gov-4cc0c46373",
+              "quote": "In 1978, Costa was elected to the California State Assembly and was the youngest member of the State Legislature at the age of 26.",
+              "locator": "Biography page"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
