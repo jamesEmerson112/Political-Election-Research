@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.marty-odonnell--org.marty-for-congress--2026--primary--loan",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:marty-odonnell",
+  "election_designation": "primary",
+  "form": "loan",
+  "money": {
+    "amount_cents": 300000000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:marty-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-8fa5668f79",
+      "locator": "FEC-1898743 Schedule A, line 13a, transaction A-41069 (2025-05-07, $1,000,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8fa5668f79",
+      "locator": "FEC-1898743 Schedule A, line 13a, transaction A-41185 (2025-06-25, $1,500,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8fa5668f79",
+      "locator": "FEC-1898743 Schedule A, line 13a, transaction A-41188 (2025-06-30, $500,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

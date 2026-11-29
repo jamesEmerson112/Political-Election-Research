@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.forte-specialty-contractors-llc--org.marty-for-congress--2026--other--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:forte-specialty-contractors-llc",
+  "election_designation": "other",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 150000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:marty-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-1f9db28568",
+      "locator": "FEC-2027254 Schedule A, line 11a(i), transaction A-94143 (2026-09-30, $1,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing attributes this contribution to individual member(s) of the business in memo entries; the business is the contributor named on the itemized line. The filing designates this contribution for the election \"PRIMARY DEBT-2026\" (election code O2026)."
+}

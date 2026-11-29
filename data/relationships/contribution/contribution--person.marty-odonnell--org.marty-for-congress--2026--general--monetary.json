@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.marty-odonnell--org.marty-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:marty-odonnell",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 350000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:marty-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-e98f1347e8",
+      "locator": "FEC-1921204 Schedule A, line 11d, transaction A-41595 (2025-09-30, $3,500.00, memo entry, redesignation to)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Includes the memo entries that redesignate $3,500 of the candidate's 2025-09-30 contribution from the primary to the general election."
+}

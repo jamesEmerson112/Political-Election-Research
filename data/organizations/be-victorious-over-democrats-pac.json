@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "be-victorious-over-democrats-pac",
+  "name": "BE VICTORIOUS OVER DEMOCRATS PAC",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00762930",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

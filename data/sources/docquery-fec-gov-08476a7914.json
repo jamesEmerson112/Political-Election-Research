@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-08476a7914",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00900910",
+    "filing_id": "FEC-2039473",
+    "form": "F3N",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Pre-General 2026 report, original, Marty for Congress (FEC-2039473), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2039473.fec"
+}

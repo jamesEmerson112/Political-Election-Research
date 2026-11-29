@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-8fa5668f79",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00900910",
+    "filing_id": "FEC-1898743",
+    "form": "F3N",
+    "period": {
+      "end": "2025-06-30",
+      "start": "2025-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2025-07-07",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, July Quarterly 2025 report, original, Marty for Congress (FEC-1898743), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1898743.fec"
+}
