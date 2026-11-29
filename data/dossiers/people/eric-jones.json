@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:eric-jones",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes in public office: the page lists business and nonprofit work (CMS healthcare pilots, veterans services, car seat distribution, COVID-19 education funding, a free speech nonprofit) with no government record named; not recorded",
+        "where": "Campaign site ericjones.us: home page 'Eric's Accomplishments for CA-04' (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "elected or appointed office, enacted legislation, programs or budgets: none; the Answers page lists the question 'Eric Jones has never held elected office. Why should voters trust him?'",
+        "where": "Campaign site ericjones.us: Meet Eric pages (/meet-eric, /meet-eric/story, /meet-eric/business, /meet-eric/nonprofit) and Answers page (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "offices held: none found",
+        "where": "This dataset's person record for Eric Jones (offices_held researched 2026-11-29)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: the host refuses requests from the research environment (HTTP 403)",
+        "where": "congress.gov"
+      }
+    ]
+  }
+}
