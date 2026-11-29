@@ -197,6 +197,21 @@
           "locator": "PDF page 12 (list page 11 of 41), United States Representative District 41: party preference"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Santa Monica",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-951106ce75",
+          "quote": "Santa Monica CA 90405",
+          "locator": "FEC Form 2 (image 202604029856933853), line 1(c), the candidate's city, state and ZIP; the committee's Whittier address is on line 7(c)"
+        },
+        {
+          "source": "src:docquery-fec-gov-f93711ce1c",
+          "quote": "Santa Monica CA 90405",
+          "locator": "FEC Form 2 (image 202604039856947337), line 1(c), the candidate's city, state and ZIP; the committee's Whittier address is on line 7(c)"
+        }
+      ]
     }
   },
   "ids": [

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-f93711ce1c",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "published": "2026-04-03",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Clemmons, Mitchell (H2CA38260), image 202604039856947337",
+  "url": "https://docquery.fec.gov/pdf/337/202604039856947337/202604039856947337.pdf",
+  "notes": "Statement of candidacy filed 04/03/2026 for CA 41, opened with tools/research/fetch-text.mjs (pdftotext -raw) on 2026-11-29. Field positions were checked against the page layout (pdftotext -bbox): line 1(c), the candidate's city, state and ZIP, reads Santa Monica CA 90405; line 7(c), the principal campaign committee's (Mitch Clemmons for Congress Committee), reads WHITTIER CA 90603. Not archived: web.archive.org was unreachable from the research environment."
+}
