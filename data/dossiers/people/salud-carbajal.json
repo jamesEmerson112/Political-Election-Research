@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:salud-carbajal",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "larry-lavagnino-post-office-building-public-law-118-236",
+        "kind": "legislation",
+        "bill": "us-118-hr-7158",
+        "date": "2025-01-04",
+        "summary": "Sponsored H.R. 7158 (introduced January 31, 2024) to name the U.S. Postal Service facility at 201 East Battles Road in Santa Maria, California, the \"Larry Lavagnino Post Office Building\"; according to the bill status record, the House passed it by voice vote on December 4, 2024, the Senate passed it by unanimous consent on December 19, 2024, and it became Public Law 118-236 on January 4, 2025.",
+        "title": "Larry Lavagnino Post Office Building, Santa Maria (H.R. 7158, Public Law 118-236)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-be0d4dc50d",
+            "quote": "<sponsors> <item> <bioguideId>C001112</bioguideId> <fullName>Rep. Carbajal, Salud O. [D-CA-24]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-be0d4dc50d",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6328)",
+            "locator": "actions, 2024-12-04"
+          },
+          {
+            "source": "src:govinfo-gov-be0d4dc50d",
+            "quote": "<text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+            "locator": "actions, 2024-12-19"
+          },
+          {
+            "source": "src:govinfo-gov-be0d4dc50d",
+            "quote": "<latestAction> <actionDate>2025-01-04</actionDate> <text>Became Public Law No: 118-236.</text> </latestAction>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "federal-firefighters-fairness-act-of-2022-house-passage",
+        "kind": "legislation",
+        "bill": "us-117-hr-2499",
+        "date": "2022-05-11",
+        "summary": "Sponsored H.R. 2499 (introduced April 14, 2021), which would create a presumption that the disability or death of a federal employee in fire protection activities caused by certain diseases resulted from the employee's duty; according to the bill status record, the House passed it 288-131 on May 11, 2022 (Roll no. 149), and its last recorded action was referral to the Senate Committee on Homeland Security and Governmental Affairs on May 12, 2022.",
+        "title": "Federal Firefighters Fairness Act of 2022 (H.R. 2499): passed the House",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-8afa21ddfe",
+            "quote": "<sponsors> <item> <bioguideId>C001112</bioguideId> <fullName>Rep. Carbajal, Salud O. [D-CA-24]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-8afa21ddfe",
+            "quote": "<title>To amend chapter 81 of title 5, United States Code, to create a presumption that a disability or death of a Federal employee in fire protection activities caused by any of certain diseases is the result of the performance of such employees duty, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-8afa21ddfe",
+            "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 288 - 131 (Roll no. 149).",
+            "locator": "actions, 2022-05-11"
+          },
+          {
+            "source": "src:govinfo-gov-8afa21ddfe",
+            "quote": "<latestAction> <actionDate>2022-05-12</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text> </latestAction> </bill>",
+            "locator": "latestAction (bill level)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "sponsored bills, legislation",
+        "where": "carbajal.house.gov/legislation and /legislation/sponsoredbills.htm (both link to congress.gov, which answers 403 here)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "signed into law, passed",
+        "where": "carbajal.house.gov press releases list (DocumentTypeID=27, first page, Oct.-Nov. 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "track record, accomplishments",
+        "where": "saludcarbajal.com/meet-salud/ (campaign biography; names no bill numbers)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "H.R. 7158, H.R. 2499 bill status",
+        "where": "govinfo.gov BILLSTATUS bulk data (118th and 117th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Carbajal bill signed into law",
+        "where": "web search (leads only: Honoring Our Fallen Heroes Act, Clean Airport Agenda, enacted inside larger bills; not confirmed in an official record here, not recorded)"
+      }
+    ]
+  }
+}
