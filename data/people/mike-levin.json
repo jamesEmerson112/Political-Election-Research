@@ -24,6 +24,50 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "Stanford University",
+          "year": 2001,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., Stanford University, Stanford, CA, 2001",
+              "locator": "PDF page 49 (directory page 38), California, Forty-ninth District, Mike Levin biography"
+            },
+            {
+              "source": "src:levin-house-gov-9dd1311bbf",
+              "quote": "went on to study at Stanford University",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Duke University",
+          "year": 2005,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Duke University, Dur-",
+              "locator": "PDF page 49 (directory page 38), California, Forty-ninth District, Mike Levin biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "ham, NC, 2005",
+              "locator": "PDF page 50 (directory page 39), California, Forty-ninth District, Mike Levin biography (continued)"
+            },
+            {
+              "source": "src:levin-house-gov-9dd1311bbf",
+              "quote": "attended Duke University School of Law",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
