@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:heidi-kasama",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "priorities named: Attainable Housing, Cutting Red Tape, Backing the Blue, Fiscal Responsibility; each is stated as a general goal ('fight for policies that make attainable housing a priority', 'Reduce bureaucracy', 'Support law enforcement', 'Stop wasteful spending') with no specific proposal",
+        "where": "heidikasama.com, Priorities and Ethics sections (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "reports her priorities as cutting government red tape, supporting law enforcement and lowering housing costs; no specific proposal; the candidate survey is an interactive tool with no text in the page",
+        "where": "The Nevada Independent, District F election preview (2026-09-25, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "describes Kasama's platform as public safety, fiscal responsibility, promoting development and conservative values; no specific proposal",
+        "where": "The Nevada Independent, 'Who is Minja Yan' (2026-07-29, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kasama named as a candidate only; no proposals reported",
+        "where": "Nevada Current (2025-11-04) and KTNV (2026-09-11) District F articles (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
