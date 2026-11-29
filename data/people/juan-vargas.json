@@ -44,6 +44,111 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 52nd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 52nd District for the\n118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 51 (directory page 40), California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:clerk-house-gov-7db7bc9811",
+              "quote": "California (CA) – 52nd, Democrat",
+              "locator": "Member profile header for Juan Vargas"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 51st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 51st District for the 113th Congress on\nNovember 6, 2012; reelected to each succeeding Congress; elected to the 52nd District for the\n118th Congress on November 8, 2022;",
+              "locator": "PDF page 51 (directory page 40), California, Fifty-second District, Juan Vargas biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2012",
+          "jurisdiction": "40th State Senate District",
+          "office_ref": "office:california-state-senator",
+          "start": "2010",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California\nState Senate, 2010–12;",
+              "locator": "PDF page 51 (directory page 40), California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "In 2010, Juan answered the call to return to public service and was elected to the California State Senate.  He represented the 40th California State Senate District,",
+              "locator": "About Juan page"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2006",
+          "jurisdiction": "79th Assembly District",
+          "office_ref": "office:california-assembly-member",
+          "start": "2000",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2000–06;",
+              "locator": "PDF page 51 (directory page 40), California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "In 2000, Juan was elected by a wide margin to the California State Assembly. As the State Representative to the 79th Assembly District,",
+              "locator": "About Juan page"
+            }
+          ]
+        },
+        {
+          "office": "Assistant Majority Leader, California State Assembly",
+          "current": false,
+          "citations": [
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "In his first year as a State Legislator, Juan was appointed Assistant Majority Leader.",
+              "locator": "About Juan page"
+            }
+          ]
+        },
+        {
+          "office": "Member, San Diego City Council",
+          "end": "2000",
+          "jurisdiction": "City of San Diego",
+          "start": "1993",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, San Diego\nCity Council, 1993–2000;",
+              "locator": "PDF page 51 (directory page 40), California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "Juan was elected to the San Diego City Council in 1993.",
+              "locator": "About Juan page"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
