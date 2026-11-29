@@ -214,6 +214,75 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "degree": "AA",
+          "institution": "Okaloosa Walton College, Niceville, Florida",
+          "citations": [
+            {
+              "source": "src:ivoterguide-com-e6e7123f45",
+              "quote": "Okaloosa Walton College, Niceville, FL, AA",
+              "locator": "Biography, Education"
+            }
+          ]
+        },
+        {
+          "institution": "University of Florida, Gainesville (secondary education)",
+          "citations": [
+            {
+              "source": "src:ivoterguide-com-e6e7123f45",
+              "quote": "U of FL, Gainsville, FL, secondary education",
+              "locator": "Biography, Education"
+            }
+          ]
+        },
+        {
+          "institution": "University of West Florida, Pensacola (paralegal studies)",
+          "citations": [
+            {
+              "source": "src:ivoterguide-com-e6e7123f45",
+              "quote": "Univ of West FL, Pensacola, FL, Paralegal studies",
+              "locator": "Biography, Education"
+            }
+          ]
+        },
+        {
+          "degree": "Financial Services Specialist; Certified Leadership Fellow; Life Underwriter Training Council Fellow",
+          "institution": "American College, King of Prussia, Pennsylvania",
+          "citations": [
+            {
+              "source": "src:ivoterguide-com-e6e7123f45",
+              "quote": "American College, King of Prussia, Pennsylvia, Financial Services Specialist, Certified Leadership Fellow. Life Underwriter Training Council Fellow",
+              "locator": "Biography, Education"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "education, degrees",
+          "where": "campaign site jilldouglass.com home page (Meet Jill section has no education); /meet-jill/, /agenda/ and /latest/ returned HTTP 500"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Jill M. Douglass experience",
+          "where": "Las Vegas Review-Journal 2026 voter guide, State Assembly District 37 entry (lists experience, no education)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Douglass background",
+          "where": "The Nevada Independent AD37 preview (2026-08-28) and 2026 Clark State Assembly voter guide"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Jill M. Douglass biography, education",
+          "where": "iVoterGuide candidate profile, Biography, Education section (Kaplan Financial Education insurance and securities licenses are licenses, not degrees, and are not recorded)"
+        }
+      ]
+    },
     "occupation": {
       "value": "Owner, Douglass Insurance and Financial Services (businesswoman)",
       "citations": [
@@ -299,5 +368,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
