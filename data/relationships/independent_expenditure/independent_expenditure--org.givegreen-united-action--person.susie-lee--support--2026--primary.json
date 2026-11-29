@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.givegreen-united-action--person.susie-lee--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 40501,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-02-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:givegreen-united-action",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-db28ae3c55",
+      "locator": "FEC-1881343 Schedule E (line 24), transaction 500487336 (disseminated 2025-02-27, $53.33)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8904b4b2ad",
+      "locator": "FEC-1893148 Schedule E (line 24), transaction 500496281 (disseminated 2025-04-10, $53.34)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fed6e933bc",
+      "locator": "FEC-1915649 Schedule E (line 24), transaction 500513712 (disseminated 2025-08-28, $53.34)"
+    },
+    {
+      "source": "src:docquery-fec-gov-28c47044cf",
+      "locator": "FEC-1955146 Schedule E (line 24), transaction 500548828 (disseminated 2026-02-02, $53.33)"
+    },
+    {
+      "source": "src:docquery-fec-gov-70676318b4",
+      "locator": "FEC-1968743 Schedule E (line 24), transaction 500553322 (disseminated 2026-03-27, $53.33)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8d31c1f802",
+      "locator": "FEC-1984682 Schedule E (line 24), transaction 500561503 (disseminated 2026-05-11, $53.33)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8d31c1f802",
+      "locator": "FEC-1984682 Schedule E (line 24), transaction 500561506 (disseminated 2026-05-11, $5.01)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0171608b15",
+      "locator": "FEC-2000121 Schedule E (line 24), transaction 500566321 (disseminated 2026-06-09, $80.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code P2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line. The spender's lines give candidate id H8NV03200 (not an FEC candidate id) with the name LEE SUSIE, House, NV district 03."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-8904b4b2ad",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00802389",
+    "filing_id": "FEC-1893148",
+    "form": "F3XN",
+    "period": {
+      "end": "2025-04-30",
+      "start": "2025-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2025-05-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, MAY MONTHLY 2025 report, original, GIVEGREEN UNITED ACTION (FEC-1893148), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1893148.fec"
+}

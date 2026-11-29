@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.neighbor-voices-pac--person.susie-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 188900,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:neighbor-voices-pac",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-0567898f1a",
+      "locator": "FEC-2027195 Schedule E (line 24), transaction 500198356 (disseminated 2026-09-17, $368.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0567898f1a",
+      "locator": "FEC-2027195 Schedule E (line 24), transaction 500198894 (disseminated 2026-09-21, $216.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0567898f1a",
+      "locator": "FEC-2027195 Schedule E (line 24), transaction 500200988 (disseminated 2026-09-24, $120.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0567898f1a",
+      "locator": "FEC-2027195 Schedule E (line 24), transaction 500200989 (disseminated 2026-09-24, $140.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0567898f1a",
+      "locator": "FEC-2027195 Schedule E (line 24), transaction 500202616 (disseminated 2026-09-28, $220.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500210831 (disseminated 2026-10-05, $40.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500215240 (disseminated 2026-10-08, $100.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500215241 (disseminated 2026-10-08, $140.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500224195 (disseminated 2026-10-13, $120.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500224196 (disseminated 2026-10-13, $20.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-fec6380bb5",
+      "locator": "FEC-2032189 Schedule E (line 24), transaction 500224197 (disseminated 2026-10-13, $405.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

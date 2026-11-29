@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-28c47044cf",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00802389",
+    "filing_id": "FEC-1955146",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-02-28",
+      "start": "2026-02-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-03-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, MARCH MONTHLY 2026 report, original, GIVEGREEN UNITED ACTION (FEC-1955146), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1955146.fec"
+}

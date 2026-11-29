@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "no-going-back-pac-inc",
+  "name": "NO GOING BACK PAC INC.",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00960435",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

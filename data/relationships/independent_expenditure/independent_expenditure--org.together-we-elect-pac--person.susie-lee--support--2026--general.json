@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.together-we-elect-pac--person.susie-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 386,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:together-we-elect-pac",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-f60ba40593",
+      "locator": "FEC-2035275 Schedule E (line 24), transaction SE.5531 (disseminated 2026-10-14, $3.86)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

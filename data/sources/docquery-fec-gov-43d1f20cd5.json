@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-43d1f20cd5",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00724203",
+    "filing_id": "FEC-2039972",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, PRE-GENERAL 2026 report, original, SOMOS PAC (FEC-2039972), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2039972.fec"
+}

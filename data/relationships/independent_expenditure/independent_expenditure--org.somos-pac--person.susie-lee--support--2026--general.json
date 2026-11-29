@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.somos-pac--person.susie-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 16879934,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-09-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:somos-pac",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-2458e67af3",
+      "locator": "FEC-2032034 Schedule E (line 24), transaction 500272340 (disseminated 2026-09-24, $148,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-2458e67af3",
+      "locator": "FEC-2032034 Schedule E (line 24), transaction 500272341 (disseminated 2026-09-24, $1,415.45)"
+    },
+    {
+      "source": "src:docquery-fec-gov-2458e67af3",
+      "locator": "FEC-2032034 Schedule E (line 24), transaction 500272342 (disseminated 2026-09-24, $4,785.20)"
+    },
+    {
+      "source": "src:docquery-fec-gov-43d1f20cd5",
+      "locator": "FEC-2039972 Schedule E (line 24), transaction 500277478 (disseminated 2026-10-14, $14,598.69)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

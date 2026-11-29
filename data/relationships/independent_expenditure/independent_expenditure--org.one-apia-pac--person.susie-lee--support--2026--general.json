@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.one-apia-pac--person.susie-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 494589,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:one-apia-pac",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-106e8e4dba",
+      "locator": "FEC-2022150 Schedule E (line 24), transaction SE.4360 (disseminated 2026-09-18, $1,051.64)"
+    },
+    {
+      "source": "src:docquery-fec-gov-106e8e4dba",
+      "locator": "FEC-2022150 Schedule E (line 24), transaction SE.4372 (disseminated 2026-10-14, $3,894.25)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

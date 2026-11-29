@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-2458e67af3",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00724203",
+    "filing_id": "FEC-2032034",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-09-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, OCTOBER MONTHLY 2026 report, original, SOMOS PAC (FEC-2032034), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2032034.fec"
+}

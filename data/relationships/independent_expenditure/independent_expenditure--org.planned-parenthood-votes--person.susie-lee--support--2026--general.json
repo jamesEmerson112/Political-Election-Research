@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.planned-parenthood-votes--person.susie-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 1362783,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-08-12"
+    }
+  },
+  "side": "support",
+  "spender": "org:planned-parenthood-votes",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500772294 (disseminated 2026-08-12, $12,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500772280 (disseminated 2026-08-20, $301.82)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500766683 (disseminated 2026-09-06, $56.72)"
+    },
+    {
+      "source": "src:docquery-fec-gov-69580b12e1",
+      "locator": "FEC-2039976 Schedule E (line 24), transaction 500773528 (disseminated 2026-09-18, $188.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500766651 (disseminated 2026-09-25, $291.56)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500772313 (disseminated 2026-09-30, $75.99)"
+    },
+    {
+      "source": "src:docquery-fec-gov-69580b12e1",
+      "locator": "FEC-2039976 Schedule E (line 24), transaction 500773726 (disseminated 2026-10-11, $213.74)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line. The spender's lines give candidate id H8NV03200 (not an FEC candidate id) with the name LEE SUSIE, House, NV district 03."
+}

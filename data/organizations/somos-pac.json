@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "somos-pac",
+  "name": "SOMOS PAC",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00724203",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

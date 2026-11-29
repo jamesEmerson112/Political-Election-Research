@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.civic-renewal-fund-inc--person.susie-lee--oppose--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 4324584,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "oppose",
+  "spender": "org:civic-renewal-fund-inc",
+  "target": "person:susie-lee",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-f56072f61c",
+      "locator": "FEC-2022795 Schedule E (line 24), transaction SE24.36009 (disseminated 2026-10-01, $5,664.97)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f56072f61c",
+      "locator": "FEC-2022795 Schedule E (line 24), transaction SE24.36017 (disseminated 2026-10-01, $5,328.35)"
+    },
+    {
+      "source": "src:docquery-fec-gov-395fed36e0",
+      "locator": "FEC-2035851 Schedule E (line 24), transaction SE24.36870 (disseminated 2026-10-10, $3,576.15)"
+    },
+    {
+      "source": "src:docquery-fec-gov-395fed36e0",
+      "locator": "FEC-2035851 Schedule E (line 24), transaction SE24.37238 (disseminated 2026-10-12, $28,676.37)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}
