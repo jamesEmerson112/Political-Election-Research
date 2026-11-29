@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sandra-jauregui",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Sandra Jauregui ethics, complaint, lawsuit, investigation, fine",
+        "where": "The Nevada Independent: Lieutenant Governor voter guide entry (2026), 'Where do Nevada lieutenant governor candidates stand on the issues?' (2026-08-21), launch story (2025-10-20); Nevada Current (2026-10-02); FOX5 'Got a Minute?' interviews (2026-10-22, 2026-10-23); GIFFORDS platform release (July 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sandra Jauregui",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Sandra+Jauregui): results are legislative, campaign and op-ed coverage (rent stabilization bills, AJR 10, audit request on the Private Investigators Licensing Board, the 2026 race); no complaint, finding or lawsuit about her"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jauregui",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search?q=Jauregui): election results, campaign finance, race and legislative coverage; no complaint, finding or lawsuit about her"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jauregui",
+        "where": "Nevada Commission on Ethics (www.ethics.nv.gov) Opinions page, recent complaint cases, final opinions and panel determinations: no case naming her"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Sandra Jauregui\" ethics complaint OR lawsuit OR controversy OR criticized",
+        "where": "web search; The Nevada Globe article on her employment with Hilltop Public Solutions (2024) raises questions in one outlet only, with no complaint, official finding or second independent publisher; not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked hosts",
+        "where": "court records (nvcourts.gov, 403), Nevada Secretary of State (nvsos.gov, bot check), www.reviewjournal.com (403) and web.archive.org (timeout) could not be searched"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
