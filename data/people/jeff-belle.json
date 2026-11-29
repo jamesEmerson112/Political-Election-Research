@@ -80,6 +80,82 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date, age, born, hometown, place of birth",
+          "where": "Campaign site belleforcongress.com (single page: Meet Jeff, Issues, footer)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date, birthplace",
+          "where": "iVoterGuide candidate profile, CA U.S. Rep. Dist. 52, general and primary pages (Biography: education, work and military, affiliations, offices held)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle background",
+          "where": "KPBS 2026 general election U.S. House races explainer, District 52 candidate overview"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate details",
+          "where": "FEC candidate page H6CA52163 (www.fec.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle",
+          "where": "Contra Costa County historical election results, candidate election history for Jeff Belle"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, age, hometown",
+          "where": "CBS San Francisco (KPIX 5) report, 2018-11-01, on Contra Costa County Board of Education trustee Jeff Belle"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, age, hometown",
+          "where": "Raw Story report, 2026-09-07, summarizing a San Diego Union-Tribune article on Jeff Belle (the Union-Tribune original was not found or opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biographical details",
+          "where": "AP race call via WTOP, 2026-06-03 (Jeff Belle advances to the general election)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle",
+          "where": "CalMatters site search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Jeff Belle\"",
+          "where": "Times of San Diego site search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Jeff Belle\" born OR \"grew up\" Oklahoma Republican congressional candidate San Diego",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Jeff Belle\" Chula Vista congress candidate Navy veteran",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle Juan Vargas 2026 profile timesofsandiego OR voiceofsandiego OR nbcsandiego OR 10news",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Belle",
+          "where": "Ballotpedia, bioguide.congress.gov, calmatters.digitaldemocracy.org: blocked from the research environment (HTTP 403 / bot check); sandiegouniontribune.com and eastbaytimes.com not reachable by the web search tool"
+        }
+      ]
+    },
     "career": {
       "as_of": "2026-11-29",
       "items": [
