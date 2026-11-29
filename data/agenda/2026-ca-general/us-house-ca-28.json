@@ -12,6 +12,44 @@
       "name": "April A. Verlato"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-28|endorsements|person:april-a-verlato",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "CD 28: April Verlato listed (recorded)",
+          "where": "California Republican Party, 2026 CRP Endorsements (cagop.org/endorsements/)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "the page lists endorsers but the REST API dates its last modification 2024-07-25, before the 2026 cycle (it was written for her 2024 run; it still names \"U.S. Representative Michelle Steel (CA-45)\"), so its entries were not recorded as 2026 endorsements",
+          "where": "campaign site verlatoforcongress.com Endorsements page (?page_id=164) and the site's WordPress REST page list"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 endorsements: no page found",
+          "where": "Los Angeles County Republican Party site (lagop.org; /endorsements and /2026-endorsements return 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 endorsements: no page found",
+          "where": "Howard Jarvis Taxpayers Association site (hjta.org; /endorsements/ returns 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 endorsements of Verlato: none reported",
+          "where": "HeySoCal.com / Arcadia Weekly and CalMatters WordPress searches for Verlato"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not available in this session (search budget used up)",
+          "where": "web search"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
