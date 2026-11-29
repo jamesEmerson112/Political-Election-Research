@@ -24,6 +24,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative; almond farmer (ballot designation: Farmer/Representative)",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jim Costa Democratic\nFarmer/Representative",
+          "locator": "PDF page 8 (Page 7 of 41), United States Representative District 21; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:costa-house-gov-4cc0c46373",
+          "quote": "Growing up, Costa worked on the family dairy and now farms almonds in the San Joaquin Valley.",
+          "locator": "Biography page"
+        },
+        {
+          "source": "src:clerk-house-gov-9cf8018412",
+          "quote": "California (CA) – 21st, Democrat",
+          "locator": "Member profile header for Jim Costa"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
