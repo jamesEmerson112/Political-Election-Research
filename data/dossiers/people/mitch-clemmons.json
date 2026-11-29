@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mitch-clemmons",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Mitch Clemmons\" OR \"Mitchell Clemmons\" Whittier lawsuit OR investigation OR controversy OR arrested",
+        "where": "web search (news): no matter involving him found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Mitch Clemmons\" plumber Republican news",
+        "where": "web search (news): only candidate profiles and unrelated people named Clemmons"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Mitch Clemmons\" congress 41st district",
+        "where": "web search (news, voter guides): no reported controversy"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign statements",
+        "where": "electmitchclemmons.com home page and WordPress pages and posts listings"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
