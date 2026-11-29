@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:young-kim",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "h-r-910-119th-congress-taiwan-non-discrimination-act-of-2025",
+        "kind": "legislation",
+        "bill": "us-119-hr-910",
+        "date": "2025-12-18",
+        "summary": "Sponsored H.R. 910, introduced February 4, 2025, which requires the Secretary of the Treasury to pursue more equitable treatment of Taiwan at the international financial institutions; the House passed it by voice vote on June 23, 2025, and the Library of Congress bill record lists it as contained in S. 1071, the National Defense Authorization Act for Fiscal Year 2026, which became Public Law 119-60 on December 18, 2025.",
+        "title": "H.R. 910 (119th Congress): Taiwan Non-Discrimination Act of 2025",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<sponsors> <item> <bioguideId>K000397</bioguideId> <fullName>Rep. Kim, Young [R-CA-40]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<introducedDate>2025-02-04</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<title>To require the Secretary of the Treasury to pursue more equitable treatment of Taiwan at the international financial institutions, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<actionDate>2025-06-23</actionDate> <actionTime>16:05:06</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2863)</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<title>National Defense Authorization Act for Fiscal Year 2026</title> <congress>119</congress> <number>1071</number> <type>S</type> <latestAction> <actionDate>2025-12-18</actionDate> <text>Became Public Law No: 119-60.</text>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-857910066c",
+            "quote": "<type>Contained in public law</type>",
+            "locator": "relatedBills, S. 1071 relationshipDetails"
+          }
+        ]
+      },
+      {
+        "id": "h-r-1145-117th-congress-strategy-to-regain-who-observer-status-for-taiwan",
+        "kind": "legislation",
+        "bill": "us-117-hr-1145",
+        "date": "2022-05-13",
+        "summary": "Sponsored H.R. 1145, introduced February 18, 2021, which directs the Secretary of State to develop a strategy to regain observer status for Taiwan in the World Health Organization; the House bill was ordered reported in committee on March 25, 2021, and the identical Senate bill, S. 812, became Public Law 117-124 on May 13, 2022.",
+        "title": "H.R. 1145 (117th Congress): strategy to regain WHO observer status for Taiwan",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-4fa6edc0be",
+            "quote": "<sponsors> <item> <bioguideId>K000397</bioguideId> <fullName>Rep. Kim, Young [R-CA-39]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-4fa6edc0be",
+            "quote": "<introducedDate>2021-02-18</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-4fa6edc0be",
+            "quote": "<title>To direct the Secretary of State to develop a strategy to regain observer status for Taiwan in the World Health Organization, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-4fa6edc0be",
+            "quote": "<latestAction> <actionDate>2021-03-25</actionDate> <text>Ordered to be Reported in the Nature of a Substitute by Voice Vote.</text> </latestAction> </bill>",
+            "locator": "latestAction (bill)"
+          },
+          {
+            "source": "src:govinfo-gov-4fa6edc0be",
+            "quote": "<number>812</number> <type>S</type> <latestAction> <actionDate>2022-05-13</actionDate> <text>Became Public Law No: 117-124.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+            "locator": "relatedBills"
+          }
+        ]
+      }
+    ]
+  }
+}
