@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.alice-b-toklas-lgbtq-democratic-club-pac--person.elijah-ball--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 216245,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "side": "support",
+  "spender": "org:alice-b-toklas-lgbtq-democratic-club-pac",
+  "target": "person:elijah-ball",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2370 (2026-10-04, $13.57, Palm cards - Spotlight Printing $13.57)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2420 (2026-10-04, $17.59, Graphic Design Services - Mary Leigh Henneberry $17.59)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2191 (2026-10-05, $1,590.00, Billboard ads - Outfront Media $1590.00)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2218 (2026-10-05, $275.36, Newpaper ad - BAR Media Inc. $275.36)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2270 (2026-10-05, $57.69, Newpaper ad - Sullivan Communication, Inc. dba San Francisco Bay Times $57.69)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2320 (2026-10-05, $39.07, Graphic Design Services - Mary Leigh Henneberry $39.07)"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D, transaction PDT2445 (2026-10-05, $169.17, Graphic design)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the 7 independent expenditures (transaction code IND) that the spender itemized on Schedule D of its Form 460 filing(s) 217843472 for the period 2026-09-20 to 2026-10-17, in rows naming this candidate (\"Elijah Ball\") for Community College Board (office_code CCB), as published on DataSF (Campaign Finance - Transactions, pitq-e56w). Form 496 24-hour reports for the same spending are not added, so nothing is counted twice. DataSF shows no Schedule D rows from a later report of this spender through the 2026-10-28 cutoff; its Form 496 rows for this candidate carry the same transactions and amounts."
+}
