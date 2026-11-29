@@ -45,6 +45,47 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "born, birthplace",
+          "where": "BART Board member page, District 5, and BART news releases (2024-05-23 appointment; 2026 presidency)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, birthplace",
+          "where": "BART application packet (cover letter and resume, 2024-04-24)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, raised, hometown",
+          "where": "melissahernandez2026.com Meet Melissa page (describes her parents, not her birthplace)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, birthplace",
+          "where": "East Bay Community Energy (Ava) board member profile (2020-05-28; says the family came to Dixon, California, without naming her birthplace)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, grew up",
+          "where": "Patch candidate questionnaire (2026-05-04)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Melissa Hernandez\" BART Dublin \"born in\"",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Melissa Hernandez (host refuses automated requests: 403)",
+          "where": "ballotpedia.org"
+        }
+      ]
+    },
     "education": {
       "as_of": "2026-11-29",
       "items": [
