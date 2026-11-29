@@ -78,6 +78,98 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "mortgage-forbearance-for-disaster-survivors",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "Her office's housing page says she introduced H.R. 2928, the Mortgage Relief for Disaster Survivors Act, which would give homeowners with a federally backed mortgage in presidentially declared disaster areas 180 days of mortgage forbearance, with the option of 180 more days, without added interest, penalties or fees.",
+        "title": "Mortgage forbearance for homeowners in disaster areas (H.R. 2928)",
+        "citations": [
+          {
+            "source": "src:chu-house-gov-79e45b1344",
+            "quote": "I introduced H.R. 2928, the Mortgage Relief for Disaster Survivors Act with Representative Brad Sherman, which would provide homeowners in presidentially declared disaster areas who have a federally backed mortgage with 180 days of mortgage forbearance, with the option of extending for an additional 180 days and without any additional interest, penalties, or fees accruing.",
+            "locator": "Housing issue page, Eaton Fire paragraph"
+          }
+        ]
+      },
+      {
+        "id": "federal-language-access-board",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Her office's AANHPI community page says she introduced the Language Access Board Act (H.R. 8604), which would establish an independent board of community leaders and federal agency officials to research, develop, implement and enforce language access standards across the federal government.",
+        "title": "Federal Language Access Board (H.R. 8604)",
+        "citations": [
+          {
+            "source": "src:chu-house-gov-4619623469",
+            "quote": "That is why I introduced the Language Access Board Act (H.R. 8604), which would establish an independent board of community leaders and federal agency officials to research, develop, implement, and enforce language access standards across the federal government.",
+            "locator": "Asian American, Native Hawaiian, and Pacific Islander Community issue page, language access paragraph"
+          }
+        ]
+      },
+      {
+        "id": "aanhpi-mental-health-outreach-and-research",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Her office's AANHPI community page says she introduced the Stop Mental Health Stigma in Our Communities Act of 2025 (H.R. 3316) to address the mental health needs of AANHPI communities.",
+        "title": "AANHPI behavioral health outreach and research (H.R. 3316)",
+        "citations": [
+          {
+            "source": "src:chu-house-gov-4619623469",
+            "quote": "That is why I introduced the Stop Mental Health Stigma in Our Communities Act of 2025 (H.R. 3316), legislation I have championed for years to address the unique mental health needs of AANHPI communities.",
+            "locator": "Asian American, Native Hawaiian, and Pacific Islander Community issue page, mental health paragraph"
+          }
+        ]
+      },
+      {
+        "id": "limit-presidential-travel-bans-no-ban-act",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Her office's immigration page says she introduced H.R. 924, the NO BAN Act, which would amend the Immigration and Nationality Act to prohibit discrimination on the basis of religion and limit executive authority to issue future travel bans.",
+        "title": "Limit presidential travel bans (NO BAN Act, H.R. 924)",
+        "citations": [
+          {
+            "source": "src:chu-house-gov-f74054c2f7",
+            "quote": "The NO BAN Act would strengthen the Immigration and Nationality Act (INA) to prohibit discrimination on the basis of religion, and restore checks and balances by limiting overly broad executive authority to issue future travel bans.",
+            "locator": "Immigration issue page, NO BAN Act paragraph"
+          }
+        ]
+      },
+      {
+        "id": "study-hazing-as-a-standalone-military-offense",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Her office's military hazing page says she introduced the Harry Lew and Danny Chen Military Justice Reform Act, which would require an examination of establishing hazing as a standalone offense under the Uniform Code of Military Justice, and that its text was included in the House and Senate versions of the FY2027 National Defense Authorization Act.",
+        "title": "Study making hazing a standalone offense under military law",
+        "citations": [
+          {
+            "source": "src:chu-house-gov-9bb97c623f",
+            "quote": "The legislation would require an examination of establishing hazing as a standalone offense under the Uniform Code of Military Justice, an important step toward ensuring the military has strong and consistent tools to address hazing and hold perpetrators accountable.",
+            "locator": "Military Hazing issue page, The Harry Lew and Danny Chen Military Justice Reform Act"
+          },
+          {
+            "source": "src:chu-house-gov-9bb97c623f",
+            "quote": "I was pleased that the text of this legislation was included in both the House and Senate versions of the FY2027 National Defense Authorization Act.",
+            "locator": "Military Hazing issue page, The Harry Lew and Danny Chen Military Justice Reform Act"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues, platform: the campaign site has no issues page",
+        "where": "campaign site judychu.org (home and Endorsements pages; /issues/ returns 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "introduced, would, will",
+        "where": "chu.house.gov Issues pages (20 opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
