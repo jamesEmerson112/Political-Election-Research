@@ -24,6 +24,40 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "University of Rochester",
+          "year": 1988,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., University of Rochester, Rochester, NY, 1988",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            },
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "after receiving her B.A. from the University of Rochester, New York",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.P.A.",
+          "institution": "Princeton University",
+          "year": 2003,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.P.A., Princeton Uni-\nversity, Princeton, NJ, 2003",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
