@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-471",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-03-06",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca75daef74",
+        "quote": "<actionDate>2025-01-23</actionDate>\n<actionTime>15:45:53</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 279 - 141 (Roll no. 25). (text: CR H321-333)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-ca75daef74",
+        "quote": "<latestAction>\n<actionDate>2025-03-06</actionDate>\n<text>Committee on Agriculture, Nutrition, and Forestry Subcommittee on Conservation, Forestry, Natural Resources, and Biotechnology. Hearings held. With printed Hearing: S.Hrg. 119-27.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To expedite under the National Environmental Policy Act of 1969 and improve forest management activities on National Forest System lands, on public lands under the jurisdiction of the Bureau of Land Management, and on Tribal lands to return resilience to overgrown, fire-prone forested lands, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca75daef74",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To expedite under the National Environmental Policy Act of 1969 and improve forest management activities on National Forest System lands, on public lands under the jurisdiction of the Bureau of Land Management, and on Tribal lands to return resilience to overgrown, fire-prone forested lands, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Fix Our Forests Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca75daef74",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Fix Our Forests Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-22",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-04-10",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ea6f689677",
+        "quote": "<actionDate>2025-04-10</actionDate>\n<actionTime>11:23:50</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 220 - 208 (Roll no. 102).</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-ea6f689677",
+        "quote": "<latestAction>\n<actionDate>2025-04-10</actionDate>\n<text>Received in the Senate.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To amend the National Voter Registration Act of 1993 to require proof of United States citizenship to register an individual to vote in elections for Federal office, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ea6f689677",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To amend the National Voter Registration Act of 1993 to require proof of United States citizenship to register an individual to vote in elections for Federal office, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "SAVE Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ea6f689677",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>SAVE Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

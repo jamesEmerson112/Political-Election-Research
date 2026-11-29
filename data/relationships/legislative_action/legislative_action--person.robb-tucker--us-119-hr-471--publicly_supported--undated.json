@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-471--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-471",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Fix Our Forests Act (H.R. 471",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "Robb strongly supports this legislation because it introduces faster forest work tools, stronger federal land management authority, and speeds up permitting near communities, roads, and power lines.",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-152--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-152",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Federal Disaster Assistance Coordination Act (H.R. 152",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "He backs this measure to eliminate redundancies and accelerate coordination between disaster response agencies.",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

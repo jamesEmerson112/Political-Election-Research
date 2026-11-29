@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-35",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-13",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-218eec4d0b",
+        "quote": "<actionDate>2025-02-13</actionDate>\n<actionTime>10:47:19</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 264 - 155 (Roll no. 42). (text: CR H683)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-218eec4d0b",
+        "quote": "<latestAction>\n<actionDate>2025-02-13</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on the Judiciary.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To impose criminal and immigration penalties for intentionally fleeing a pursuing Federal officer while operating a motor vehicle.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-218eec4d0b",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To impose criminal and immigration penalties for intentionally fleeing a pursuing Federal officer while operating a motor vehicle.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Agent Raul Gonzalez Officer Safety Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-218eec4d0b",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Agent Raul Gonzalez Officer Safety Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

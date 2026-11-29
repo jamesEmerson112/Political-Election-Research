@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-736--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-736",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Protect Small Businesses from Excessive Paperwork Act (H.R. 736",
+      "locator": "Platform, \"Jobs, Small Business, and American Industry\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "Robb strongly supports this bill to insulate independent employers from being trapped by confusing, overly burdensome federal financial reporting rules.",
+      "locator": "Platform, \"Jobs, Small Business, and American Industry\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-7008--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-7008",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Stop Insider Trading Act (H.R. 7008",
+      "locator": "Platform, \"Fiscal Sanity, Ethics, and Honest Government\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "Robb strongly supports this measure to bar Members of Congress, their spouses, and dependent children from buying individual stocks while in office.",
+      "locator": "Platform, \"Fiscal Sanity, Ethics, and Honest Government\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-153--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-153",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Post-Disaster Assistance Online Accountability Act (H.R. 153",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "Robb supports this act to mandate transparent online tracking of disaster funds, ensuring small rural towns receive their fair share of assistance.",
+      "locator": "Platform, \"Wildfire, Forests, and Disaster Resilience\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

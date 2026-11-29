@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-495--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-495",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Subterranean Border Defense Act (H.R. 495",
+      "locator": "Platform, \"Public Safety, Fentanyl, and Federal Law Enforcement\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "He backs this legislation to require annual reporting on illicit cross-border tunnel operations, forcing a clearer understanding of how criminal networks move drugs, weapons, and human cargo.",
+      "locator": "Platform, \"Public Safety, Fentanyl, and Federal Law Enforcement\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

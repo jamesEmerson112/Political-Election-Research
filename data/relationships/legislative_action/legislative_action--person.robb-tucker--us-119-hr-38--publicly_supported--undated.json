@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-38--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-38",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Constitutional Concealed Carry Reciprocity Act (H.R. 38",
+      "locator": "Platform, \"Constitutional Rights and Civic Trust\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "Robb strongly supports this bill to protect Second Amendment rights, ensuring law-abiding citizens do not lose their constitutional right to self-defense simply because they cross a state line.",
+      "locator": "Platform, \"Constitutional Rights and Civic Trust\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

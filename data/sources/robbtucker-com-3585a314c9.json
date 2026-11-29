@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "robbtucker-com-3585a314c9",
+  "kind": "candidate_website",
+  "accessed": "2026-11-29",
+  "publisher": "Robb Tucker for Congress",
+  "title": "Robb's Platform (content of robbtucker.com/platform/ as served by the site's WordPress REST API)",
+  "url": "https://robbtucker.com/wp-json/wp/v2/pages/4821?_fields=content",
+  "notes": "The platform page at https://robbtucker.com/platform/ shows most sections in collapsed accordions, so the rendered text holds only the first section; this is the same page content (page id 4821) as JSON with HTML markup, read 2026-11-29 through tools/research/fetch-text.mjs. Quotes are verbatim substrings of that JSON text (HTML entities such as &#8217; are avoided). Not archived: web.archive.org was unreachable from the research environment."
+}

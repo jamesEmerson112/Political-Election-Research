@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-28",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-01-15",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fa682568c8",
+        "quote": "<actionDate>2025-01-14</actionDate>\n<actionTime>14:45:54</actionTime>\n<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 206, 1 Present (Roll no. 12). (text: CR H126)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-fa682568c8",
+        "quote": "<latestAction>\n<actionDate>2025-01-15</actionDate>\n<text>Received in the Senate.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "summary": {
+    "value": "To amend the Education Amendments of 1972 to provide that for purposes of determining compliance with title IX of such Act in athletics, sex shall be recognized based solely on a person's reproductive biology and genetics at birth.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fa682568c8",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To amend the Education Amendments of 1972 to provide that for purposes of determining compliance with title IX of such Act in athletics, sex shall be recognized based solely on a person's reproductive biology and genetics at birth.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Protection of Women and Girls in Sports Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fa682568c8",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Protection of Women and Girls in Sports Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

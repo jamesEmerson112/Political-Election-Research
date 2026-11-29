@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-736",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-84f8228a59",
+        "quote": "<actionDate>2025-02-10</actionDate>\n<actionTime>18:58:32</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 408 - 0 (Roll no. 37). (text: CR H599)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-84f8228a59",
+        "quote": "<latestAction>\n<actionDate>2025-02-11</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend title 31, United States Code, to modify the deadline for filing beneficial ownership information reports for reporting companies formed or registered before January 1, 2024.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-84f8228a59",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To amend title 31, United States Code, to modify the deadline for filing beneficial ownership information reports for reporting companies formed or registered before January 1, 2024.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Protect Small Businesses from Excessive Paperwork Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-84f8228a59",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Protect Small Businesses from Excessive Paperwork Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

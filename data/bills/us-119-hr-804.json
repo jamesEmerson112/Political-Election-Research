@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-804",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-26",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36d86cfbef",
+        "quote": "<actionDate>2025-02-25</actionDate>\n<actionTime>19:40:32</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 415 - 8 (Roll no. 49). (text: 2/24/2025 CR H746)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-36d86cfbef",
+        "quote": "<latestAction>\n<actionDate>2025-02-26</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To require the Administrator of the Small Business Administration to improve access to disaster assistance for individuals located in rural areas, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36d86cfbef",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To require the Administrator of the Small Business Administration to improve access to disaster assistance for individuals located in rural areas, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Rural Small Business Resilience Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36d86cfbef",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Rural Small Business Resilience Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

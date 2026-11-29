@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--nevco-file-25-1889--voted_no--2025-06-24",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "voted_no",
+  "bill": "nevco-file-25-1889",
+  "cycle": 2026,
+  "date": "2025-06-24",
+  "citations": [
+    {
+      "source": "src:legistar-granicus-com-f4da956898",
+      "quote": "MOTION: Motion made by Supervisor Hoek, seconded by Supervisor Swarthout, to\nadopt Resolution 25-331. On a roll call vote the motion passed as follows: Ayes:\nSupervisor Bullock, Supervisor Hoek, Supervisor Swarthout, Supervisor Hall. Nays:\nSupervisor Tucker.",
+      "locator": "p. 22, item 88 (SR 25-1889)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Roll call vote of the Nevada County Board of Supervisors; the resolution passed 4-1."
+}

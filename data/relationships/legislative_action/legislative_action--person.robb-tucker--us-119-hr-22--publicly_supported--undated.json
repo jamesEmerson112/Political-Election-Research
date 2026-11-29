@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-22--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-22",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Safeguard American Voter Eligibility (SAVE) Act (H.R. 22",
+      "locator": "Platform, \"Constitutional Rights and Civic Trust\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "He backs this act to strengthen election integrity by requiring definitive proof of United States citizenship to register to vote in federal elections.",
+      "locator": "Platform, \"Constitutional Rights and Civic Trust\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

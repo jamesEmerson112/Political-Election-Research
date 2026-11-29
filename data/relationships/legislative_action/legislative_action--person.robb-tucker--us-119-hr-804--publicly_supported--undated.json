@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robb-tucker--us-119-hr-804--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:robb-tucker",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-804",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "The Rural Small Business Resilience Act (H.R. 804",
+      "locator": "Platform, \"Jobs, Small Business, and American Industry\": Federal Legislation and Actions Supported"
+    },
+    {
+      "source": "src:robbtucker-com-3585a314c9",
+      "quote": "He backs this legislation to ensure rural small businesses, which face the same natural disasters but have fewer immediate resources, can rapidly access SBA disaster assistance.",
+      "locator": "Platform, \"Jobs, Small Business, and American Industry\": Federal Legislation and Actions Supported"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

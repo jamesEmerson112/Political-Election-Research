@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1969",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-05-22",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-be46f36700",
+        "quote": "<actionDate>2025-05-22</actionDate>\n<actionTime>06:58:49</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-be46f36700",
+        "quote": "<latestAction>\n<actionDate>2025-05-22</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend and reauthorize the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program of the Department of Veterans Affairs.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-be46f36700",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To amend and reauthorize the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program of the Department of Veterans Affairs.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "No Wrong Door for Veterans Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-be46f36700",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>No Wrong Door for Veterans Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
