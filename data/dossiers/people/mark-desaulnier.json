@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mark-desaulnier",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "hr-785-2021-private-relief-bill-for-maria-isabel-bueso-barrera-and-family",
+        "kind": "legislation",
+        "bill": "us-117-hr-785",
+        "date": "2022-12-27",
+        "summary": "Sponsored H.R. 785, a private bill for the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza and Karla Maria Barrera De Bueso; the House passed it without objection (June 7, 2022), the Senate by unanimous consent (December 20, 2022), and it became Private Law No. 117-2 on December 27, 2022; no measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 785 (117th Congress): private relief bill for Maria Isabel Bueso Barrera and family",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-0214f4a41d",
+            "quote": "<sponsors> <item> <bioguideId>D000623</bioguideId> <fullName>Rep. DeSaulnier, Mark [D-CA-11]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-0214f4a41d",
+            "quote": "<titleType>Display Title</titleType> <title>For the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza, and Karla Maria Barrera De Bueso.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-0214f4a41d",
+            "quote": "<actionDate>2022-06-07</actionDate> <actionTime>14:05:55</actionTime> <text>Passed/agreed to in House: On passage Passed without objection.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-0214f4a41d",
+            "quote": "<actionDate>2022-12-20</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-0214f4a41d",
+            "quote": "<actionDate>2022-12-27</actionDate> <text>Became Private Law No: 117-2.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "enacted legislation, Key Legislative Accomplishments (page names no bill numbers)",
+        "where": "desaulnier.house.gov/legislation/key-legislative-accomplishments (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"signed into law\", \"became law\", \"enacted\"",
+        "where": "desaulnier.house.gov press release listing, the base page and ?page=1 to ?page=22 (releases from November 2026 back to mid-2021, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, actions, law",
+        "where": "govinfo BILLSTATUS XML for H.R. 785 (117th), H.R. 9028 (117th; latest action referral to committee, so not recorded as an outcome), H.R. 4882, 4883, 4918, 4948, 5019 and 11152 (119th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"What I've done\" items",
+        "where": "Campaign issues page desaulnierforcongress.com/issues/ (opened; claims there are leads, recorded only when an official record confirms them)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "DeSaulnier authored Senate and Assembly bills",
+        "where": "Assembly Weekly History of Nov. 30, 2014 (clerk.assembly.ca.gov; lists Senate bills only by chapter number, not author); leginfo.legislature.ca.gov (blocked, 403); congress.gov (blocked, 403)"
+      }
+    ]
+  }
+}
