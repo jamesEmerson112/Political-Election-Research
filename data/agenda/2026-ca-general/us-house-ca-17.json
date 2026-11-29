@@ -38,6 +38,42 @@
           "where": "clerk.assembly.ca.gov and www.govinfo.gov"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-17|endorsements|person:ro-khanna",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements list",
+          "where": "rokhanna.com campaign site, home and /en/endorsements (blocked by a Cloudflare bot check, HTTP 403)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CA 17 / CD 17 (party endorsements: California Democratic Party recorded)",
+          "where": "California Democratic Party 2026 general election endorsements PDF; California Republican Party endorsements page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "District 17 (both recorded)",
+          "where": "California Federation of Labor Unions 2026 COPE endorsements PDF; California Federation of Teachers general election endorsements PDF"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Khanna (not listed)",
+          "where": "California Congress of Republicans and California Republican Assembly 2026 endorsement pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Khanna endorsement; 17th congressional district editorial (none found for CA-17)",
+          "where": "Mercury News site search and opinion/endorsements page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not found without web search (unavailable in this session); ballotpedia.org (403) could not be checked",
+          "where": "statewide and federal elected officials' endorsement announcements"
+        }
+      ]
     }
   ],
   "measures": [],

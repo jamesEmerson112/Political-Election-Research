@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.ro-khanna--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ro-khanna",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "United States Representatives in Congress",
+      "locator": "p. 2, heading"
+    },
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "17 Ro Khanna (D)",
+      "locator": "p. 2, United States Representatives in Congress (District, Candidate)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
