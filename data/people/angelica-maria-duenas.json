@@ -3,6 +3,23 @@
   "id": "angelica-maria-duenas",
   "name": "Angélica María Dueñas",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Angélica María Dueñas Democratic",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 29 (party preference)"
+        },
+        {
+          "source": "src:fec-gov-905913ff80",
+          "quote": "CANDIDATE FOR HOUSE CALIFORNIA - 29 ID: H8CA29100 DEMOCRATIC PARTY",
+          "locator": "Candidate overview header"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H8CA29100",
@@ -13,5 +30,5 @@
     "campaign_site": "https://angelica4congress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
