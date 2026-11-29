@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:chuong-v-vo",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "council actions, ordinances, budgets adopted while he served (agenda and minutes pages)",
+        "where": "cerritos.gov home page (opened); /agendas-minutes/, /agendas-and-minutes/, /city-council/, /meetings/ and /government/... paths return 404; wp-json search returns 404; cerritos.granicus.com returns 404"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Chuong Vo",
+        "where": "cerritos.gov news list (no posts in the page text) and the 2025-03-27 mayoral transition release (seating only, no outcomes)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record as Mayor and Councilmember",
+        "where": "vo4congress.com Meet Chuong Vo (states he focused on safe neighborhoods, city services and fiscal responsibility; names no specific outcome)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Chuong Vo",
+        "where": "calmatters.org WordPress search (no results); LAist/Capital & Main 2026-10-15, NBC Los Angeles (two articles), ABC7 and NextShark (no council outcome reported)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "web search unavailable in this session; blocked (HTTP 403): ballotpedia.org",
+        "where": "other sources"
+      }
+    ]
+  }
+}
