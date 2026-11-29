@@ -29,6 +29,79 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "first_elected": "2010",
+          "jurisdiction": "5th Assembly District",
+          "office_ref": "office:california-assembly-member",
+          "citations": [
+            {
+              "source": "src:archive-senate-ca-gov-045d8ae27c",
+              "quote": "Dr. Pan was first elected to the Assembly in 2010 representing the 5th Assembly District",
+              "locator": "Member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "end": "2014",
+          "first_elected": "2012",
+          "jurisdiction": "9th Assembly District",
+          "office_ref": "office:california-assembly-member",
+          "citations": [
+            {
+              "source": "src:archive-senate-ca-gov-045d8ae27c",
+              "quote": "and then in 2012, representing the 9th Assembly District",
+              "locator": "Member biography"
+            },
+            {
+              "source": "src:capradio-org-c79eeaa7e4",
+              "quote": "Pan represented Sacramento in the state Assembly and state Senate from 2010 to 2014 and 2014 to 2022, respectively.",
+              "locator": "Article body, \"Who is Richard Pan?\""
+            }
+          ]
+        },
+        {
+          "office": "California State Senator",
+          "current": false,
+          "end": "2022",
+          "jurisdiction": "6th Senate District",
+          "office_ref": "office:california-state-senator",
+          "start": "2014",
+          "citations": [
+            {
+              "source": "src:archive-senate-ca-gov-045d8ae27c",
+              "quote": "He has represented California’s 6th State Senate District since 2014.",
+              "locator": "Member biography"
+            },
+            {
+              "source": "src:capradio-org-c79eeaa7e4",
+              "quote": "Pan represented Sacramento in the state Assembly and state Senate from 2010 to 2014 and 2014 to 2022, respectively.",
+              "locator": "Article body, \"Who is Richard Pan?\""
+            }
+          ]
+        },
+        {
+          "office": "Member, First 5 Sacramento Commission",
+          "current": false,
+          "end": "2005",
+          "jurisdiction": "Sacramento County",
+          "start": "1999",
+          "citations": [
+            {
+              "source": "src:archive-senate-ca-gov-045d8ae27c",
+              "quote": "He served on the First 5 Sacramento Commission from 1999-2005 including as Vice-Chair from 2001 to 2004.",
+              "locator": "Member biography"
+            }
+          ]
+        }
+      ]
+    },
     "residence_city": {
       "value": "Sacramento",
       "citations": [
