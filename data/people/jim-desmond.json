@@ -4,6 +4,42 @@
   "name": "Jim Desmond",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "biography (blocked: Cloudflare bot check, HTTP 403)",
+          "where": "supervisorjimdesmond.com (supervisor office site)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jim Desmond biography (no birth date)",
+          "where": "sandiegocounty.gov Board of Supervisors pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date (none given)",
+          "where": "Clerk of the House candidate financial disclosure report, filing 10075861"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / age (none given)",
+          "where": "La Prensa San Diego 2018-04-27 and 2026-03-08; KPBS 2025-01-16; County News Center 2019-01-07; CalMatters 2026-10"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jim Desmond supervisor born 1961 OR age",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no birth date stated",
+          "where": "Wikipedia (lead only)"
+        }
+      ]
+    },
     "birthplace": {
       "value": "Illinois (described as \"originally from Illinois\"; place of birth not stated)",
       "citations": [
