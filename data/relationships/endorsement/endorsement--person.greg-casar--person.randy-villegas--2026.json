@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.greg-casar--person.randy-villegas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:randy-villegas",
+  "endorser": "person:greg-casar",
+  "citations": [
+    {
+      "source": "src:villegasforcongress-com-00ecf19d17",
+      "quote": "Greg Casar\nUS CONGRESS,\nTEXAS' 35TH DISTRICT"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign endorsements page as read on 2026-11-29; the page gives no date for this endorsement."
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.jason-crow--person.randy-villegas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:randy-villegas",
+  "endorser": "person:jason-crow",
+  "citations": [
+    {
+      "source": "src:villegasforcongress-com-00ecf19d17",
+      "quote": "Jason Crow\nUS CONGRESS,\nCOLORADO'S 6TH DISTICT"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign endorsements page as read on 2026-11-29; the page gives no date for this endorsement."
+}
