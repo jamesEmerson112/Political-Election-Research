@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-5949",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2022-12-13",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-02c9b0d1f8",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.(text: CR H9662)</text>",
+        "locator": "actions, 2022-12-12"
+      },
+      {
+        "source": "src:govinfo-gov-02c9b0d1f8",
+        "quote": "<latestAction> <actionDate>2022-12-13</actionDate> <text>Received in the Senate.</text>",
+        "locator": "latestAction (no later action in the 117th Congress)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 615 North Bush Street, in Santa Ana, California, as the \"Judge James Perez Post Office\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-02c9b0d1f8",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the facility of the United States Postal Service located at 615 North Bush Street, in Santa Ana, California, as the \"Judge James Perez Post Office\".</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

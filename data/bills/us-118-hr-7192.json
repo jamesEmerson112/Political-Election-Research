@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-7192",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-11-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bde8680be9",
+        "quote": "<actionDate>2024-11-25</actionDate> <text>Became Public Law No: 118-126.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 333 West Broadway in Anaheim, California, as the \"Dr. William I. 'Bill' Kott Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bde8680be9",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>To designate the facility of the United States Postal Service located at 333 West Broadway in Anaheim, California, as the \"Dr. William I. 'Bill' Kott Post Office Building\".</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

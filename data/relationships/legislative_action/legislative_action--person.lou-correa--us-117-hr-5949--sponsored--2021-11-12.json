@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.lou-correa--us-117-hr-5949--sponsored--2021-11-12",
+  "type": "legislative_action",
+  "person": "person:lou-correa",
+  "action": "sponsored",
+  "bill": "us-117-hr-5949",
+  "cycle": 2026,
+  "date": "2021-11-12",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-02c9b0d1f8",
+      "quote": "<sponsors> <item> <bioguideId>C001110</bioguideId> <fullName>Rep. Correa, J. Luis [D-CA-46]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-02c9b0d1f8",
+      "quote": "<introducedDate>2021-11-12</introducedDate>",
+      "locator": "bill (introduced date)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Date is the bill's introduction date. The House passed it by voice vote on 2022-12-12; the Senate received it on 2022-12-13 and took no further action in the 117th Congress."
+}

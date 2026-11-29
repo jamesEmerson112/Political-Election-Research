@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-9327",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-09-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1cff28e72b",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions, 2026-09-16"
+      },
+      {
+        "source": "src:govinfo-gov-1cff28e72b",
+        "quote": "<latestAction> <actionDate>2026-09-16</actionDate> <text>Received in the Senate.</text> </latestAction>",
+        "locator": "latestAction (bill status updated 2026-10-31)"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To establish in U.S. Customs and Border Protection a pilot program to adopt dogs from local animal shelters to be trained as support dogs, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1cff28e72b",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To establish in U.S. Customs and Border Protection a pilot program to adopt dogs from local animal shelters to be trained as support dogs, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "PEARL Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1cff28e72b",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>PEARL Act</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
