@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:robert-garcia",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "eliminate-useless-reports-act-of-2024",
+        "kind": "legislation",
+        "bill": "us-118-hr-5301",
+        "date": "2024-12-23",
+        "summary": "Sponsored H.R. 5301 (Eliminate Useless Reports Act of 2024), co-sponsored by Rep. Glenn Grothman (R-WI), requiring agencies to list outdated or duplicative reporting requirements in annual budget justifications; the House passed it by voice vote and the Senate by unanimous consent, and it became Public Law 118-172 on December 23, 2024; no measured outcome recorded as of 2026-11-29.",
+        "title": "Eliminate Useless Reports Act of 2024 (H.R. 5301)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<sponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<fullName>Rep. Grothman, Glenn [R-WI-6]</fullName>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend title 31, United States Code, to require agencies to include a list of outdated or duplicative reporting requirements in annual budget justifications, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5943-5944)</text>",
+            "locator": "actions, 2024-11-12"
+          },
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<text>Passed Senate without amendment by Unanimous Consent. (consideration: CR S6976)</text>",
+            "locator": "actions, 2024-12-11"
+          },
+          {
+            "source": "src:govinfo-gov-086debe8d4",
+            "quote": "<actionDate>2024-12-23</actionDate> <text>Became Public Law No: 118-172.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "gao-inspector-general-parity-act",
+        "kind": "legislation",
+        "bill": "us-118-hr-5300",
+        "date": "2024-11-25",
+        "summary": "Sponsored H.R. 5300 (GAO Inspector General Parity Act), amending provisions on the Government Accountability Office's Office of the Inspector General; the Oversight committee ordered it reported 39–0, and the identical Senate bill, S. 1510, became Public Law 118-131 on November 25, 2024; no measured outcome recorded as of 2026-11-29.",
+        "title": "GAO Inspector General Parity Act (H.R. 5300; enacted as S. 1510)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-9ccfd8faa3",
+            "quote": "<sponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-9ccfd8faa3",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend provisions relating to the Office of the Inspector General of the Government Accountability Office, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-9ccfd8faa3",
+            "quote": "<text>Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 39 - 0.</text>",
+            "locator": "actions, 2024-09-18"
+          },
+          {
+            "source": "src:govinfo-gov-9ccfd8faa3",
+            "quote": "<title>GAO Inspector General Parity Act</title> <congress>118</congress> <number>1510</number> <type>S</type> <latestAction> <actionDate>2024-11-25</actionDate> <text>Became Public Law No: 118-131.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:robertgarcia-house-gov-4d690277b1",
+            "quote": "President Biden signed the bipartisan GAO Inspector General Parity Act into law on November 25, 2024.",
+            "locator": "press release, first paragraph"
+          }
+        ]
+      },
+      {
+        "id": "common-cents-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-10167",
+        "date": "2026-11-20",
+        "summary": "Co-sponsored H.R. 10167 (Common Cents Act), sponsored by Rep. Lisa McClain (R-MI), directing the Treasury to stop minting the penny and requiring cash transactions to be rounded to the nearest 5 cents; the House passed it by voice vote and the Senate by unanimous consent, and it became Public Law 119-143 on November 20, 2026; no measured outcome recorded as of 2026-11-29.",
+        "title": "Common Cents Act (H.R. 10167)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<sponsors> <item> <bioguideId>M001136</bioguideId> <fullName>Rep. McClain, Lisa C. [R-MI-9]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<cosponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To direct the Secretary of the Treasury to stop minting the penny, to require cash transactions to be rounded up or down to the nearest 5 cents, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<text>On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5599-5601)</text>",
+            "locator": "actions, 2026-09-14"
+          },
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<text>Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions, 2026-09-28"
+          },
+          {
+            "source": "src:govinfo-gov-04c0b40f20",
+            "quote": "<actionDate>2026-11-20</actionDate> <text>Became Public Law No: 119-143.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills signed into law",
+        "where": "robertgarcia.house.gov/about (says two bills he introduced in the 118th Congress were signed into law) and the 2024-12-26 press release on the Eliminate Useless Reports Act"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, cosponsors, actions, related bills",
+        "where": "govinfo BILLSTATUS XML for H.R. 5300, H.R. 5301 and S. 1510 (118th) and H.R. 3074, H.R. 10167, H.R. 2710 and H.R. 8508 (119th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "bills signed, passed or advanced (2026 releases)",
+        "where": "robertgarcia.house.gov/media/press-releases, first page (Oct 28, 2026 back to Apr 27, 2026)"
+      }
+    ]
+  }
+}
