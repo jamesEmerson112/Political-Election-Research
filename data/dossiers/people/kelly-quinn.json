@@ -42,6 +42,57 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "parental-consent-for-medical-procedures-on-children",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Quinn's campaign site (Issues page) says no medical procedure should be performed on a child without a parent's or legal guardian's explicit informed consent, that parents must keep authority over decisions on vaccinations and medical treatment, and that he is committed to supporting policies that protect parental rights.",
+        "title": "Parental consent for medical procedures on children",
+        "citations": [
+          {
+            "source": "src:quinnfornv-com-01e4d22c32",
+            "quote": "No medical procedure should be performed on a child without the explicit informed consent of a parent or legal guardian.",
+            "locator": "Issues, Informed Decision Making & Consent"
+          },
+          {
+            "source": "src:quinnfornv-com-01e4d22c32",
+            "quote": "Parents must retain authority over decisions involving vaccinations, medical treatment, and other healthcare interventions.",
+            "locator": "Issues, Informed Decision Making & Consent"
+          },
+          {
+            "source": "src:quinnfornv-com-01e4d22c32",
+            "quote": "I am committed to supporting policies that protect parental rights and affirm your role in your child’s healthcare.",
+            "locator": "Issues, Informed Decision Making & Consent"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "every section of the Issues page read; only the parental-consent section states a concrete rule. Public Safety, Cost of Living, Education & School Options, Healthcare Access, Veterans & Homeless Care, Oppose Higher Taxes, Energy Sources, Building Stronger Communities and Trustworthy Leadership state goals or values without naming a bill, program, amount or mechanism; Abortion & Question 6 and Women's Sports describe current law or views without a proposal",
+        "where": "Campaign site quinnfornv.com/issues (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "issues, I will, I support, should",
+        "where": "Campaign site quinnfornv.com (home, About, Endorsements pages)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kelly Quinn platform",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide (platform described only as parental rights, government transparency and constitutional liberties)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\"",
+        "where": "Nevada Current site search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
