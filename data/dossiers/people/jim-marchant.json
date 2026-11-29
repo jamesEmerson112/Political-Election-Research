@@ -1,0 +1,214 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jim-marchant",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "voter-id-proof-of-citizenship",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes strong voter ID requirements, including proof of U.S. citizenship to register and vote.",
+        "title": "Voter ID with proof of citizenship",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Strong Voter ID — Including Proof of U.S. Citizenship"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Proof of United States citizenship to register and vote"
+          }
+        ]
+      },
+      {
+        "id": "paper-ballots-no-voting-machines",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes eliminating electronic voting machines and voting on paper ballots.",
+        "title": "Paper ballots, no electronic voting machines",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Paper Ballots — No Electronic Voting Machines"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Eliminate electronic voting machines Implement fraud-resistant paper ballots"
+          }
+        ]
+      },
+      {
+        "id": "precinct-voting-hand-counting",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes voting at the precinct level, with ballots counted by hand at the precinct.",
+        "title": "Precinct-level voting and hand counting",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Precinct-Level Voting & Hand Counting"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Ballots counted by hand at the precinct level"
+          }
+        ]
+      },
+      {
+        "id": "end-universal-mail-ballots",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes ending universal mail-in voting, with absentee ballots only for military and overseas voters, voters traveling during the election, and elderly or medically unable voters.",
+        "title": "End universal mail ballots",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "End Universal Mail-In Ballots"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "End universal mail-in voting Absentee ballots allowed only for: Military and overseas voters Voters traveling during the election Elderly or medically unable voters"
+          }
+        ]
+      },
+      {
+        "id": "re-register-all-voters",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes requiring all Nevada voters to re-register and placing voter roll maintenance fully under the Secretary of State.",
+        "title": "Re-register all voters",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Re-register All Voters to Clean Voter Rolls & Full Oversight by the Secretary of State"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Require all Nevada voters to re-register"
+          }
+        ]
+      },
+      {
+        "id": "end-eric-participation",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes ending Nevada's participation in the Electronic Registration Information Center.",
+        "title": "End participation in ERIC",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "End Nevada’s participation in Electronic Registration Information Center"
+          }
+        ]
+      },
+      {
+        "id": "poll-watcher-reform",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes enacting transparent and unfettered poll-watch reform.",
+        "title": "Poll watcher reform",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Transparent Poll Watch Reform"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Enact transparent and unfettered poll-watch reform"
+          }
+        ]
+      },
+      {
+        "id": "single-day-voting-holiday",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Says he will advocate for single-day voting and making Election Day a holiday.",
+        "title": "Single-day voting as a holiday",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Advocate for Single-Day Voting and make it a holiday."
+          }
+        ]
+      },
+      {
+        "id": "no-ballots-after-election-day",
+        "as_of": "2026-08-12",
+        "issue": "government",
+        "summary": "Says all ballots should stop being accepted at 7 p.m. on Election Day, as The Nevada Independent reported from an interview.",
+        "title": "No ballots accepted after Election Day",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-7b0d3f3f49",
+            "quote": "Marchant: No. He said all ballots should stop being accepted at 7 p.m. on Election Day"
+          }
+        ]
+      },
+      {
+        "id": "repeal-dmv-voter-registration",
+        "as_of": "2026-09-28",
+        "issue": "government",
+        "summary": "Says he would like to repeal the law under which the Department of Motor Vehicles registers people to vote, as Nevada Current reported from a Reno Gazette Journal interview.",
+        "title": "Repeal DMV voter registration law",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-baef16b582",
+            "quote": "In a recent interview with the Reno Gazette Journal, Marchant remained steadfast in support of upending the state’s voting system, including saying he “would like to repeal the law where the (Department of Motor Vehicles) registers people to vote.”"
+          }
+        ]
+      },
+      {
+        "id": "repeal-commerce-tax-advocacy",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Says he will advocate for full repeal of Nevada's Commerce Tax.",
+        "title": "Advocate repeal of the Commerce Tax",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Advocate to Repeal the Commerce Tax"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Repeal the Commerce Tax Advocate for full repeal"
+          }
+        ]
+      },
+      {
+        "id": "lower-business-registration-costs",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Proposes lowering business registration costs by restoring affordable incorporation fees.",
+        "title": "Lower business registration costs",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Lower Business Registration Costs"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Restore affordable incorporation fees"
+          }
+        ]
+      },
+      {
+        "id": "streamline-corporate-filings",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes modernizing and simplifying business filings.",
+        "title": "Streamline corporate filings",
+        "citations": [
+          {
+            "source": "src:jimmarchant-com-574ffc9054",
+            "quote": "Streamline Corporate Filings"
+          },
+          {
+            "source": "src:jimmarchant-com-b482ec9c99",
+            "quote": "Modernize and simplify filings"
+          }
+        ]
+      }
+    ]
+  }
+}
