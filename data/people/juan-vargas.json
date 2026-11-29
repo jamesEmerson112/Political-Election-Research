@@ -3,6 +3,18 @@
   "id": "juan-vargas",
   "name": "Juan Vargas",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Juan Vargas Democratic",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 52 (party preference)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H2CA50026",
@@ -13,5 +25,5 @@
     "official_site": "https://vargas.house.gov"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
