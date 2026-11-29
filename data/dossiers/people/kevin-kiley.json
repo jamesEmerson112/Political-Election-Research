@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kevin-kiley",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues, proposals, will, plan",
+        "where": "Campaign site electkevinkiley.com home page (lists past legislation and community events; the Issues navigation link has no reachable page: /issues and /issues/ return 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the next term",
+        "where": "electkevinkiley.com/about/ (biography and past record; names 'cost of living, transportation, public safety, housing and healthcare' as regional issues without specific proposals)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "will, plan, propose",
+        "where": "electkevinkiley.com/the-costs-of-living/ (describes past votes and bills, not proposals for the next term)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues or platform page",
+        "where": "electkevinkiley.com/legislation/, /coalitions/, /news/, /media-resources/, /ca06/ and the page sitemap (page-sitemap.xml)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign proposals",
+        "where": "House office site kiley.house.gov (official site; not campaign material)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Kiley 2026 campaign issues priorities",
+        "where": "Web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
