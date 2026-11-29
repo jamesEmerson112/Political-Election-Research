@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-32",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 32",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:brad-sherman",
+      "ballot_designation": "United States Congressman/Dad",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 32\nBrad Sherman Democratic\nUnited States Congressman/Dad",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 32"
+        },
+        {
+          "source": "src:clerk-house-gov-3b272cb848",
+          "quote": "California (CA) – 32nd, Democrat",
+          "locator": "Member profile header for Brad Sherman"
+        }
+      ]
+    },
+    {
+      "person": "person:larry-thompson",
+      "ballot_designation": "Attorney/Film Producer",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Larry Thompson Republican\nAttorney/Film Producer",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 32"
+        },
+        {
+          "source": "src:clerk-house-gov-3b272cb848",
+          "quote": "California (CA) – 32nd, Democrat",
+          "locator": "Member profile header: the current holder of California's 32nd district seat is Brad Sherman, another person"
+        }
+      ]
+    }
+  ],
+  "district": 32,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
