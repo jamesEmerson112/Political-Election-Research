@@ -1,6 +1,102 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:linda-sanchez",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "2009-house-ethics-review-of-a-2006-staffing-arrangement",
+        "date": "2009-05-18",
+        "resolution": {
+          "date": "2009",
+          "summary": "KPCC reported in October 2009 that a leaked committee report said committee staff recommended closing the issue, with no indication then of final action; Roll Call reported in 2011 that the leaked document suggests the committee closed the inquiry in 2009.",
+          "citations": [
+            {
+              "source": "src:laist-com-ade3af8f47",
+              "quote": "The leaked report says committee staff recommended closing the issue. There is no indication that the full staff has taken action to dismiss its inquiry.",
+              "locator": "seventh paragraph"
+            },
+            {
+              "source": "src:rollcall-com-02d015c009",
+              "quote": "a confidential Ethics panel document leaked to the public in late 2009 suggests the committee closed the inquiry that same year.",
+              "locator": "fifth paragraph"
+            }
+          ]
+        },
+        "response": {
+          "summary": "Roll Call reported in 2009 that her office referred inquiries to attorney Bob Bauer of Perkins Coie, who did not return a call, and in 2011 that her office could not immediately provide details about the outcome. Stan Brand, a former House general counsel, told Roll Call in 2009 that the sisters brought the matter to the committee and requested the review themselves.",
+          "citations": [
+            {
+              "source": "src:rollcall-com-be56e78302",
+              "quote": "office referred inquires to Bob Bauer at the law firm Perkins Coie, who did not return a telephone call Monday.",
+              "locator": "paragraph beginning \"Linda Sánchez's office referred\""
+            },
+            {
+              "source": "src:rollcall-com-02d015c009",
+              "quote": "Linda Sánchez’s office could not immediately provide details about the outcome of that review",
+              "locator": "fifth paragraph"
+            },
+            {
+              "source": "src:rollcall-com-02d015c009",
+              "quote": "Stan Brand, a defense attorney and former House general counsel, told Roll Call in 2009 that the Sanchez sisters brought the matter to the Ethics Committee’s attention and requested the review themselves.",
+              "locator": "fourth paragraph"
+            }
+          ]
+        },
+        "summary": "Roll Call reported in May 2009 that the House ethics committee was reviewing whether House rules were broken when Linda Sánchez put three of her sister Rep. Loretta Sanchez's aides on her own payroll in late 2006, after a budget shortfall in her sister's office that the paper attributed to embezzlement by a then-aide. KPCC reported in October 2009 that the question was whether the sisters violated House rules when she lent the aides and paid their salaries.",
+        "title": "2009 House ethics committee review of a 2006 staffing arrangement with her sister's office",
+        "citations": [
+          {
+            "source": "src:rollcall-com-be56e78302",
+            "quote": "The House ethics committee is reviewing whether the chamber",
+            "locator": "first paragraph"
+          },
+          {
+            "source": "src:rollcall-com-be56e78302",
+            "quote": "The shortfall occurred because a then-aide to Loretta Sanchez had been embezzling funds from the office for personal use.",
+            "locator": "second paragraph"
+          },
+          {
+            "source": "src:rollcall-com-02d015c009",
+            "quote": "As Roll Call first reported in May 2009, the Ethics panel reviewed whether Sánchez and her sister, Rep. Loretta Sanchez (D-Calif.), violated House rules in connection to a staffing arrangement between their offices.",
+            "locator": "second paragraph"
+          },
+          {
+            "source": "src:rollcall-com-02d015c009",
+            "quote": "At the time of the incident in late 2006, Linda Sánchez put three of Loretta Sanchez’s aides on her own payroll because of a budget shortfall in her sister’s office.",
+            "locator": "third paragraph"
+          },
+          {
+            "source": "src:laist-com-ade3af8f47",
+            "quote": "The issue is whether the sisters violated House rules when Democrat Linda Sanchez of Lakewood lent her sister a trio of legislative aides – and paid their salaries.",
+            "locator": "sixth paragraph"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Linda Sánchez congresswoman ethics complaint OR investigation OR lawsuit OR controversy",
+        "where": "web search (news; results led to Roll Call 2009 and 2011 and KPCC 2009, opened; a partisan site's uncorroborated allegations were not recorded)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "House ethics committee Linda Sánchez Loretta Sanchez aides payroll review closed",
+        "where": "web search (resolution of the 2009 review; Roll Call 2011 opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Linda Sánchez 2025 2026 stock trades, travel, staffer fraud",
+        "where": "web search (news): no independent reporting found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response",
+        "where": "lindasanchez.house.gov press releases listing (page 1) and voteforlinda.com News & Updates (page 1): no statement on the review"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
