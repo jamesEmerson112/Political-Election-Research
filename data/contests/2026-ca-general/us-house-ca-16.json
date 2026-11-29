@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-16",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 16",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:sam-liccardo",
+      "ballot_designation": "United States Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Sam Liccardo Democratic\nUnited States Representative",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 16"
+        },
+        {
+          "source": "src:clerk-house-gov-c585c229e6",
+          "quote": "California (CA) – 16th, Democrat",
+          "locator": "Member profile header for Sam T. Liccardo"
+        }
+      ]
+    },
+    {
+      "person": "person:peter-sundin-soule",
+      "ballot_designation": "Investor",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Peter Sundin Soulé Republican\nInvestor",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 16"
+        },
+        {
+          "source": "src:clerk-house-gov-c585c229e6",
+          "quote": "California (CA) – 16th, Democrat",
+          "locator": "Member profile header: the current holder of California's 16th district seat is Sam T. Liccardo, another person"
+        }
+      ]
+    }
+  ],
+  "district": 16,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
