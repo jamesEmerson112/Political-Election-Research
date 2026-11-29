@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:steven-chap-st-john",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "none found (no site named in his records; FEC candidate search page rendered no result rows)",
+        "where": "campaign site"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no article on him",
+        "where": "Nevada Current site search (Chap St John; St John)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "St John not included",
+        "where": "The Nevada Independent, 2026-09-10 CD1 issues survey (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "2014 campaign only; no 2026 proposals",
+        "where": "Las Vegas Review-Journal, 2014-02-05 article"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "www.reviewjournal.com now 403 (its 2025-08-09 article was read from the shared cache); lasvegassun.com search 410; justice.gov 403; courtlistener.com 401; fbi.gov 503; nvsos.gov bot check; web search unavailable in this session (search budget used up)",
+        "where": "blocked hosts"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
