@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "jacqui-irwin",
+  "name": "Jacqui Irwin",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA26266",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://jacquiirwin.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
