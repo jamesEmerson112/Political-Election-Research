@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:kevin-lincoln",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "record as Mayor of Stockton",
+        "where": "Campaign site kevinlincolnforcongress.com: home, Meet Kevin and Issues pages (claims about his mayoral record, e.g. balanced budgets and a police pay raise and budget increase; campaign statements, not government records)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln votes; adopted annual budgets; council minutes",
+        "where": "City of Stockton Legistar web API (webapi.legistar.com/v1/stockton): person 902 'Kevin J Lincoln II' votes (one vote recorded), annual budget adoption matters for FY 2021-22 to FY 2024-25 (21-0445, 22-0577, 23-0560, 24-0633: status 'Agenda Ready', no action history), June 2022 City Council events (no minutes files attached)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "adopted budget documents 2021-2024",
+        "where": "stocktonca.gov budget pages (government/departments/administrative_services/budget.php and services/budget_and_finance.php returned 404) and stocktonca.gov mayor page (shows the current mayor)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Lincoln mayor record budget police",
+        "where": "News: CalMatters (Oct. 2026), Stocktonia (Oct. 22 and Oct. 23, 2026), FOX40, Turlock Journal (reporting on his record; leads only, not government records)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln legislation outcomes",
+        "where": "Assembly and Senate bill histories and congress records: he has not held state or federal legislative office (profile: Marine Corps, private security, church administration, Mayor of Stockton)"
+      }
+    ]
+  }
+}
