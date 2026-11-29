@@ -180,6 +180,37 @@
           "where": "FEC election page, Nevada House District 01, 2026 (https://www.fec.gov/data/elections/house/NV/01/2026/)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|independent_expenditures|person:steven-chap-st-john",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "independent expenditures 2025-2026 supporting or opposing STJOHN, STEVE: \"We don't have independent expenditures for 2025–2026.\"",
+          "where": "FEC candidate profile H4NV03134, Spending by others to support or oppose tab (https://www.fec.gov/data/candidate/H4NV03134/?cycle=2026&election_full=true&tab=other-spending)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Schedule E rows naming the candidate: none (0 entries)",
+          "where": "FEC processed independent expenditures (Schedule E), candidate_id=H4NV03134, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate name search 'STJOHN' with state NV, district 01: 0 entries",
+          "where": "FEC raw electronic independent expenditures (24/48-hour and Schedule E e-filings), candidate office NV-01"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate name search 'ST JOHN' with state NV, district 01: 0 entries",
+          "where": "FEC raw electronic independent expenditures, candidate office NV-01"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "independent expenditures table: 8 spender rows, all naming BUCK, CARRIE or TITUS, DINA; none naming STJOHN, STEVE",
+          "where": "FEC election page, Nevada House District 01, 2026 (https://www.fec.gov/data/elections/house/NV/01/2026/)"
+        }
+      ]
     }
   ],
   "measures": [],
