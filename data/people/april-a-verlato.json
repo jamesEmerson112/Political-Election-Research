@@ -65,6 +65,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Bachelor's degree, political science",
+          "institution": "University of California, Los Angeles",
+          "citations": [
+            {
+              "source": "src:sgvcog-org-137633455b",
+              "quote": "She attended\nUCLA, where she earned a Bachelor's degree in\nPolitical Science",
+              "locator": "PDF page 1, second paragraph"
+            },
+            {
+              "source": "src:verlatoforcongress-com-d50395fe0c",
+              "quote": "April’s academic foundation was laid at the prestigious University of California, Los Angeles (UCLA), where she majored in Political Science",
+              "locator": "About page, Meet April Verlato, second paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "Law degree",
+          "institution": "Southwestern School of Law",
+          "citations": [
+            {
+              "source": "src:sgvcog-org-137633455b",
+              "quote": "later earned a law degree\nfrom Southwestern School of Law",
+              "locator": "PDF page 1, second paragraph"
+            },
+            {
+              "source": "src:verlatoforcongress-com-d50395fe0c",
+              "quote": "led her to Southwestern School of Law, culminating in a distinguished law degree",
+              "locator": "About page, Meet April Verlato, second paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Small Business Owner",
       "citations": [
