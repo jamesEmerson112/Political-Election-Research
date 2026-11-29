@@ -107,6 +107,57 @@
           ]
         }
       ]
+    },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., English and German",
+          "institution": "Stanford University",
+          "year": 1986,
+          "citations": [
+            {
+              "source": "src:faculty-uci-edu-f5818fdb20",
+              "quote": "B.A., Stanford University, 1986, English and German",
+              "locator": "Profile header, degrees"
+            },
+            {
+              "source": "src:davidpan4congress-com-e0acd5bab7",
+              "quote": "went on to attend Stanford University for college and Columbia University for graduate school.",
+              "locator": "Bio page, second paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "M.A., Germanic Languages",
+          "institution": "Columbia University",
+          "year": 1990,
+          "citations": [
+            {
+              "source": "src:faculty-uci-edu-f5818fdb20",
+              "quote": "M.A., Columbia University, 1990, Germanic Languages",
+              "locator": "Profile header, degrees"
+            }
+          ]
+        },
+        {
+          "degree": "Ph.D.",
+          "institution": "Columbia University",
+          "year": 1995,
+          "citations": [
+            {
+              "source": "src:faculty-uci-edu-f5818fdb20",
+              "quote": "Ph.D Columbia University, Columbia University, 1995",
+              "locator": "Profile header, degrees"
+            },
+            {
+              "source": "src:faculty-uci-edu-f5818fdb20",
+              "quote": "David Pan received his Ph.D. in 1995 from Columbia University",
+              "locator": "Research Abstract, first paragraph"
+            }
+          ]
+        }
+      ]
     }
   },
   "ids": [
