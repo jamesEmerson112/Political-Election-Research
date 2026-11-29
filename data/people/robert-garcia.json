@@ -44,6 +44,84 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 42nd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 118th Congress on November 8, 2022; reelected to\nthe 119th Congress on November 5, 2024.",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:clerk-house-gov-a277ad7a96",
+              "quote": "California (CA) – 42nd, Democrat",
+              "locator": "Member profile header for Robert Garcia"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "Congressman Garcia was elected to represent California’s 42nd Congressional District, including Long Beach and Southeast Los Angeles, in November 2022.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor, City of Long Beach",
+          "end": "2022",
+          "jurisdiction": "City of Long Beach",
+          "start": "2014",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, City of Long Beach,\n2014–22",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "Congressman Garcia previously served as the 28th Mayor of Long Beach from 2014 to 2022, and served on the City Council from 2009 to 2014.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Vice Mayor, City of Long Beach",
+          "end": "2014",
+          "jurisdiction": "City of Long Beach",
+          "start": "2012",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "(vice mayor, 2012–14)",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Long Beach City Council",
+          "end": "2014",
+          "jurisdiction": "City of Long Beach",
+          "start": "2009",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mem-\nber, Long Beach City Council, 2009–14",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "Congressman Garcia previously served as the 28th Mayor of Long Beach from 2014 to 2022, and served on the City Council from 2009 to 2014.",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
