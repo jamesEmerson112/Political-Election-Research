@@ -1,6 +1,93 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:dave-min",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "2023-arrest-and-misdemeanor-conviction-for-driving-under-the-influence",
+        "date": "2023-05",
+        "resolution": {
+          "date": "2023-08",
+          "summary": "Voice of OC reported that he was convicted of a misdemeanor in August 2023 and sentenced to three years of informal probation; CalMatters reported that he pleaded guilty.",
+          "citations": [
+            {
+              "source": "src:voiceofoc-org-00a3f27b95",
+              "quote": "He was convicted of a misdemeanor last August and sentenced to three years of informal probation.",
+              "locator": "Candidate Controversies, For Dave Min, it’s a DUI"
+            },
+            {
+              "source": "src:calmatters-org-b4a162aedc",
+              "quote": "He pleaded guilty and received a  similar sentence similar to Carrillo’s .",
+              "locator": "body, paragraph on other lawmakers' DUIs"
+            }
+          ]
+        },
+        "response": {
+          "date": "2023-05",
+          "summary": "In a statement after the arrest, quoted by CalMatters, Min said his decision to drive was irresponsible and that he accepted full responsibility and apologized. In a 2024 Voice of OC interview he called it his biggest mistake and disputed allegations that he tried to use his position to avoid a ticket.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-776c65a92a",
+              "quote": "Min : “My decision to drive last night was irresponsible. I accept full responsibility and there is no excuse for my actions. To my family, constituents and supporters, I am so deeply sorry. I know I need to do better.”",
+              "locator": "WhatMatters newsletter, Min's statement"
+            },
+            {
+              "source": "src:voiceofoc-org-00a3f27b95",
+              "quote": "“My biggest mistake,” Min said of last year’s DUI conviction as a state senator in Sacramento trying to drive himself home after too many drinks.",
+              "locator": "Candidate Controversies, For Dave Min, it’s a DUI"
+            },
+            {
+              "source": "src:voiceofoc-org-00a3f27b95",
+              "quote": "“I screwed up. I thought I was good to drive. I was not,” Min said, disputing some allegations that he tried to use his position to avoid a ticket.",
+              "locator": "Candidate Controversies, For Dave Min, it’s a DUI"
+            }
+          ]
+        },
+        "summary": "CalMatters reported, citing the Los Angeles Times, that California Highway Patrol officers arrested then-state Sen. Min on suspicion of drunk driving near the state Capitol in May 2023 and that he was cited for a misdemeanor. Voice of OC reported that the arrest followed running a red light without his lights on at night, and CalMatters later reported that he pleaded guilty.",
+        "title": "2023 arrest and misdemeanor conviction for driving under the influence",
+        "citations": [
+          {
+            "source": "src:calmatters-org-776c65a92a",
+            "quote": "State Sen.  Dave Min  was arrested Tuesday night by California Highway Patrol officers on suspicion of drunk driving near the state Capitol, according to the  Los Angeles Times . The Costa Mesa Democrat confirmed the arrest Wednesday with a  Facebook post , writing that he was cited for a misdemeanor for driving under the influence.",
+            "locator": "WhatMatters newsletter, item on Min's arrest"
+          },
+          {
+            "source": "src:voiceofoc-org-00a3f27b95",
+            "quote": "Min was  arrested by the California Highway Patrol  last May for being over the legal limit after running a red light without his lights on at night.",
+            "locator": "Candidate Controversies, For Dave Min, it’s a DUI"
+          },
+          {
+            "source": "src:calmatters-org-b4a162aedc",
+            "quote": "State Sen.  Dave Min , a Democrat from Irvine running for Congress,  was arrested last year for driving drunk in Sacramento . He pleaded guilty and received a  similar sentence similar to Carrillo’s .",
+            "locator": "body, paragraph on other lawmakers' DUIs"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Dave Min DUI",
+        "where": "calmatters.org WordPress search (13 posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Dave Min controversy",
+        "where": "calmatters.org WordPress search (19 posts; no other documented controversy)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Min DUI; Dave Min",
+        "where": "voiceofoc.org WordPress search (20 and 30 posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Dave Min DUI",
+        "where": "ocregister.com WordPress search (returned only the latest posts, query not applied)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
