@@ -177,6 +177,130 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Clark County Commissioner, District E",
+          "current": true,
+          "jurisdiction": "Clark County",
+          "start": "2019-01-07",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "Clark County Commissioner Tick Segerblom was sworn in to his first term to represent District E on Jan. 7, 2019."
+            }
+          ]
+        },
+        {
+          "office": "Chairman, Clark County Board of County Commissioners",
+          "end": "2026-01-06",
+          "jurisdiction": "Clark County",
+          "start": "2024-01-02",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "He was selected chairman by fellow members of the Board of County Commissioners on Jan. 2, 2024, serving in the role until Jan. 6, 2026."
+            }
+          ]
+        },
+        {
+          "office": "Vice-chairman, Clark County Board of County Commissioners",
+          "current": false,
+          "jurisdiction": "Clark County",
+          "start": "2023-07",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "Prior to, he was named vice-chairman by his peers on the Board in July 2023."
+            }
+          ]
+        },
+        {
+          "office": "Nevada State Senator, Senate District No. 3",
+          "end": "2018-12-03",
+          "jurisdiction": "Clark County (part)",
+          "start": "2012-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-a0d7d9550f",
+              "quote": "November 2012 to Current",
+              "locator": "page 36, Legislative Biography — 2017 Session, Years in Senate"
+            },
+            {
+              "source": "src:leg-state-nv-us-a0d7d9550f",
+              "quote": "Senate District No. 3 Clark County (part)",
+              "locator": "page 36"
+            },
+            {
+              "source": "src:leg-state-nv-us-41b3e93c5b",
+              "quote": "Chris Brooks replaced Tick Segerblom, who resigned from the Senate on December 3, 2018, due to his election to the Clark County Commission.",
+              "locator": "page 91"
+            }
+          ]
+        },
+        {
+          "office": "Member of the Nevada Assembly, Clark County Assembly District No. 9",
+          "end": "2012-11",
+          "first_elected": "2006-11",
+          "start": "2006-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-a0d7d9550f",
+              "quote": "November 2006 to November 2012",
+              "locator": "page 36, Legislative Biography — 2017 Session, Years in Assembly"
+            },
+            {
+              "source": "src:archive-leg-state-nv-us-3cce472fcf",
+              "quote": "Clark County Assembly District No. 9",
+              "locator": "page 1, Legislative Biography — 2009 Session"
+            },
+            {
+              "source": "src:archive-leg-state-nv-us-3cce472fcf",
+              "quote": "LEGISLATIVE SERVICE: Nevada Assembly, 2007-2009 (first elected November 2006)",
+              "locator": "page 1, Legislative Biography — 2009 Session"
+            }
+          ]
+        },
+        {
+          "office": "Member and for a time chair, Las Vegas Historic Preservation Commission",
+          "end": "2000",
+          "start": "1996",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "From 1996 to 2000, he was a member and, for a time, chaired the Las Vegas Historic Preservation Commission, working to protect the architecture of local buildings."
+            }
+          ]
+        },
+        {
+          "office": "Member, Las Vegas Planning Commission",
+          "end": "1995",
+          "start": "1991",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "From 1991 to 1995 he served on the Las Vegas Planning Commission."
+            }
+          ]
+        },
+        {
+          "office": "Member, Colorado River Commission (appointed by Nevada Governor Richard Bryan)",
+          "end": "1990",
+          "start": "1988",
+          "citations": [
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "Prior to politics in Nevada, Commissioner Segerblom was in the White House Personnel Office for President Jimmy Carter and was later appointed by former Nevada Governor Richard Bryan to the Colorado River Commission."
+            },
+            {
+              "source": "src:clarkcountynv-gov-b70c3ce02f",
+              "quote": "He served on the River Commission from 1988 to 1990 and in 1990 was elected to a four-year stint as state chair of the Nevada Democratic Party."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
@@ -244,5 +368,5 @@
     "official_site": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/district_e/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
