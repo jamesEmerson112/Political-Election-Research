@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-29",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 29",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:angelica-maria-duenas",
+      "ballot_designation": "Mother/Community Organizer",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 29\nAngélica María Dueñas Democratic\nMother/Community Organizer",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 29"
+        },
+        {
+          "source": "src:clerk-house-gov-506456f152",
+          "quote": "California (CA) – 29th, Democrat",
+          "locator": "Member profile header: the current holder of California's 29th district seat is Luz M. Rivas, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:luz-maria-rivas",
+      "ballot_designation": "Congresswoman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Luz Maria Rivas Democratic\nCongresswoman",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 29"
+        },
+        {
+          "source": "src:clerk-house-gov-506456f152",
+          "quote": "California (CA) – 29th, Democrat",
+          "locator": "Member profile header for Luz M. Rivas"
+        },
+        {
+          "source": "src:rivas-house-gov-486546d339",
+          "quote": "Congresswoman Luz Rivas is an engineer, educator, and public servant who was elected to the House of Representatives in 2025 to represent California’s 29th Congressional District",
+          "locator": "Home page, member biography"
+        }
+      ]
+    }
+  ],
+  "district": 29,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
