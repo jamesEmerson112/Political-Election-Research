@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:daniel-andrews",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "two results: a 2024 article on the Assembly terrain (listing only) and the 2026-11-10 election-results article (opened), which reports his win; no dispute, legal matter or official finding reported",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"Daniel Andrews\")"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "result list reviewed; the 2026-11-16 article reports his win and fundraising, with no dispute, legal matter or official finding",
+        "where": "The Nevada Independent article search (thenevadaindependent.com wp-json article search=\"Daniel Andrews\") and its 2026-11-16 article on Assembly seats Democrats flipped (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "returned HTTP 410; the Sun's 2026-10-14 legislative endorsements page was opened and lists the District 13 candidates with no dispute reported",
+        "where": "Las Vegas Sun site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked from the research environment (HTTP 403), not searched",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no response statements or disputes found",
+        "where": "campaign sites and accounts (andrews4nevada.com, brianhibbetts.com, Instagram @gage4nv)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
