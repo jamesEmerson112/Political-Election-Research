@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:april-a-verlato",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "veterans-clinics-and-a-medical-center-in-the-san-gabriel-valley",
+        "as_of": "2024-02-27",
+        "issue": "healthcare",
+        "summary": "Her campaign issues page says her vision includes establishing more veterans clinics and a major medical center in the San Gabriel Valley.",
+        "title": "More veterans clinics and a major medical center in the San Gabriel Valley",
+        "citations": [
+          {
+            "source": "src:verlatoforcongress-com-f9de4fc0cc",
+            "quote": "April’s vision includes establishing more veteran clinics and a major medical center in the San Gabriel Valley",
+            "locator": "Issues page, National Security and Veterans' Care"
+          }
+        ]
+      },
+      {
+        "id": "oppose-tax-increases-taxpayer-protection-pledge",
+        "as_of": "2024-02-27",
+        "issue": "taxes",
+        "summary": "Her campaign issues page says she supports legislation aimed at controlling mandatory spending, opposes tax increases and is a proponent of the Taxpayer Protection Pledge.",
+        "title": "Oppose tax increases (Taxpayer Protection Pledge)",
+        "citations": [
+          {
+            "source": "src:verlatoforcongress-com-f9de4fc0cc",
+            "quote": "Mayor April Verlato’s dedication to fiscal responsibility is underscored by her support for legislation aimed at controlling mandatory spending and opposing tax increases. A proponent of the Taxpayer Protection Pledge",
+            "locator": "Issues page, Fiscal Responsibility and Tax Reform"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues, will, proposals",
+        "where": "campaign site verlatoforcongress.com: home page, About (?page_id=106), Issues (?page_id=120) and the WordPress REST list of all 11 pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Verlato: no posts",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Verlato)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Verlato congressional proposals: none reported",
+        "where": "HeySoCal.com / Arcadia Weekly WordPress search (heysocal.com/wp-json/wp/v2/posts?search=Verlato, 50 most recent posts)"
+      }
+    ]
+  }
+}
