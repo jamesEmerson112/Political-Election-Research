@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:brad-sherman",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Brad Sherman: no article reporting an ethics, legal or conduct matter (primary and general-election coverage only)",
+        "where": "calmatters.org (site search and WordPress posts API search for the name, 2023-2026 posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Brad Sherman: no controversy reported in the listed results (questionnaires, election results, race previews)",
+        "where": "Los Angeles Daily News site search (dailynews.com/?s=)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics, investigation, complaint: none found",
+        "where": "House Committee on Ethics (ethics.house.gov home page: no matter naming Brad Sherman; /reports and /committee-reports return 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "official records",
+        "where": "no court or agency record found; congress.gov (403), ballotpedia.org (403) and web search (budget used up) were unavailable"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
