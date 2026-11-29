@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.rodeway-inns--org.p-j-bastiany-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:rodeway-inns",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 10000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "recipient": "org:p-j-bastiany-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-9aacefd003",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"OYYOxnOZREO1\",\"transaction_last_name\":\"Rodeway Inns\",\"transaction_amount_1\":\"100.0\"",
+      "locator": "Form 460 Schedule A, transaction OYYOxnOZREO1 (2026-09-25, $100.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

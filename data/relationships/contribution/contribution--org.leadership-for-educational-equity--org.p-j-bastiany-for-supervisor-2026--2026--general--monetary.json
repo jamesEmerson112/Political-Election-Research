@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.leadership-for-educational-equity--org.p-j-bastiany-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:leadership-for-educational-equity",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-07-01"
+    }
+  },
+  "recipient": "org:p-j-bastiany-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-93dfd91e5f",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"4j75Gho5R6jR\",\"transaction_last_name\":\"LEE Leadership for Educational Equity\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction 4j75Gho5R6jR (2026-09-03, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.pearci-pj-bastiany-iii--org.p-j-bastiany-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:pearci-pj-bastiany-iii",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 79538,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:p-j-bastiany-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-04a66d9edd",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"8vfA3D14slD9\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"280.0\"",
+      "locator": "Form 460 Schedule A, transaction 8vfA3D14slD9 (2026-06-30, $280.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-93dfd91e5f",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"bhnMqKnzPeqR\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"20.0\"",
+      "locator": "Form 460 Schedule A, transaction bhnMqKnzPeqR (2026-07-17, $20.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-93dfd91e5f",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"7skLxblV9zaQ\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"300.0\"",
+      "locator": "Form 460 Schedule A, transaction 7skLxblV9zaQ (2026-08-18, $300.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-9aacefd003",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"yMsrPuH9kqGT\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"106.79\"",
+      "locator": "Form 460 Schedule A, transaction yMsrPuH9kqGT (2026-09-21, $106.79)"
+    },
+    {
+      "source": "src:data-sfgov-org-9aacefd003",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"N5sS4hiFmIA6\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"59.25\"",
+      "locator": "Form 460 Schedule A, transaction N5sS4hiFmIA6 (2026-09-28, $59.25)"
+    },
+    {
+      "source": "src:data-sfgov-org-9aacefd003",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INz41UfvbgGe\",\"transaction_first_name\":\"Pearci\",\"transaction_last_name\":\"Bastiany\",\"transaction_amount_1\":\"29.34\"",
+      "locator": "Form 460 Schedule A, transaction INz41UfvbgGe (2026-10-01, $29.34)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The candidate's own contributions to his committee (filed under the name Pearci Bastiany)."
+}
