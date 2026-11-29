@@ -3,6 +3,18 @@
   "id": "steve-cohen",
   "name": "Steve Cohen",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Steve Cohen Republican",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 50 (party preference)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA50324",
@@ -11,5 +23,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
