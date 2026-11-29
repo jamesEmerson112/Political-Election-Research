@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.nick-berg-for-supervisor-2026--person.nicholas-berg--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-2",
+  "subject": "person:nicholas-berg",
+  "committee": "org:nick-berg-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-1a8c4ffc0d",
+      "quote": "\"fppc_id\":\"1492180\",\"filer_name\":\"Nick Berg for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\",\"is_terminated\":false,\"city\":\"Riverside\",\"state\":\"CA\",\"zip\":\"92501\",\"candidate_name\":\"Berg, Nicholas\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1492180"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
