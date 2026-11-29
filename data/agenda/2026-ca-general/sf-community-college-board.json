@@ -541,6 +541,32 @@
           "where": "San Francisco Ethics Commission filers dataset on DataSF (data.sfgov.org/resource/4c8t-ngau): no committee for this contest (only a terminated 2026 Board of Supervisors committee), so no Form 460 contributions to record (see the committee task's exhausted entry)"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-community-college-board|independent_expenditures|person:rome-moses-jones",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "$where=form_type in('F496','F465P3') AND filing_date>'2026-07-01'",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): all Form 496 rows filed after 2026-07-01 (485 rows; no Form 465 rows filed in that time)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "$where=candidate_last_name like '%Jones%'",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows of every form whose candidate last-name field contains Jones (no row names Rome Moses Jones)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "$where=upper(candidate_last_name) like '%ROME%' / '%MOSES%'",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows whose candidate name field contains ROME or MOSES (none in 2026)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "$where=upper(candidate_first_name) in('ROME',...)",
+          "where": "SF Ethics Commission, DataSF Campaign Finance - Transactions (pitq-e56w): rows whose candidate first-name field is ROME (none)"
+        }
+      ]
     }
   ],
   "measures": [],
