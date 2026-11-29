@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:marilyn-dondero-loop",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search) and its 2026-09-24 SD8 race preview"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop",
+        "where": "KNPR / Nevada Public Radio site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop",
+        "where": "Las Vegas Sun site search: refused the request (HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop",
+        "where": "Las Vegas Review-Journal: host blocked today (403); its WordPress search results saved 2026-11-09 were read"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marilyn Dondero Loop court, ethics or audit record",
+        "where": "No official record opened: nvcourts.gov is blocked (403); Nevada Commission on Ethics opinions not checked"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Dondero Loop film tax credit conflict of interest",
+        "where": "Only one publisher (The Nevada Independent, 2026-09-24) reported claims about her made in an opposing PAC's campaign material, with her response; no second independent publisher and no official record (committee minutes link not reachable as text) found, so not recorded"
+      }
+    ]
+  }
+}
