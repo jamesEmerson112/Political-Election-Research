@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:steve-cohen",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "office held, legislation, programs or budgets: none; describes him as \"a first-time candidate who has never before run for office\"",
+        "where": "Cohen for Congress campaign site: home, About, News and the March, May and June 2026 releases (cohenforcongressca50.com, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "public office or government record: none reported; career in broadcast journalism",
+        "where": "FOX 5/KUSI, 2026-03-13 announcement article; The Coast News, 2026-10-28; Times of San Diego, 2026-11-01 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ballot designation Television News Consultant; not an incumbent",
+        "where": "California Secretary of State certified list of candidates (cached PDF)"
+      }
+    ]
+  }
+}
