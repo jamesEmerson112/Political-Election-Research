@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-728609b09e",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "published": "2025-11-06",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Brignano, Houston (H6CA36208), image 202511069792579354",
+  "url": "https://docquery.fec.gov/pdf/354/202511069792579354/202511069792579354.pdf",
+  "notes": "Statement of candidacy filed 11/06/2025, opened with tools/research/fetch-text.mjs (pdftotext -raw) on 2026-11-29. Field positions were checked against the page layout: line 1(c), the candidate's city, state and ZIP, reads Lomita CA 90717; line 7(c), the principal campaign committee's, also reads Lomita CA 90717. Not archived: web.archive.org was unreachable from the research environment."
+}

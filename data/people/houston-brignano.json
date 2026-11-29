@@ -99,6 +99,21 @@
           "locator": "PDF page 11 (list page 10 of 41), United States Representative District 36 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Lomita",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-728609b09e",
+          "quote": "Lomita CA 90717",
+          "locator": "FEC Form 2, line 1(c), the candidate's city, state and ZIP (the street address on line 1(b) is the same one given for the principal campaign committee on line 7(b))"
+        },
+        {
+          "source": "src:voteforhouston-com-8cede78397",
+          "quote": "These days, I'm raising three daughters in the South Bay with my wife",
+          "locator": "Meet Houston Brignano page (/me), third paragraph (names the region, not a city)"
+        }
+      ]
     }
   },
   "ids": [
