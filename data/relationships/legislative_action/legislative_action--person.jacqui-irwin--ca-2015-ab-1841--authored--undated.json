@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2015-ab-1841--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2015-ab-1841",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1841—Irwin (Coauthor: Senator Jackson).",
+      "locator": "PDF page 584, history of A.B. No. 1841 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "1841 508 Irwin . . . . . . . . . . . . . . . Cybersecurity strategy incident response standards. . . . . . . . . . . . . Sep. 23, 2016",
+      "locator": "PDF page 1325, table of Assembly bills approved by Governor and chaptered—2016 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

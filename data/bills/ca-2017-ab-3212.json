@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-3212",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-19",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "3212 555 Irwin . . . . . . . . . . . . . . . Service member protections. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 19, 2018",
+        "locator": "PDF page 1475, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Sep. 19—Chaptered by Secretary of State − Chapter 555, Statutes of 2018.",
+        "locator": "PDF page 1265, history of A.B. No. 3212"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Service member protections",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "3212 555 Irwin . . . . . . . . . . . . . . . Service member protections. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 19, 2018",
+        "locator": "PDF page 1475, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

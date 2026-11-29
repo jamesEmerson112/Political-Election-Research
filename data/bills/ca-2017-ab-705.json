@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-705",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-10-13",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "705 745 Irwin . . . . . . . . . . . . . . . Seymour−Campbell Student Success Act of 2012: matriculation:\nassessment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 13, 2017",
+        "locator": "PDF page 1452, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "A.B. No. 705—Irwin—Seymour−Campbell Student Success Act of 2012:\nmatriculation: assessment. (Chaptered − Chapter 745, Statutes of 2017.)",
+        "locator": "PDF page 179, history entry for A.B. No. 705"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Seymour-Campbell Student Success Act of 2012: matriculation: assessment",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "705 745 Irwin . . . . . . . . . . . . . . . Seymour−Campbell Student Success Act of 2012: matriculation:\nassessment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 13, 2017",
+        "locator": "PDF page 1452, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2015-ab-449--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2015-ab-449",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 449—Irwin—Income taxation: savings plans: Qualified ABLE\nProgram. (Chaptered − Chapter 774, Statutes of 2015.)",
+      "locator": "PDF page 132, history of A.B. No. 449 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "449 774 Irwin . . . . . . . . . . . . . . . Income taxation: savings plans: Qualified ABLE Program. . . . . . . Oct. 11, 2015",
+      "locator": "PDF page 1311, table of Assembly bills approved by Governor and chaptered—2015 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

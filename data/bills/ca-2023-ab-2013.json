@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-2013",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-28",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "2013 817 Irwin . . . . . . . . . . . . . . . Generative artificial intelligence: training data transparency. . . . . Sep. 28, 2024",
+        "locator": "PDF page 1532, table of Assembly bills approved by Governor and chaptered—2024 (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "Sep. 28—Chaptered by Secretary of State − Chapter 817, Statutes of 2024.",
+        "locator": "PDF page 590, history of A.B. No. 2013"
+      }
+    ]
+  },
+  "area": "tech",
+  "title": {
+    "value": "Generative artificial intelligence: training data transparency",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "2013 817 Irwin . . . . . . . . . . . . . . . Generative artificial intelligence: training data transparency. . . . . Sep. 28, 2024",
+        "locator": "PDF page 1532, table of Assembly bills approved by Governor and chaptered—2024 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

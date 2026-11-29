@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2017-ab-2770--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2017-ab-2770",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 2770—Irwin.",
+      "locator": "PDF page 1027, history of A.B. No. 2770 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "2770 82 Irwin . . . . . . . . . . . . . . . Privileged communications: communications by former employer:\nsexual harassment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Jul. 9, 2018",
+      "locator": "PDF page 1472, table of Assembly bills approved by Governor and chaptered—2018 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

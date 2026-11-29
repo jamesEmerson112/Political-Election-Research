@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-449",
+  "status": {
+    "value": "enacted",
+    "as_of": "2015-10-11",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "449 774 Irwin . . . . . . . . . . . . . . . Income taxation: savings plans: Qualified ABLE Program. . . . . . . Oct. 11, 2015",
+        "locator": "PDF page 1311, table of Assembly bills approved by Governor and chaptered—2015 (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 449—Irwin—Income taxation: savings plans: Qualified ABLE\nProgram. (Chaptered − Chapter 774, Statutes of 2015.)",
+        "locator": "PDF page 132, history entry for A.B. No. 449"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Income taxation: savings plans: Qualified ABLE Program",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "449 774 Irwin . . . . . . . . . . . . . . . Income taxation: savings plans: Qualified ABLE Program. . . . . . . Oct. 11, 2015",
+        "locator": "PDF page 1311, table of Assembly bills approved by Governor and chaptered—2015 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

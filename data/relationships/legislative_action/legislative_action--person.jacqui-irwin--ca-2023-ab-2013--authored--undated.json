@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2023-ab-2013--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2023-ab-2013",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 2013—Irwin.",
+      "locator": "PDF page 590, history of A.B. No. 2013 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "2013 817 Irwin . . . . . . . . . . . . . . . Generative artificial intelligence: training data transparency. . . . . Sep. 28, 2024",
+      "locator": "PDF page 1532, table of Assembly bills approved by Governor and chaptered—2024 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

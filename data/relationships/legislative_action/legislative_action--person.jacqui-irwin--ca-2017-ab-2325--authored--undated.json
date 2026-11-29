@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2017-ab-2325--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2017-ab-2325",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 2325—Irwin (Coauthors: Aguiar−Curry, Cervantes, Eduardo Garcia,",
+      "locator": "PDF page 774, history of A.B. No. 2325 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "2325 128 Irwin . . . . . . . . . . . . . . . County mental health services: veterans. . . . . . . . . . . . . . . . . . . . . . Jul. 18, 2018",
+      "locator": "PDF page 1468, table of Assembly bills approved by Governor and chaptered—2018 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

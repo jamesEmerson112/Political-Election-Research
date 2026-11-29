@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2325",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-07-18",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2325 128 Irwin . . . . . . . . . . . . . . . County mental health services: veterans. . . . . . . . . . . . . . . . . . . . . . Jul. 18, 2018",
+        "locator": "PDF page 1468, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Jul. 18—Chaptered by Secretary of State − Chapter 128, Statutes of 2018.",
+        "locator": "PDF page 774, history of A.B. No. 2325"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "County mental health services: veterans",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2325 128 Irwin . . . . . . . . . . . . . . . County mental health services: veterans. . . . . . . . . . . . . . . . . . . . . . Jul. 18, 2018",
+        "locator": "PDF page 1468, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

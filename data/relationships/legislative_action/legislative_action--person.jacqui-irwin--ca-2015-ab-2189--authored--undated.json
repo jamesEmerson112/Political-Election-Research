@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2015-ab-2189--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2015-ab-2189",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 2189—Irwin (Coauthor: Senator Pavley).",
+      "locator": "PDF page 781, history of A.B. No. 2189 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "2189 263 Irwin . . . . . . . . . . . . . . . Rim of the Valley Trail Corridor: boundary revisions. . . . . . . . . . . Sep. 9, 2016",
+      "locator": "PDF page 1328, table of Assembly bills approved by Governor and chaptered—2016 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

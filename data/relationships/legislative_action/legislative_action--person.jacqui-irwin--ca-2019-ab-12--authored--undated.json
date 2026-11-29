@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jacqui-irwin--ca-2019-ab-12--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jacqui-irwin",
+  "action": "authored",
+  "bill": "ca-2019-ab-12",
+  "cycle": 2020,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "A.B. No. 12—Irwin—Firearms: gun violence restraining orders. (Chaptered\n− Chapter 724, Statutes of 2019.)",
+      "locator": "PDF page 36, history of A.B. No. 12 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "12 724 Irwin . . . . . . . . . . . . . . . Firearms: gun violence restraining orders. . . . . . . . . . . . . . . . . . . . . Oct. 11, 2019",
+      "locator": "PDF page 1006, table of Assembly bills approved by Governor and chaptered—2019 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
