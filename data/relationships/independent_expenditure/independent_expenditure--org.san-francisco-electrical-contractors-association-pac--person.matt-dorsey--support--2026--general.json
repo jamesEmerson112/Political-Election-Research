@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.san-francisco-electrical-contractors-association-pac--person.matt-dorsey--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 250000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:san-francisco-electrical-contractors-association-pac",
+  "target": "person:matt-dorsey",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a60bc89c89",
+      "quote": "\"transaction_id\":\"EDT3\",\"transaction_amount_1\":\"2500.0\",\"transaction_date\":\"2026-10-16T00:00:00.000\",\"amount_type\":\"NotApplicable\",\"office_code\":\"CSU\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction EDT3 (2026-10-16, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The only Form 496 row filed in 2026 through the 2026-10-28 cutoff by this committee naming Matt Dorsey (district 6), support_oppose_code S. The same expenditure (EDT3, $2,500.00) appears on the committee's Form 460 Schedule D for 2026-01-01 to 2026-10-17 (filing 217714824) and is not added twice."
+}

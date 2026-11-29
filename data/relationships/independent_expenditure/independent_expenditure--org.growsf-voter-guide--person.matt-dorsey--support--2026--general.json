@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.growsf-voter-guide--person.matt-dorsey--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 1451176,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:growsf-voter-guide",
+  "target": "person:matt-dorsey",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-9097f285be",
+      "quote": "\"transaction_id\":\"PDT2091\",\"transaction_amount_1\":\"1176.47\",\"transaction_date\":\"2026-09-30T00:00:00.000\",\"transaction_description\":\"IND EXP OF DIGITAL ADVERTISEMENT COVERING THROUGH 11.03.26.\",\"amount_type\":\"NotApplicable\",\"office_code\":\"OTH\",\"office_description\":\"SUPERVISOR\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction PDT2091 (2026-09-30, $1,176.47, digital advertisement)"
+    },
+    {
+      "source": "src:data-sf-gov-e0b6269edf",
+      "quote": "\"transaction_id\":\"PDT2135\",\"transaction_amount_1\":\"2352.94\",\"transaction_date\":\"2026-10-03T00:00:00.000\",\"transaction_description\":\"IND EXP OF DIGITAL ADVERTISEMENT.\",\"amount_type\":\"NotApplicable\",\"office_code\":\"OTH\",\"office_description\":\"SUPERVISOR\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction PDT2135 (2026-10-03, $2,352.94, digital advertisement)"
+    },
+    {
+      "source": "src:data-sf-gov-3b79009c94",
+      "quote": "\"transaction_id\":\"PDT2194\",\"transaction_amount_1\":\"1129.41\",\"transaction_date\":\"2026-10-14T00:00:00.000\",\"transaction_description\":\"IND EXP OF DIGITAL ADVERTISEMENT COVERING THROUGH 11.03.26.\",\"amount_type\":\"NotApplicable\",\"office_code\":\"OTH\",\"office_description\":\"SUPERVISOR\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction PDT2194 (2026-10-14, $1,129.41, digital advertisement)"
+    },
+    {
+      "source": "src:data-sf-gov-e19c091f78",
+      "quote": "\"transaction_id\":\"PDT2246\",\"transaction_amount_1\":\"441.18\",\"transaction_date\":\"2026-10-18T00:00:00.000\",\"transaction_description\":\"IND EXP OF DIGITAL ADVERTISEMENT COVERING THROUGH 11.03.26.\",\"amount_type\":\"NotApplicable\",\"office_code\":\"OTH\",\"office_description\":\"SUPERVISOR\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction PDT2246 (2026-10-18, $441.18, digital advertisement)"
+    },
+    {
+      "source": "src:data-sf-gov-e19c091f78",
+      "quote": "\"transaction_id\":\"PDT2290\",\"transaction_amount_1\":\"9411.76\",\"transaction_date\":\"2026-10-18T00:00:00.000\",\"transaction_description\":\"IND EXP OF DIGITAL ADVERTISEMENT COVERING THROUGH 11.03.26.\",\"amount_type\":\"NotApplicable\",\"office_code\":\"OTH\",\"office_description\":\"SUPERVISOR\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"SAN FRANCISCO\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"MATT DORSEY\",\"district_number\":\"6\"",
+      "locator": "Form 496, transaction PDT2290 (2026-10-18, $9,411.76, digital advertisement)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the five Form 496 rows filed in 2026 through the 2026-10-28 cutoff that name Matt Dorsey (Supervisor, district 6) with support_oppose_code S: $14,511.76. Per the research guide, the 24-hour reports (Form 496) are used and the committee's Form 460 Schedule D is not added on top. GrowSF Voter Guide's Form 460 Schedule D also itemizes two independent expenditures naming him that appear on no Form 496: transaction PDT2054 (2026-09-02, $235.29, staff time; filing 217518220) and PDT2330 (2026-10-03, $882.35, digital advertisement; filing 217721338), $1,117.64 together, which are not included in this amount."
+}
