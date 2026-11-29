@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-49",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 49",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:mike-levin",
+      "ballot_designation": "U.S. Representative, 49th District",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 49\nMike Levin Democratic\nU.S. Representative, 49th District",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 49"
+        },
+        {
+          "source": "src:clerk-house-gov-101dd1dbbd",
+          "quote": "California (CA) – 49th, Democrat",
+          "locator": "Member profile header for Mike Levin"
+        }
+      ]
+    },
+    {
+      "person": "person:armen-kurdian",
+      "ballot_designation": "Retired Navy Captain",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Armen Kurdian Republican\nRetired Navy Captain",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 49"
+        },
+        {
+          "source": "src:clerk-house-gov-101dd1dbbd",
+          "quote": "California (CA) – 49th, Democrat",
+          "locator": "Member profile header: the current holder of California's 49th district seat is Mike Levin, another person"
+        }
+      ]
+    }
+  ],
+  "district": 49,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
