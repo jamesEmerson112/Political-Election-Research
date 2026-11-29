@@ -3,6 +3,22 @@
   "id": "ro-khanna",
   "name": "Ro Khanna",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ro Khanna Democratic",
+          "locator": "PDF page 7, United States Representative District 17"
+        },
+        {
+          "source": "src:clerk-house-gov-ef37b30a76",
+          "quote": "California (CA) – 17th, Democrat"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA12055",
@@ -14,5 +30,5 @@
     "official_site": "https://khanna.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
