@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.joseph-lombardo--person.adriana-guzman-fralick--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:adriana-guzman-fralick",
+  "endorser": "person:joseph-lombardo",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-42dac61fbc",
+      "quote": "ENDORSEMENTS\nGov. Joe Lombardo\nPresident Donald Trump",
+      "locator": "Attorney General section, Adriana Guzmán Fralick entry, ENDORSEMENTS list"
+    },
+    {
+      "source": "src:nevadacurrent-com-e3d162a9d7",
+      "quote": "Guzmán Fralick is endorsed by Lombardo, who notably did not appear publicly with the president when he visited Las Vegas earlier this month."
+    },
+    {
+      "source": "src:nevadacurrent-com-139f0b8667",
+      "quote": "Guzmán Fralick has kept up the prominent highlighting of her endorsement by Republican Gov. Joe Lombardo."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "No announcement by Gov. Joe Lombardo or his campaign was found (joelombardofornv.com search for 'Fralick' returned nothing), and the candidate's site adrianafornevada.com was unreadable on 2026-11-28, so the endorsement is cited to The Nevada Independent's general election guide and two Nevada Current reports."
+}
