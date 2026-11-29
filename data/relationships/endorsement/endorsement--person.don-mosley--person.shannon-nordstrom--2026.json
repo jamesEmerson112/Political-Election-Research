@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.don-mosley--person.shannon-nordstrom--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:shannon-nordstrom",
+  "endorser": "person:don-mosley",
+  "citations": [
+    {
+      "source": "src:shannonnordstrom-com-3798c2e800",
+      "quote": "Her ability to listen to diverse perspectives, analyze complex issues, and work collaboratively to find solutions makes her the ideal public servant to represent our City’s Ward 2.",
+      "locator": "Endorsement quotes, Don Mosley (Eighth Judicial District Court Judge, Ret.)"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

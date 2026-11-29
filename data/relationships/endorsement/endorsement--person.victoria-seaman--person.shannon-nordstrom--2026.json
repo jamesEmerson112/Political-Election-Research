@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.victoria-seaman--person.shannon-nordstrom--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:shannon-nordstrom",
+  "endorser": "person:victoria-seaman",
+  "citations": [
+    {
+      "source": "src:shannonnordstrom-com-3798c2e800",
+      "quote": "That is why I am proud to endorse Shannon Nordstrom to replace me on the Council.",
+      "locator": "Endorsement quotes, Victoria Seaman"
+    },
+    {
+      "source": "src:nevadacurrent-com-7488efdd7f",
+      "quote": "Nordstrom has been endorsed by former Ward 2 City Councilwoman Victoria Seaman.",
+      "locator": "Meet the candidates"
+    },
+    {
+      "source": "src:thenevadaindependent-com-203a8b55bb",
+      "quote": "She's been endorsed by Seaman, former Republican County Commissioner Bruce Woodbury, Michelle R. Jotz, former chairperson of the Las Vegas Metro Police Managers and Supervisors Association as well as several local legal professionals.",
+      "locator": "The candidates"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
