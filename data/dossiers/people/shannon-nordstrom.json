@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:shannon-nordstrom",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "simplify-permitting-process",
+        "as_of": "2026-09-29",
+        "issue": "housing",
+        "summary": "Said the city's permitting process should be overhauled and simplified, with shorter steps, so developers can build housing faster and at lower cost, the Nevada Current reported; her campaign site lists the planning and permitting process among her top three issues.",
+        "title": "Overhaul and simplify the city permitting process",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Nordstrom said the City of Las Vegas could tackle housing shortages and affordability by overhauling and simplifying the permitting process so housing developers can navigate permitting with ease and shorten their building timeframe.",
+            "locator": "Housing"
+          },
+          {
+            "source": "src:nevadacurrent-com-a23c7e08ac",
+            "quote": "Norstrom said the permitting process in the City of Las Vegas needs to be overhauled and simplified so businesses and property owners can navigate permitting with ease.",
+            "locator": "Shannon Nordstrom section"
+          },
+          {
+            "source": "src:shannonnordstrom-com-be494f5f1c",
+            "quote": "From the large variety of issues that have been discussed, the top three issues conveyed to her so far are (1) Public Safety, which includes making sure our first responders are funded and have what they need to do their jobs, along with other public safety issues that vary from neighborhood to neighborhood; (2) the planning and permitting process; and (3) keeping Las Vegas a business-friendly environment.",
+            "locator": "Home page"
+          }
+        ]
+      },
+      {
+        "id": "increase-police-first-responder-funding",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said she would advocate for increased funding for the Las Vegas Metropolitan Police Department and first responders, the Nevada Current reported.",
+        "title": "More funding for Metro police and first responders",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Both McCarthy and Nordstrom said they would advocate for increased funding for the Las Vegas Metro Police Department and first responders to further support public safety.",
+            "locator": "Public Safety"
+          }
+        ]
+      },
+      {
+        "id": "neighborhood-public-safety-needs",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said she would address public safety neighborhood by neighborhood, including streetlight and fire hydrant maintenance, security at public parks and emergency preparedness, the Nevada Current reported.",
+        "title": "Neighborhood-by-neighborhood public safety: streetlights, hydrants, park security",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Nordstrom said she would like to tackle public safety needs on a neighborhood to neighborhood basis, adding that some areas require better maintenance of streetlights and fire hydrants, others more security enforcement at public parks, and others emergency preparedness.",
+            "locator": "Public Safety"
+          }
+        ]
+      },
+      {
+        "id": "no-new-city-charter-schools",
+        "as_of": "2026-09-29",
+        "issue": "education",
+        "summary": "Said she would not consider creating more city charter schools until the city's reserve fund is fully funded and City Hall vacancies are filled, the Nevada Current reported.",
+        "title": "No new city charter schools until reserves are funded",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "“I wouldn’t entertain the possibility of creating any more city charter schools again, unless and until our reserve fund is fully funded, and those vacancies at City Hall have been filled,” Nordstrom said.",
+            "locator": "Charter schools"
+          }
+        ]
+      },
+      {
+        "id": "closest-unit-dispatch",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said the city-county interlocal agreement should be reviewed and favored dispatching the closest available unit regardless of city or county boundaries, the Nevada Current reported.",
+        "title": "Dispatch the closest unit across city and county lines",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Both candidates favored dispatching the closest available unit, regardless of city or county boundaries.",
+            "locator": "Public Safety"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, plans",
+        "where": "shannonnordstrom.com Home, Qualifications and Fresh Start pages (no separate issues page; /community-voices returns 404)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate proposals",
+        "where": "Nevada Current 2026-04-15 and 2026-09-29; The Nevada Independent 2026-09-29 (survey tool not readable as text)"
+      }
+    ]
+  }
+}
