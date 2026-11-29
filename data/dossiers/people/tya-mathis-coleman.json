@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tya-mathis-coleman",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Mathis-Coleman; Mathis-Coleman ethics",
+        "where": "Nevada Current site search (?s=Mathis-Coleman, ?s=Mathis-Coleman+ethics)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mathis-Coleman treasurer race coverage",
+        "where": "The Nevada Independent site search (search?q=Mathis-Coleman)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mathis-Coleman (one 2019 result on CCSD teacher vacancies)",
+        "where": "KNPR site search (search?q=Mathis-Coleman)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "treasurer, Mathis-Coleman",
+        "where": "Las Vegas Sun article sitemaps for April, May, September, October and November 2026 (site search returned HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "opponent's allegations (a contribution from former councilman Ricki Barlow, ethics complaints filed by Morgun Sholty with the Nevada Commission on Ethics, use of CCSD resources for nonprofits); not recorded: campaign claims with no independent publisher or official finding found",
+        "where": "drewfornevada.com press releases of Oct. 6, Oct. 23 and Oct. 28, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "findings on the complaints: none shown on the home page; the opinion database was not searched; a filed complaint is not itself a finding",
+        "where": "ethics.nv.gov home page (Commission on Ethics)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: nvsos.gov blocked here (bot check)",
+        "where": "Nevada Secretary of State campaign finance filings"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: host blocked (HTTP 403)",
+        "where": "www.reviewjournal.com"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
