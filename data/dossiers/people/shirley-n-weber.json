@@ -1,6 +1,251 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:shirley-n-weber",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fine-for-late-contribution-reports-2014-assembly-campaign",
+        "date": "2018-03-22",
+        "resolution": {
+          "date": "2018-03",
+          "summary": "Her campaign spokesman told KPBS (inewsource) that the campaign committee had paid the $4,000 fine.",
+          "citations": [
+            {
+              "source": "src:kpbs-org-c814dffd0a",
+              "quote": "Kocurek said Weber’s campaign committee has paid the $4,000 fine."
+            }
+          ]
+        },
+        "response": {
+          "date": "2018-03-28",
+          "summary": "KPBS (inewsource) reported that Weber declined through a spokesman to be interviewed, and that her campaign spokesman, Joe Kocurek, called the filing errors mistakes that would not happen again, saying the campaign acknowledged they were errors.",
+          "citations": [
+            {
+              "source": "src:kpbs-org-c814dffd0a",
+              "quote": "Through a spokesman, Weber declined to be interviewed about the fines. Her campaign spokesman, Joe Kocurek, called the campaign finance filing errors mistakes that won’t happen again."
+            },
+            {
+              "source": "src:kpbs-org-c814dffd0a",
+              "quote": "“We acknowledge that these were errors on our part,” Kocurek said."
+            }
+          ]
+        },
+        "summary": "The Fair Political Practices Commission's March 2018 enforcement decisions list a $4,000 fine against Weber, her candidate-controlled committee Dr. Weber for Assembly 2014, and its treasurer, Xavier Martinez, for failing to timely file one $5,000 Report and five 24-Hour Reports, a matter that arose from a Franchise Tax Board audit. KPBS (inewsource) reported that the commission found the violations were out of negligence rather than malice.",
+        "title": "Fine for late contribution reports, 2014 Assembly campaign",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-d2a528b2d8",
+            "quote": "This matter arose from an audit performed by the Franchise Tax Board’s Political Reform Audit Program.",
+            "locator": "Campaign Non-Filer, FPPC No. 16/038"
+          },
+          {
+            "source": "src:fppc-ca-gov-d2a528b2d8",
+            "quote": "Dr. Weber for Assembly 2014 was her candidate-controlled committee. Xavier Martinez was the Committee’s treasurer.",
+            "locator": "Campaign Non-Filer, FPPC No. 16/038"
+          },
+          {
+            "source": "src:fppc-ca-gov-d2a528b2d8",
+            "quote": "The Committee, Weber, and Martinez failed to timely file one $5,000 Report, in violation of Government Code Section 85309, subdivision (c) (1 count); and failed to timely file five 24-Hour Reports, in violation of Government Code Sections 84203 and 85309, subdivision (a) (1 count). Fine: $4,000.",
+            "locator": "Campaign Non-Filer, FPPC No. 16/038"
+          },
+          {
+            "source": "src:kpbs-org-c814dffd0a",
+            "quote": "In Weber’s case, the commission found the violations were out of negligence rather than malice."
+          }
+        ]
+      },
+      {
+        "id": "warning-letter-for-a-late-behested-payment-report",
+        "date": "2021-06-21",
+        "resolution": {
+          "date": "2021-06-21",
+          "summary": "The Enforcement Division closed the case with the warning letter rather than a fine, citing the relatively low payment amount, that she filed the outstanding report before being contacted, and no prior enforcement history.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-b4c8c98ab8",
+              "quote": "However, mitigating factors exist such that the Enforcement Division has decided to close this case with this warning letter rather than issue a fine. The payment amount was relatively low, you filed the outstanding report before you were contacted by the Enforcement Division, and you have no prior Enforcement history.",
+              "locator": "p. 1"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "FPPC warning letter and stipulation for FPPC No. 2021-00333 (fppc.ca.gov): neither records a statement from Weber"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Shirley Weber behested payment",
+              "where": "FPPC search, Case Resolutions and Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Shirley Weber\")"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Weber behested; Shirley Weber FPPC",
+              "where": "CalMatters archive (calmatters.org WordPress search): only the October 2024 summary of officeholders' past violations, with no comment from Weber on this matter"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "FPPC, behested payment, warning letter",
+              "where": "Campaign site drshirleyweber.com (home and In the Media pages; /news returns 404)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Weber FPPC behested payment",
+              "where": "x.com/DrShirleyWeber (HTTP 403, not readable here)"
+            },
+            {
+              "date": "2026-11-09",
+              "query": "Shirley Weber behested payment Salesforce $15,000 Legislative Black Caucus Policy Institute warning letter",
+              "where": "Web search (2026-11-09 pass; results showed only FPPC records, no news coverage or statement from Weber)"
+            }
+          ]
+        },
+        "summary": "In a June 21, 2021 warning letter, the Fair Political Practices Commission's Enforcement Division found that Weber did not file a behested payment report (Form 803) within 30 days after Salesforce made a $15,000 payment at her behest to the California Legislative Black Caucus Policy Institute on October 29, 2020. The matter came from a referral by the Commission's Administration Division.",
+        "title": "Warning letter for a late behested payment report",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-b4c8c98ab8",
+            "quote": "the Enforcement Division received a referral from the Commission’s Administration Division that alleged you failed to timely file a behested payment report (Form 803) after Salesforce made a payment of $15,000, at your behest, to the California Legislative Black Caucus Policy Institute.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-b4c8c98ab8",
+            "quote": "Specifically, we found that the $15,000 payment referenced above, made at your behest on October 29, 2020, triggered behested payment reporting obligations under the Act.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-b4c8c98ab8",
+            "quote": "Your actions violated the Act because you failed to timely file a behested payment report (Form 803) within 30 days of the date of the payment.",
+            "locator": "p. 1"
+          }
+        ]
+      },
+      {
+        "id": "600-penalty-for-a-late-behested-payment-report",
+        "resolution": {
+          "summary": "The stipulation form sets a total penalty of $600 and states that the respondent acknowledges the violation and has paid the penalty; the copy posted online leaves the signature and order dates blank.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-e79d939abb",
+              "quote": "I acknowledge that the violation(s) of the Political Reform Act described above have occurred",
+              "locator": "page 1, statement by respondent"
+            },
+            {
+              "source": "src:fppc-ca-gov-e79d939abb",
+              "quote": "I have paid the\namount of the penalty described above.",
+              "locator": "page 1, statement by respondent"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "FPPC warning letter and stipulation for FPPC No. 2021-00333 (fppc.ca.gov): neither records a statement from Weber"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Shirley Weber behested payment",
+              "where": "FPPC search, Case Resolutions and Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Shirley Weber\")"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Weber behested; Shirley Weber FPPC",
+              "where": "CalMatters archive (calmatters.org WordPress search): only the October 2024 summary of officeholders' past violations, with no comment from Weber on this matter"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "FPPC, behested payment, warning letter",
+              "where": "Campaign site drshirleyweber.com (home and In the Media pages; /news returns 404)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Weber FPPC behested payment",
+              "where": "x.com/DrShirleyWeber (HTTP 403, not readable here)"
+            },
+            {
+              "date": "2026-11-09",
+              "query": "Shirley Weber behested payment Salesforce $15,000 Legislative Black Caucus Policy Institute warning letter",
+              "where": "Web search (2026-11-09 pass; results showed only FPPC records, no news coverage or statement from Weber)"
+            }
+          ]
+        },
+        "summary": "A Fair Political Practices Commission Streamline Program stipulation for a late behested payment report (Form 803), posted with FPPC No. 2021-00333 and naming Weber as an Assembly member, sets a $600 penalty; its one listed count names Sea World as the payor. CalMatters reported in October 2024 that Weber was fined $600 for late behested payment reporting.",
+        "title": "$600 penalty for a late behested payment report",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-e79d939abb",
+            "quote": "Behested Payment Report Late Filer\n(Streamline Program)",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-e79d939abb",
+            "quote": "2021-00333\nShirley N. Weber\nAssembly Member\n$600",
+            "locator": "page 1 (case number, respondent, position and total penalty as filled in on the form)"
+          },
+          {
+            "source": "src:fppc-ca-gov-e79d939abb",
+            "quote": "7/21/2019 10/9/2019 Sea World $107,275/sponsor of recognition ceremony $600",
+            "locator": "page 3, Tier Two description of violation (columns: report due date, date filed, payor, reportable activity, penalty)"
+          },
+          {
+            "source": "src:calmatters-org-908cbede7f",
+            "quote": "Secretary of State Shirley Weber  was similarly  fined  $600 for late behested payment reporting."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "Shirley Weber FPPC stipulation OR warning letter",
+        "where": "FPPC enforcement decisions, stipulations and warning letters (fppc.ca.gov), via web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Shirley Weber Secretary of State criticism Cal-Access campaign finance delays lawsuit",
+        "where": "Web search (CalMatters, LAist, KPBS, inewsource, GovTech, court sites)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Shirley Weber 2026 secretary of state race criticism Wagner",
+        "where": "Web search (CalMatters, LAist, KPBS, inewsource, SF Examiner)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "California State Auditor report Secretary of State office Weber audit findings",
+        "where": "Web search for California State Auditor reports on the Secretary of State's office (auditor.ca.gov index)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Cal-Access replacement delays Weber",
+        "where": "Cal-Access replacement delays: CalMatters (2024-04-03) and its republications on LAist and GovTech Insider found; a single original publisher and no official finding against Weber, so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Shirley Weber: stipulations FPPC No. 16/038 (recorded) and FPPC No. 21/333 (recorded); other results are other Webers or list her only as a contribution recipient",
+        "where": "FPPC search, Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Shirley Weber\", 26 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Shirley Weber: warning letter FPPC No. 2021-00333 (recorded); other results are other Webers or her staff",
+        "where": "FPPC search, Case Resolutions without fine (searchTerm \"Shirley Weber\", 26 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Shirley Weber FPPC; Weber behested (found CalMatters' October 2024 summary of officeholders' past FPPC violations)",
+        "where": "CalMatters archive (calmatters.org WordPress search)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
