@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:katherine-katie-duncan",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: conviction, investigation, ethics, lawsuit, criticism",
+        "where": "Nevada Current, Nov. 5, 2024 ('Could a formerly incarcerated lawmaker reshape justice policy in the NV Legislature?') and May 15, 2026 AD6 primary preview (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: conviction, investigation, criticism",
+        "where": "The Nevada Independent 2026 primary and general voter guides, State Assembly District 6 entries (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: criticism, controversy",
+        "where": "Las Vegas Sun / Las Vegas Weekly 2026 primary and general endorsement editorials, Assembly District 6 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Duncan, Jackson: controversy",
+        "where": "Las Vegas Review-Journal 2010, 2011 and 2020 articles on Duncan's earlier campaigns and 2026 voter guide (cached copies, opened; reviewjournal.com itself returns 403 here)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson: censure, ethics or discipline actions; none listed",
+        "where": "Nevada Legislature 2025 Assembly History, Final Volume (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "court records, ethics complaints, campaign finance penalties for Jackson or Duncan: not searched",
+        "where": "web search (not available: this session's web search budget was used up), nvcourts.gov (403) and nvsos.gov (bot check)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Duncan: controversy, conviction",
+        "where": "duncanfornevada.com home, about and issues pages; iVoterGuide profile 94958 (answers 'No.' to felony conviction and sexual misconduct questions)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
