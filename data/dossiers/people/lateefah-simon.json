@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lateefah-simon",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "16 priority headings (Public Safety ... Building a Care Economy); each \"VIEW MORE\" blurb in the page is template placeholder text (\"Write a short blurb about an issue your campaign is highlighting.\"), so no proposal is stated",
+        "where": "lateefahsimon.com/priorities (campaign site, opened; page source checked)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "will, plan, propose: biography and links to news articles only; no proposal for the 2027-28 term",
+        "where": "lateefahsimon.com home, /about and /news (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "an SF Chronicle 2024 endorsement summary describes a 2024 campaign idea (shelters in empty government buildings); a newspaper description from the prior cycle, not recorded",
+        "where": "lateefahsimon.com news list items (embedded summaries of outside articles, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "CA-12: not covered",
+        "where": "calmatters.org/california-voter-guide-2026/us-house/ (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "debate statements: the opponent's campaign says Simon declined League of Women Voters debates; no debate transcript found",
+        "where": "jamiejoyce.com/blog/2026/9/21/the-incumbent-refuses-to-debate (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lateefah Simon (not reachable from the research environment: HTTP 403)",
+        "where": "ballotpedia.org (candidate survey)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
