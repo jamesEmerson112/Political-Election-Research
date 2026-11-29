@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3429",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-06-09",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-02b56c41bb",
+        "quote": "<actionDate>2026-06-08</actionDate>\n<actionTime>16:03:17</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3945-3946)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-02b56c41bb",
+        "quote": "<latestAction>\n<actionDate>2026-06-09</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Foreign Relations.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To establish an inter-parliamentary dialogue to facilitate closer cooperation between the United States, Japan, and the Republic of Korea on shared interests and values.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-02b56c41bb",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<titleTypeCode>6</titleTypeCode>\n<title>To establish an inter-parliamentary dialogue to facilitate closer cooperation between the United States, Japan, and the Republic of Korea on shared interests and values.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "US-Japan-ROK Trilateral Cooperation Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-02b56c41bb",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>US-Japan-ROK Trilateral Cooperation Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

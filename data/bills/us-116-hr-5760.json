@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-5760",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2020-09-30",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0a7c1b7e9c",
+        "quote": "<actionDate>2020-09-29</actionDate>\n<actionTime>17:01:03</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-0a7c1b7e9c",
+        "quote": "<latestAction>\n<actionDate>2020-09-30</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To provide for a comprehensive interdisciplinary research, development, and demonstration initiative to strengthen the capacity of the energy sector to prepare for and withstand cyber and physical attacks, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0a7c1b7e9c",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<title>To provide for a comprehensive interdisciplinary research, development, and demonstration initiative to strengthen the capacity of the energy sector to prepare for and withstand cyber and physical attacks, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Grid Security Research and Development Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0a7c1b7e9c",
+        "quote": "<titleType>Display Title</titleType>\n<title>Grid Security Research and Development Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

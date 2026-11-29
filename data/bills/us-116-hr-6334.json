@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-6334",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2020-11-30",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e486aac293",
+        "quote": "<actionDate>2020-11-18</actionDate>\n<actionTime>12:51:10</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.(text: CR H5880-5881)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-e486aac293",
+        "quote": "<latestAction>\n<actionDate>2020-11-30</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Foreign Relations.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To authorize United States participation in the Coalition for Epidemic Preparedness Innovations, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e486aac293",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<title>To authorize United States participation in the Coalition for Epidemic Preparedness Innovations, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Securing America From Epidemics Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e486aac293",
+        "quote": "<titleType>Display Title</titleType>\n<title>Securing America From Epidemics Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

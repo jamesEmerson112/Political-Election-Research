@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-2118",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2021-07-21",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3a1a9f2674",
+        "quote": "<actionDate>2021-07-20</actionDate>\n<actionTime>16:45:03</actionTime>\n<text>Passed/agreed to in House: Pursuant to section 7 of H. Res. 535, and the motion offered by Mr. Hoyer, the following bills passed under suspension of the rules: H.R. 678; H.R. 1036; H.R. 1079, as amended; H.R. 1158; H.R. 1250; H.R. 1754; H.R. 1833, as amended; H.R. 1850; H.R. 1871; H.R. 1877, as amended; H.R. 1893; H.R. 1895; H.R. 2118; H.R. 2795, as amended; H.R. 2928; H.R. 2980, as amended; H.R. 3003; H.R. 3138, as amended; H.R. 3223; H.R. 3263; and H.R. 3264; and the following resolutions were agreed to under suspension of the rules: H. Res. 277; and H. Res. 294.(consideration: CR H3715-3730; text: CR H3721)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-3a1a9f2674",
+        "quote": "<latestAction>\n<actionDate>2021-07-21</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Foreign Relations.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To authorize United States participation in the Coalition for Epidemic Preparedness Innovations, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3a1a9f2674",
+        "quote": "<titleType>Official Title as Introduced</titleType>\n<title>To authorize United States participation in the Coalition for Epidemic Preparedness Innovations, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Securing America From Epidemics Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3a1a9f2674",
+        "quote": "<titleType>Display Title</titleType>\n<title>Securing America From Epidemics Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

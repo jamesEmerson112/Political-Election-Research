@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-116-hr-5760--sponsored--2020-02-05",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "sponsored",
+  "bill": "us-116-hr-5760",
+  "cycle": 2026,
+  "date": "2020-02-05",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-0a7c1b7e9c",
+      "quote": "<sponsors>\n<item>\n<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-7]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-0a7c1b7e9c",
+      "quote": "<introducedDate>2020-02-05</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-0a7c1b7e9c",
+      "quote": "<actionDate>2020-09-29</actionDate>\n<actionTime>17:01:03</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

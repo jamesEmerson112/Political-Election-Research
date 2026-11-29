@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-117-hr-2118--sponsored--2021-03-23",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "sponsored",
+  "bill": "us-117-hr-2118",
+  "cycle": 2026,
+  "date": "2021-03-23",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-3a1a9f2674",
+      "quote": "<sponsors>\n<item>\n<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-7]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-3a1a9f2674",
+      "quote": "<introducedDate>2021-03-23</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-3a1a9f2674",
+      "quote": "<actionDate>2021-07-20</actionDate>\n<actionTime>16:45:03</actionTime>\n<text>Passed/agreed to in House: Pursuant to section 7 of H. Res. 535, and the motion offered by Mr. Hoyer, the following bills passed under suspension of the rules: H.R. 678; H.R. 1036; H.R. 1079, as amended; H.R. 1158; H.R. 1250; H.R. 1754; H.R. 1833, as amended; H.R. 1850; H.R. 1871; H.R. 1877, as amended; H.R. 1893; H.R. 1895; H.R. 2118; H.R. 2795, as amended; H.R. 2928; H.R. 2980, as amended; H.R. 3003; H.R. 3138, as amended; H.R. 3223; H.R. 3263; and H.R. 3264; and the following resolutions were agreed to under suspension of the rules: H. Res. 277; and H. Res. 294.(consideration: CR H3715-3730; text: CR H3721)</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

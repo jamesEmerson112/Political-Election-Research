@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ami-bera--us-119-hr-3429--sponsored--2025-05-15",
+  "type": "legislative_action",
+  "person": "person:ami-bera",
+  "action": "sponsored",
+  "bill": "us-119-hr-3429",
+  "cycle": 2026,
+  "date": "2025-05-15",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-02b56c41bb",
+      "quote": "<sponsors>\n<item>\n<bioguideId>B001287</bioguideId>\n<fullName>Rep. Bera, Ami [D-CA-6]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-02b56c41bb",
+      "quote": "<introducedDate>2025-05-15</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-02b56c41bb",
+      "quote": "<actionDate>2026-06-08</actionDate>\n<actionTime>16:03:17</actionTime>\n<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3945-3946)</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
