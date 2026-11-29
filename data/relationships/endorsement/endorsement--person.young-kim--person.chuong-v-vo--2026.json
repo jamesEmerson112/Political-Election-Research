@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.young-kim--person.chuong-v-vo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:chuong-v-vo",
+  "endorser": "person:young-kim",
+  "citations": [
+    {
+      "source": "src:vo4congress-com-aa4c158017",
+      "quote": "CHUONG IS BUILDING A STRONG COALITION OF SUPPORTERS INCLUDING:",
+      "locator": "Supporters section heading"
+    },
+    {
+      "source": "src:vo4congress-com-aa4c158017",
+      "quote": "Young Kim U.S. Representative, CA-40",
+      "locator": "Supporters, Congress & State Legislature"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.republican-party-of-orange-county--person.chuong-v-vo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:chuong-v-vo",
+  "endorser": "org:republican-party-of-orange-county",
+  "citations": [
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "OFFICIAL REPUBLICAN VOTER GUIDE",
+      "locator": "guide header"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "PEDRO ANTONIO CASAS VOTE REPUBLICAN MITCH CLEMMONS VOTE REPUBLICAN CHUONG VO",
+      "locator": "Federal Offices, fifth entry"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "United States Congress, 38th District United States Congress, 40th District United States Congress, 41st District United States Congress, 42nd District United States Congress, 45th District",
+      "locator": "Federal Offices district labels, in the same order (fifth label: 45th District)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
