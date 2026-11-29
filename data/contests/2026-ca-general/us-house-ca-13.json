@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-13",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 13",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:adam-gray",
+      "ballot_designation": "United States Representative/Educator",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Adam Gray Democratic\nUnited States Representative/Educator",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 13"
+        },
+        {
+          "source": "src:clerk-house-gov-19e6f62812",
+          "quote": "California (CA) – 13th, Democrat",
+          "locator": "Member profile header for Adam Gray"
+        }
+      ]
+    },
+    {
+      "person": "person:kevin-lincoln",
+      "ballot_designation": "Small Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Kevin Lincoln Republican\nSmall Business Owner",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 13"
+        },
+        {
+          "source": "src:clerk-house-gov-19e6f62812",
+          "quote": "California (CA) – 13th, Democrat",
+          "locator": "Member profile header: the current holder of California's 13th district seat is Adam Gray, another person"
+        }
+      ]
+    }
+  ],
+  "district": 13,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
