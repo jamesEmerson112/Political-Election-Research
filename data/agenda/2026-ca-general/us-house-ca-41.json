@@ -12,6 +12,34 @@
       "name": "Mitch Clemmons"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-41|legislation|person:mitch-clemmons",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Mitch Clemmons",
+          "where": "Secretary of State certified list of candidates, General Election November 3, 2026, U.S. Representative District 41 (ballot designation \"Plumbing Contractor\"; no incumbency or legislative office shown)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography, offices held",
+          "where": "campaign site electmitchclemmons.com home page and its WordPress pages listing (/, /home, /contact, /volunteer, /accessibility, /privacy-policy): describes him as a plumber and small-business owner; no legislative office named"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Mitch Clemmons\" congress 41st district; \"Clemmons\" endorsed congress 41st Whittier Republican 2026",
+          "where": "web search (results were reference works and voter guides; a reference-work lead says he ran unsuccessfully for State Senate District 30 in 2022, which is not a legislative office held)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "offices held",
+          "where": "person record people/mitch-clemmons.json offices_held (empty, with its own search log of the certified list, FEC Form 2 statements of candidacy and the campaign site)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
