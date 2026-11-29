@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.crime-survivors-pac--person.young-kim--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:young-kim",
+  "endorser": "org:crime-survivors-pac",
+  "citations": [
+    {
+      "source": "src:youngkimforcongress-com-b746d4f50a",
+      "quote": "Crime Survivors PAC",
+      "locator": "Endorsements page, Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

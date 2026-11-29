@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.armenian-national-committee-of-america-western-region--person.young-kim--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:young-kim",
+  "endorser": "org:armenian-national-committee-of-america-western-region",
+  "citations": [
+    {
+      "source": "src:youngkimforcongress-com-b746d4f50a",
+      "quote": "Armenian National Committee of America – Western Region",
+      "locator": "Endorsements page, Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.association-of-orange-county-deputy-sheriffs--person.young-kim--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:young-kim",
+  "endorser": "org:association-of-orange-county-deputy-sheriffs",
+  "citations": [
+    {
+      "source": "src:youngkimforcongress-com-b746d4f50a",
+      "quote": "Organizations Orange County Professional Firefighters Association, IAFF Local 3631 Association of Orange County Deputy Sheriffs",
+      "locator": "Endorsements page, Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
