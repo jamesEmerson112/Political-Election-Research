@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.gil-cisneros--person.linda-sanchez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:linda-sanchez",
+  "endorser": "person:gil-cisneros",
+  "citations": [
+    {
+      "source": "src:voteforlinda-com-e6e5a4e489",
+      "quote": "Gil Cisneros, U.S. Representative",
+      "locator": "United States Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

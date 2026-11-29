@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.hakeem-jeffries--person.linda-sanchez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:linda-sanchez",
+  "endorser": "person:hakeem-jeffries",
+  "citations": [
+    {
+      "source": "src:voteforlinda-com-ba7d4ce73c",
+      "quote": "I strongly endorse Linda Sánchez and look forward to serving with her when Democrats take back the majority and put an end to the extreme MAGA agenda threatening our country.",
+      "locator": "fourth paragraph, statement attributed to House Democratic Leader Hakeem Jeffries"
+    },
+    {
+      "source": "src:voteforlinda-com-e6e5a4e489",
+      "quote": "Hakeem Jeffries, Democratic Leader",
+      "locator": "United States Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

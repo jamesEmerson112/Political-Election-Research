@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.linda-sanchez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:linda-sanchez",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 41 - Linda Sánchez",
+      "locator": "U.S. Congress"
+    },
+    {
+      "source": "src:voteforlinda-com-108eed01e4",
+      "quote": "The California Democratic Party today announced its endorsement of Congresswoman Linda T. Sánchez’s (D-Whittier) re-election campaign.",
+      "locator": "first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
