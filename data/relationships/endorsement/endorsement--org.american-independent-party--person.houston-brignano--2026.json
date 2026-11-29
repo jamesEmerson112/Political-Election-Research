@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.american-independent-party--person.houston-brignano--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:houston-brignano",
+  "endorser": "org:american-independent-party",
+  "citations": [
+    {
+      "source": "src:lavote-gov-0c32143f7a",
+      "quote": "United States Representative American Independent Candidates District Jay Obernolte 23 Sam Gallucci 26 Jason Gibbs 27 April A. Verlato 28 Laura Friedman 30 Eric Ching 31 Larry Thompson 32 Mike Cargile 35 Houston Brignano 36",
+      "locator": "Party Endorsements for Voter-Nominated Offices, United States Representative, American Independent"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
