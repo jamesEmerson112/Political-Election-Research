@@ -1,0 +1,183 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:aaron-d-ford",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "limit-corporate-investor-home-purchases",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will limit the number of homes corporate investors can buy each year, create a corporate landlord registry, and work to give tenants the first chance to buy a home before it is sold.",
+        "title": "Limit corporate investor purchases of single-family homes",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-8caeffb143",
+            "quote": "As Governor, Ford will put Nevadan families ahead of Wall Street profits and work to give tenants the first chance to purchase a home before it’s sold. He will limit the number of homes corporate investors can buy each year and increase transparency around corporate ownership by creating a corporate landlord registry."
+          }
+        ]
+      },
+      {
+        "id": "prohibit-algorithmic-rent-pricing",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will sign legislation prohibiting landlords from setting rents with software and algorithms designed to keep rent prices high.",
+        "title": "Prohibit algorithmic rent pricing",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-8caeffb143",
+            "quote": "As Governor, Ford will sign legislation to prohibit landlords from price fixing by using software and algorithms designed to keep rent prices high."
+          }
+        ]
+      },
+      {
+        "id": "cap-security-deposits-at-one-months-rent",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will cap residential security deposits at the equivalent of one month's rent.",
+        "title": "Cap security deposits at one month's rent",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-8caeffb143",
+            "quote": "As Governor, Ford will cap security deposits at the equivalent of (1) month’s rent, bringing Nevada on par with states like Alabama and Kansas."
+          }
+        ]
+      },
+      {
+        "id": "ban-rental-junk-fees",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will ban rental fees not tied to real, measurable costs.",
+        "title": "Ban rental fees not tied to measurable costs",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-8caeffb143",
+            "quote": "As Governor, Ford will go even further to protect renters by banning extraneous “junk fees” not tied to real, measurable costs."
+          }
+        ]
+      },
+      {
+        "id": "down-payment-assistance-refundable-tax-credits",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will increase funding for down payment assistance for first-time homebuyers, teachers, first responders, military families and veterans, using refundable tax credits.",
+        "title": "Down payment assistance through refundable tax credits",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-8caeffb143",
+            "quote": "As Governor, Ford will bolster funding for down payment assistance for first-time homebuyers, teachers, first responders, military families, and veterans using refundable tax credits."
+          }
+        ]
+      },
+      {
+        "id": "halt-mandatory-residential-demand-charges",
+        "as_of": "2026-11-28",
+        "issue": "energy",
+        "summary": "Says he will stop the mandatory daily demand charge on residential customers that energy regulators upheld for NV Energy, and appoint Public Utilities Commission members tasked with lowering utility costs.",
+        "title": "Halt NV Energy's mandatory residential demand charge",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-c22add962f",
+            "quote": "Halt mandatory demand charges: Energy regulators recently upheld NV Energy’s move to implement a daily demand rate, which would make the company the first investor-owned utility in the country to apply a mandatory demand charge on its residential customers."
+          },
+          {
+            "source": "src:fordfornevada-com-c22add962f",
+            "quote": "As Governor, Ford will put a stop to it."
+          },
+          {
+            "source": "src:fordfornevada-com-c22add962f",
+            "quote": "As Governor, Ford will appoint members to the Public Utilities Commission who are tasked with lowering utility costs for working families in Nevada."
+          }
+        ]
+      },
+      {
+        "id": "pause-data-center-tax-abatements-pending-audit",
+        "as_of": "2026-11-28",
+        "issue": "technology",
+        "summary": "Says he will pause new tax abatements for data centers while the Governor's Office of Economic Development audits whether data centers delivered on their commitments.",
+        "title": "Pause new data center tax abatements pending audits",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-ced67d1d6d",
+            "quote": "Ford will pause new tax abatements for data centers while his Governor’s Office of Economic Development (GOED) audits data centers to verify if they’ve delivered on their commitments."
+          }
+        ]
+      },
+      {
+        "id": "statewide-evaporative-cooling-ban-for-data-centers",
+        "as_of": "2026-11-28",
+        "issue": "technology",
+        "summary": "Says he will extend Southern Nevada's ban on evaporative cooling statewide and require data centers to use technologies such as closed-loop water systems.",
+        "title": "Extend the evaporative cooling ban statewide",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-ced67d1d6d",
+            "quote": "Ford will extend Southern Nevada’s ban on evaporative cooling statewide, and require data centers to utilize the latest technologies, including but not limited to closed loop water systems."
+          }
+        ]
+      },
+      {
+        "id": "medical-debt-relief-program",
+        "as_of": "2026-11-28",
+        "issue": "healthcare",
+        "summary": "Says he will address pharmacy benefit manager practices on prescription drug discounts and rebates, and implement a medical debt relief program.",
+        "title": "Medical debt relief program and pharmacy benefit manager practices",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-ed0eda38b3",
+            "quote": "As Governor, Ford will address predatory practices by Pharmacy Benefit Managers (PBMs) who pocket profits from prescription drug discounts and rebates instead of passing those savings on to help Nevadans afford their medications."
+          },
+          {
+            "source": "src:fordfornevada-com-ed0eda38b3",
+            "quote": "Ford will also work to relieve medical debt and address causal factors by implementing a debt relief program and by cracking down on price gouging and fraudulent medical billing."
+          }
+        ]
+      },
+      {
+        "id": "universal-school-breakfast-and-lunch",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Says he will guarantee school breakfast and lunch to all Nevada children.",
+        "title": "Free school breakfast and lunch for all children",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-db290f248d",
+            "quote": "As Governor, Aaron Ford will guarantee school breakfast and lunch to all Nevada children."
+          }
+        ]
+      },
+      {
+        "id": "literacy-coaches-in-every-elementary-school",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Says he will support placing literacy coaches in every elementary school statewide.",
+        "title": "Literacy coaches in every elementary school",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-db290f248d",
+            "quote": "Ford will support placing literacy coaches in every elementary school statewide to improve literacy education for early grades and make sure our kids don’t start off on the wrong foot."
+          }
+        ]
+      },
+      {
+        "id": "repeal-right-to-work-law",
+        "as_of": "2026-11-28",
+        "summary": "Says he will repeal Nevada's right-to-work law and support project labor agreements and prevailing wage laws.",
+        "title": "Repeal Nevada's right-to-work law",
+        "citations": [
+          {
+            "source": "src:fordfornevada-com-ae14607968",
+            "quote": "As Governor, he will repeal Nevada’s “right to work for less” law and support policies that grow and protect wages like project labor agreements and prevailing wage laws."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals for the office of Governor",
+        "where": "fordfornevada.com/issues and the issue pages for housing, energy, data centers, education and economic development (the health-care detail page rendered only the home page)"
+      }
+    ]
+  }
+}
