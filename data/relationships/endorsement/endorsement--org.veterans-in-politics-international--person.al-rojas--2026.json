@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.veterans-in-politics-international--person.al-rojas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:al-rojas",
+  "endorser": "org:veterans-in-politics-international",
+  "citations": [
+    {
+      "source": "src:alrojasfornevada-com-f1659ec223",
+      "quote": "Endorsed by Veterans in Politics International",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign Endorsements page (text cached 2026-11-09, read 2026-11-28); the page gives no date for this endorsement; no announcement by the endorser was found."
+}

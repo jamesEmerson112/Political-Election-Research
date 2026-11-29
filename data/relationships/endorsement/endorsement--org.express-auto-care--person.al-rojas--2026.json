@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.express-auto-care--person.al-rojas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:al-rojas",
+  "endorser": "org:express-auto-care",
+  "citations": [
+    {
+      "source": "src:alrojasfornevada-com-f1659ec223",
+      "quote": "Express Auto Care , voted best auto service in Sunrise Manor endorses my Campaign.",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign Endorsements page (text cached 2026-11-09, read 2026-11-28); the page gives no date for this endorsement; no announcement by the endorser was found."
+}
