@@ -73,6 +73,27 @@
           "where": "San Francisco Board of Supervisors meeting minutes (sfgov.legistar.com), all 37 Board meetings with posted minutes, December 2, 2025 to November 3, 2026: no match"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-4|independent_expenditures|person:albert-chow",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "CHOW: no Form 496 row dated after the June 2, 2026 election through the 2026-10-17 cutoff (only rows for the June 2, 2026 election: Affordable SF Now supporting Natalie Gee and GrowSF Supporting Alan Wong for Supervisor 2026)",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), Form 496 rows (form_type F496) filed after 2025-10-01 whose candidate_last_name contains WONG, CHOW or GRECO"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "CHOW: no Form 496 or Form 465 independent expenditure for the November 3, 2026 election",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), all form types filed after 2025-10-01 with candidate_last_name containing the name or district_number 4, grouped by filer, form and support/oppose code"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "third-party committees: \"No third-party committee activity reported\"",
+          "where": "SF Ethics Commission campaign dashboard, November 3, 2026 election, committee page campaign.sfethics.org/elections/2026-11-03/committees/CA1492163.html, section Third-Party Activity Supporting & Opposing"
+        }
+      ]
     }
   ],
   "measures": [],
