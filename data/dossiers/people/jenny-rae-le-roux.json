@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jenny-rae-le-roux",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "public office held; enacted legislation, programs or budgets delivered in government",
+        "where": "jennyraeca.com home page and /issues (business career and CAL DOGE work only; no government office)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "office-holder outcomes",
+        "where": "elections.cdn.sos.ca.gov 2026 general certified list of candidates (ballot designation Entrepreneur/Investor)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Le Roux",
+        "where": "clerk.assembly.ca.gov Assembly Weekly Histories of 2023-11-28, 2024-02-09 and 2024-09-30 (no entries)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "prior offices",
+        "where": "calmatters.org/california-voter-guide-2022/governor/jenny-rae-le-roux/ (2022 profile: candidate for governor and private-sector jobs), as logged in her person record's offices_held search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "CAL DOGE as a government program",
+        "where": "foxnews.com post-primary article (describes CAL DOGE as a private-sector initiative, not a government office), as logged in her person record"
+      }
+    ]
+  }
+}
