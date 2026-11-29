@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:derek-tran",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "ethics, lawsuit, investigation, complaint",
+        "where": "calmatters.org WordPress search for the candidate's name (10 posts on the 2024-2026 House races, Prop. 50 and other topics; none reports such a matter)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "criticism, allegation",
+        "where": "LAist/Capital & Main 2026-10-15 race article (opened): reports policy criticism between the candidates and from an advocacy group, one publisher, not an ethics, legal or conduct matter"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "criticism, allegation",
+        "where": "NBC Los Angeles (2026-10-20 and the primary article), ABC7 primary article, NextShark race article (opened): none reported"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no court, ethics or audit record found in sources reachable here; congress.gov (403), ballotpedia.org (403) not read; web search unavailable in this session",
+        "where": "official records"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements, responses",
+        "where": "derektranforcongress.com/news and tran.house.gov press releases pages 1, 8, 9, 10, 14, 18 (opened)"
+      }
+    ]
+  }
+}
