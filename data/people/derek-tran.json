@@ -29,6 +29,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.S. in Economics-Finance",
+          "institution": "Bentley University",
+          "year": 2003,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.S., Bentley University, Waltham, MA, 2003;",
+              "locator": "California, Representatives, Forty-fifth District, page 37 (PDF page 48)"
+            },
+            {
+              "source": "src:tran-house-gov-e20646a479",
+              "quote": "He received his B.S. in Economics-Finance from Bentley University and a Juris Doctor degree from Glendale University College of Law.",
+              "locator": "About page, third paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "Juris Doctor (J.D.)",
+          "institution": "Glendale University College of Law",
+          "year": 2013,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Glendale University, Glendale, CA, 2013;",
+              "locator": "California, Representatives, Forty-fifth District, page 37 (PDF page 48)"
+            },
+            {
+              "source": "src:tran-house-gov-e20646a479",
+              "quote": "He received his B.S. in Economics-Finance from Bentley University and a Juris Doctor degree from Glendale University College of Law.",
+              "locator": "About page, third paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative and small business owner",
       "citations": [
