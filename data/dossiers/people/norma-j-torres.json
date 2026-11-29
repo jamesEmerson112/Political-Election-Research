@@ -1,0 +1,181 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:norma-j-torres",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fletc-reform-and-improvement-act",
+        "kind": "legislation",
+        "bill": "us-114-hr-3842",
+        "date": "2016-12-16",
+        "summary": "Co-sponsored, as an original cosponsor of Rep. Buddy Carter's bill, H.R. 3842, the Federal Law Enforcement Training Centers Reform and Improvement Act of 2015; it became Public Law 114-285 on December 16, 2016, with no measured outcome recorded as of 2026-11-29.",
+        "title": "Federal Law Enforcement Training Centers Reform and Improvement Act (H.R. 3842)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-87b3f44cae",
+            "quote": "<fullName>Rep. Torres, Norma J. [D-CA-35]</fullName> <firstName>Norma</firstName> <lastName>Torres</lastName> <party>D</party> <state>CA</state> <middleName>J.</middleName> <district>35</district> <sponsorshipDate>2015-10-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-87b3f44cae",
+            "quote": "<fullName>Rep. Carter, Earl L. \"Buddy\" [R-GA-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-87b3f44cae",
+            "quote": "<actionDate>2016-12-16</actionDate> <text>Became Public Law No: 114-285.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "savannas-act",
+        "kind": "legislation",
+        "bill": "us-116-s-227",
+        "date": "2020-10-10",
+        "summary": "Sponsored H.R. 2733, the House version of Savanna's Act, directing the Attorney General to develop law enforcement protocols for missing and murdered Indians; the Senate's S. 227 passed the House by voice vote on September 21, 2020 and became Public Law 116-165 on October 10, 2020, with no measured outcome recorded as of 2026-11-29.",
+        "title": "Savanna's Act (H.R. 2733 / S. 227)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-ae51b8e6c0",
+            "quote": "<sponsors> <item> <bioguideId>T000474</bioguideId> <fullName>Rep. Torres, Norma J. [D-CA-35]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-ae51b8e6c0",
+            "quote": "<title>To direct the Attorney General to review, revise, and develop law enforcement and justice protocols appropriate to address missing and murdered Indians, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-deb5efc992",
+            "quote": "<actionDate>2020-09-21</actionDate> <actionTime>14:03:55</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-deb5efc992",
+            "quote": "<actionDate>2020-10-10</actionDate> <text>Became Public Law No: 116-165.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "ab-706-metro-gold-line-foothill-extension-construction-authority",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-706",
+        "date": "2011-10-07",
+        "summary": "Authored, with principal coauthors in both houses, AB 706, an urgency measure amending Public Utilities Code sections on the Metro Gold Line Foothill Extension Construction Authority; it passed the Senate 40-0 and the Assembly concurred 74-4, and it was chaptered as Chapter 533, Statutes of 2011, with no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 706 (2011): Metro Gold Line Foothill Extension Construction Authority",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 706—Torres (Principal coauthors: Eng, Hagman, and Roger Hernández) (Principal coauthors: Senators Hernandez and Huff). An act to amend Sections 132400, 132410, and 132415 of the Public Utilities Code, relating to the Metro Gold Line Foothill Extension Construction Authority, and declaring the urgency thereof, to take effect immediately.",
+            "locator": "PDF page 495, history of A.B. No. 706"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Sep. 6—Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 2314.).",
+            "locator": "PDF page 495, history of A.B. No. 706"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Sep. 9—Urgency clause adopted. Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 74. Noes 4. Page 3177.).",
+            "locator": "PDF page 495, history of A.B. No. 706"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Oct. 7—Chaptered by Secretary of State − Chapter 533, Statutes of 2011.",
+            "locator": "PDF page 495, history of A.B. No. 706"
+          }
+        ]
+      },
+      {
+        "id": "ab-805-common-interest-developments",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-805",
+        "date": "2012-08-17",
+        "summary": "Authored AB 805, adding a new Part 5 to Division 4 of the Civil Code on common interest developments and repealing the existing Title 6 provisions; it passed the Senate 38-0 and the Assembly concurred 73-0, and it was chaptered as Chapter 180, Statutes of 2012, with no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 805 (2011-12): common interest developments",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 805—Torres. An act to add Part 5 (commencing with Section 4000) to Division 4 of, and to repeal Title 6 (commencing with Section 1350) of Part 4 of Division 2 of, the Civil Code, relating to common interest developments.",
+            "locator": "PDF page 556, history of A.B. No. 805"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Jul. 2—Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 4223.).",
+            "locator": "PDF page 556, history of A.B. No. 805"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Aug. 6—Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 73. Noes 0. Page 5756.).",
+            "locator": "PDF page 556, history of A.B. No. 805"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Aug. 17—Chaptered by Secretary of State − Chapter 180, Statutes of 2012.",
+            "locator": "PDF page 556, history of A.B. No. 805"
+          }
+        ]
+      },
+      {
+        "id": "ab-2552-driving-under-the-influence",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-2552",
+        "date": "2012-09-29",
+        "summary": "Authored AB 2552, amending Vehicle Code sections 23152 and 23153 on driving under the influence of an alcoholic beverage or drug; it passed the Senate 38-0 and the Assembly concurred 76-1, and it was chaptered as Chapter 753, Statutes of 2012, with no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 2552 (2012): driving under the influence of alcohol or drugs",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 2552—Torres. An act to amend and repeal Sections 23152 and 23153 of the Vehicle Code, relating to vehicles.",
+            "locator": "PDF page 1534, history of A.B. No. 2552"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "2552 753 Torres . . . . . . . . . . . . . . Vehicles: driving under the influence: alcoholic beverage or drug. . Sep. 29, 2012",
+            "locator": "PDF page 1785, table of Assembly bills approved by Governor and chaptered—2012"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Aug. 30—Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 5023.).",
+            "locator": "PDF page 1534, history of A.B. No. 2552"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 76. Noes 1. Page 6693.).",
+            "locator": "PDF page 1534, history of A.B. No. 2552"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Sep. 29—Chaptered by Secretary of State − Chapter 753, Statutes of 2012.",
+            "locator": "PDF page 1534, history of A.B. No. 2552"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "titles with signed into law, becomes law, passes, heads to President",
+        "where": "torres.house.gov press releases, all listing pages (January 2015 to November 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, cosponsors, actions, public law",
+        "where": "govinfo.gov BILLSTATUS bulk data for H.R. 3842 (114th), H.R. 3878 (114th), H.R. 2733 (116th), S. 227 (116th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "A.B. No. ...—Torres entries and the table of Assembly bills chaptered",
+        "where": "Assembly Final History 2011-12 Regular Session, Volume 1 (clerk.assembly.ca.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not reachable from the research environment (HTTP 403); the full list of her enacted federal bills was not compiled",
+        "where": "congress.gov and bioguide.congress.gov"
+      }
+    ]
+  }
+}
