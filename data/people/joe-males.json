@@ -3,6 +3,23 @@
   "id": "joe-males",
   "name": "Joe Males",
   "aliases": [],
+  "candidate_profile": {
+    "occupation": {
+      "value": "Mayor Pro Tem, Hemet City Council (District 4)",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Joe Males Republican\nMayor Pro Tem",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 25: ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:hemetca-gov-bc4dd63759",
+          "quote": "Mayor Pro Tem Joe Males (District 4)",
+          "locator": "Page heading"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA25219",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
