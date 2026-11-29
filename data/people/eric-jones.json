@@ -4,6 +4,47 @@
   "name": "Eric Jones",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date, born, birthday, age",
+          "where": "Campaign site ericjones.us: home page and Meet Eric pages (/meet-eric, /meet-eric/story, /meet-eric/family, /meet-eric/business, /meet-eric/nonprofit)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / age (the article gives only his age, 35, not a date)",
+          "where": "CalMatters, 2026-09-29, 'Will California Republicans help a Democrat oust an incumbent?'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / age",
+          "where": "KQED, 'Democrat Eric Jones Advances to Runoff Battle Against Longtime Napa Valley Congressman'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / age",
+          "where": "The Davisite, 2026-04-19, 'Who is Eric Jones, the candidate seeking to unseat Mike Thompson in Congress'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Eric Jones\" congress Napa born Maine Yale Dragoneer",
+          "where": "Web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "blocked: HTTP 403 (Cloudflare) from the research environment",
+          "where": "Napa County candidate statement PDF (napacounty.gov DocumentCenter 41243)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not opened: the host refuses automated requests (403)",
+          "where": "Ballotpedia"
+        }
+      ]
+    },
     "birthplace": {
       "value": "A small town in rural Maine (where he grew up; the sources give no place of birth)",
       "citations": [
