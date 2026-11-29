@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.marni-von-wilpert--sdcity-file-314317--coauthored--undated",
+  "type": "legislative_action",
+  "person": "person:marni-von-wilpert",
+  "action": "coauthored",
+  "bill": "sdcity-file-314317",
+  "cycle": 2022,
+  "citations": [
+    {
+      "source": "src:docs-sandiego-gov-6336c1a01a",
+      "quote": "Or.Dept.: District 7; District 5",
+      "locator": "page 3 (originating departments)"
+    },
+    {
+      "source": "src:marnivonwilpert-com-20f457a2e7",
+      "quote": "Supported immigrant and refugee communities by authoring a Resolution in Support of the Afghan Adjustment Act.",
+      "locator": "About page, A Lifetime of Public Service (the candidate's own claim)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The resolution names Council Districts 7 and 5 as its originating departments; von Wilpert represents District 5."
+}

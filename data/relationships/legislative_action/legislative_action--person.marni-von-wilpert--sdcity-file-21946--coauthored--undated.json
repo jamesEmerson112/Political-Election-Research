@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.marni-von-wilpert--sdcity-file-21946--coauthored--undated",
+  "type": "legislative_action",
+  "person": "person:marni-von-wilpert",
+  "action": "coauthored",
+  "bill": "sdcity-file-21946",
+  "cycle": 2025,
+  "citations": [
+    {
+      "source": "src:sandiego-gov-f418e9f0fe",
+      "quote": "San Diego City Council Approves the first-in-the-nation Grocery Pricing Transparency Ordinance, co-authored by Councilmember von Wilpert, to ensure all individuals have access to digital grocery coupons",
+      "locator": "Council District 5 page, Features"
+    },
+    {
+      "source": "src:docs-sandiego-gov-59140a9139",
+      "quote": "Or.Dept: Council District 9",
+      "locator": "page 5 (originating department)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The ordinance lists Council District 9 as its originating department; the City's Council District 5 page describes it as co-authored by von Wilpert. Roll-call marks are not legible in the text layer, so no vote is recorded."
+}

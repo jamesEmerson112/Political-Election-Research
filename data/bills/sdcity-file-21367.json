@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sdcity-file-21367",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-09-23",
+    "citations": [
+      {
+        "source": "src:docs-sandiego-gov-52e2c3e0b5",
+        "quote": "DATE OF FINAL PASSAGE SEP 2 3 2021",
+        "locator": "page 1"
+      },
+      {
+        "source": "src:docs-sandiego-gov-52e2c3e0b5",
+        "quote": "I hereby certify that the foregoing Ordinance was passed by the Council of the City of\nSan Diego, at this meeting of SEP 1 4 2021",
+        "locator": "page 9"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "An ordinance amending Chapter 5, Article 3, Division 00, of the San Diego Municipal Code by adding Section 53.18, relating to non-serialized, unfinished firearm frames or receivers and non-serialized firearms (City of San Diego Ordinance O-21367)",
+    "citations": [
+      {
+        "source": "src:docs-sandiego-gov-52e2c3e0b5",
+        "quote": "AN ORDINANCE AMENDING CHAPTER 5, ARTICLE 3,\nDIVISION 00, OF THE SAN DIEGO MUNICIPAL CODE BY\nADDING SECTION 53.18, RELATING TO NON-SERIALIZED,\nUNFINISHED FIREARM FRAMES OR RECEIVERS AND\nNON-SERIALIZED FIREARMS.",
+        "locator": "page 1"
+      },
+      {
+        "source": "src:docs-sandiego-gov-52e2c3e0b5",
+        "quote": "ORDINANCE NUMBER O- 21367 (NEW SERIES)",
+        "locator": "page 1"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

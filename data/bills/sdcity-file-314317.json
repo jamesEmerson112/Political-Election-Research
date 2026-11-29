@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sdcity-file-314317",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-21",
+    "citations": [
+      {
+        "source": "src:docs-sandiego-gov-6336c1a01a",
+        "quote": "DATE OF FINAL PASSAGE SEP 21 2022",
+        "locator": "page 1"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "A resolution of the Council of the City of San Diego supporting United States House of Representatives Bill 8685 and United States Senate Bill 4787, the Afghan Adjustment Act (City of San Diego Resolution R-314317)",
+    "citations": [
+      {
+        "source": "src:docs-sandiego-gov-6336c1a01a",
+        "quote": "A RESOLUTION OF THE COUNCIL OF THE CITY OF\nSAN DIEGO SUPPORTING UNITED STATES HOUSE OF\nREPRESENTATIVES BILL 8685 AND UNITED STATES\nSENATE BILL 4787, THE AFGHAN ADJUSTMENT ACT.",
+        "locator": "page 1"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

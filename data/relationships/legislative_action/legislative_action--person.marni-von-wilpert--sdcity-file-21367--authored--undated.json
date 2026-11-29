@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.marni-von-wilpert--sdcity-file-21367--authored--undated",
+  "type": "legislative_action",
+  "person": "person:marni-von-wilpert",
+  "action": "authored",
+  "bill": "sdcity-file-21367",
+  "cycle": 2021,
+  "citations": [
+    {
+      "source": "src:docs-sandiego-gov-52e2c3e0b5",
+      "quote": "Or.Dept:CD5",
+      "locator": "page 9 (originating department: Council District 5)"
+    },
+    {
+      "source": "src:marnivonwilpert-com-20f457a2e7",
+      "quote": "On City Council, Marni authored California’s first ban on untraceable ghost guns",
+      "locator": "About page (the candidate's own claim)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The ordinance names Council District 5 as its originating department; von Wilpert has represented District 5 since the 2020 election (see her person record). The roll-call marks on the vote page are not legible in the text layer, so no vote is recorded."
+}
