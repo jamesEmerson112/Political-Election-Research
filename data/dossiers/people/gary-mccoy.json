@@ -1,6 +1,143 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:gary-mccoy",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "past-criminal-record-disclosed-in-his-campaign-and-raised-by-growsf",
+        "date": "2025-09-30",
+        "response": {
+          "summary": "The Standard reported that McCoy shared his partially expunged record to show transparency. Mission Local reported that McCoy says the heroin-dealing charge was dismissed by San Francisco police in 2002 and that a judge sent him to drug court diversion on a possession charge, and that he hired a private investigator to compile his record and presented it to journalists.",
+          "citations": [
+            {
+              "source": "src:sfstandard-com-22aebfd15b",
+              "quote": "He is sharing his partially expunged record to demonstrate transparency and so voters can see how far he’s come.",
+              "locator": "photo caption"
+            },
+            {
+              "source": "src:missionlocal-org-248603de4f",
+              "quote": "(This charge, McCoy says, was dismissed by San Francisco police in 2002 before he had a pre-hearing with a judge, who sent him to drug court diversion on a possession charge. But poll-takers weren’t informed of all that.)"
+            },
+            {
+              "source": "src:missionlocal-org-248603de4f",
+              "quote": "McCoy, in fact, hired a private investigator to scrape his entire record, in Virginia and California. He has presented his own dossier to journalists to review."
+            }
+          ]
+        },
+        "summary": "The San Francisco Standard reported in September 2025 that McCoy was disclosing his criminal past as part of his District 8 campaign, listing grand larceny, felony theft, probation violations, failure to appear in court, driving on a suspended license and drug charges. Mission Local reported in October 2026 that a GrowSF poll in District 8 asked how voters would vote once informed of McCoy's \"criminal history,\" including a \"heroin-dealing arrest,\" and that an August letter GrowSF sent to the county Democratic Party highlighted his \"staggering number of contacts with the criminal justice system.\" The Standard reported that GrowSF committed to spending in the realm of six figures to attack McCoy's record.",
+        "title": "Past criminal record, disclosed in his campaign and raised by GrowSF",
+        "citations": [
+          {
+            "source": "src:sfstandard-com-22aebfd15b",
+            "quote": "Grand larceny. Felony theft. Probation violations. Failure to appear in court. Driving on a suspended license. Drug charges."
+          },
+          {
+            "source": "src:sfstandard-com-22aebfd15b",
+            "quote": "Now, McCoy, 47, is disclosing his criminal past as part of his most consequential job application yet: his campaign for District 8 supervisor."
+          },
+          {
+            "source": "src:missionlocal-org-248603de4f",
+            "quote": "Last week, the wealthy political pressure group GrowSF, whose top funders include cryptocurrency billionaire  Chris Larsen , retired venture capitalist  Michael Moritz  and  Kilroy Realty , put out a most curious poll in District 8."
+          },
+          {
+            "source": "src:missionlocal-org-248603de4f",
+            "quote": "Of more interest, however, was the tack the poll took to gauge voters’ interest in District 8 candidates — including Yekutiel."
+          },
+          {
+            "source": "src:missionlocal-org-248603de4f",
+            "quote": "It questioned how they’d be inclined to vote once they were informed of McCoy’s extensive “criminal history,” with a number of his lowlights rattled off, including a “heroin-dealing arrest” at 16th and Mission."
+          },
+          {
+            "source": "src:missionlocal-org-248603de4f",
+            "quote": "Your humble narrator’s questions to GrowSF, regarding its rationale for dwelling on McCoy’s distant past, elicited a suggestion to  review  the August letter it sent to the county Democratic Party."
+          },
+          {
+            "source": "src:missionlocal-org-248603de4f",
+            "quote": "In it, GrowSF urged an endorsement for Yekutiel while slamming McCoy’s harm reduction advocacy and highlighting his “staggering number of contacts with the criminal justice system.”"
+          },
+          {
+            "source": "src:sfstandard-com-6403a10d97",
+            "quote": "GrowSF said it planned to endorse Patel’s candidacy after seeing the results and is committing to spending somewhere in the realm of six figures to attack McCoy’s record."
+          }
+        ]
+      },
+      {
+        "id": "2022-libel-lawsuit-over-a-twitter-meme",
+        "date": "2022-05",
+        "response": {
+          "summary": "The Bay Area Reporter reported that Alex Lemberg called the murder allegation against their client \"jaw-dropping and patently false,\" and that McCoy said in a statement that he had decided to dismiss Sandberg from the lawsuit while still believing he had a solid complaint.",
+          "citations": [
+            {
+              "source": "src:ebar-com-de2873ecae",
+              "quote": "Alex Lemberg, who identifies as nonbinary, called the murder allegation against their client \"jaw-dropping and patently false.\""
+            },
+            {
+              "source": "src:ebar-com-de2873ecae",
+              "quote": "I've decided early this morning to dismiss Ms. Sandberg from my lawsuit. While I still believe I have a solid complaint and have undoubtedly been impacted by her irresponsible actions on Twitter, I also believe that like most people that don't agree with one another on things, we probably have more in common than not."
+            }
+          ]
+        },
+        "summary": "The Bay Area Reporter reported in May 2022 that McCoy had filed a $1.9 million lawsuit in San Francisco Superior Court over a Twitter meme accusing him of murder in connection with the Tenderloin Linkage Center, and that he dropped one defendant, Erica Sandberg, who had reposted it; it also reported that a Department of Public Health spokesperson said there had been no deaths at the Tenderloin Center. Gazetteer SF reported in October 2025 that Sandberg, who was once part of a libel suit from McCoy, sees Matt Dorsey's endorsement of McCoy as hypocrisy.",
+        "title": "2022 libel lawsuit over a Twitter meme",
+        "citations": [
+          {
+            "source": "src:ebar-com-de2873ecae",
+            "quote": "Gay San Francisco health advocate Gary McCoy has dropped one of the defendants in the $1.9 million lawsuit he filed May 9 after she reposted a Twitter meme accusing McCoy of murdering 1,500 people at the Tenderloin Linkage Center."
+          },
+          {
+            "source": "src:ebar-com-de2873ecae",
+            "quote": "The civil lawsuit, filed at San Francisco Superior Court, named personal finance guru Erica Sandberg"
+          },
+          {
+            "source": "src:ebar-com-de2873ecae",
+            "quote": "A spokesperson at the San Francisco Department of Public Health told the Bay Area Reporter there have been no deaths at the Tenderloin Center."
+          },
+          {
+            "source": "src:sf-gazetteer-co-a2b8d56039",
+            "quote": "on the other, people like Sandberg — who was once part of a libel suit from McCoy over an X post — see the endorsement more as hypocrisy."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Gary McCoy\" San Francisco controversy OR lawsuit OR ethics OR criticism",
+        "where": "Web search (general)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gary McCoy libel lawsuit Twitter meme",
+        "where": "Bay Area Reporter, 'SF gay man drops woman from libel suit' (May 16, 2022); Gazetteer SF, 'Friends like these' (Oct. 16, 2025); found through the general web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Gary McCoy\" (all posts)",
+        "where": "Mission Local WordPress search API (missionlocal.org/wp-json/wp/v2/posts?search=\"Gary McCoy\"): 50 posts, 2024-02 to 2026-11, titles reviewed; read the Oct. 13, 2026 column on his past and the Aug. 31, 2024 Harvey Milk Club vote story"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "links in the Oct. 13, 2026 Mission Local column",
+        "where": "The San Francisco Standard, Sept. 30, 2025 and Oct. 12, 2026 (opening paragraphs readable; rest behind sign-in)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McCoy",
+        "where": "https://sfethics.org/ethics/category/news (SF Ethics Commission news and enforcement notices, latest page, refreshed 2026-11-28): no match"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Harvey Milk Club fraudulent vote, 2024",
+        "where": "Mission Local, Aug. 31, 2024: McCoy is quoted as the club's communications chair speaking for the club; the story does not attribute the fraudulent votes to him, so it is not recorded"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Date range applied to every candidate in this contest: 2020-01-01 to 2026-11-28 for current matters; the criminal record predates it but was raised in this campaign. Documented matters need two independent publishers or one official record",
+        "where": "note"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-09",
     "items": [
