@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.james-gallagher--us-119-hjres-213--voted_yes--2026-09-16",
+  "type": "legislative_action",
+  "person": "person:james-gallagher",
+  "action": "voted_yes",
+  "bill": "us-119-hjres-213",
+  "cycle": 2026,
+  "date": "2026-09-16",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-00d01ab78b",
+      "quote": "Gallagher Republican California Yea",
+      "locator": "Roll Call 311, Yea/Aye list"
+    },
+    {
+      "source": "src:clerk-house-gov-00d01ab78b",
+      "quote": "SEP 16, 2026, 06:49 PM | 119TH CONGRESS, 2ND SESSION",
+      "locator": "Vote details header"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-2750",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-25",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "Sep. 25—Approved by the Governor.\nSep. 25—Chaptered by Secretary of State − Chapter 575, Statutes of 2024.",
+        "locator": "PDF page 1013, A.B. No. 2750 history"
+      },
+      {
+        "source": "src:gov-ca-gov-f6c15f4ccc",
+        "quote": "AB 2750 by Assemblymember James Gallagher (R-Yuba City) – Electricity: procurement: generation from biomass.",
+        "locator": "List of bills the Governor announced he signed"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Electricity: procurement: generation from biomass",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-f6c15f4ccc",
+        "quote": "AB 2750 by Assemblymember James Gallagher (R-Yuba City) – Electricity: procurement: generation from biomass.",
+        "locator": "List of bills the Governor announced he signed"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

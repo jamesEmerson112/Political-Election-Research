@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.james-gallagher--us-119-hjres-213--sponsored--2026-08-10",
+  "type": "legislative_action",
+  "person": "person:james-gallagher",
+  "action": "sponsored",
+  "bill": "us-119-hjres-213",
+  "cycle": 2026,
+  "date": "2026-08-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-2f2d5e045c",
+      "quote": "Mr. Gallagher (for himself and Mr. Fong) submitted the following joint resolution; which was referred to the Committee on Energy and Commerce"
+    },
+    {
+      "source": "src:govinfo-gov-2f2d5e045c",
+      "quote": "August 10, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

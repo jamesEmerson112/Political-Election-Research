@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hjres-213",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-09-16",
+    "citations": [
+      {
+        "source": "src:clerk-house-gov-00d01ab78b",
+        "quote": "Roll Call 311 | Bill Number: H. J. Res. 213",
+        "locator": "Vote details header"
+      },
+      {
+        "source": "src:clerk-house-gov-00d01ab78b",
+        "quote": "SEP 16, 2026, 06:49 PM | 119TH CONGRESS, 2ND SESSION",
+        "locator": "Vote details header"
+      },
+      {
+        "source": "src:clerk-house-gov-00d01ab78b",
+        "quote": "Vote Question: On Passage",
+        "locator": "Vote details"
+      },
+      {
+        "source": "src:clerk-house-gov-00d01ab78b",
+        "quote": "Status: Passed",
+        "locator": "Vote details"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\"",
+    "citations": [
+      {
+        "source": "src:clerk-house-gov-00d01ab78b",
+        "quote": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the “California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision”"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

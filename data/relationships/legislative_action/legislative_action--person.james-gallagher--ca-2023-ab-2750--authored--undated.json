@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.james-gallagher--ca-2023-ab-2750--authored--undated",
+  "type": "legislative_action",
+  "person": "person:james-gallagher",
+  "action": "authored",
+  "bill": "ca-2023-ab-2750",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 2750—Gallagher (Coauthor: Joe Patterson).",
+      "locator": "PDF page 1013"
+    },
+    {
+      "source": "src:gov-ca-gov-f6c15f4ccc",
+      "quote": "AB 2750 by Assemblymember James Gallagher (R-Yuba City) – Electricity: procurement: generation from biomass.",
+      "locator": "List of bills the Governor announced he signed"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

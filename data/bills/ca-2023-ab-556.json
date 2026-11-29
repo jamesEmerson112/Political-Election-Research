@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-556",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-08",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "A.B. No. 556—Gallagher—Property taxation: transfer of base year value:\ndisaster relief. (Chaptered − Chapter 443, Statutes of 2023.)",
+        "locator": "PDF page 207"
+      },
+      {
+        "source": "src:gov-ca-gov-210b410cef",
+        "quote": "AB 556 by Assemblymember James Gallagher (R-Yuba City) – Property taxation: transfer of base year value: disaster relief.",
+        "locator": "List of bills the Governor announced he signed"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Property taxation: transfer of base year value: disaster relief",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "A.B. No. 556—Gallagher—Property taxation: transfer of base year value:\ndisaster relief. (Chaptered − Chapter 443, Statutes of 2023.)",
+        "locator": "PDF page 207"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

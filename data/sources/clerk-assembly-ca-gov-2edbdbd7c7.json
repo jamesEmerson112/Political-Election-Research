@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-assembly-ca-gov-2edbdbd7c7",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2024-09-30",
+  "publisher": "Office of the Chief Clerk, California State Assembly",
+  "title": "Assembly Weekly History, 2023–24 Regular Session, Monday, September 30, 2024",
+  "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/9.30.2024-weekly-history.pdf",
+  "notes": "Official history of Assembly bills of the 2023-24 session (authors, actions, votes, chapter). Read on 2026-11-29 through tools/research/fetch-text.mjs (pdftotext); locators are PDF pages. Not archived: web.archive.org was unreachable from the research environment."
+}
