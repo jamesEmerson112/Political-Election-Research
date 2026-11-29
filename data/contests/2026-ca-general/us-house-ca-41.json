@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-41",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 41",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:linda-sanchez",
+      "ballot_designation": "Congresswoman/Mom",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 41\nLinda Sánchez Democratic\nCongresswoman/Mom",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 41"
+        },
+        {
+          "source": "src:clerk-house-gov-1b17d228a0",
+          "quote": "California (CA) – 41st, Republican",
+          "locator": "Member profile header for Ken Calvert: the current holder of California's 41st district seat is another person"
+        },
+        {
+          "source": "src:clerk-house-gov-e7920da882",
+          "quote": "California (CA) – 38th, Democrat",
+          "locator": "Member profile header for Linda T. Sánchez: she currently holds the 38th district seat"
+        }
+      ]
+    },
+    {
+      "person": "person:mitch-clemmons",
+      "ballot_designation": "Plumbing Contractor",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mitch Clemmons Republican\nPlumbing Contractor",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 41"
+        },
+        {
+          "source": "src:clerk-house-gov-1b17d228a0",
+          "quote": "California (CA) – 41st, Republican",
+          "locator": "Member profile header for Ken Calvert: the current holder of California's 41st district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 41,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
