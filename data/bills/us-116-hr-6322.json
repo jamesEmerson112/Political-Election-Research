@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-6322",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-04-28",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edb5fbf6ed",
+        "quote": "<actionDate>2020-04-28</actionDate> <text>Became Public Law No: 116-140.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To make certain improvements in the educational assistance benefits under the laws administered by the Secretary of Veterans Affairs in the case of changes to courses of education by reason of emergency situations, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edb5fbf6ed",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To make certain improvements in the educational assistance benefits under the laws administered by the Secretary of Veterans Affairs in the case of changes to courses of education by reason of emergency situations, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Student Veteran Coronavirus Response Act of 2020",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edb5fbf6ed",
+        "quote": "<titleType>Display Title</titleType> <title>Student Veteran Coronavirus Response Act of 2020</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

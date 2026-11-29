@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mark-takano--us-117-s-3373--voted_yes--2022-07-13",
+  "type": "legislative_action",
+  "person": "person:mark-takano",
+  "action": "voted_yes",
+  "bill": "us-117-s-3373",
+  "cycle": 2022,
+  "date": "2022-07-13",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-b04b25f090",
+      "quote": "<rollcall-num>309</rollcall-num> <legis-num>S 3373</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-b04b25f090",
+      "quote": "<legislator name-id=\"T000472\" sort-field=\"Takano\" unaccented-name=\"Takano\" party=\"D\" state=\"CA\" role=\"legislator\">Takano</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage of S. 3373 with an amendment (Roll Call 309, 342-88); the Senate then agreed to the House amendment and the bill became Public Law 117-168."
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mark-takano--us-116-hr-299--sponsored--2019-01-08",
+  "type": "legislative_action",
+  "person": "person:mark-takano",
+  "action": "sponsored",
+  "bill": "us-116-hr-299",
+  "cycle": 2020,
+  "date": "2019-01-08",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-6465e18cdc",
+      "quote": "<sponsors> <item> <bioguideId>T000472</bioguideId> <fullName>Rep. Takano, Mark [D-CA-41]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-6465e18cdc",
+      "quote": "<actionDate>2019-01-08</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

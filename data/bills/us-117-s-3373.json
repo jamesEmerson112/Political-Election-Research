@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-s-3373",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-08-10",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2491ccfb7",
+        "quote": "<actionDate>2022-08-10</actionDate> <text>Became Public Law No: 117-168.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "An Act to improve health care and benefits for veterans exposed to toxic substances, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2491ccfb7",
+        "quote": "<title>An Act to improve health care and benefits for veterans exposed to toxic substances, and for other purposes.</title>",
+        "locator": "titles (official title as agreed to by House and Senate)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2491ccfb7",
+        "quote": "<titleType>Display Title</titleType> <title>Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

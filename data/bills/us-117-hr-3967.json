@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-3967",
+  "status": {
+    "value": "other",
+    "as_of": "2022-06-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1026de7cbc",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 256 - 174 (Roll no. 57).</text>",
+        "locator": "actions, 2022-03-03"
+      },
+      {
+        "source": "src:govinfo-gov-1026de7cbc",
+        "quote": "<text>Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 84 - 14. Record Vote Number: 230.</text>",
+        "locator": "actions, 2022-06-16"
+      },
+      {
+        "source": "src:govinfo-gov-1026de7cbc",
+        "quote": "<latestAction> <actionDate>2022-06-16</actionDate> <text>Message on Senate action sent to the House.</text>",
+        "locator": "latestAction: the House did not act on the Senate amendment; the Honoring our PACT Act of 2022 was enacted as S. 3373 (Public Law 117-168)"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To improve health care and benefits for veterans exposed to toxic substances, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1026de7cbc",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To improve health care and benefits for veterans exposed to toxic substances, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Honoring our PACT Act of 2022",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1026de7cbc",
+        "quote": "<titleType>Display Title</titleType> <title>Honoring our PACT Act of 2022</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
