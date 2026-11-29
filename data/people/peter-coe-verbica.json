@@ -55,6 +55,57 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "biography: born, birth, hometown",
+          "where": "Campaign site About page (peterverbica.com/about)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, birthplace, age",
+          "where": "Campaign site home and News pages (peterverbica.com, peterverbica.com/news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Coe Verbica biography",
+          "where": "Silicon Private Wealth team page (siliconprivatewealth.com/our-team)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate details",
+          "where": "FEC candidate page H6CA19154 (fec.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Verbica biography",
+          "where": "PRLog campaign releases (prlog.org 13138735, 13120603)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Verbica",
+          "where": "CalMatters site search (calmatters.org/?s=Verbica)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Verbica",
+          "where": "Santa Cruz Sentinel site search (santacruzsentinel.com/?s=Verbica)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Coe Verbica (blocked: HTTP 403 from this environment)",
+          "where": "ballotpedia.org (Ballotpedia profile)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Coe Verbica (unavailable: the session's web search budget was exhausted)",
+          "where": "Web search"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
