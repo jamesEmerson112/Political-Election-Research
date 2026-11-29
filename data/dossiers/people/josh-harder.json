@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:josh-harder",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Josh Harder\": 1 result, MUR 7582 (Candide Group, LLC), whose respondent list does not include Harder or his committee; \"Harder for Congress\": 0 results",
+        "where": "FEC closed enforcement matters (MURs) search, www.fec.gov/data/legal/search/enforcement (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "titles and texts of the matching posts (2024-2026) read for ethics, complaint, lawsuit, investigation, fine or allegation: none about the candidate",
+        "where": "Stocktonia article search through its WordPress API (stocktonia.org/wp-json/wp/v2/posts?search=Harder, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "matching posts read for ethics, complaint, lawsuit, investigation, fine or allegation: none about the candidate",
+        "where": "CalMatters article search through its WordPress API (calmatters.org/wp-json/wp/v2/posts?search=Josh%20Harder, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no controversy reported",
+        "where": "Stocktonia via Local News Matters, 2026-10-25 race profile (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "controversies, responses",
+        "where": "Harder's House press releases list pages 1-26 (harder.house.gov/media/press-releases, opened): titles read; no statement on a controversy"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked from the research environment (HTTP 403); not retried",
+        "where": "Ballotpedia (ballotpedia.org)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available: the session's shared web-search budget was used up",
+        "where": "Web search"
+      }
+    ]
+  }
+}
