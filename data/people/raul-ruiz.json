@@ -3,6 +3,28 @@
   "id": "raul-ruiz",
   "name": "Raul Ruiz",
   "aliases": [],
+  "candidate_profile": {
+    "residence_city": {
+      "value": "Indio",
+      "citations": [
+        {
+          "source": "src:ruiz-house-gov-be6f1e0065",
+          "quote": "Dr. Ruiz resides in Indio, California and serves on the House Energy and Commerce Committee.",
+          "locator": "Biography page, last paragraph"
+        },
+        {
+          "source": "src:clerk-house-gov-863cc01249",
+          "quote": "Hometown: Indio",
+          "locator": "Member profile header for Raul Ruiz"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "RAUL RUIZ, M.D., Democrat, of Indio, CA",
+          "locator": "PDF page 41 (directory page 30), California, Twenty-fifth District, Raul Ruiz biography"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H2CA36439",
@@ -13,5 +35,5 @@
     "official_site": "https://ruiz.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
