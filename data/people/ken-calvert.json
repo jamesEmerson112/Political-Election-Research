@@ -29,6 +29,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "A.A.",
+          "institution": "Chaffey College",
+          "year": 1973,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "A.A., Chaffey College, Rancho Cucamonga, CA, 1973",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            },
+            {
+              "source": "src:calvert-house-gov-9c63ef81ca",
+              "quote": "He attended two years at Chaffey College",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "B.A., economics",
+          "institution": "San Diego State University",
+          "year": 1975,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., economics, San Diego\nState University, San Diego, CA, 1975",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            },
+            {
+              "source": "src:calvert-house-gov-9c63ef81ca",
+              "quote": "enrolled at San Diego State University, where he graduated in 1975 with a Bachelor of Arts degree in Economics",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
