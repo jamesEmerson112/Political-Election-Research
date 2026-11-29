@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-93a1d8f245",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1433436",
+    "filing_id": "217669147",
+    "form": "496",
+    "system": "other"
+  },
+  "published": "2026-10-19",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 496, GrowSF Voter Guide, filed 2026-10-19 (FiledOriginal, filing 217669147)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217669147&$limit=1000",
+  "notes": "Itemized transactions of this 24-hour independent expenditure report as published by the San Francisco Ethics Commission on DataSF; filer_nid 201619433."
+}

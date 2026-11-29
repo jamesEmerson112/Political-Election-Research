@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-7f0737484e",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1442994",
+    "filing_id": "217336464",
+    "form": "496",
+    "system": "other"
+  },
+  "published": "2026-08-31",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 496, SAN FRANCISCO PARENT ACTION PAC, filed 2026-08-31 (FiledOriginal, filing 217336464)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217336464&$limit=1000",
+  "notes": "Itemized transactions of this 24-hour independent expenditure report as published by the San Francisco Ethics Commission on DataSF; filer_nid 201848961."
+}
