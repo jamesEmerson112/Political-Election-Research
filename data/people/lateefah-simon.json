@@ -24,6 +24,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., public policy",
+          "institution": "Mills College",
+          "year": 2009,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., public policy, Mills College, Oakland, CA, 2009;",
+              "locator": "PDF page 36 (directory page 25), California, Twelfth District, Lateefah Simon biography"
+            },
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "Congresswoman Simon holds a degree in Public Policy from Mills College (now Northeastern University)",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.P.A., public administration",
+          "institution": "University of San Francisco",
+          "year": 2022,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.P.A., public admin-\nistration, University of San Franciso, CA, 2022;",
+              "locator": "PDF page 36 (directory page 25), California, Twelfth District, Lateefah Simon biography (the directory prints \"San Franciso\")"
+            },
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "a Master’s in Public Administration from the University of San Francisco",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
