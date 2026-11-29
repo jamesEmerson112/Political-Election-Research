@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.san-franciscans-for-strong-public-education-supporting-lacroix-lee-and-mcfadden--person.jeremy-lee--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 2435691,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "side": "support",
+  "spender": "org:san-franciscans-for-strong-public-education-supporting-lacroix-lee-and-mcfadden",
+  "target": "person:jeremy-lee",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-e418bef77e",
+      "locator": "Form 460 Schedule D, transaction PDT8 (2026-10-09, $7,058.34, Digital ads - Modern Bay Strategies LLC $7058.33)"
+    },
+    {
+      "source": "src:data-sf-gov-e418bef77e",
+      "locator": "Form 460 Schedule D, transaction PDT14 (2026-10-12, $918.85, Texting campaign - ESS Strategies $918.84)"
+    },
+    {
+      "source": "src:data-sf-gov-e418bef77e",
+      "locator": "Form 460 Schedule D, transaction PDT21 (2026-10-12, $625.00, Consulting - ESS Strategies $625.00)"
+    },
+    {
+      "source": "src:data-sf-gov-e418bef77e",
+      "locator": "Form 460 Schedule D, transaction PDT24 (2026-10-16, $116.04, Window Signs)"
+    },
+    {
+      "source": "src:data-sf-gov-a3579c3325",
+      "locator": "Form 460 Schedule D, transaction PDT40 (2026-10-20, $12,245.13, Digital Ads - Modern Bay Strategies LLC $12245.13)"
+    },
+    {
+      "source": "src:data-sf-gov-a3579c3325",
+      "locator": "Form 460 Schedule D, transaction PDT32 (2026-10-21, $1,250.00, Consulting - ESS Strategies $1250)"
+    },
+    {
+      "source": "src:data-sf-gov-a3579c3325",
+      "locator": "Form 460 Schedule D, transaction PDT44 (2026-10-24, $2,018.63, Texting campaign)"
+    },
+    {
+      "source": "src:data-sf-gov-a3579c3325",
+      "locator": "Form 460 Schedule D, transaction PDT63 (2026-10-28, $57.83, Texting campaign)"
+    },
+    {
+      "source": "src:data-sf-gov-a3579c3325",
+      "locator": "Form 460 Schedule D, transaction PDT69 (2026-10-28, $67.09, Texting campaign)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the 9 independent expenditures (transaction code IND) that the spender itemized on Schedule D of its Form 460 filing(s) 217699447 and 217918507 for periods from 2026-09-20 through the 2026-10-28 finance cutoff, in rows naming this candidate (\"Jeremy Lee\") for Community College Board (office_code CCB), as published on DataSF (Campaign Finance - Transactions, pitq-e56w). Form 496 24-hour reports for the same spending are not added, so nothing is counted twice. The Form 460 also itemizes expenditures under $1,000 that the spender did not report on Form 496 (2026-10-16 window signs, 2026-10-28 texting), so this total is higher than the sum of its Form 496 rows dated through the cutoff."
+}
