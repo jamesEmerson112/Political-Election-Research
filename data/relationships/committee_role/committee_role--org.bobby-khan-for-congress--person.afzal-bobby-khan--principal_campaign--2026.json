@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.bobby-khan-for-congress--person.afzal-bobby-khan--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:afzal-bobby-khan",
+  "committee": "org:bobby-khan-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-25f1e7494e",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00906206 REGISTRATION DATE: MAY 23, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-25f1e7494e",
+      "quote": "KHAN, AFZAL Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-d646645461",
+      "quote": "BOBBY KHAN FOR CONGRESS 1350 E FLAMINGO ROAD, STE 13B",
+      "locator": "Form 2 (FEC-1963540), page 1, line 7 (Designation of Principal Campaign Committee)"
+    },
+    {
+      "source": "src:docquery-fec-gov-d646645461",
+      "quote": "2026 NV 01 House INDEPENDENT",
+      "locator": "Form 2 (FEC-1963540), page 1, lines 4-6 (year of election, state and district, office, party)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
