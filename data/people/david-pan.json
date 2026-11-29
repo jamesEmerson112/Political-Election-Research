@@ -249,6 +249,62 @@
           "locator": "PDF page 13 (list page 12 of 41), United States Representative District 46: party preference column"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "city of residence (the page names no current city)",
+          "where": "Campaign site bio (davidpan4congress.com/about-david)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence city (the page lists the district's cities, not his own)",
+          "where": "Campaign site home page (davidpan4congress.com)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "resident, lives (it says only \"an Orange County resident for the last 17 years\", no city)",
+          "where": "Campaign announcement press release, EIN Presswire article 666882368 (November 8, 2023)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence (only the campus office address)",
+          "where": "UC Irvine Faculty Profile System, facultyId=5475"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence (lists real property holdings, which do not state where he lives)",
+          "where": "House Clerk candidate financial disclosure report, Filing ID #10079847"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate address city",
+          "where": "FEC candidate page H4CA46137"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "David Pan entry (no address printed)",
+          "where": "Orange County Registrar candidate proof list, June 2, 2026 primary (ocvote.gov candlog PRI2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"David Pan\" Correa 46th district Republican resident of Orange County news 2026",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "ocvote.gov 2026 general election candidate statement \"David Pan\" United States Representative 46th",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "blocked by a bot check (HTTP 403); not read",
+          "where": "InsuranceNewsNet syndicated article \"Candidates for California's 46th Congressional District weigh in on healthcare, data centers and immigration\""
+        }
+      ]
     }
   },
   "ids": [
