@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jason-gibbs",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Gibbs congress (50 posts, 2023-10 to 2026-11); Jason Gibbs endorse",
+        "where": "The Signal (signalscv.com) WordPress posts API search; one news report (\"Mayor ‘smelling something’ in Newhall deal\", 2025-08-29) describes a council colleague's criticism of Gibbs over campaign donations and a recusal on the Hartwell project; a single publisher with no second independent report or official record found, so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Jason Gibbs\"",
+        "where": "CalMatters (calmatters.org) WordPress posts API search (no results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gibbs Hartwell; Whitesides Gibbs",
+        "where": "SCV News (scvnews.com) WordPress posts API: HTTP 403, could not be searched"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "council minutes, recusals",
+        "where": "City of Santa Clarita meeting portal santaclaritacityca.iqm2.com: unreachable (empty reply from server)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements",
+        "where": "jasongibbsforcongress.com home page and santaclarita.gov council biography"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
