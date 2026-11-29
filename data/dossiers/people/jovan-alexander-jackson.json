@@ -1,6 +1,102 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jovan-alexander-jackson",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "felony-robbery-case-and-two-year-prison-term-before-office",
+        "resolution": {
+          "summary": "Nevada Current reported that he served two years for the robbery and was released in 2018.",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-2919525730",
+              "quote": "He served two years for the robbery, first at High Desert State Prison and then at the Wells Conservation Camp in Elko, Nevada."
+            },
+            {
+              "source": "src:nevadacurrent-com-2919525730",
+              "quote": "His journey started months after leaving prison in 2018"
+            }
+          ]
+        },
+        "response": {
+          "summary": "Jackson told Nevada Current the arrests came during a period when he was struggling with substance abuse and mental health issues, and that the experience showed him anyone could make a mistake; his campaign site describes him as the first formerly incarcerated person elected to the Nevada Legislature.",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-2919525730",
+              "quote": "Jackson said the arrests were during a period of his life he was struggling with substance abuse and mental health issues."
+            },
+            {
+              "source": "src:nevadacurrent-com-2919525730",
+              "quote": "“I think having that mistake showed me that anyone could make a mistake,” said Jovan Jackson."
+            },
+            {
+              "source": "src:jovanjackson-com-8a84362d60",
+              "quote": "Assemblyman Jackson made history as the first formerly incarcerated person elected to the Nevada State Legislature… a testament to resilience, redemption, and the belief that people deserve a second chance."
+            }
+          ]
+        },
+        "summary": "Nevada Current reported in 2024 that Jackson was charged with a felony in connection with an armed robbery of a pawn shop when he was 23, served two years in Nevada prisons and left prison in 2018; The Nevada Independent's voter guide also reports that he was formerly incarcerated.",
+        "title": "Felony robbery case and two-year prison term before taking office",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-2919525730",
+            "quote": "When Jackson was 23, he was arrested and charged with a felony in connection to an armed robbery of a pawn shop."
+          },
+          {
+            "source": "src:nevadacurrent-com-2919525730",
+            "quote": "He served two years for the robbery, first at High Desert State Prison and then at the Wells Conservation Camp in Elko, Nevada."
+          },
+          {
+            "source": "src:nevadacurrent-com-2919525730",
+            "quote": "His journey started months after leaving prison in 2018"
+          },
+          {
+            "source": "src:thenevadaindependent-com-241dc78c98",
+            "quote": "He was formerly incarcerated and is an advocate of prison reform.",
+            "locator": "State Assembly, District 6: Jovan Alexander Jackson"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: conviction, investigation, ethics, lawsuit, criticism",
+        "where": "Nevada Current, Nov. 5, 2024 ('Could a formerly incarcerated lawmaker reshape justice policy in the NV Legislature?') and May 15, 2026 AD6 primary preview (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: conviction, investigation, criticism",
+        "where": "The Nevada Independent 2026 primary and general voter guides, State Assembly District 6 entries (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson, Duncan: criticism, controversy",
+        "where": "Las Vegas Sun / Las Vegas Weekly 2026 primary and general endorsement editorials, Assembly District 6 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Duncan, Jackson: controversy",
+        "where": "Las Vegas Review-Journal 2010, 2011 and 2020 articles on Duncan's earlier campaigns and 2026 voter guide (cached copies, opened; reviewjournal.com itself returns 403 here)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson: censure, ethics or discipline actions; none listed",
+        "where": "Nevada Legislature 2025 Assembly History, Final Volume (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "court records, ethics complaints, campaign finance penalties for Jackson or Duncan: not searched",
+        "where": "web search (not available: this session's web search budget was used up), nvcourts.gov (403) and nvsos.gov (bot check)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jackson: reports a primary challenger's criticism of his votes on the film tax credit and a crime bill; only one publisher found, so not recorded",
+        "where": "Nevada Current, May 15, 2026"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
