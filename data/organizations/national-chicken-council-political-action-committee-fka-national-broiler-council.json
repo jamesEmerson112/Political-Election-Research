@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "national-chicken-council-political-action-committee-fka-national-broiler-council",
+  "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
+  "aliases": [
+    "National Chicken Council PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00034272",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

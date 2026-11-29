@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.cody-k-whipple--org.cody-k-4-congress--2026--primary--loan",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:cody-k-whipple",
+  "election_designation": "primary",
+  "form": "loan",
+  "money": {
+    "amount_cents": 30000000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-04-01"
+    }
+  },
+  "recipient": "org:cody-k-4-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-f70656ce13",
+      "locator": "FEC-1902795 Schedule A, line 13a, transaction A-77 (2025-06-10, $90,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f70656ce13",
+      "locator": "FEC-1902795 Schedule A, line 13a, transaction A-125 (2025-06-30, $10,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-beb0dda1b2",
+      "locator": "FEC-1964315 Schedule A, line 13a, transaction A-2002 (2026-03-19, $200,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

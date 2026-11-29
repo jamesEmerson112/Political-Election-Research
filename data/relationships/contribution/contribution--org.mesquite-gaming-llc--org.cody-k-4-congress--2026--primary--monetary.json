@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.mesquite-gaming-llc--org.cody-k-4-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:mesquite-gaming-llc",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 350000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-04-01"
+    }
+  },
+  "recipient": "org:cody-k-4-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-1dc0f9b128",
+      "locator": "FEC-2011029 Schedule A, line 11a(i), transaction A-5158 (2026-06-03, $3,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing attributes this contribution to individual member(s) of the business in memo entries; the business is the contributor named on the itemized line."
+}

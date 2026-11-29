@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-50b43f7de9",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00901827",
+    "filing_id": "FEC-2038288",
+    "form": "F3N",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Pre-General 2026 report, original, Cody K 4 Congress (FEC-2038288), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2038288.fec"
+}

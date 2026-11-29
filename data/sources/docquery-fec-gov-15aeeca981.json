@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-15aeeca981",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00901827",
+    "filing_id": "FEC-2011022",
+    "form": "F3A",
+    "period": {
+      "end": "2026-05-20",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-09-08",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Pre-Primary 2026 report, amendment 1, Cody K 4 Congress (FEC-2011022), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2011022.fec"
+}

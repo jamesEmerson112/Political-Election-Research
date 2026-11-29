@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.national-chicken-council-political-action-committee-fka-national-broiler-council--org.cody-k-4-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:national-chicken-council-political-action-committee-fka-national-broiler-council",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 250000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-04-01"
+    }
+  },
+  "recipient": "org:cody-k-4-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-fe983ac7d5",
+      "locator": "FEC-1930399 Schedule A, line 11c, transaction A-220 (2025-09-08, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

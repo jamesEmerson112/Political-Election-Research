@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-1dc0f9b128",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00901827",
+    "filing_id": "FEC-2011029",
+    "form": "F3A",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-05-21"
+    },
+    "system": "fec"
+  },
+  "published": "2026-09-08",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, July Quarterly 2026 report, amendment 1, Cody K 4 Congress (FEC-2011029), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2011029.fec"
+}
