@@ -60,6 +60,44 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Graduated magna cum laude in economics",
+          "institution": "Harvard University",
+          "year": 1984,
+          "citations": [
+            {
+              "source": "src:kirkland2026-com-3892e978b6",
+              "quote": "Graduated Harvard magna cum laude in economics and joined Bain & Company to work on complex business problems.",
+              "locator": "Home page, Track Record timeline, entry 1984"
+            },
+            {
+              "source": "src:foxnews-com-bed75f0019",
+              "quote": "Kirkland, a Harvard and Stanford graduate",
+              "locator": "Closing section of the article"
+            }
+          ]
+        },
+        {
+          "degree": "MBA",
+          "institution": "Stanford University (Graduate School of Business)",
+          "citations": [
+            {
+              "source": "src:kirkland2026-com-3892e978b6",
+              "quote": "Arrived in California with $700, earned an MBA from Stanford, and pursued a career in finance in Los Angeles.",
+              "locator": "Home page, Track Record timeline, entry 1986"
+            },
+            {
+              "source": "src:aol-com-88844a3f84",
+              "quote": "Stanford Graduate School of Business",
+              "locator": "Opinion column by Marek Warszawski, Kirkland quoted on his educational background"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Owner, Club One Casino in Fresno; president, California Gaming Association (ballot designation: Entrepreneur/Nonprofit CEO)",
       "citations": [
