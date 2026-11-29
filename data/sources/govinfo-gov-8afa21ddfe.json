@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-8afa21ddfe",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 2499, 117th Congress (Federal Firefighters Fairness Act of 2022)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/117/hr/BILLSTATUS-117hr2499.xml",
+  "notes": "Official bill status data (sponsor, actions, titles) from the Library of Congress, served by govinfo bulk data and opened with tools/research/fetch-text.mjs on 2026-11-29; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

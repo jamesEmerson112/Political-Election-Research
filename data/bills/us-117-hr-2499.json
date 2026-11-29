@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-2499",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2022-05-12",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8afa21ddfe",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 288 - 131 (Roll no. 149).",
+        "locator": "actions, 2022-05-11"
+      },
+      {
+        "source": "src:govinfo-gov-8afa21ddfe",
+        "quote": "<latestAction> <actionDate>2022-05-12</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text> </latestAction> </bill>",
+        "locator": "latestAction (bill level; no later action in the 117th Congress)"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To amend chapter 81 of title 5, United States Code, to create a presumption that a disability or death of a Federal employee in fire protection activities caused by any of certain diseases is the result of the performance of such employees duty, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8afa21ddfe",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend chapter 81 of title 5, United States Code, to create a presumption that a disability or death of a Federal employee in fire protection activities caused by any of certain diseases is the result of the performance of such employees duty, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Federal Firefighters Fairness Act of 2022",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8afa21ddfe",
+        "quote": "<titleType>Display Title</titleType> <title>Federal Firefighters Fairness Act of 2022</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.salud-carbajal--us-118-hr-7158--sponsored--2024-01-31",
+  "type": "legislative_action",
+  "person": "person:salud-carbajal",
+  "action": "sponsored",
+  "bill": "us-118-hr-7158",
+  "cycle": 2026,
+  "date": "2024-01-31",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-be0d4dc50d",
+      "quote": "<sponsors> <item> <bioguideId>C001112</bioguideId> <fullName>Rep. Carbajal, Salud O. [D-CA-24]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-be0d4dc50d",
+      "quote": "<introducedDate>2024-01-31</introducedDate>",
+      "locator": "introducedDate"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
