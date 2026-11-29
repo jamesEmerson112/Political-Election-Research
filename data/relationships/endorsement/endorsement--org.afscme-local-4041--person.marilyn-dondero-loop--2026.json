@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.afscme-local-4041--person.marilyn-dondero-loop--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-15",
+  "endorsee": "person:marilyn-dondero-loop",
+  "endorser": "org:afscme-local-4041",
+  "citations": [
+    {
+      "source": "src:nvafscme-org-482aad4cd6",
+      "quote": "AFSCME Local 4041 Members Announce Primary Election Endorsements",
+      "locator": "2026 Primary Endorsements"
+    },
+    {
+      "source": "src:nvafscme-org-482aad4cd6",
+      "quote": "Senate District 8, Marilyn Dondero Loop",
+      "locator": "2026 Primary Endorsements, Nevada State Senate"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

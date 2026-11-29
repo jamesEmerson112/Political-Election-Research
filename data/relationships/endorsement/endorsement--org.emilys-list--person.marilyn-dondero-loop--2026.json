@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.emilys-list--person.marilyn-dondero-loop--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marilyn-dondero-loop",
+  "endorser": "org:emilys-list",
+  "citations": [
+    {
+      "source": "src:emilyslist-org-4c227aac6f",
+      "quote": "EMILYs List previously announced Marilyn Dondero Loop (NV-SD08), Melanie Scheible (NV-SD09)",
+      "locator": "Press release of March 20, 2026, closing paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

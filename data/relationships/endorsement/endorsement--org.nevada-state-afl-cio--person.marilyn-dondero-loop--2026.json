@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.marilyn-dondero-loop--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marilyn-dondero-loop",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "2026 Primary Election Endorsements",
+      "locator": "PDF page 1, heading"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "Nevada State Senate: SD 2: Edgar Flores SD 8: Marilyn Dondero Loop",
+      "locator": "PDF page 1, Nevada State Senate list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

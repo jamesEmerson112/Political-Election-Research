@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.marilyn-dondero-loop--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marilyn-dondero-loop",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "MARILYN DONDERO-LOOP\nSENATE DISTRICT 8",
+      "locator": "page 1"
+    },
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "Downloads 2026 NSEA General Election EndorsementsPDF",
+      "locator": "Educator Votes 2026 page, Downloads"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

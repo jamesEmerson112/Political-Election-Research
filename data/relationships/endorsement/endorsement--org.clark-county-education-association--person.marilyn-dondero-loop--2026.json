@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-education-association--person.marilyn-dondero-loop--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marilyn-dondero-loop",
+  "endorser": "org:clark-county-education-association",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-1cb110fa72",
+      "quote": "She is seeking re-election after serving two terms in the state Senate. ENDORSEMENTS AFL-CIO Clark County Education Association Laborers Las Vegas Police Protective Association Teamsters RECOMMENDED READING NV SD8 race policy comparisons",
+      "locator": "State Senate, District 8: Marilyn Dondero Loop"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
