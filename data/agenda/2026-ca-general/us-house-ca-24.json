@@ -12,6 +12,39 @@
       "name": "Bob Smith"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-24|legislation|person:bob-smith",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "years in elected office, legislative office",
+          "where": "bobsmithforcongress.com/the-choice/ (row \"Years in elected office\": 0, \"First run for office\"; row \"Bills authored into standalone law\": \"Not yet in office\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography, prior office",
+          "where": "bobsmithforcongress.com/about/ (Why Bob: U.S. Navy service and engineering career; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Bob Smith, District 24",
+          "where": "Secretary of State certified list of candidates, Nov. 3, 2026 general, PDF page 9 (ballot designation \"Defense Systems Engineer\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "prior office, elected, council, board",
+          "where": "KEYT 2025-04-14 candidacy announcement; KEYT 2026-06-02 24th District race article; Noozhawk 2026-05-03 \"Meet the 4 Candidates\" (no legislative office named)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "member roster, California 24th district",
+          "where": "clerk.house.gov member profile for the 24th district seat (held by Salud O. Carbajal)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
