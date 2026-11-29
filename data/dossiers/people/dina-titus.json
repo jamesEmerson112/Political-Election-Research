@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:dina-titus",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "congressional-control-of-tariffs-and-a-tariff-rebate",
+        "as_of": "2026-04-29",
+        "issue": "taxes",
+        "summary": "Told the Nevada Current that, with a Democratic House, she would like Congress rather than the President to control tariffs, and to seek a rebate of tariffs already declared illegal.",
+        "title": "Congressional control of tariffs and a rebate of tariffs declared illegal",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-0e3476dab0",
+            "quote": "I’d like to see us do something about the tariffs to be sure that they are not controlled by the President, but by the Congress where they should be, and see if we can’t get a rebate for those tariffs that were already declared illegal"
+          }
+        ]
+      },
+      {
+        "id": "reinstate-aca-premium-subsidies",
+        "as_of": "2026-09-10",
+        "issue": "healthcare",
+        "summary": "Answered Yes to The Nevada Independent's survey statement that Congress should reinstate Affordable Care Act premium subsidies, writing that their expiration forced thousands of Nevadans to lose insurance or pay higher premiums.",
+        "title": "Reinstate Affordable Care Act premium subsidies",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-c00c202bc3",
+            "quote": "6. Congress should reinstate Affordable Care Act (ACA) premium subsidies."
+          },
+          {
+            "source": "src:thenevadaindependent-com-c00c202bc3",
+            "quote": "Titus: Yes. \"The action by the Republican Congress to allow the premium tax credits to expire has forced thousands of Nevadans to either lose their insurance or pay exorbitant premiums,\" Titus wrote."
+          }
+        ]
+      },
+      {
+        "id": "restore-the-full-gambling-loss-deduction",
+        "as_of": "2026-11-05",
+        "issue": "taxes",
+        "summary": "Her office said she asked House Republican leadership to include in must-pass legislation her FAIR BET Act (H.R. 4304), which would restore the 100 percent gambling loss deduction that the 2025 budget law reduced to 90 percent.",
+        "title": "Restore the 100 percent gambling loss deduction",
+        "citations": [
+          {
+            "source": "src:titus-house-gov-6690f090a7",
+            "quote": "Congresswoman Dina Titus sent a letter to House Republican leadership today urging it to include in “must-pass” legislation her measure to restore the 100 percent gambling loss deduction when the House reconvenes next week."
+          },
+          {
+            "source": "src:titus-house-gov-6690f090a7",
+            "quote": "A provision added to the Senate-amended version of the One Big Beautiful Bill Act passed by Congress last year reduced the gambling loss deduction from 100 to 90 percent."
+          },
+          {
+            "source": "src:titus-house-gov-6690f090a7",
+            "quote": "As Congress returns from recess and turns to end-of-year legislation, I respectfully urge Leadership to expeditiously bring a gambling loss deduction fix to the House floor and include it in a must-pass legislative vehicle"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues or platform: none listed (home page has only navigation and a sign-up form)",
+        "where": "dinatitus.com (campaign site home page, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "The Nevada Independent, 2026-09-10 CD1 issues survey (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "if Democrats regain the House",
+        "where": "Nevada Current, 2026-04-29 interview article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislation she is urging",
+        "where": "titus.house.gov press releases (opened)"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sloan-canyon-conservation-and-lateral-pipeline-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-972",
+        "date": "2026-05-19",
+        "summary": "Sponsored H.R. 972, introduced February 4, 2025, which grants the Southern Nevada Water Authority rights-of-way through the Sloan Canyon National Conservation Area for a water pipeline and adds approximately 9,290 acres to the conservation area; it became Public Law 119-91 on May 19, 2026 (CRS summary). No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 972 (119th Congress): Sloan Canyon Conservation and Lateral Pipeline Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "<sponsors> <item> <bioguideId>T000468</bioguideId> <fullName>Rep. Titus, Dina [D-NV-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "<introducedDate>2025-02-04</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "This act expands the boundaries of the Sloan Canyon National Conservation Area in Clark County, Nevada, and grants rights-of-way",
+            "locator": "summaries, Public Law version (2026-05-19)"
+          },
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "Specifically, the act requires the BLM to grant certain rights-of-way to the Southern Nevada Water Authority (SNWA)",
+            "locator": "summaries, Public Law version (2026-05-19)"
+          },
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "The act also adds approximately 9,290 acres of land",
+            "locator": "summaries, Public Law version (2026-05-19)"
+          },
+          {
+            "source": "src:govinfo-gov-7ff619bae9",
+            "quote": "<actionDate>2026-05-19</actionDate> <text>Became Public Law No: 119-91.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "signed into law, passes",
+        "where": "titus.house.gov press releases (pages 1-25 of the press release list)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "became public law",
+        "where": "govinfo.gov bill status XML for H.R. 972, 5663, 4304, 9496 (119th Congress)"
+      }
+    ]
+  }
+}
