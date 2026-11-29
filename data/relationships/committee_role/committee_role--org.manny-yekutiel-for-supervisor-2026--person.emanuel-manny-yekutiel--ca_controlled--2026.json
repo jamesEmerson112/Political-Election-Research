@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.manny-yekutiel-for-supervisor-2026--person.emanuel-manny-yekutiel--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-8",
+  "subject": "person:emanuel-manny-yekutiel",
+  "committee": "org:manny-yekutiel-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-3f6ceb3365",
+      "quote": "\"fppc_id\":\"1483804\",\"filer_name\":\"Manny Yekutiel for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1483804"
+    },
+    {
+      "source": "src:data-sf-gov-3f6ceb3365",
+      "quote": "\"candidate_name\":\"Yekutiel, Emanuel\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1483804"
+    },
+    {
+      "source": "src:data-sf-gov-a92f3aafdb",
+      "quote": "\"transaction_last_name\":\"Manny Yekutiel for Supervisor 2026\"",
+      "locator": "Form 460 Schedule D, transaction EXP512"
+    },
+    {
+      "source": "src:data-sf-gov-a92f3aafdb",
+      "quote": "\"office_code\":\"OTH\",\"office_description\":\"Supervisor\",\"jurisdiction_code\":\"OTH\",\"jurisdiction_description\":\"City and County of San Francisco\",\"support_oppose_code\":\"S\",\"candidate_last_name\":\"Emanuel Yekutiel\",\"district_number\":\"08\"",
+      "locator": "Form 460 Schedule D, transaction EXP512"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The candidate's controlled committee for the 2026 Supervisor race in the Ethics Commission filer list (DataSF 4c8t-ngau, candidate_name 'Yekutiel, Emanuel'). It filed Form 460 reports for 2025-01-01 to 2025-12-31, 2026-01-01 to 2026-06-30 (amended), 2026-07-01 to 2026-09-19 (amended), 2026-09-20 to 2026-10-17 and 2026-10-18 to 2026-10-28 (DataSF Campaign Finance - Summary Totals, 9ggq-m8hp, fppc_id 1483804). The office and district come from a third party's Form 460 Schedule D row reporting a contribution to this committee (San Francisco Dental Society PAC: office 'Supervisor', district 08; the matching Schedule E row gives committee_id 1483804). The filer list also names him on 'Team Manny, Manny Yekutiel for Supervisor 2026' (FPPC 1486185, filer_type 'Primarily Formed Candidate', Sacramento address), which reports its spending for him as independent expenditures on Form 496; it is not linked here as his committee (see the independent expenditure records)."
+}
