@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-23",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 23",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:tessa-lynn-hodge",
+      "ballot_designation": "Social Worker/Businesswoman",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 23\nTessa Lynn Hodge Democratic\nSocial Worker/Businesswoman",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 23"
+        },
+        {
+          "source": "src:clerk-house-gov-ff5f3e1fc3",
+          "quote": "Jay Obernolte\n\nCalifornia (CA) – 23rd, Republican",
+          "locator": "Member profile header: the current holder of California's 23rd district seat is Jay Obernolte, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:jay-obernolte",
+      "ballot_designation": "Congressman/Business Owner",
+      "incumbent": true,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jay Obernolte Republican\nCongressman/Business Owner",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 23"
+        },
+        {
+          "source": "src:clerk-house-gov-ff5f3e1fc3",
+          "quote": "Jay Obernolte\n\nCalifornia (CA) – 23rd, Republican",
+          "locator": "Member profile header for Jay Obernolte"
+        }
+      ]
+    }
+  ],
+  "district": 23,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
