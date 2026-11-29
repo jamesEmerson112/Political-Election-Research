@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.ted-w-lieu--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ted-w-lieu",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 36 - Ted Lieu",
+      "locator": "p. 1, U.S. Congress"
+    },
+    {
+      "source": "src:lavote-gov-0c32143f7a",
+      "quote": "Democratic Candidates District Tessa Lynn Hodge 23 Jacqui Irwin 26 George Whitesides 27 Judy Chu 28 Luz Maria Rivas 29 Laura Friedman 30 Gil Cisneros 31 Brad Sherman 32 Jimmy Gomez 34 Norma J. Torres 35 Ted W. Lieu 36",
+      "locator": "Party Endorsements for Voter-Nominated Offices, United States Representative, Democratic"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
