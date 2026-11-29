@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "jimmy-gomez",
+  "name": "Jimmy Gomez",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA34266",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "C00629659",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {
+    "official_site": "https://gomez.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
