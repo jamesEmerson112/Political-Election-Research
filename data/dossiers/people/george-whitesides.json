@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:george-whitesides",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "hr-1368-2025-doe-and-nasa-interagency-research-coordination-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-1368",
+        "date": "2025-03-24",
+        "summary": "Co-sponsored, as an original cosponsor with sponsor Rep. Nicholas Begich, H.R. 1368, providing for Department of Energy and NASA research and development coordination; the House passed it by voice vote on March 24, 2025, and it was referred to a Senate committee on March 25, 2025; no measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 1368 (2025): DOE and NASA Interagency Research Coordination Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-726d6bf232",
+            "quote": "<sponsors> <item> <bioguideId>B001323</bioguideId> <fullName>Rep. Begich, Nicholas [R-AK-At Large]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-726d6bf232",
+            "quote": "<bioguideId>W000830</bioguideId> <fullName>Rep. Whitesides, George [D-CA-27]</fullName> <firstName>George</firstName> <lastName>Whitesides</lastName> <party>D</party> <state>CA</state> <district>27</district> <sponsorshipDate>2025-02-14</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-726d6bf232",
+            "quote": "<title>To provide for Department of Energy and National Aeronautics and Space Administration research and development coordination, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-726d6bf232",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1207-1208)</text>",
+            "locator": "actions, 2025-03-24"
+          },
+          {
+            "source": "src:govinfo-gov-726d6bf232",
+            "quote": "<latestAction> <actionDate>2025-03-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text> </latestAction>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Whitesides (bioguide W000830) sponsor and cosponsor entries",
+        "where": "govinfo.gov BILLSTATUS XML for H.R. 1179, H.R. 1368 and H.R. 1 (119th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "bills passed, signed into law, became law",
+        "where": "whitesides.house.gov press releases (WordPress posts API, all 129 posts from 2025-01-03 to 2026-11-24)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ACERO Act (House passage reported in a February 26, 2026 press release)",
+        "where": "whitesides.house.gov press release; bill number not stated there, and congress.gov (403) could not be searched, so it is not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Whitesides",
+        "where": "Congressional Record Index 2025 (govinfo.gov CRI-2025, as cached; the member-name section for W was not in the served text)"
+      }
+    ]
+  }
+}
