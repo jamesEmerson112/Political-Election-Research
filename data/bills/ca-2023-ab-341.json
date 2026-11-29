@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-341",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-05-22",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-0d273bd83b",
+        "quote": "May 22—Approved by the Governor. May 22—Chaptered by Secretary of State − Chapter 8, Statutes of 2023.",
+        "locator": "PDF page 255, A.B. No. 341"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-0d273bd83b",
+        "quote": "May 15—Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 71. Noes 1. Page 1542.).",
+        "locator": "PDF page 255, A.B. No. 341"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "An act to add Section 19961.07 to, and to add and repeal Sections 19962 and 19963 of, the Business and Professions Code, relating to gambling.",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-0d273bd83b",
+        "quote": "An act to add Section 19961.07 to, and to add and repeal Sections 19962 and 19963 of, the Business and Professions Code, relating to gambling.",
+        "locator": "PDF page 255, A.B. No. 341"
+      }
+    ]
+  },
+  "title": {
+    "value": "Gambling: local moratorium",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "A.B. No. 341—Ramos—Gambling: local moratorium. (Chaptered − Chapter 8, Statutes of 2023.)",
+        "locator": "PDF page 157, A.B. No. 341"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

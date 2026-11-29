@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-549",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-28",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-bfd10f5d15",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "first paragraph (dated Sep 28, 2024)"
+      },
+      {
+        "source": "src:gov-ca-gov-bfd10f5d15",
+        "quote": "SB 549 by Senator Josh Newman (D-Fullerton) – Gaming: Tribal Nations Access to Justice Act.",
+        "locator": "list of signed bills"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Gaming: Tribal Nations Access to Justice Act",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-bfd10f5d15",
+        "quote": "SB 549 by Senator Josh Newman (D-Fullerton) – Gaming: Tribal Nations Access to Justice Act.",
+        "locator": "list of signed bills"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

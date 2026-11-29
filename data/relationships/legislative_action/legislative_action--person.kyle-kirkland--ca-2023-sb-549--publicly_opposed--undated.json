@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kyle-kirkland--ca-2023-sb-549--publicly_opposed--undated",
+  "type": "legislative_action",
+  "person": "person:kyle-kirkland",
+  "action": "publicly_opposed",
+  "bill": "ca-2023-sb-549",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:playusa-com-aca35e128f",
+      "quote": "“SB 549 is unnecessary and puts at stake the budgets of dozens of primarily underserved cities across the state during a $30+ billion state budget shortfall and recession,” said Kyle Kirkland, president of the California Gaming Association. “All to benefit a few wealthy gaming tribes who already do not pay state gaming or income taxes.”"
+    },
+    {
+      "source": "src:playusa-com-8968663daf",
+      "quote": "president of the California Gaming Association, said he hoped lawmakers would not be swayed by the simplistic argument to let the courts decide."
+    },
+    {
+      "source": "src:playusa-com-8968663daf",
+      "quote": "“I think the legislature giving up state sovereign immunity or just saying we don’t have confidence in a state agency is a horrible precedent.”"
+    },
+    {
+      "source": "src:playusa-com-f90f7a77cd",
+      "quote": "“SB 549 is unnecessary and puts at stake the budgets of dozens of primarily underserved cities across the state during a $30+ billion state budget shortfall and recession,” Kyle Kirkland, president of the California Gaming Association, said in January."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Statements made as president of the California Gaming Association, reported by PlayUSA on 2023-07-05 (before the Assembly Judiciary hearing) and 2024-01-11 (at a cardroom rally at the Capitol). Kirkland held no legislative office."
+}

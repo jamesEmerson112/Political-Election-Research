@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kyle-kirkland--ca-2023-ab-341--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:kyle-kirkland",
+  "action": "publicly_supported",
+  "bill": "ca-2023-ab-341",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:ggbnews-com-e9a4c0ad5e",
+      "quote": "Kyle Kirkland, president of the California Gaming Association, told PlayUSA: “The California Gaming Association commends the leadership and support of the state legislative leaders and Gov. Newsom in signing into law AB 341 that recognizes California cardrooms are critical to many local economies across the state as it preserves the good-paying jobs cardrooms provide and the tax revenues relied on by many cities.”"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Statement made as president of the California Gaming Association after the Governor signed the bill (reported by GGB News on 2023-05-27). Kirkland held no legislative office."
+}
