@@ -3,6 +3,23 @@
   "id": "genevieve-angel",
   "name": "Genevieve Angel",
   "aliases": [],
+  "candidate_profile": {
+    "residence_city": {
+      "value": "Lakewood",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-52469596a4",
+          "quote": "LAKEWOOD 90712",
+          "locator": "Line 1(c), candidate's city, state and ZIP code"
+        },
+        {
+          "source": "src:angelforcongress-com-8884ceb7bd",
+          "quote": "I am Genevieve Angel, a dedicated Lakewood resident for nearly 30 years",
+          "locator": "Meet the Candidate"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA44210",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
