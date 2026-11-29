@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:pete-aguilar",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "hr-1060-118th-congress-dr-margaret-b-hill-post-office-building",
+        "kind": "legislation",
+        "bill": "us-118-hr-1060",
+        "date": "2024-11-25",
+        "summary": "Sponsored H.R. 1060, introduced February 17, 2023, to designate the U.S. Postal Service facility at 1663 East Date Place in San Bernardino as the \"Dr. Margaret B. Hill Post Office Building\"; the House passed it by voice vote on January 31, 2024, the Senate by unanimous consent on November 19, 2024, and it became Public Law 118-110 on November 25, 2024. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 1060 (118th Congress): Dr. Margaret B. Hill Post Office Building",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<sponsors> <item> <bioguideId>A000371</bioguideId> <fullName>Rep. Aguilar, Pete [D-CA-33]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<introducedDate>2023-02-17</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<actionDate>2024-01-31</actionDate> <actionTime>20:36:10</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<actionDate>2024-11-19</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<actionDate>2024-11-25</actionDate> <text>Became Public Law No: 118-110.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-964ff2f8f9",
+            "quote": "<title>To designate the facility of the United States Postal Service located at 1663 East Date Place in San Bernardino, California, as the \"Dr. Margaret B. Hill Post Office Building\".</title>",
+            "locator": "titles, Display Title"
+          },
+          {
+            "source": "src:aguilar-house-gov-248742bb1f",
+            "quote": "Today, Rep. Pete Aguilar announced that his bill to rename the Del Rosa Post Office to honor the late Dr. Margaret B. Hill, a longtime educator and community advocate, was signed into law by President Biden on November 25, 2024.",
+            "locator": "press release, first paragraph"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "becomes law, signed into law, passes",
+        "where": "aguilar.house.gov/press (press release list pages 1-16, back to July 2023)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, actions, became public law",
+        "where": "govinfo.gov bill status XML for H.R. 1060 (118th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "University Centers for Growth, Development, and Prosperity Act",
+        "where": "aguilar.house.gov press release of January 17, 2025 (says the bill was enacted as part of the Thomas R. Carper Water Resources Development Act of 2024); no bill number given and the official bill status record was not located, so it is not recorded here"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Aguilar",
+        "where": "House Clerk roll calls 190 (2025) and 11 (2026); congress.gov and bioguide.congress.gov were not reachable (HTTP 403)"
+      }
+    ]
+  }
+}
