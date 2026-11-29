@@ -46,6 +46,86 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 31st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 31st District\nfor the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:clerk-house-gov-5371e889f1",
+              "quote": "California (CA) – 31st, Democrat\n\nHometown: Covina\n\nOath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Gilbert Ray Cisneros, Jr."
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "In November of 2024, Gilbert was once again elected to the House of Representatives by the people of California’s 31st Congressional District.",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        },
+        {
+          "office": "Under Secretary of Defense for Personnel and Readiness",
+          "end": "2023",
+          "jurisdiction": "United States Department of Defense",
+          "start": "2021-08-24",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Under Secretary of Defense for Per-\nsonnel and Readiness, United States Department of Defense, 2021–23",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "In April of 2021, Gilbert was appointed by President Biden to serve as the Under Secretary of Defense for Personnel and Readiness. He was confirmed by the Senate and sworn in on August 24, 2021.",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        },
+        {
+          "office": "Chief Diversity and Inclusion Officer, U.S. Department of Defense",
+          "current": false,
+          "jurisdiction": "United States Department of Defense",
+          "start": "2022-04-04",
+          "citations": [
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "On April 4, 2022, the Secretary of Defense appointed him as the Pentagon’s first-ever Chief Diversity and Inclusion Officer (CDIO)",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2018",
+          "jurisdiction": "California's 39th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected\nto the 39th District for the 116th Congress",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "In 2018, the voters of California’s 39th Congressional District elected Gilbert to the U.S. House of Representatives.",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
