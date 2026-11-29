@@ -38,6 +38,37 @@
           "where": "congress.gov, bioguide.congress.gov, leginfo.legislature.ca.gov"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-38|endorsements|person:pedro-antonio-casas",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements list (the site has no endorsements page and names no endorsers)",
+          "where": "casasforcongress.com home, Meet Antonio, Priorities, District 38 and Get Involved pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 38 (California Republican Party endorsement found and recorded)",
+          "where": "cagop.org/endorsements/ (2026 CRP Endorsements)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 38 (page returned no readable content)",
+          "where": "ocgop.com/endorsements (Republican Party of Orange County)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 38 (pages returned 404 and 502)",
+          "where": "lagop.org/endorsements and lacgop.org/endorsements (Los Angeles County Republican Party)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not available in this session (search budget used up)",
+          "where": "web search"
+        }
+      ]
     }
   ],
   "measures": [],
