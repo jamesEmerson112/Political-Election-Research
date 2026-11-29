@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.luz-maria-rivas--ca-2023-ab-1097--authored--undated",
+  "type": "legislative_action",
+  "person": "person:luz-maria-rivas",
+  "action": "authored",
+  "bill": "ca-2023-ab-1097",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 1097—Luz Rivas—Use tax: registration: qualified purchaser.\n(Chaptered − Chapter 355, Statutes of 2023.)",
+      "locator": "PDF page 317, history of A.B. No. 1097"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "1097 355 Luz Rivas . . . . . . . . . . . Use tax: registration: qualified purchaser. . . . . . . . . . . . . . . . . . . . Oct. 7, 2023",
+      "locator": "PDF page 1521, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

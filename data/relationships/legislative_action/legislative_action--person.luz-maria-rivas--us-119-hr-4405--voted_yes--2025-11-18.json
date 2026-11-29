@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.luz-maria-rivas--us-119-hr-4405--voted_yes--2025-11-18",
+  "type": "legislative_action",
+  "person": "person:luz-maria-rivas",
+  "action": "voted_yes",
+  "bill": "us-119-hr-4405",
+  "cycle": 2026,
+  "date": "2025-11-18",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-f2d5ff03d9",
+      "quote": "<rollcall-num>289</rollcall-num>\n<legis-num>H R 4405</legis-num>\n<vote-question>On Motion to Suspend the Rules and Pass</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-f2d5ff03d9",
+      "quote": "<legislator name-id=\"R000620\" sort-field=\"Rivas\" unaccented-name=\"Rivas\" party=\"D\" state=\"CA\" role=\"legislator\">Rivas</legislator>\n<vote>Aye</vote>",
+      "locator": "vote-data"
+    },
+    {
+      "source": "src:govinfo-gov-0d8728184b",
+      "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by recorded vote (2/3 required): 427 - 1 (Roll no. 289). (text: CR H4725)</text>",
+      "locator": "actions, 2025-11-18"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 289, 427-1). Selected because the campaign home page lists passing the Epstein files law among her actions."
+}

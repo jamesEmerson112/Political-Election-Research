@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4405",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-11-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0d8728184b",
+        "quote": "<actionDate>2025-11-19</actionDate>\n<text>Became Public Law No: 119-38.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0d8728184b",
+        "quote": "<title>To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Epstein Files Transparency Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0d8728184b",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Epstein Files Transparency Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

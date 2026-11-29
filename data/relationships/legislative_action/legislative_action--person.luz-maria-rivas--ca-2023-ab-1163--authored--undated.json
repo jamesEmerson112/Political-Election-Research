@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.luz-maria-rivas--ca-2023-ab-1163--authored--undated",
+  "type": "legislative_action",
+  "person": "person:luz-maria-rivas",
+  "action": "authored",
+  "bill": "ca-2023-ab-1163",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 1163—Luz Rivas—Lesbian, Gay, Bisexual, and Transgender\nDisparities Reduction Act. (Chaptered − Chapter 832, Statutes of 2023.)",
+      "locator": "PDF page 332, history of A.B. No. 1163"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "1163 832 Luz Rivas . . . . . . . . . . . Lesbian, Gay, Bisexual, and Transgender Disparities Reduction\nAct. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 13, 2023",
+      "locator": "PDF page 1522, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

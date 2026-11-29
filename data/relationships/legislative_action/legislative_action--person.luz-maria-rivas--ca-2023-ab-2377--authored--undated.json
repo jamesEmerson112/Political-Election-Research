@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.luz-maria-rivas--ca-2023-ab-2377--authored--undated",
+  "type": "legislative_action",
+  "person": "person:luz-maria-rivas",
+  "action": "authored",
+  "bill": "ca-2023-ab-2377",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 2377—Luz Rivas.",
+      "locator": "PDF page 806, history of A.B. No. 2377"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "2377 960 Luz Rivas . . . . . . . . . . . Pupil instruction: physical education: accommodation: religious\nfasting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2024",
+      "locator": "PDF page 1535, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

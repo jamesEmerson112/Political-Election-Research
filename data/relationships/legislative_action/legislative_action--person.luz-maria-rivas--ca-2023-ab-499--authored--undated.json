@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.luz-maria-rivas--ca-2023-ab-499--authored--undated",
+  "type": "legislative_action",
+  "person": "person:luz-maria-rivas",
+  "action": "authored",
+  "bill": "ca-2023-ab-499",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "A.B. No. 499—Luz Rivas—Los Angeles County Metropolitan Transportation\nAuthority: job order contracting: pilot program. (Chaptered − Chapter 87,\nStatutes of 2023.)",
+      "locator": "PDF page 195, history of A.B. No. 499"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+      "quote": "499 87 Luz Rivas . . . . . . . . . . . Los Angeles County Metropolitan Transportation Authority: job\norder contracting: pilot program. . . . . . . . . . . . . . . . . . . . . . . . Jul. 21, 2023",
+      "locator": "PDF page 1516, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

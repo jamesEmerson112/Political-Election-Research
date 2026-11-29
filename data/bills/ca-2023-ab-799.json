@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-799",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-19",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "799 263 Luz Rivas . . . . . . . . . . . Interagency Council on Homelessness: funding: state programs. . Sep. 19, 2024",
+        "locator": "PDF page 1528, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "Sep. 19—Approved by the Governor.\nSep. 19—Chaptered by Secretary of State − Chapter 263, Statutes of 2024.",
+        "locator": "PDF page 253, history of A.B. No. 799"
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Interagency Council on Homelessness: funding: state programs",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+        "quote": "799 263 Luz Rivas . . . . . . . . . . . Interagency Council on Homelessness: funding: state programs. . Sep. 19, 2024",
+        "locator": "PDF page 1528, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
