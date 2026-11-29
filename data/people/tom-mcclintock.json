@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "tom-mcclintock",
+  "name": "Tom McClintock",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA04152",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://mcclintock.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
