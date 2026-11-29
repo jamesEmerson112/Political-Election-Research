@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.jovan-alexander-jackson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jovan-alexander-jackson",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Dist. 6: Jovan Jackson",
+      "locator": "SEIU 1107 Endorsements, Nevada State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
