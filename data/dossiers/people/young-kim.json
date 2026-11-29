@@ -1,6 +1,84 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:young-kim",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "complaint-over-privately-sponsored-travel-left-off-financial-disclosures",
+        "date": "2025-12-04",
+        "response": {
+          "date": "2025-12-04",
+          "summary": "A spokeswoman for Kim said in a statement that Kim always acts in accordance with House rules and works with counsel to file all necessary disclosures, and that any oversight would be promptly corrected.",
+          "citations": [
+            {
+              "source": "src:notus-org-c61274a565",
+              "quote": "“Rep. Kim always acts in accordance with House rules and works with counsel to file all necessary disclosures. Any oversight will be promptly corrected,” a spokeswoman for Kim said in a statement."
+            },
+            {
+              "source": "src:mynewsla-com-1eacff4a03",
+              "quote": "“Rep. Kim always acts in accordance with House rules and works with counsel to file all necessary disclosures. Any oversight will be promptly corrected.”"
+            }
+          ]
+        },
+        "summary": "NOTUS and MyNewsLA reported that on December 4, 2025, End Citizens United, a campaign finance reform group that NOTUS described as a Democratic political group, filed a complaint with the Office of Congressional Conduct alleging that Kim left five privately sponsored trips taken from 2022 to 2024, worth about $50,000 in all, off her personal financial disclosure reports. NOTUS reported that the House Ethics Committee had approved the trips, and that after its article was published Kim filed amended reports disclosing the five trips; Patch, citing the Orange County Register, also reported the amendments. No decision on the complaint was found as of 2026-11-29.",
+        "title": "Complaint over privately sponsored travel left off financial disclosures",
+        "citations": [
+          {
+            "source": "src:notus-org-c61274a565",
+            "quote": "A Democratic political group is accusing Republican Rep. Young Kim of failing to properly disclose nearly $50,000 worth of privately sponsored travel between 2022 and 2024 — and is urging the independent Office of Congressional Conduct to investigate."
+          },
+          {
+            "source": "src:notus-org-c61274a565",
+            "quote": "While the House Ethics Committee approved Kim’s trips, not disclosing them on an annual financial disclosure is a violation of the Ethics in Government Act of 1978, End Citizens United wrote in its complaint to the Office of Congressional Ethics."
+          },
+          {
+            "source": "src:notus-org-c61274a565",
+            "quote": "Following publication of this article, Kim submitted amended her personal financial disclosure reports to publicly disclose the five privately funded trips."
+          },
+          {
+            "source": "src:mynewsla-com-1eacff4a03",
+            "quote": "A campaign finance reform organization filed a complaint Thursday against Rep. Young Kim, R-Anaheim Hills, for allegedly failing to properly report about $50,000 in travel expenditures sponsored by private interests."
+          },
+          {
+            "source": "src:mynewsla-com-1eacff4a03",
+            "quote": "The complaint from End Citizens United was sent to the Office of Congressional Conduct. The organization said the congresswoman failed to report travel paid for by private interests in 2022, 2023 and last year."
+          },
+          {
+            "source": "src:patch-com-84cc8b5576",
+            "quote": "Rep. Young Kim reportedly amended congressional financial reports after a complaint accused her of failing to disclose five sponsored trips since 2022, The Orange County Register reported."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "no ethics, legal or conduct matter reported",
+        "where": "CalMatters site search (calmatters.org WordPress API, search \"Young Kim\", 20 most recent posts, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "End Citizens United complaint over sponsored travel (recorded)",
+        "where": "web search (ethics complaint, financial disclosure, investigation, 2025-2026); NOTUS, MyNewsLA, Patch articles opened"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "reported that Kim's disclosures list no income for her husband; one publisher found, so not recorded",
+        "where": "Washington Examiner, September 4, 2026 article (opened; full text behind a subscription wall)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign attack releases are not independent reporting; not recorded",
+        "where": "calvertforcongress.com news page (opponent's campaign releases, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no House Ethics Committee statement on Kim found; congress.gov and ballotpedia.org refused (403)",
+        "where": "official records"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
