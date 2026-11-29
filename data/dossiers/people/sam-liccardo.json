@@ -1,0 +1,226 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:sam-liccardo",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "h-r-4810-119th-congress-build-housing-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-4810",
+        "date": "2026-07-11",
+        "summary": "Sponsored H.R. 4810 (BUILD Housing Act), introduced July 29, 2025 with Rep. Mike Flood (R-NE-1) among the cosponsors, to designate an environmental review procedure for certain HUD-administered assistance; the Library of Congress bill status lists it as contained in Public Law 119-101 (H.R. 6644), which became law unsigned on July 11, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 4810 (119th Congress): BUILD Housing Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<sponsors> <item> <bioguideId>L000607</bioguideId> <fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<introducedDate>2025-07-29</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<fullName>Rep. Flood, Mike [R-NE-1]</fullName>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<title>To designate an environmental review procedure for certain assistance administered by the Secretary of Housing and Urban Development.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<type>Contained in public law</type>",
+            "locator": "relatedBills, H.R. 6644 relationship details"
+          },
+          {
+            "source": "src:govinfo-gov-897276d88e",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Sent to Archivist of the United States unsigned.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-5591-119th-congress-reside-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-5591",
+        "date": "2026-07-11",
+        "summary": "Sponsored H.R. 5591 (RESIDE Act), introduced September 26, 2025 with Rep. Maria Elvira Salazar (R-FL-27) among the cosponsors, to establish a pilot program to convert blighted buildings into housing; the Library of Congress bill status lists it as contained in Public Law 119-101 (H.R. 6644), which became law unsigned on July 11, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 5591 (119th Congress): RESIDE Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<sponsors> <item> <bioguideId>L000607</bioguideId> <fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<introducedDate>2025-09-26</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<fullName>Rep. Salazar, Maria Elvira [R-FL-27]</fullName>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<title>To establish a pilot program to convert blighted buildings into housing.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<type>Contained in public law</type>",
+            "locator": "relatedBills, H.R. 6644 relationship details"
+          },
+          {
+            "source": "src:govinfo-gov-b2375a1c58",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Sent to Archivist of the United States unsigned.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-4660-119th-congress-unlocking-housing-supply-through-streamlined-and",
+        "kind": "legislation",
+        "bill": "us-119-hr-4660",
+        "date": "2026-07-11",
+        "summary": "Co-sponsored, as an original cosponsor, H.R. 4660, sponsored by Rep. Mike Flood (R-NE-1) and introduced July 23, 2025, requiring HUD to reclassify how certain National Environmental Policy Act requirements apply to housing-related activities; the Library of Congress bill status lists it as contained in Public Law 119-101 (H.R. 6644), which became law unsigned on July 11, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 4660 (119th Congress): Unlocking Housing Supply Through Streamlined and Modernized Reviews Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<sponsors> <item> <bioguideId>F000474</bioguideId> <fullName>Rep. Flood, Mike [R-NE-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<introducedDate>2025-07-23</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<sponsorshipDate>2025-07-23</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors, Liccardo entry"
+          },
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<title>To require the Secretary of Housing and Urban Development to reclassify the application of certain requirements under the National Environmental Policy Act of 1969 for housing-related activities.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<type>Contained in public law</type>",
+            "locator": "relatedBills, H.R. 6644 relationship details"
+          },
+          {
+            "source": "src:govinfo-gov-b815a18651",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Sent to Archivist of the United States unsigned.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-7792-119th-congress-property-improvement-and-manufactured-housing-loan",
+        "kind": "legislation",
+        "bill": "us-119-hr-7792",
+        "date": "2026-07-11",
+        "summary": "Co-sponsored, as an original cosponsor, H.R. 7792, sponsored by Rep. James A. Himes (D-CT-4) and introduced March 4, 2026, raising National Housing Act title I loan limits and clarifying that property improvement loans may fund accessory dwelling units; the Library of Congress bill status lists it as contained in Public Law 119-101 (H.R. 6644), which became law unsigned on July 11, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 7792 (119th Congress): Property Improvement and Manufactured Housing Loan Modernization Act of 2026",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<fullName>Rep. Himes, James A. [D-CT-4]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<introducedDate>2026-03-04</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<sponsorshipDate>2026-03-04</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors, Liccardo entry"
+          },
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<title>To amend title I of the National Housing Act to increase the loan limits and clarify that property improvement loans may be used for construction of accessory dwelling units.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<type>Contained in public law</type>",
+            "locator": "relatedBills, H.R. 6644 relationship details"
+          },
+          {
+            "source": "src:govinfo-gov-9b4e5a1e0e",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Sent to Archivist of the United States unsigned.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "became law, signed into law, passes",
+        "where": "liccardo.house.gov press releases, list pages 1-10"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor L000607, Contained in public law",
+        "where": "govinfo.gov bill status XML for H.R. 4810, 5591, 4660, 7792 and 6644 (119th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo",
+        "where": "Not reachable: www.congress.gov and bioguide.congress.gov (HTTP 403), so the full list of his sponsored measures could not be enumerated; San Jose city council and mayoral records were not searched in this pass"
+      }
+    ]
+  }
+}
