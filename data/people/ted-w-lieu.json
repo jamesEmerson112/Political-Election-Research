@@ -5,6 +5,23 @@
   "aliases": [
     "Ted Lieu"
   ],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 36\nTed W. Lieu Democratic",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 36 (party preference)"
+        },
+        {
+          "source": "src:clerk-house-gov-275c1a799f",
+          "quote": "California (CA) – 36th, Democrat",
+          "locator": "Member profile header for Ted Lieu"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA33119",
@@ -19,5 +36,5 @@
     "official_site": "https://lieu.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
