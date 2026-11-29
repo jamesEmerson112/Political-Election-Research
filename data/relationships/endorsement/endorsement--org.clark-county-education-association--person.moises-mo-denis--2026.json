@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-education-association--person.moises-mo-denis--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:moises-mo-denis",
+  "endorser": "org:clark-county-education-association",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-af7e630f0d",
+      "quote": "Clark County Education Association",
+      "locator": "Board of Regent, District 5, Moises \"Mo\" Denis entry, ENDORSEMENTS list"
+    },
+    {
+      "source": "src:nevadacurrent-com-2eea4c82b7",
+      "quote": "The Nevada Faculty Alliance has endorsed Denis, as has the Culinary Union, Laborers, Progressive Leadership Alliance of Nevada, Clark County Education Association, and Nevada State Education Association.",
+      "locator": "article body (Sept. 25, 2026)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "No CCEA announcement was readable (the ccea-nv.org endorsements page did not load), so the endorsement is cited to news reporting."
+}

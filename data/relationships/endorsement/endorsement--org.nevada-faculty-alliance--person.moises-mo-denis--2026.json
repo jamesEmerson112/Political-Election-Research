@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-faculty-alliance--person.moises-mo-denis--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:moises-mo-denis",
+  "endorser": "org:nevada-faculty-alliance",
+  "citations": [
+    {
+      "source": "src:nevadafacultyalliance-org-5e99b1057d",
+      "quote": "The NFA-PAC is pleased to announce endorsements for Patrick Villa (Regent Distrist 2), Erik Swendseid (Regent District 3), Mo Denis (Regent District 5), Karmen LaShaun Miller (District 8), Peter Reed (District 10).",
+      "locator": "2026 Board of Regents Elections page"
+    },
+    {
+      "source": "src:thenevadaindependent-com-af7e630f0d",
+      "quote": "Nevada Faculty Alliance",
+      "locator": "Board of Regent, District 5, Moises \"Mo\" Denis entry, ENDORSEMENTS list"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Announced by the NFA's political action committee (NFA-PAC)."
+}

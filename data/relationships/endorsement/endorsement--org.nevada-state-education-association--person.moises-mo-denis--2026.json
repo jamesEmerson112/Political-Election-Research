@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.moises-mo-denis--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:moises-mo-denis",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "NSHE Board of Regents Patrick Villa Seat 2 Mo Denis Seat 5",
+      "locator": "Meet the Candidates, NSHE Board of Regents"
+    },
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "MO DENIS SEAT 5",
+      "locator": "page 1, NSHE Board of Regents"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
