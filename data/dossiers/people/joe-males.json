@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:joe-males",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "resolution-2025-053-downtown-kitchen-grant-program",
+        "kind": "legislation",
+        "bill": "hemet-file-2025-053",
+        "date": "2025-04-22",
+        "summary": "Voted for Resolution 2025-053, approving Hemet's Downtown Kitchen Grant Program and waiving planning and building permit fees for participants; the Council adopted it 5–0 on 2025-04-22, and a later staff report says the FY2025-26 budget added $200,000 for a $500,000 total allocation; no measured outcome recorded as of 2026-11-29.",
+        "title": "Resolution 2025-053 (Hemet): Downtown Kitchen Grant Program",
+        "citations": [
+          {
+            "source": "src:hemetca-civicweb-net-52ed320f01",
+            "quote": "SECTION 1. The City Council hereby approves the Downtown Kitchen Grant Program and Authorizes Waiver of Planning and Building Permit Fees for Program Participants.",
+            "locator": "PDF page 704, Resolution 2025-053, Section 1"
+          },
+          {
+            "source": "src:hemetca-civicweb-net-52ed320f01",
+            "quote": "foregoing resolution was adopted by the Hemet City Council on the 22nd day of April, 2025, and was passed by the following vote: AYES: Council Members: Krupa, Lodge, Males, Mayor Pro Tem Kendrick, Mayor Peterson.",
+            "locator": "PDF page 706, City Clerk's certification of Resolution 2025-053"
+          },
+          {
+            "source": "src:hemetca-civicweb-net-52ed320f01",
+            "quote": "On June 10, 2025, the Council authorized an additional $200,000 for the Downtown Kitchen Grant Program as part of the Fiscal Year 2025-2026 Adopted Budget, to supplement the existing funding for a total available allocation of $500,000.",
+            "locator": "PDF page 699, staff report for item 18.A (Jul 08 2025)"
+          }
+        ]
+      },
+      {
+        "id": "ordinance-2060-short-term-lodging-regulation",
+        "kind": "legislation",
+        "bill": "hemet-file-2060",
+        "date": "2025-06-24",
+        "summary": "Seconded and voted for Ordinance 2060, adding Article XVIII to Chapter 18 (Businesses) of the Hemet Municipal Code to regulate short-term lodging; the Council adopted it 4–0 on 2025-06-24; no measured outcome recorded as of 2026-11-29.",
+        "title": "Ordinance 2060 (Hemet): short-term lodging regulation",
+        "citations": [
+          {
+            "source": "src:hemetca-civicweb-net-52ed320f01",
+            "quote": "Present: Mayor Jackie Peterson Council Members Connie Clark, Tom Lodge, and Joe Males",
+            "locator": "PDF page 343, minutes of the June 24, 2025 regular meeting, roll call"
+          },
+          {
+            "source": "src:hemetca-civicweb-net-52ed320f01",
+            "quote": "MOTION BY COUNCIL MEMBER CLARK, SECOND BY COUNCIL MEMBER MALES, CARRIED 4-0, to waive further reading and adopt an Ordinance 2060 – An Ordinance of the City Council of the City of Hemet, California, Adding Article XVIII to Chapter 18 (Businesses) of the Hemet Municipal Code to Regulate Short-Term Lodging.",
+            "locator": "PDF page 350, minutes of the June 24, 2025 regular meeting, item 17.O"
+          }
+        ]
+      }
+    ]
+  }
+}
