@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-1",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 1",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:mike-mcguire",
+      "ballot_designation": "California State Senator",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 1\nMike McGuire Democratic\nCalifornia State Senator",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 1"
+        },
+        {
+          "source": "src:clerk-house-gov-d3cd5c75b3",
+          "quote": "California (CA) – 1st, Republican",
+          "locator": "Member profile header: the current holder of California's 1st district seat is James Gallagher, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:james-gallagher",
+      "ballot_designation": "United States Representative/Farmer",
+      "incumbent": true,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 1\nMike McGuire Democratic\nCalifornia State Senator\nJames Gallagher Republican\nUnited States Representative/Farmer",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 1"
+        },
+        {
+          "source": "src:clerk-house-gov-d3cd5c75b3",
+          "quote": "California (CA) – 1st, Republican",
+          "locator": "Member profile header for James Gallagher"
+        }
+      ]
+    }
+  ],
+  "district": 1,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
