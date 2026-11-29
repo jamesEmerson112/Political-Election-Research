@@ -4,6 +4,52 @@
   "name": "Kyle Kirkland",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date / born",
+          "where": "Campaign site kirkland2026.com (home page: About Kyle, Track Record, Business Record sections; /about returns 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date (the form has no birth date field)",
+          "where": "FEC Form 2 Statement of Candidacy, filed 2025-11-16 (docquery.fec.gov image 202511169792611360)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kyle Kirkland",
+          "where": "California Secretary of State, Certified List of Candidates, November 3, 2026 General Election (name, party, ballot designation only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date",
+          "where": "The San Joaquin Valley Sun, 'Club One owner Kyle Kirkland launches campaign for Congress', 2025-11-19"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date",
+          "where": "Opinion column by Marek Warszawski on AOL, 2024-02-01 (states only his age, 'the 61-year-old', not a birth date)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date",
+          "where": "Fox News, 2024-01-21, and KSEE/KGPE via Yahoo News, 2024-01-03"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Kyle Kirkland\" born; Kyle Kirkland Club One Casino Fresno congressional candidate age hometown profile",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kyle Kirkland",
+          "where": "ballotpedia.org, gvwire.com, clovisroundup.com (blocked from this environment: 403 / bot check / firewall)"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
