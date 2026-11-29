@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6207",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-09-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-75dafd312b",
+        "quote": "<actionDate>2026-09-16</actionDate> <text>Ordered to be Reported by the Yeas and Nays: 39 - 0.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "To prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-75dafd312b",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Chip EQUIP Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-75dafd312b",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Chip EQUIP Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

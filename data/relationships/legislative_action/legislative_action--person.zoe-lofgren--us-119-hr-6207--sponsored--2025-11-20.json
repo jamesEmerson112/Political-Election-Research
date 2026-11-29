@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.zoe-lofgren--us-119-hr-6207--sponsored--2025-11-20",
+  "type": "legislative_action",
+  "person": "person:zoe-lofgren",
+  "action": "sponsored",
+  "bill": "us-119-hr-6207",
+  "cycle": 2026,
+  "date": "2025-11-20",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-75dafd312b",
+      "quote": "<sponsors> <item> <bioguideId>L000397</bioguideId> <fullName>Rep. Lofgren, Zoe [D-CA-18]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-75dafd312b",
+      "quote": "<introducedDate>2025-11-20</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

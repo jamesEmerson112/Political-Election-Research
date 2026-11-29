@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-110-hr-5571",
+  "status": {
+    "value": "enacted",
+    "as_of": "2008-10-08",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-57ab09ce8b",
+        "quote": "<actionDate>2008-10-08</actionDate> <text>Became Public Law No: 110-362.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "Amends the Immigration and Nationality Technical Corrections Act of 1994 to extend the J-1 visa waiver (Conrad state 30/medical services in underserved areas) program through March 6, 2009.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-57ab09ce8b",
+        "quote": "Amends the Immigration and Nationality Technical Corrections Act of 1994 to extend the J-1 visa waiver (Conrad state 30/medical services in underserved areas) program through March 6, 2009.",
+        "locator": "summaries, Public Law version"
+      }
+    ]
+  },
+  "title": {
+    "value": "To extend for 5 years the program relating to waiver of the foreign country residence requirement with respect to international medical graduates, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-57ab09ce8b",
+        "quote": "<titleType>Display Title</titleType> <title>To extend for 5 years the program relating to waiver of the foreign country residence requirement with respect to international medical graduates, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

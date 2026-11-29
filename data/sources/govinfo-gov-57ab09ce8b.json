@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-57ab09ce8b",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 5571, 110th Congress (J-1 physician waiver program extension)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/110/hr/BILLSTATUS-110hr5571.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles, CRS summaries) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

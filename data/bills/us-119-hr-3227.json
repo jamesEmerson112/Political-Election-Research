@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3227",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-05-07",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d8f3c04b4a",
+        "quote": "<latestAction> <actionDate>2025-05-07</actionDate> <text>Referred to the Committee on the Judiciary, and in addition to the Committees on Ways and Means, Education and Workforce, and Financial Services",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To amend the Immigration and Nationality Act to provide for terms and conditions for nonimmigrant workers performing agricultural labor or services, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d8f3c04b4a",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Immigration and Nationality Act to provide for terms and conditions for nonimmigrant workers performing agricultural labor or services, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Farm Workforce Modernization Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d8f3c04b4a",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Farm Workforce Modernization Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

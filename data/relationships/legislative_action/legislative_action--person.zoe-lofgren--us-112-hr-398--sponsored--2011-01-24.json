@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.zoe-lofgren--us-112-hr-398--sponsored--2011-01-24",
+  "type": "legislative_action",
+  "person": "person:zoe-lofgren",
+  "action": "sponsored",
+  "bill": "us-112-hr-398",
+  "cycle": 2026,
+  "date": "2011-01-24",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-114fda4191",
+      "quote": "<sponsors> <item> <bioguideId>L000397</bioguideId> <fullName>Rep. Lofgren, Zoe [D-CA-16]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-114fda4191",
+      "quote": "<introducedDate>2011-01-24</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

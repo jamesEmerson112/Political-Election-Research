@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-111-hr-1127",
+  "status": {
+    "value": "enacted",
+    "as_of": "2009-03-20",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d7005a72b6",
+        "quote": "<actionDate>2009-03-20</actionDate> <text>Became Public Law No: 111-9.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "Amends the Immigration and Nationality Act to extend the special immigrant program for non-minister religious workers until September 30, 2009.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d7005a72b6",
+        "quote": "Amends the Immigration and Nationality Act to extend the special immigrant program for non-minister religious workers until September 30, 2009.",
+        "locator": "summaries, Public Law version"
+      }
+    ]
+  },
+  "title": {
+    "value": "To extend certain immigration programs.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d7005a72b6",
+        "quote": "<titleType>Display Title</titleType> <title>To extend certain immigration programs.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

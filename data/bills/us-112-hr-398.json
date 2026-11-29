@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-112-hr-398",
+  "status": {
+    "value": "enacted",
+    "as_of": "2011-11-23",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-114fda4191",
+        "quote": "<actionDate>2011-11-23</actionDate> <text>Became Public Law No: 112-58.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "Amends the Immigration and Nationality Act to toll, during active-duty service abroad in the Armed Forces, the 90-day periods of time for an alien spouse or petitioning spouse to file a petition and appear for an interview to remove the conditional basis for permanent resident status.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-114fda4191",
+        "quote": "Amends the Immigration and Nationality Act to toll, during active-duty service abroad in the Armed Forces, the 90-day periods of time for an alien spouse or petitioning spouse to file a petition and appear for an interview to remove the conditional basis for permanent resident status.",
+        "locator": "summaries, Public Law version"
+      }
+    ]
+  },
+  "title": {
+    "value": "To amend the Immigration and Nationality Act to toll, during active-duty service abroad in the Armed Forces, the periods of time to file a petition and appear for an interview to remove the conditional basis for permanent resident status, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-114fda4191",
+        "quote": "<titleType>Display Title</titleType> <title>To amend the Immigration and Nationality Act to toll, during active-duty service abroad in the Armed Forces, the periods of time to file a petition and appear for an interview to remove the conditional basis for permanent resident status, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

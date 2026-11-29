@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.zoe-lofgren--us-110-hr-5571--sponsored--2008-03-10",
+  "type": "legislative_action",
+  "person": "person:zoe-lofgren",
+  "action": "sponsored",
+  "bill": "us-110-hr-5571",
+  "cycle": 2026,
+  "date": "2008-03-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-57ab09ce8b",
+      "quote": "<sponsors> <item> <bioguideId>L000397</bioguideId> <fullName>Rep. Lofgren, Zoe [D-CA-16]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-57ab09ce8b",
+      "quote": "<introducedDate>2008-03-10</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

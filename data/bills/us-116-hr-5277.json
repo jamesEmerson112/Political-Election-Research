@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-5277",
+  "status": {
+    "value": "enacted",
+    "as_of": "2019-12-05",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e4c6ae3b83",
+        "quote": "<actionDate>2019-12-05</actionDate> <text>Became Public Law No: 116-78.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "This bill revises conflict-of-interest limitations for personnel at the Government Publishing Office (GPO).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e4c6ae3b83",
+        "quote": "This bill revises conflict-of-interest limitations for personnel at the Government Publishing Office (GPO).",
+        "locator": "summaries, Public Law version"
+      }
+    ]
+  },
+  "title": {
+    "value": "To amend section 442 of title 18, United States Code, to exempt certain interests in mutual funds, unit investment trusts, employee benefit plans, and retirement plans from conflict of interest limitations for the Government Publishing Office.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e4c6ae3b83",
+        "quote": "<titleType>Display Title</titleType> <title>To amend section 442 of title 18, United States Code, to exempt certain interests in mutual funds, unit investment trusts, employee benefit plans, and retirement plans from conflict of interest limitations for the Government Publishing Office.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
