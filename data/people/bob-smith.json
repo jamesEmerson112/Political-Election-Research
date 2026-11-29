@@ -60,6 +60,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.S., General Engineering Technology",
+          "institution": "Old Dominion University",
+          "citations": [
+            {
+              "source": "src:keyt-com-386c220ffd",
+              "quote": "earning a B.S. in General Engineering Technology from Old Dominion University shared Smith's campaign website",
+              "locator": "paragraph beginning \"Smith enlisted in the U.S. Navy in 1998\""
+            },
+            {
+              "source": "src:bobsmithforcongress-com-6be8da26ff",
+              "quote": "Along the way he earned a Bachelor of Science in Engineering Technology and a Master of Science in Systems Engineering.",
+              "locator": "Why Bob page, \"His Story\" section"
+            }
+          ]
+        },
+        {
+          "degree": "M.S., Systems Engineering",
+          "institution": "Naval Postgraduate School",
+          "citations": [
+            {
+              "source": "src:keyt-com-386c220ffd",
+              "quote": "went on to earn an M.S. in Systems Engineering form the Naval Postgraduate School in Monterrey, California",
+              "locator": "paragraph beginning \"According to Smith's campaign website, he was commissioned\""
+            },
+            {
+              "source": "src:bobsmithforcongress-com-6be8da26ff",
+              "quote": "Along the way he earned a Bachelor of Science in Engineering Technology and a Master of Science in Systems Engineering.",
+              "locator": "Why Bob page, \"His Story\" section"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Defense systems engineer (ballot designation); Senior Engineering Fellow at a defense contractor (local news, April 2025)",
       "citations": [
