@@ -119,6 +119,138 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2009-07-14",
+          "jurisdiction": "California's 28th Congressional District (earlier the 32nd and 27th districts)",
+          "office_ref": "office:us-representative-california",
+          "start": "2009-07-14",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "elected as a Democrat to the One Hundred Eleventh Congress, by special election, to fill the vacancy caused by the resignation of United States Representative Hilda Solis, and reelected to the eight succeeding Congresses (July 14, 2009-present)",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the\n32nd District for the 111th Congress on July 14, 2009, by special election",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Eighth District, Judy Chu biography, election history"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 27th\nDistrict for the 113th Congress on November 6, 2012; reelected to each succeeding Congress;\nelected to the 28th District for the 118th Congress on November 8, 2022; reelected to the 119th\nCongress on November 5, 2024.",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Eighth District, Judy Chu biography, election history"
+            },
+            {
+              "source": "src:clerk-house-gov-43c1aca7ab",
+              "quote": "California (CA) – 28th, Democrat\n\nHometown: Monterey Park\n\nOath of Office: Jan. 03, 2025",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Board of Equalization",
+          "end": "2009",
+          "jurisdiction": "California",
+          "office_ref": "office:california-board-of-equalization-member",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "member of the California state board of equalization, 2006-2009; vice chair, 2009",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Board of Equalization, 2006–09",
+              "locator": "PDF page 42 (directory page 31), Judy Chu biography, professional history"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2006",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2001",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "member of the California state assembly, 2001-2006",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2001–\n06",
+              "locator": "PDF page 42 (directory page 31), Judy Chu biography, professional history"
+            }
+          ]
+        },
+        {
+          "office": "Mayor of Monterey Park (1990, 1994 and 1999, per the Biographical Directory)",
+          "current": false,
+          "jurisdiction": "City of Monterey Park",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "Mayor of Monterey Park, Calif. 1990, 1994, and 1999",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:chu-house-gov-e6cdeec021",
+              "quote": "From there, she was elected to the Monterey Park City Council, where she served as Mayor three times.",
+              "locator": "Official House biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Monterey Park City Council",
+          "end": "2001",
+          "jurisdiction": "City of Monterey Park",
+          "start": "1988",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "member of the Monterey Park, Calif., city council, 1988-2001",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:chu-house-gov-e6cdeec021",
+              "quote": "From there, she was elected to the Monterey Park City Council, where she served as Mayor three times.",
+              "locator": "Official House biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Garvey School District Board of Education",
+          "end": "1988",
+          "first_elected": "1985",
+          "jurisdiction": "Garvey School District",
+          "start": "1985",
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "member of the Garvey, Calif., school district, 1985-1988",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:chu-house-gov-e6cdeec021",
+              "quote": "Chu was first elected to the Board of Education for Garvey School District in 1985.",
+              "locator": "Official House biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Garvey School District Board, 1985–88",
+              "locator": "PDF page 42 (directory page 31), Judy Chu biography, professional history"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
