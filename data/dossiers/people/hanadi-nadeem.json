@@ -37,6 +37,61 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "permanent-school-meals-for-all-students",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Nadeem's campaign issues page lists guaranteeing a permanent school breakfast and lunch program for all students among her education goals.",
+        "title": "Permanent school breakfast and lunch program for all students",
+        "citations": [
+          {
+            "source": "src:hanadinadeem-com-49f258c809",
+            "quote": "guarantee a permanent school breakfast and lunch program for ALL students",
+            "locator": "Education"
+          }
+        ]
+      },
+      {
+        "id": "background-checks-for-gun-owners",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "Nadeem's campaign issues page says she believes the Second Amendment and lives can both be protected by passing legislation that introduces background checks for gun owners.",
+        "title": "Legislation introducing background checks for gun owners",
+        "citations": [
+          {
+            "source": "src:hanadinadeem-com-49f258c809",
+            "quote": "Hanadi is a firm believer that you can protect the 2nd amendment and the lives of others at the same time by passing legislation that introduces background checks for gun owners to keep guns out of the hands of those who wish to inflict harm on others.",
+            "locator": "Gun Violence"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "platform, proposals (recorded only items naming a specific program, instrument or mechanism; directional aims without one, e.g. increase wages to match the cost of living, increase teacher salaries, decrease class sizes, increase school funding, increase funding and training for public safety personnel, invest in upgrading hospital infrastructure, support legislation to lower housing costs, expand reproductive care or limit pollution, left out)",
+        "where": "hanadinadeem.com/issues (campaign issues page, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "platform",
+        "where": "hanadinadeem.com home, about and media pages (no further proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Hanadi Nadeem",
+        "where": "thenevadaindependent.com 2026 Clark State Assembly guide (biography and endorsements only)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Hanadi Nadeem",
+        "where": "reviewjournal.com 2026 voter guide, Assembly District 34 (no answers shown for Nadeem)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
