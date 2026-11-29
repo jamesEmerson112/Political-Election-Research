@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tanya-flanagan",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "eight results (legislative and election coverage, 2019-2026); none reports a controversy involving Flanagan",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Tanya+Flanagan, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tanya Flanagan: the search page returned no results list (home page content only)",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=..., opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tanya Flanagan: criticism, lawsuit, ethics complaint, fine, investigation",
+        "where": "The Nevada Independent recorder-race coverage: 'Assessor, recorder, public administrator' (May 16, 2026), primary results (June 10, 2026), 'These small Clark County offices' (Sept. 19, 2026), 2026 general Clark County voter guide (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tanya Flanagan: criticism or controversy",
+        "where": "Las Vegas Review-Journal 2026 general-election endorsements editorial (copy cached by fetch-text; reviewjournal.com now returns 403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searchable: HTTP 410",
+        "where": "Las Vegas Sun search (lasvegassun.com/search/?q=...)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tanya Flanagan: no results rendered (Google-powered search)",
+        "where": "KNPR site search (www.knpr.org/search?q=..., opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "the pending workplace discrimination lawsuit it reports was filed by a primary opponent against Recorder Debbie Conway and the Recorder's Office, not against Flanagan; Flanagan declined to comment on it",
+        "where": "The Nevada Independent, 'Assessor, recorder, public administrator' (May 16, 2026)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Flanagan: no censure, discipline or ethics action recorded",
+        "where": "Nevada Legislature Assembly History, 83rd (2025) Session (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
