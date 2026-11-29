@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jon-penn-junejo",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Junejo: first results page lists no reported controversy involving the candidate",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search?q=Junejo, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Junejo: no reported controversy involving the candidate on the results page",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Junejo, first results page, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Junejo: no reported controversy involving the candidate",
+        "where": "KNPR site search (knpr.org/search?q=Junejo, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not readable here (HTTP 410)",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked here (HTTP 403)",
+        "where": "Las Vegas Review-Journal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: ethics.nv.gov was not probed and nvcourts.gov is blocked (403)",
+        "where": "Nevada Commission on Ethics and Nevada courts (nvcourts.gov)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not run: this session's web search budget was used up",
+        "where": "web search"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [],
