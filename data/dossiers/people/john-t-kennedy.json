@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:john-t-kennedy",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "John Kennedy (Libertarian)",
+        "where": "Nevada Current site search (newest first, opened) and articles of 2026-09-28 and 2026-07-02 on the race"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "John Kennedy (Libertarian)",
+        "where": "The Nevada Independent 2026 voter guide (Secretary of State) and its 2026-08-12 issues comparison (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "John Kennedy (Libertarian)",
+        "where": "Las Vegas Sun article sitemaps, April-November 2026 (opened; headlines matched for the name)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "John Kennedy (Libertarian)",
+        "where": "KOLO/AP 2026-06-16 and Our Town Reno 2026-05-18 primary coverage (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: hosts blocked (403 / bot check)",
+        "where": "Las Vegas Review-Journal, nvcourts.gov and nvsos.gov"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked by a bot check",
+        "where": "lpnevada.org (Libertarian Party of Nevada)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [],
