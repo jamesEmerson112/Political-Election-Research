@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:russell-best",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Russell Best\"",
+        "where": "The Nevada Independent article search (wp-json API): no article on him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Russell Best",
+        "where": "Nevada Current site search: no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Russell Best",
+        "where": "KNPR site search: a 2018 governor questionnaire and a 2014 item on Cliven Bundy's statehood talk; no second publisher or official record of a controversy"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Las Vegas Review-Journal",
+        "where": "www.reviewjournal.com: blocked (HTTP 403) from the research environment"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
