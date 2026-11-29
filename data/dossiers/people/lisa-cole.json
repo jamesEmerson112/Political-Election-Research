@@ -1,6 +1,62 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lisa-cole",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Lisa Cole\": results reviewed, no reported controversy",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"Lisa Cole\", opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lisa Cole: results reviewed, no reported controversy",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search?q=Lisa%20Cole, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lisa Cole: results reviewed (a 2014 item quotes her as a Land Development Associates vice president on Apex Industrial Park); no reported controversy",
+        "where": "KNPR site search (www.knpr.org/search?q=Lisa%20Cole, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lisa Cole: no controversy reported",
+        "where": "The Nevada Independent 2026 voter guide, Clark State Assembly page; 2026-07-20 legislative races article; 2026-11-16 flipped-seats article (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lisa Cole: no controversy reported",
+        "where": "Nevada Current, 2026-09-29 Assembly districts to watch; 2026-11-10 election results article (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Lisa Cole\": search page returned HTTP 410, not readable",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked from the research environment (HTTP 403)",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched for this candidate: the courts' case search is not text-readable here and nvsos.gov is blocked (bot check)",
+        "where": "Clark County District Court records (www.clarkcountycourts.us) and Nevada Secretary of State (nvsos.gov)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no controversy or response statements; lists endorsements, a PAC chair role and media items",
+        "where": "lisacolefornevada.com news page (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lisa Cole Assembly District 4: a Nevada State Democratic Party press release about her (nvdems.com) appeared in the results; a party statement is neither independent reporting nor an official record, so nothing recorded",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
