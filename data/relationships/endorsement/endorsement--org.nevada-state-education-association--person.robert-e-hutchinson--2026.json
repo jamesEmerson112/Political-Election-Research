@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.robert-e-hutchinson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:robert-e-hutchinson",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "ROBERT HUTCHINSON\nDISTRICT F",
+      "locator": "page 1, Clark County School Board"
+    },
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "Clark County School District\nBrenda Zamora\nDistrict D\nRob Hutchinson\nDistrict F",
+      "locator": "Meet the Candidates"
+    },
+    {
+      "source": "src:thenevadaindependent-com-87dcecf259",
+      "quote": "Hutchinson is backed by CCEA's rival union, the Nevada State Education Association."
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

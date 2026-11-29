@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.culinary-workers-union-local-226--person.robert-e-hutchinson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-18",
+  "endorsee": "person:robert-e-hutchinson",
+  "endorser": "org:culinary-workers-union-local-226",
+  "citations": [
+    {
+      "source": "src:culinaryunion226-org-d2ebe16859",
+      "quote": "Culinary Union has released statewide endorsements ahead of the 2026 Nevada Primary."
+    },
+    {
+      "source": "src:culinaryunion226-org-d2ebe16859",
+      "quote": "School Board Trustee: Brenda Zamora (District D), Robert Hutchinson (District F), and Linda Cavazos (District G)."
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.robert-e-hutchinson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:robert-e-hutchinson",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "CCSD Trustees\nDist. D:\nBrenda Zamora\nDist. F:\nRobert Hutchison",
+      "locator": "endorsements list, CCSD Trustees"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The endorsement page spells the name \"Hutchison\"."
+}
