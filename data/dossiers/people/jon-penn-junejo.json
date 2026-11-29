@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jon-penn-junejo",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Junejo: not listed, so no enacted legislation",
+        "where": "Nevada Legislature member lists, Assembly (current, 2025, 2023) and Senate (current, 2025) (www.leg.state.nv.us, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Political offices held: 'Candidate did not provide'; work history lists Penn Psychiatric Group (2026-), Columbia University Human Rights Graduate Group treasurer (2023-2024) and AmeriCorps VISTA volunteer (2020); no documented program or budget outcomes",
+        "where": "iVoterGuide 2026 candidate profile (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no office held or documented public outcome named",
+        "where": "Pahrump Valley Times profile, 2026-03-25 (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no office held or documented public outcome named",
+        "where": "Run for Something directory profile; The Nevada Independent 2026 Clark State Assembly voter guide (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Junejo: no articles about him returned",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search?q=Junejo), Nevada Current site search (nevadacurrent.com/?s=Junejo), KNPR site search (knpr.org/search?q=Junejo) (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not reachable here (Cloudflare challenge / does not resolve)",
+        "where": "campaign site pennfor36.org / penn36.org"
+      }
+    ]
+  }
+}
