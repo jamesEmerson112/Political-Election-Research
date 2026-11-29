@@ -29,6 +29,50 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "Stanford University",
+          "year": 1970,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., political science, Stanford University, Stanford, CA, 1970;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "B.A., Political Science, Stanford University, 1970",
+              "locator": "Quick Facts, Education"
+            }
+          ]
+        },
+        {
+          "degree": "J.D., cum laude",
+          "institution": "Santa Clara University School of Law",
+          "year": 1975,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Santa Clara\nLaw School, Santa Clara, CA, 1975;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "J.D., cum laude, University of Santa Clara School of Law, 1975",
+              "locator": "Quick Facts, Education"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "After graduating from Stanford, she attended Santa Clara University School of Law with the help of a scholarship, graduating cum laude in 1975.",
+              "locator": "About Zoe, second paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
