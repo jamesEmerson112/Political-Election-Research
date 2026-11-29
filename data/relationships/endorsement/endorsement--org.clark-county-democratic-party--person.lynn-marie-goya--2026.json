@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-democratic-party--person.lynn-marie-goya--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:lynn-marie-goya",
+  "endorser": "org:clark-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "DEMOCRATIC PARTY 2026 BALLOT GUIDE",
+      "locator": "PDF page 1"
+    },
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "Clerk Lynn Marie Goya",
+      "locator": "PDF page 1, Clark County"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Clark County Democratic Party's general election ballot guide lists her for County Clerk."
+}
