@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jon-penn-junejo",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "'Platform priorities': names education, Nye County's economic success and rural mental health access as top priorities; no specific proposal stated",
+        "where": "Pahrump Valley Times profile, 2026-03-25 (pvtimes.com, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "says he is running to expand mental and primary health care, strengthen public education and improve affordability 'through housing and wage policies'; no specific proposal named",
+        "where": "Run for Something directory profile (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "questionnaire answers are agree/disagree ratings or 'Did not answer'; no proposals",
+        "where": "iVoterGuide 2026 candidate profile (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "District 36 entry gives a biography only",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not reachable here (Cloudflare challenge / does not resolve)",
+        "where": "campaign site pennfor36.org / penn36.org"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not run: this session's web search budget was used up",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
