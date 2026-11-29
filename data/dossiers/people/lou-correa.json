@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:lou-correa",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "hr-7192-anaheim-post-office-designation",
+        "kind": "legislation",
+        "bill": "us-118-hr-7192",
+        "date": "2024-11-25",
+        "summary": "Sponsored H.R. 7192, designating the U.S. Postal Service facility at 333 West Broadway in Anaheim as the \"Dr. William I. 'Bill' Kott Post Office Building\"; the Senate passed it by unanimous consent (2024-11-19) and it became Public Law 118-126 on 2024-11-25.",
+        "title": "H.R. 7192: Dr. William I. 'Bill' Kott Post Office Building, Anaheim",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-bde8680be9",
+            "quote": "<sponsors> <item> <bioguideId>C001110</bioguideId> <fullName>Rep. Correa, J. Luis [D-CA-46]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-bde8680be9",
+            "quote": "<title>To designate the facility of the United States Postal Service located at 333 West Broadway in Anaheim, California, as the \"Dr. William I. 'Bill' Kott Post Office Building\".</title>",
+            "locator": "titles (display title)"
+          },
+          {
+            "source": "src:govinfo-gov-bde8680be9",
+            "quote": "<actionDate>2024-11-19</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-bde8680be9",
+            "quote": "<actionDate>2024-11-25</actionDate> <text>Became Public Law No: 118-126.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills sponsored by Correa that became law (headlines with signed, law, passes)",
+        "where": "correa.house.gov press releases, all 28 listing pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "H.R. 7192, H.R. 9327, H.R. 5949 status",
+        "where": "govinfo.gov BILLSTATUS bulk data"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "California State Senate bills authored by Correa (2006-2014)",
+        "where": "Assembly Clerk Final History 2013-14 (Assembly bills volume; Senate bill histories not located); leginfo.legislature.ca.gov blocked (HTTP 403)"
+      }
+    ]
+  }
+}
