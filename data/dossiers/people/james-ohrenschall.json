@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:james-ohrenschall",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Ohrenschall",
+        "where": "Nevada Current site search: results pages 1-2 cover his bills (death penalty, gender-affirming care shield law, antitrust, camping bans, committee assignments); no controversy involving his conduct"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ohrenschall",
+        "where": "KNPR site search: results cover his legislation (death penalty repeal, same-day registration, exotic animals, mental health); no controversy involving his conduct"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "James Ohrenschall, State Senate District 21",
+        "where": "The Nevada Independent 2026 Clark State Senate and Clark County voter guides: no controversy reported (the publisher's site search returns no results text here)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "James Ohrenschall",
+        "where": "Las Vegas Sun 2026 legislative endorsements (2026-10-14) and Las Vegas Weekly midterm endorsements (2026-10-15): race listed, no controversy reported; Las Vegas Sun site search refused the request (HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "court, ethics or audit records (hosts blocked from the research environment)",
+        "where": "Nevada courts (nvcourts.gov, 403), Nevada Secretary of State (nvsos.gov, bot check), Las Vegas Review-Journal (403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "web search unavailable (session search budget used up)",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "controversy, criticism",
+        "where": "Campaign site jamesohrenschall.com home page (cached 2026-11-09): no response to any controversy"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [],
