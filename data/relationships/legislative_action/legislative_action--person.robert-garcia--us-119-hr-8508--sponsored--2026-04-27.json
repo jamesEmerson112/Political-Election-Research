@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.robert-garcia--us-119-hr-8508--sponsored--2026-04-27",
+  "type": "legislative_action",
+  "person": "person:robert-garcia",
+  "action": "sponsored",
+  "bill": "us-119-hr-8508",
+  "cycle": 2026,
+  "date": "2026-04-27",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-e46061e60a",
+      "quote": "<sponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-e46061e60a",
+      "quote": "<introducedDate>2026-04-27</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

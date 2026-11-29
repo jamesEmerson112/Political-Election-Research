@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-086debe8d4",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 5301, 118th Congress (Eliminate Useless Reports Act of 2024)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr5301.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles). Read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim text from the cached copy. Not archived: web.archive.org was unreachable from the research environment."
+}
