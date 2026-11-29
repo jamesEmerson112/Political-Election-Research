@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:j-ken-diaz",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "plans, priorities, if re-elected",
+        "where": "jkendiaz4office.com campaign home page (opened): describes past record and qualifications, no specific proposal for a new term"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken Diaz",
+        "where": "Nevada Independent 2026-09-19 Clark County offices article (opened): quotes him saying there is 'still a lot of stuff' he wants to do, without naming a proposal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken Diaz",
+        "where": "Nevada Independent 2026 voter guide, Clark County page (opened): biography only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken Diaz",
+        "where": "Las Vegas Review-Journal 2026 voter guide, County Treasurer entry (cached copy): experience statement only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken Diaz",
+        "where": "Clark County Treasurer official biography (opened): past record only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403; its 2026 voter guide candidate profiles could not be opened) and web.archive.org (timeout) not reachable from this session"
+      }
+    ]
+  }
+}
