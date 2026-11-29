@@ -24,6 +24,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., business",
+          "institution": "University of California, Berkeley",
+          "year": 1966,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., business, University of California at Berkeley, Berkeley, CA, 1966;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "earned his BA from U.C. Berkeley and MBA from Harvard Business School.",
+              "locator": "Early Life"
+            }
+          ]
+        },
+        {
+          "degree": "M.B.A.",
+          "institution": "Harvard University (Harvard Business School)",
+          "year": 1974,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.B.A., Harvard University, Cambridge, MA, 1974;",
+              "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:garamendi-house-gov-717d36d32f",
+              "quote": "earned his BA from U.C. Berkeley and MBA from Harvard Business School.",
+              "locator": "Early Life"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
