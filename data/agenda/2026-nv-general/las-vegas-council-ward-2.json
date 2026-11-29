@@ -12,6 +12,54 @@
       "name": "Shannon Nordstrom"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/las-vegas-council-ward-2|legislation|person:luke-mccarthy",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "offices held, bills, votes",
+          "where": "luke4vegas.com About page (campaign biography, cached 2026-11-09: firefighter with the Clark County Fire Department, no elected or legislative office listed); the site now returns a Wix 'Reconnect Your Domain' 404 page"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "McCarthy",
+          "where": "Nevada Legislature current Assembly and Senate member rosters (www.leg.state.nv.us/App/Legislator/A/Assembly/Current and /Senate/Current): no member named McCarthy"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "McCarthy search",
+          "where": "www.leg.state.nv.us site search and NELIS search URLs return 404 to this session"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate background, bills named",
+          "where": "Nevada Current, 'Three candidates vie for Summerlin area Las Vegas City Council seat' (2026-04-15) and '2 Republicans face off in nonpartisan Las Vegas City Council race' (2026-09-29): firefighter since 2006, no office held, no bill named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate background, bills named",
+          "where": "The Nevada Independent, 'Two candidates want to represent Las Vegas' Ward 2. Here's where they stand' (2026-09-29): no office held, no bill named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate background, bills named",
+          "where": "Las Vegas Review-Journal, 'Veteran firefighter launches campaign for Victoria Seaman's LV council seat' (2025-03-08, cached copy; reviewjournal.com now returns 403): no office held, no bill named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "current Ward 2 representative",
+          "where": "City of Las Vegas Ward 2 page (lasvegasnevada.gov): Kara Kelley, interim; McCarthy has cast no council votes"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "blocked hosts",
+          "where": "nvsos.gov, silverstateelection.nv.gov, www.reviewjournal.com and web.archive.org were not reachable from this session"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
