@@ -2,9 +2,16 @@
   "$schema": "../../schemas/organization.schema.json",
   "id": "united-educators-of-san-francisco-candidate-pac",
   "name": "United Educators of San Francisco CANDIDATE PAC",
-  "aliases": [],
-  "ids": [],
+  "aliases": [
+    "United Educators of San Francisco Candidate PAC"
+  ],
+  "ids": [
+    {
+      "id": "1311218",
+      "system": "fppc"
+    }
+  ],
   "links": {},
   "org_type": "general_purpose_pac",
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-11-28"
 }
