@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-17302aecb8",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA02309",
+    "filing_id": "202603059837889455",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2026-03-05",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy, Robin Littau (H6CA02309), image 202603059837889455",
+  "url": "https://docquery.fec.gov/pdf/455/202603059837889455/202603059837889455.pdf",
+  "notes": "Opened with tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}

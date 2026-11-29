@@ -3,6 +3,23 @@
   "id": "robin-littau",
   "name": "Robin Littau",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Robin Littau Republican",
+          "locator": "page 4, United States Representative District 2"
+        },
+        {
+          "source": "src:docquery-fec-gov-17302aecb8",
+          "quote": "REPUBLICAN PARTY",
+          "locator": "Form 2, line 4 (party affiliation)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA02309",
@@ -13,5 +30,5 @@
     "campaign_site": "https://www.littauforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
