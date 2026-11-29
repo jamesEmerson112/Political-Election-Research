@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.rob-bonta--person.derek-tran--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:derek-tran",
+  "endorser": "person:rob-bonta",
+  "citations": [
+    {
+      "source": "src:derektranforcongress-com-343a96141a",
+      "quote": "CA Attorney General Rob Bonta",
+      "locator": "Our Endorsement Community, Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
