@@ -1,6 +1,96 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:ami-bera",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "father-s-illegal-contributions-to-his-2010-and-2012-campaigns",
+        "date": "2016-08-18",
+        "resolution": {
+          "summary": "The father was sentenced on August 18, 2016 (the AP reported a $100,000 fine as well); CBS Sacramento reported on September 16, 2016 that the Justice Department said it had concluded its investigation and no further charges would be filed.",
+          "citations": [
+            {
+              "source": "src:justice-gov-d024d8b56e",
+              "quote": "Babulal Bera, 83, of La Palma, was sentenced today to 12 months and a day in prison"
+            },
+            {
+              "source": "src:capradio-org-4a86e3b38f",
+              "quote": "The U.S. Attorney's Office in Sacramento says a federal judge also fined Babulal Bera $100,000 on Thursday for violating federal election laws."
+            },
+            {
+              "source": "src:cbsnews-com-31c148c300",
+              "quote": "The Department of Justice said on Friday it has concluded its investigation, and no further charges will be filed in the case."
+            }
+          ]
+        },
+        "response": {
+          "summary": "After the Justice Department closed its investigation, Bera said in a statement reported by CBS Sacramento that the U.S. Attorney had stated that he and his campaign had been fully cooperative and that neither he nor his staff were targets, and that his father had made a grave mistake.",
+          "citations": [
+            {
+              "source": "src:cbsnews-com-31c148c300",
+              "quote": "After conducting an exhaustive investigation, this case was closed after the US Attorney stated that my campaign and I had been fully cooperative and that neither I nor my staff were targets of this investigation."
+            },
+            {
+              "source": "src:cbsnews-com-31c148c300",
+              "quote": "My father made a grave mistake, but moving forward I'm just focused on helping my parents get through the next year."
+            }
+          ]
+        },
+        "summary": "The U.S. Attorney's Office for the Eastern District of California announced on August 18, 2016 that his father, Babulal Bera, was sentenced to 12 months and a day in prison for making excessive campaign contributions and contributions in the name of another; according to court documents it cited, the father reimbursed friends, relatives and acquaintances for contributions to his son's 2010 and 2012 House campaigns, over 130 improper contributions totaling over $260,000. CapRadio reported that prosecutors could find no proof that Ami Bera or his staff knew of the scheme, and the Associated Press reported that he was not charged and denied knowing of his father's activities.",
+        "title": "Father's illegal contributions to his 2010 and 2012 campaigns",
+        "citations": [
+          {
+            "source": "src:justice-gov-d024d8b56e",
+            "quote": "Babulal Bera, 83, of La Palma, was sentenced today to 12 months and a day in prison for making excessive campaign contributions and making campaign contributions in the name of another."
+          },
+          {
+            "source": "src:justice-gov-d024d8b56e",
+            "quote": "With respect to both elections, the defendant made the maximum allowable individual contributions to his son’s campaign, and he also solicited friends, family members and acquaintances to make contributions, which he then reimbursed with his own funds."
+          },
+          {
+            "source": "src:justice-gov-d024d8b56e",
+            "quote": "With respect to the 2010 and 2012 elections, the government has identified over 130 improper campaign contributions totaling over $260,000 and involving approximately 90 contributors living in multiple states."
+          },
+          {
+            "source": "src:capradio-org-ce44a72d71",
+            "quote": "Prosecutors say they could find no proof Ami Bera or his staff knew of his father's scheme."
+          },
+          {
+            "source": "src:capradio-org-4a86e3b38f",
+            "quote": "Democratic U.S. Rep. Ami Bera of Elk Grove is not charged and has denied knowing of his father's activities. Prosecutors say they don't believe he was involved."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Ami Bera\" controversy OR ethics OR complaint OR lawsuit OR investigation",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Babulal Bera sentenced straw donor Ami Bera campaign justice.gov",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "matters with Bera or Bera for Congress as respondent (none found among results reviewed)",
+        "where": "FEC legal search API (MURs), full-text query \"Ami Bera\"; top 15 of 1,059 results reviewed"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Babulal Bera case; Ami Bera response",
+        "where": "justice.gov (U.S. Attorney, Eastern District of California), CapRadio, CBS Sacramento"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements on controversies",
+        "where": "beraforcongress.com news list; bera.house.gov home page"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
