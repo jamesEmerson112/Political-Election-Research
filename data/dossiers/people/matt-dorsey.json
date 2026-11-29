@@ -1,6 +1,112 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:matt-dorsey",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "2022-campaign-committee-audit-findings",
+        "date": "2024-06-28",
+        "resolution": {
+          "date": "2022-11-08",
+          "summary": "The audit reports that the committee forfeited the excess contribution to the City and County of San Francisco on November 8, 2022.",
+          "citations": [
+            {
+              "source": "src:sfethics-org-28ffa50f1e",
+              "quote": "The Committee forfeited the exceeding contribution and delivered it to the City and County of San Francisco on November 8, 2022.",
+              "locator": "Audit Findings, Monetary Contributions"
+            }
+          ]
+        },
+        "response": {
+          "summary": "In the audit, the committee's audit respondent, Tricia Waineo of View Avenue Group, said the committee had erroneously accepted the over-the-limit contribution and had forfeited the additional $500 to the City on November 8, 2022; the audit says she did not respond to the late statement-of-organization finding. No separate statement by Dorsey was found.",
+          "citations": [
+            {
+              "source": "src:sfethics-org-28ffa50f1e",
+              "quote": "Ms. Waineo stated that “The Committee had erroneously accepted an over-the-limit contribution from Meridee Moore on October 2nd, 2022, but it had followed San Francisco Campaign Finance laws and forfeited the additional $500 contribution to the City and County of San Francisco (“City”) on November 8th, 2022.”",
+              "locator": "Audit Findings, Monetary Contributions"
+            },
+            {
+              "source": "src:sfethics-org-28ffa50f1e",
+              "quote": "Ms. Waineo did not provide a response to the audit finding.",
+              "locator": "Audit Findings, Campaign Disclosure Statements"
+            }
+          ]
+        },
+        "summary": "A San Francisco Ethics Commission campaign finance audit of the Matt Dorsey for Supervisor 2022 committee, of which the audit says Dorsey was treasurer, found that the committee accepted $500 over the $500 per-person contribution limit from one contributor and did not file a late-contribution report for it, and that it filed its statement of organization with the Secretary of State 36 days late and did not file a copy with the Ethics Commission. The audit concluded that, except for these findings, the committee substantially complied, and said the report would be forwarded to the Enforcement Division.",
+        "title": "Ethics Commission audit findings on the 2022 campaign committee",
+        "citations": [
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "During the period covered by the audit, the Committee’s Treasurer was Matt Dorsey.",
+            "locator": "Committee Information, Background"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "Total contributions received from Meridee Moore were in excess of the $500 limit.",
+            "locator": "Audit Findings, Monetary Contributions"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "In addition, a Form 497 – Contribution Report was not filed to disclose the 2 monetary contributions received within 90 days of the November 8, 2022 election.",
+            "locator": "Audit Findings, Monetary Contributions"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "The Committee did not file Form 410 – Statement of Organization within the required 10-day period of meeting the $2,000 qualification threshold.",
+            "locator": "Audit Findings, Campaign Disclosure Statements"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "Thus, the required form was filed 36 days late. In addition, a copy was not filed with the City & County of San Francisco Ethics Commission as mandated.",
+            "locator": "Audit Findings, Campaign Disclosure Statements"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "Except as indicated in the Audit Findings section above, and in our opinion, the Committee substantially complied with the requirements of the Political Reform Act Sec. 81000 et seq. and supporting regulations, and the San Francisco Campaign Finance Reform Ordinance Sec. 1.100 et seq. and supporting regulations.",
+            "locator": "Conclusion"
+          },
+          {
+            "source": "src:sfethics-org-28ffa50f1e",
+            "quote": "The report will be forwarded to the Commission’s Enforcement Division for review to determine whether any further action may be warranted.",
+            "locator": "Objectives and Scope"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Dorsey",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=Dorsey and wp-json search API): one result, the Campaign Finance Audit Report for Matt Dorsey for Supervisor 2022 (posted June 28, 2024), read in full; no enforcement item found"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Dorsey",
+        "where": "Mission Local WordPress search API (missionlocal.org/wp-json/wp/v2/posts?search=Dorsey, 100 most recent results, May-Nov 2026): candidate Q&A, race and Board of Supervisors coverage; read the 2026-07-14 drug-free housing vote story (policy debate, no finding or allegation about Dorsey)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Matt Dorsey\"",
+        "where": "San Francisco Chronicle site search (sfchronicle.com/search), first results page: appointment, 2022 election and policy coverage; no ethics, court or audit matter listed"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Matt Dorsey ethics complaint; controversy",
+        "where": "Web search (general): no ethics complaint, enforcement action or court matter involving Supervisor Matt Dorsey found"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "audit; Ethics Commission; forfeited contribution",
+        "where": "Campaign site mattdorsey.org (home and Meet Matt pages, opened 2026-11-28) and the audit report itself: no separate statement by Dorsey on the audit found"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Date range applied to both District 6 candidates: 2022-05-01 to search date. Recorded: official findings (audits, enforcement, court) and matters with an official record plus news reporting of public opposition aimed at the candidate. Policy disagreements over legislation are recorded under positions and track record, not here. web.archive.org and sfelections.org were unreachable; court records were not searched.",
+        "where": "note"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
