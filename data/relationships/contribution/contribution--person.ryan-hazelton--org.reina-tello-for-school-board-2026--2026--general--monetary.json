@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.ryan-hazelton--org.reina-tello-for-school-board-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:ryan-hazelton",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 30000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:reina-tello-for-school-board-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-aa437b5b2f",
+      "locator": "Form 460 Schedule A: transaction mdiribSUJnBb (2026-07-09, $100.00)"
+    },
+    {
+      "source": "src:data-sf-gov-a101d52171",
+      "locator": "Form 460 Schedule A: transaction O3P7OHpoLW26 (2026-10-05, $100.00); transaction ot9ZqJmwlRry (2026-10-10, $100.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing's donor row names Ryan Hazelton (Executive Director, Mariposa Kids; San Francisco ZIP 94102), matched by name to the candidate of that name in this contest."
+}

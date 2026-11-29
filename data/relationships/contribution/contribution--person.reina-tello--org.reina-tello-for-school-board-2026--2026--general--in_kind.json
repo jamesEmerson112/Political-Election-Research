@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.reina-tello--org.reina-tello-for-school-board-2026--2026--general--in_kind",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:reina-tello",
+  "election_designation": "general",
+  "form": "in_kind",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:reina-tello-for-school-board-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-aa437b5b2f",
+      "locator": "Form 460 Schedule C: transaction 34qROvdEgrGO (2026-08-07, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Contribution by the candidate to the candidate's own committee; the filing's row names Reina Loli-Tello (Community Organizer, PODER/TIDES). Schedule C description: Payment to San Francisco Department of Elections for Board of Education filing fee."
+}

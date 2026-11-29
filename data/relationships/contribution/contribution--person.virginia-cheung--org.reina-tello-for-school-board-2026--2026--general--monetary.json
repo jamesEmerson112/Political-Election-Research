@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.virginia-cheung--org.reina-tello-for-school-board-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:virginia-cheung",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 2500,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:reina-tello-for-school-board-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a101d52171",
+      "locator": "Form 460 Schedule A: transaction MhUq2ezVFYqy (2026-10-07, $25.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing's donor row names Virginia Cheung (Not Employed, Not Employed; San Francisco ZIP 94134), matched by name to the candidate of that name in this contest."
+}
