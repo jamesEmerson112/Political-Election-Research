@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:daniel-andrews",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "moratorium-on-data-centers-until-water-and-power-guardrails",
+        "as_of": "2026-11-28",
+        "issue": "energy",
+        "summary": "Andrews' campaign site lists, among his legislative priorities, support for a moratorium on all data centers until guardrails are installed to protect Nevadans' water and power supply usage.",
+        "title": "Moratorium on data centers until water and power guardrails are in place",
+        "citations": [
+          {
+            "source": "src:andrews4nevada-com-b79ad8f4db",
+            "quote": "I support a moratorium on all data centers until guardrails have been installed to protect Nevadan’s water and power supply usage.",
+            "locator": "LEGISLATIVE PRIORITIES, Data Centers"
+          }
+        ]
+      },
+      {
+        "id": "no-state-income-tax",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Andrews' campaign site says, under Taxation, that he does not support a state income tax and wants casino, mining and utility companies to pay their fair share in taxes.",
+        "title": "No state income tax",
+        "citations": [
+          {
+            "source": "src:andrews4nevada-com-b79ad8f4db",
+            "quote": "I do NOT support a state Income tax. I want to ensure that the Casino, Mining and Utility companies pay their fair share in taxes!",
+            "locator": "LEGISLATIVE PRIORITIES, Taxation"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals for the Assembly: data centers and taxation recorded; affordability, education, criminal reform and environment entries state goals without a specific proposal; the campaign-contribution pledge concerns the campaign, not the office",
+        "where": "andrews4nevada.com (home page, LEGISLATIVE PRIORITIES) and andrews4nevada.com/about (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andrews: describes his campaign outreach; no further proposal",
+        "where": "The Nevada Independent, 2026-11-16 article on Assembly seats Democrats flipped (opened)"
+      }
+    ]
+  }
+}
