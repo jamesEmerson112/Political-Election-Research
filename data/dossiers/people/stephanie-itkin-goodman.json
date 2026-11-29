@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:stephanie-itkin-goodman",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "Nevada Current: 2026-05-08, 2026-05-12 and 2026-10-16 public administrator race articles"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "The Nevada Independent: 2026-05-16, 2026-06-10, 2026-09-19 and 2026-10-28 articles and the 2026 Clark County general election guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "Las Vegas Review-Journal 2026-01-24 article and 2026 general election editorial endorsements (pages read on 2026-11-09; reviewjournal.com returns 403 from this environment today, so no new Review-Journal search was possible)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "Las Vegas Sun 2026-05-29 primary endorsements; Las Vegas Weekly 2026-05-21 and 2026-10-15 endorsement guides"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "KNPR site search (knpr.org/search): no article found; nevadacurrent.com WordPress search API: 403; web search unavailable this session"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman",
+        "where": "Clark County Commission records via the Legistar matters API (webapi.legistar.com/v1/clark/matters, titles containing 'Murphy' or 'Public Administrator'): no item about the candidate"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Itkin-Goodman discipline",
+        "where": "State Bar of Nevada Find a Lawyer directory (nvbar.org): 'Disciplinary Actions: None.'"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Private Investigators Licensing Board regulation",
+        "where": "Nevada Current 2026-10-16 reports that lawmakers at a summer Legislative Commission meeting questioned a regulation proposed by the Private Investigators Licensing Board, which she advises as a deputy attorney general; no second independent publisher and no official record naming her was found (Nevada Legislature interim committee pages at leg.state.nv.us/App/InterimCommittee/REL/Interim2025 reached, but the meeting's minutes were not located; exhibits need an account), so it is not recorded [CONTROVERSY_SOURCING]"
+      }
+    ]
+  }
+}
