@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:linda-sanchez",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "norwalk-defense-fuel-supply-point-land-conveyance",
+        "kind": "legislation",
+        "date": "2014-12-19",
+        "summary": "Her House office reported that she introduced the provision as a stand-alone bill in 2014 and that it was then included in the Fiscal Year 2015 National Defense Authorization Act; Section 2833 of that law (Public Law 113-291, approved December 19, 2014) authorizes the Secretary of the Air Force to convey approximately 15 acres of the former Norwalk Defense Fuel Supply Point to the City of Norwalk, without consideration, for public purposes. No measured outcome recorded as of 2026-11-29.",
+        "title": "Land conveyance of the former Norwalk Defense Fuel Supply Point (FY2015 NDAA, Sec. 2833)",
+        "citations": [
+          {
+            "source": "src:lindasanchez-house-gov-fe09af52bd",
+            "quote": "The amendment was introduced as a stand-alone bill by Rep. Linda Sánchez (CA-38) earlier this year and then later included as part of the NDAA legislation.",
+            "locator": "second paragraph"
+          },
+          {
+            "source": "src:govinfo-gov-d0121f80b9",
+            "quote": "SEC. 2833. LAND CONVEYANCE, FORMER AIR FORCE NORWALK DEFENSE FUEL SUPPLY POINT, NORWALK, CALIFORNIA.",
+            "locator": "Sec. 2833 (128 STAT. 3705)"
+          },
+          {
+            "source": "src:govinfo-gov-d0121f80b9",
+            "quote": "The Secretary of the Air Force may convey, without consideration, to the City of Norwalk, California",
+            "locator": "Sec. 2833(a)"
+          },
+          {
+            "source": "src:govinfo-gov-d0121f80b9",
+            "quote": "consisting of approximately 15 acres at the former Norwalk Defense Fuel Supply Point for the purpose of permitting the City to use the property for public purposes.",
+            "locator": "Sec. 2833(a)"
+          },
+          {
+            "source": "src:govinfo-gov-d0121f80b9",
+            "quote": "Approved December 19, 2014.",
+            "locator": "end of the Act"
+          }
+        ]
+      },
+      {
+        "id": "social-security-fairness-act-of-2023",
+        "kind": "legislation",
+        "bill": "us-118-hr-82",
+        "date": "2025-01-05",
+        "summary": "Cosponsored H.R. 82, sponsored by Rep. Garret Graves, from January 27, 2023; the bill repeals the Social Security Act's government pension offset and windfall elimination provisions and became Public Law 118-273 on January 5, 2025. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 82 (118th Congress): Social Security Fairness Act of 2023 (cosponsor)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-7a20b6bbe2",
+            "quote": "<fullName>Rep. Sánchez, Linda T. [D-CA-38]</fullName> <firstName>Linda</firstName> <lastName>Sánchez</lastName> <party>D</party> <state>CA</state> <middleName>T.</middleName> <district>38</district> <sponsorshipDate>2023-01-27</sponsorshipDate>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-7a20b6bbe2",
+            "quote": "<fullName>Rep. Graves, Garret [R-LA-6]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-7a20b6bbe2",
+            "quote": "<title>To amend title II of the Social Security Act to repeal the Government pension offset and windfall elimination provisions.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-7a20b6bbe2",
+            "quote": "<actionDate>2025-01-05</actionDate> <text>Became Public Law No: 118-273.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills introduced and cosponsored in 2025",
+        "where": "Congressional Record Index 2025, entry SÁNCHEZ, LINDA T. (govinfo.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, status, became public law",
+        "where": "govinfo BILLSTATUS XML for H.R. 3501, 2888, 1840, 4176 (119th Congress; none past committee as of their latest actions) and H.R. 82 (118th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislative record, bills that became law",
+        "where": "lindasanchez.house.gov About Linda page and press releases (listing page 1; 2014 Norwalk land transfer release)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Norwalk",
+        "where": "Public Law 113-291 text (govinfo.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "bills signed into law sponsored by Linda Sánchez",
+        "where": "web search (leads only; congress.gov and bioguide.congress.gov refused automated requests)"
+      }
+    ]
+  }
+}
