@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jamie-joyce",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Joyce: not a member for CA; no House record",
+        "where": "Office of the Clerk, U.S. House member data XML (clerk.house.gov/xml/lists/MemberData.xml, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ballot designation \"Nonprofit Executive Director\"; no office named",
+        "where": "Secretary of State certified list of candidates, 2026 general (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "elected, appointed, enacted, program, budget: no public office held; nonprofit and advocacy work only, with no government record of an outcome named",
+        "where": "jamiejoyce.com: all pages in the sitemap.xml (home, /about-jamie, /jamies-background, /about-jaime, /meet-jamie, /district-overview, city needs pages, /receipts, /endorsements, /in-the-news and posts, /blog and posts), opened"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jamie Joyce: President & Executive Director; no government program or budget outcome",
+        "where": "societylibrary.org/team (The Society Library team page, opened during profile research)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "her draft bill \"The MAD Act\": not introduced, so no legislative outcome",
+        "where": "themadact.com (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jamie Joyce (not reachable from the research environment: HTTP 403)",
+        "where": "ballotpedia.org, congress.gov, bioguide.congress.gov"
+      }
+    ]
+  }
+}
