@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-sun--person.stephanie-itkin-goodman--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-29",
+  "endorsee": "person:stephanie-itkin-goodman",
+  "endorser": "org:las-vegas-sun",
+  "citations": [
+    {
+      "source": "src:lasvegassun-com-58bfc00ef6",
+      "quote": "Fortunately, Stephanie Itkin-Goodman has a flawless record as a deputy attorney general in Nevada and Assistant District Attorney in Bronx County, New York.",
+      "locator": "Public Administrator, Democratic primary"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Editorial board endorsement for the Democratic primary."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.southern-nevada-building-trades-unions--person.stephanie-itkin-goodman--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:stephanie-itkin-goodman",
+  "endorser": "org:southern-nevada-building-trades-unions",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "Itkin-Goodman has been endorsed by Sheriff Kevin McMahill, SEIU, Southern Nevada Building Trades Unions, the Culinary Union, Teamsters Nevada and the Las Vegas City Employees Association, among others."
+    },
+    {
+      "source": "src:nevadacurrent-com-cbb4689bb4",
+      "quote": "She has a number of endorsements, including Culinary Local 226, SEIU Nevada, IATSE 720, Southern Nevada Building Trades Union, National Organization for Women (NOW), Make the Road, and PLAN Action."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "No announcement by the endorser found; cited to two news reports."
+}
