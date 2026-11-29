@@ -288,6 +288,27 @@
           "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w): the GrowSF Voter Guide and San Francisco Electrical Contractors Association PAC rows without a candidate name concern ballot measures"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-2|independent_expenditures|person:monthanus-ratanapakdee",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "form_type F4* (Forms 496, 465, 461, 497) where district_number='2' or candidate_last_name like SHERRILL/BERG/RATANAPAKDEE/MCCOY",
+          "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w), grouped by filer, candidate and side: no Form 496 or 465 row names Monthanus Ratanapakdee; the only match is a Form 497 filed by her own committee (FPPC 1484703) on 2026-06-01"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Forms 496/465 dated 2026-06-03 or later where district_number='2' or candidate name like SHER/BERG/RATAN/MONTHANUS/GUY/NICK",
+          "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w): only rows supporting Stephen Sherrill (GrowSF Voter Guide; San Francisco Electrical Contractors Association PAC)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Forms 496/465 dated 2026-06-03 or later with no candidate name",
+          "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w): the GrowSF Voter Guide and San Francisco Electrical Contractors Association PAC rows without a candidate name concern ballot measures"
+        }
+      ]
     }
   ],
   "measures": [],
