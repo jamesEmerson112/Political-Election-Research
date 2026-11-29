@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:gil-cisneros",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "h-r-4491-119th-congress-sba-it-modernization-reporting-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-4491",
+        "date": "2025-12-01",
+        "summary": "Sponsored H.R. 4491, introduced July 17, 2025, which would require the Small Business Administration Administrator to implement certain information technology modernization recommendations; the House passed it by voice vote on December 1, 2025 and it was referred to the Senate Committee on Small Business and Entrepreneurship on December 2, 2025, according to the bill status. Not enacted as of 2026-11-29.",
+        "title": "H.R. 4491 (119th Congress): SBA IT Modernization Reporting Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-eb4f550fd6",
+            "quote": "<sponsors> <item> <bioguideId>C001123</bioguideId> <fullName>Rep. Cisneros, Gilbert Ray [D-CA-31]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-eb4f550fd6",
+            "quote": "<introducedDate>2025-07-17</introducedDate>",
+            "locator": "introducedDate"
+          },
+          {
+            "source": "src:govinfo-gov-eb4f550fd6",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To require the Administrator of the Small Business Administration to implement certain recommendations relating to information technology modernization, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-eb4f550fd6",
+            "quote": "<actionDate>2025-12-01</actionDate> <actionTime>14:24:49</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4913-4914)</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-eb4f550fd6",
+            "quote": "<latestAction> <actionDate>2025-12-02</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text> </latestAction> </bill>",
+            "locator": "latestAction"
+          },
+          {
+            "source": "src:cisneros-house-gov-31bb650a77",
+            "quote": "Congressman Gil Cisneros (D-CA-31) and Congressman Brian Jack (R-GA-03) introduced a bill, the Small Business Administration (SBA) IT Modernization Reporting Act of 2025",
+            "locator": "Press release of July 18, 2025, first paragraph"
+          }
+        ]
+      },
+      {
+        "id": "h-r-818-119th-congress-spur-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-818",
+        "date": "2025-02-24",
+        "summary": "Was an original cosponsor of H.R. 818, sponsored by Rep. Pete Stauber, which would add requirements on new small business entrants to the Small Business Administration's contracting scorecard program; the House passed it 384-25 on February 24, 2025 (Roll Call 45), with Cisneros voting yea, and it was referred to the Senate Committee on Small Business and Entrepreneurship. Not enacted as of 2026-11-29.",
+        "title": "H.R. 818 (119th Congress): SPUR Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-4df8c30f80",
+            "quote": "<sponsors> <item> <bioguideId>S001212</bioguideId> <fullName>Rep. Stauber, Pete [R-MN-8]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-4df8c30f80",
+            "quote": "<fullName>Rep. Cisneros, Gilbert Ray, Jr. [D-CA-31]</fullName> <firstName>Gilbert</firstName> <lastName>Cisneros</lastName> <party>D</party> <state>CA</state> <middleName>Ray</middleName> <district>31</district> <sponsorshipDate>2025-01-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-4df8c30f80",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Small Business Act to include requirements relating to new small business entrants in the scorecard program, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:clerk-house-gov-babc371b5b",
+            "quote": "<rollcall-num>45</rollcall-num> <legis-num>H R 818</legis-num> <vote-question>On Motion to Suspend the Rules and Pass</vote-question>",
+            "locator": "vote-metadata"
+          },
+          {
+            "source": "src:clerk-house-gov-babc371b5b",
+            "quote": "<yea-total>384</yea-total> <nay-total>25</nay-total>",
+            "locator": "vote-totals"
+          },
+          {
+            "source": "src:clerk-house-gov-babc371b5b",
+            "quote": "<legislator name-id=\"C001123\" sort-field=\"Cisneros\" unaccented-name=\"Cisneros\" party=\"D\" state=\"CA\" role=\"legislator\">Cisneros</legislator> <vote>Yea</vote>",
+            "locator": "vote-data"
+          },
+          {
+            "source": "src:govinfo-gov-4df8c30f80",
+            "quote": "<latestAction> <actionDate>2025-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text> </latestAction> </bill>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills he sponsored that were signed into law or passed a chamber: two House-passed bills found (H.R. 4491 sponsored; H.R. 818 cosponsored); no release reports a Cisneros-sponsored bill signed into law",
+        "where": "Official House site cisneros.house.gov press releases, pages 1-9 (February 2025 to November 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "latest action of bills he sponsored or cosponsored",
+        "where": "govinfo bill status XML for H.R. 4491, 818, 6976, 7154 and 10652 (119th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "full list of his sponsored bills, 116th and 119th Congresses: hosts refuse automated requests (HTTP 403); not searched",
+        "where": "congress.gov sponsored-legislation list (linked from cisneros.house.gov Votes and Legislation) and bioguide.congress.gov"
+      }
+    ]
+  }
+}
