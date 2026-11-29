@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:cristian-morales",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "platform proposals: the page shows only 13 section headings (e.g. 'A California Families Can Afford', 'Secure Borders and Fair Immigration'); the section texts are collapsed and did not render in the research fetcher, so no specific proposal could be quoted",
+        "where": "forallvoices.com/platform/ (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals: general goals only (improving education quality, making it affordable to do business in California, expanding job opportunities); no specific proposal",
+        "where": "forallvoices.com home page and Meet Cristian page (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals: the same 13 headings, no section text",
+        "where": "campaign flyer PDF (forallvoices.com/wp-content/uploads/2026/08/Cristian-Morales-for-Congress-2026-en.pdf, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "platform page content (page body empty: built outside the post content)",
+        "where": "forallvoices.com WordPress REST API, pages?slug=platform"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "questionnaire answers (every question shows 'Did not answer')",
+        "where": "iVoterGuide candidate profile 66532 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Morales proposals (reports only that his website says he supports tax cuts and reduced government spending; no specific proposal)",
+        "where": "NBC Los Angeles, 2026-10-12 CA-43 race article (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
