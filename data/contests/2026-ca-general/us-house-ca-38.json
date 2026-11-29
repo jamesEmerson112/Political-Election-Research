@@ -46,5 +46,39 @@
   "district": 38,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:hilda-solis",
+        "votes": 145577
+      },
+      {
+        "person": "person:pedro-antonio-casas",
+        "votes": 70233
+      }
+    ],
+    "winners": [
+      "person:hilda-solis"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-d8b2835419",
+        "quote": "\"Reporting\": \"100% (415 of 415) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-d8b2835419",
+        "quote": "\"Name\": \"Hilda Solis\", \"Party\": \"Dem\", \"Votes\": \"145,577\", \"Percent\": \"67.5\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-d8b2835419",
+        "quote": "\"Name\": \"Pedro Antonio Casas\", \"Party\": \"Rep\", \"Votes\": \"70,233\", \"Percent\": \"32.5\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
