@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-44",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 44",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:nanette-diaz-barragan",
+      "ballot_designation": "U.S. Representative, 44th District",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 44 Nanette Diaz Barragan Democratic U.S. Representative, 44th District",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 44"
+        },
+        {
+          "source": "src:clerk-house-gov-553512efad",
+          "quote": "Nanette Diaz Barragán California (CA) – 44th, Democrat",
+          "locator": "Member profile header: the holder of California's 44th district seat"
+        }
+      ]
+    },
+    {
+      "person": "person:genevieve-angel",
+      "ballot_designation": "Family Nurse Practitioner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 44 Nanette Diaz Barragan Democratic U.S. Representative, 44th District Genevieve Angel Republican Family Nurse Practitioner",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 44"
+        },
+        {
+          "source": "src:clerk-house-gov-553512efad",
+          "quote": "Nanette Diaz Barragán California (CA) – 44th, Democrat",
+          "locator": "Member profile header: the current holder of California's 44th district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 44,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
