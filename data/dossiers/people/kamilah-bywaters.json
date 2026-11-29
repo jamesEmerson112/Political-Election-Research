@@ -1,6 +1,72 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kamilah-bywaters",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "controversy, complaint, response statement: none",
+        "where": "kamilah4nevadans.com (home, about, issues, media pages, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "The Nevada Independent, 2026-09-03 AD2 election preview (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "The Nevada Independent 2026 voter guide, Clark State Assembly page (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "The Nevada Independent, 2026-07-20 'These Nevada legislative races will help determine which party controls Carson City in 2027' (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "The Nevada Independent, '53 Nevada legislative seats are up in 2026. Most fundraising is going to nine of them.' (2026-10-21, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "Nevada Current, 2026-09-29 'Here are the Nevada State Assembly districts to watch this Election Day' (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "Nevada Current, 2026-11-10 'Blue wave boosts Democratic hold on Nevada Legislature' (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters: controversy, complaint, lawsuit, ethics finding: none reported",
+        "where": "Las Vegas Sun, 2026-05-29 primary endorsements (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kamilah Bywaters\" complaint OR lawsuit OR ethics OR controversy OR criticized: no matching result",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Bywaters\" Clark County School District trustee 2024 candidate complaint OR controversy OR lawsuit OR ethics: no matter involving her",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bywaters Assembly District 2 Nevada 2026: race and result coverage only",
+        "where": "web search (thenevadaindependent.com, nevadacurrent.com, lasvegassun.com, knpr.org, reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: nvsos.gov and nvcourts.gov are blocked from this environment",
+        "where": "Nevada Commission on Ethics, Secretary of State campaign finance, Nevada courts"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
