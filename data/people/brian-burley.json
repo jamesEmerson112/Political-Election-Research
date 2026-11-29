@@ -55,6 +55,72 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Bachelor's degree in Political Economy",
+          "institution": "University of Southern California",
+          "citations": [
+            {
+              "source": "src:hbcsd-us-81c788aba3",
+              "quote": "Brian holds a Bachelor's degree in Political Economy, a Master's degree in Public Policy and a Master's degree in Digital Media Management, all from USC.",
+              "locator": "Board of Trustees page, Brian Burley | Member (Trustee Area - 1) biography"
+            },
+            {
+              "source": "src:burley4congress-com-f875e962ab",
+              "quote": "Brian earned his undergraduate degree in Political Economy from the University of Southern California",
+              "locator": "Bio page (Meet Brian Burley)"
+            }
+          ]
+        },
+        {
+          "degree": "Master's degree in Public Policy",
+          "institution": "University of Southern California",
+          "citations": [
+            {
+              "source": "src:hbcsd-us-81c788aba3",
+              "quote": "Brian holds a Bachelor's degree in Political Economy, a Master's degree in Public Policy and a Master's degree in Digital Media Management, all from USC.",
+              "locator": "Board of Trustees page, Brian Burley | Member (Trustee Area - 1) biography"
+            }
+          ]
+        },
+        {
+          "degree": "Master's degree in Digital Media Management",
+          "institution": "University of Southern California",
+          "citations": [
+            {
+              "source": "src:hbcsd-us-81c788aba3",
+              "quote": "Brian holds a Bachelor's degree in Political Economy, a Master's degree in Public Policy and a Master's degree in Digital Media Management, all from USC.",
+              "locator": "Board of Trustees page, Brian Burley | Member (Trustee Area - 1) biography"
+            }
+          ]
+        },
+        {
+          "degree": "Master's degree in Emergency Management (the district biography says he is pursuing it; the campaign biography says he completed it)",
+          "institution": "University of Southern California",
+          "citations": [
+            {
+              "source": "src:hbcsd-us-81c788aba3",
+              "quote": "He is currently pursuing a third Master's degree in Emergency Management at USC.",
+              "locator": "Board of Trustees page, Brian Burley | Member (Trustee Area - 1) biography"
+            },
+            {
+              "source": "src:burley4congress-com-f875e962ab",
+              "quote": "continued there to complete three master’s degrees — in Public Policy, Digital Media Management, and Emergency Management.",
+              "locator": "Bio page (Meet Brian Burley)"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "graduation years (not stated)",
+          "where": "hbcsd.us/14533_2 and burley4congress.com/bio"
+        }
+      ]
+    },
     "occupation": {
       "value": "Trustee, Huntington Beach City School District",
       "citations": [
