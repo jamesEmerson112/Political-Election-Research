@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.san-francisco-electrical-contractors-association-pac--person.stephen-sherrill--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 250000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-06-03"
+    }
+  },
+  "side": "support",
+  "spender": "org:san-francisco-electrical-contractors-association-pac",
+  "target": "person:stephen-sherrill",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-be4b9492b7",
+      "locator": "Form 496, transaction EDT1 (2026-10-16, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The only Form 496 row by this committee that names Stephen Sherrill (district 2, support_oppose_code S)."
+}
