@@ -1,6 +1,195 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:minja-yan",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "one-stop-shop-for-small-business-permits",
+        "as_of": "2026-11-29",
+        "summary": "Says she will create a streamlined \"One-Stop-Shop\" to cut red tape for small businesses and prioritize local contractors and suppliers for county projects.",
+        "title": "One-stop shop for small businesses and local contractors on county projects",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "As County Commissioner, Minja will create a streamlined, “One-Stop-Shop” to cut red tape for small businesses and prioritize local contractors and suppliers for county projects.",
+            "locator": "Priorities: Jobs and Economy"
+          }
+        ]
+      },
+      {
+        "id": "economic-development-budget-and-a-new-cdfi",
+        "as_of": "2026-11-29",
+        "summary": "Says she will expand the budget of Clark County's Department of Economic Development and invest in a new Community Development Financial Institution to provide low-interest micro loans and technical assistance to local small businesses.",
+        "title": "Larger economic development budget and a new CDFI for small-business micro loans",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "She will expand Clark County’s Department of Economic Development budget and invest in a new CDFI (Community Development Financial Institutions) to provide low-interest micro loans and technical assistance to help local, small businesses grow.",
+            "locator": "Priorities: Jobs and Economy"
+          }
+        ]
+      },
+      {
+        "id": "workforce-training-with-ccsd-and-csn",
+        "as_of": "2026-11-29",
+        "summary": "Says she will partner with CCSD and CSN to expand workforce training in fields such as healthcare, biotech, skilled trades and cybersecurity through more apprenticeship and internship programs.",
+        "title": "Workforce training, apprenticeships and internships with CCSD and CSN",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "She will partner with CCSD and CSN to expand workforce training in high-demand fields such as healthcare, biotech, skilled trades, and cybersecurity by creating more apprenticeship and internship programs.",
+            "locator": "Priorities: Jobs and Economy"
+          }
+        ]
+      },
+      {
+        "id": "childcare-at-county-community-centers-and-libraries",
+        "as_of": "2026-11-29",
+        "summary": "Says she will increase affordable childcare spaces at county-owned community centers and libraries.",
+        "title": "Affordable childcare spaces at county community centers and libraries",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "She will also increase affordable childcare spaces at county-owned community centers and libraries to help more residents, especially women, enter the workforce.",
+            "locator": "Priorities: Jobs and Economy"
+          }
+        ]
+      },
+      {
+        "id": "regional-light-rail-and-express-bus-routes",
+        "as_of": "2026-11-29",
+        "summary": "Says she will champion a regional light rail system, expand express bus routes from the Southwest to the airport, the Strip, Allegiant Stadium and UNLV, and add lighting and shade structures at bus stops.",
+        "title": "Regional light rail, express bus routes from the Southwest, and bus stop lighting and shade",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "As County Commissioner, Minja will champion a regional light rail system, expand express bus routes connecting Southwest to key destinations like the airport, Strip, Allegiant Stadium, and UNLV, invest in public transportation as our regional priority, and improve existing transit with better lighting and shade structures at bus stops.",
+            "locator": "Priorities: Transportation"
+          }
+        ]
+      },
+      {
+        "id": "tax-increment-districts-along-transit-lines",
+        "as_of": "2026-11-29",
+        "summary": "Proposes special districts along a transit line in which property tax revenue above a frozen base would help pay for the rail project or related improvements.",
+        "title": "Special districts along transit lines to capture property tax increment for rail",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "We can create special districts along the transit line to capture the increase in property tax revenue that happens after the new light rail line project raises nearby property values.",
+            "locator": "Priorities: Transportation"
+          }
+        ]
+      },
+      {
+        "id": "zoning-and-parking-reform-for-housing",
+        "as_of": "2026-11-29",
+        "summary": "Says she will remove zoning barriers to smaller homes, eliminate parking minimums especially near transit corridors, increase lot coverage and reduce setbacks, and reform building codes to allow duplexes, triplexes and townhomes in non-master-planned single-family neighborhoods.",
+        "title": "Zoning, parking-minimum and building-code changes to allow more housing types",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Remove zoning barriers that limit the construction of smaller, more affordable homes for first-time buyers and young families with smaller household size.",
+            "locator": "Priorities: Housing"
+          },
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Eliminate wasteful parking minimum requirements, particularly near transit corridors, to let property owners decide how much parking is needed.",
+            "locator": "Priorities: Housing"
+          },
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Reforming building codes to allow missing middle housing such as duplexes, triplexes, and townhomes to be built in non-master planned single family neighborhoods.",
+            "locator": "Priorities: Housing"
+          }
+        ]
+      },
+      {
+        "id": "crisis-response-for-non-violent-mental-health-calls",
+        "as_of": "2026-11-29",
+        "summary": "Says she will advocate for more funding and partnerships for service providers, mental health professionals and paramedics to handle non-violent mental health, substance use and homeless crisis calls.",
+        "title": "Funding service providers and paramedics for non-violent mental health and homeless crisis calls",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Minja will advocate for more funding and stronger partnerships for service providers, mental health professionals and paramedics for non-violent mental health, substance use, and homeless crisis calls.",
+            "locator": "Priorities: Community Safety"
+          }
+        ]
+      },
+      {
+        "id": "street-redesign-for-road-safety",
+        "as_of": "2026-11-29",
+        "summary": "Says she will work to redesign dangerous streets for pedestrians, transit riders, cyclists and drivers.",
+        "title": "Redesign of dangerous streets for all road users",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Additionally, Minja will work to redesign dangerous streets to make our streets safer for all road users including pedestrians, transit riders, cyclists, and drivers.",
+            "locator": "Priorities: Community Safety"
+          }
+        ]
+      },
+      {
+        "id": "infill-development-priority",
+        "as_of": "2026-11-29",
+        "summary": "Says she will prioritize development on previously developed, vacant or underused land in the urban core rather than outward growth onto public land.",
+        "title": "Priority for development on previously developed, vacant or underused land",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "As County Commissioner, Minja will implement smart land use and prioritize developments on previously developed, vacant, or underused land within the urban core of the valley instead of growing outward into our public land in the outskirts of the valley.",
+            "locator": "Priorities: Responsible Growth"
+          }
+        ]
+      },
+      {
+        "id": "southwest-health-clinic-and-chinatown-fqhc",
+        "as_of": "2026-11-29",
+        "summary": "Says she will champion a community center with a health clinic in the Southwest and a Federally Qualified Health Center in Chinatown that accepts all insurance, and fund Community Health Worker programs and interpretation services.",
+        "title": "Community center with a health clinic in the Southwest and a Federally Qualified Health Center in Chinatown",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Minja will champion in building a community center with a health clinic inside in Southwest and establishing a Federally Qualified Health Center in Chinatown that accepts all insurance (including medicaid and medicare).",
+            "locator": "Priorities: Healthcare"
+          },
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "Minja will break down language barriers by funding Community Health Worker programs and professional interpretation services.",
+            "locator": "Priorities: Healthcare"
+          }
+        ]
+      },
+      {
+        "id": "after-hours-public-meetings-and-office-hours",
+        "as_of": "2026-11-29",
+        "summary": "Says she will move public meetings to after-work hours, expand online access and hold regular office hours and community meetings.",
+        "title": "Public meetings after work hours and regular office hours",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "As your Commissioner, Minja will make government accessible by moving public meetings to after-work hours and expanding online access; hosting regular office hours and coffee conversations in libraries, community centers and local businesses to meet you in your neighborhood",
+            "locator": "Priorities: Responsive Government"
+          }
+        ]
+      },
+      {
+        "id": "no-new-data-centers",
+        "as_of": "2026-11-29",
+        "summary": "States she does not support the continued expansion of data centers in Clark County, calling them inefficient uses of employment land.",
+        "title": "No further expansion of data centers in Clark County",
+        "citations": [
+          {
+            "source": "src:voteminja-com-b461cf4828",
+            "quote": "I do NOT support the continued expansion of data centers in Clark County.",
+            "locator": "Priorities: No New Data Centers"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
