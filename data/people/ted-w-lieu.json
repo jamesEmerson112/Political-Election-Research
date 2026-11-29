@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "ted-w-lieu",
+  "name": "Ted W. Lieu",
+  "aliases": [
+    "Ted Lieu"
+  ],
+  "ids": [
+    {
+      "id": "H4CA33119",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "C00556506",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {
+    "official_site": "https://lieu.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
