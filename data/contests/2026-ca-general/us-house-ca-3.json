@@ -46,5 +46,39 @@
   "district": 3,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:ami-bera",
+        "votes": 181779
+      },
+      {
+        "person": "person:robb-tucker",
+        "votes": 127308
+      }
+    ],
+    "winners": [
+      "person:ami-bera"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-833540091c",
+        "quote": "\"Reporting\": \"100% (531 of 531) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-833540091c",
+        "quote": "\"Name\": \"Ami Bera\", \"Party\": \"Dem\", \"Votes\": \"181,779\", \"Percent\": \"58.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-833540091c",
+        "quote": "\"Name\": \"Robb Tucker\", \"Party\": \"Rep\", \"Votes\": \"127,308\", \"Percent\": \"41.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
