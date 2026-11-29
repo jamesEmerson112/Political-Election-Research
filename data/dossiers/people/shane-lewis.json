@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:shane-lewis",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "BenitoLink reported that Lewis has not previously held elected office (primary Q&A) and has not held public office before (general Q&A)",
+        "where": "BenitoLink, 2026 primary and general election Q&As for the 18th Congressional District (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "biography: military service, church leadership, music business and engineering career; no government office, program or budget named",
+        "where": "shanelewisforcongress.com home, Meet Shane Lewis and Issues pages (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lewis: not listed",
+        "where": "U.S. House Clerk member list, California Assembly member list, California Senate senator list (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Shane Lewis\": 0 enforcement cases",
+        "where": "FEC legal search, MURs (www.fec.gov, opened)"
+      }
+    ]
+  }
+}
