@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:april-a-verlato",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Verlato: articles report her as a critic in Arcadia disputes (the 2025-26 recall effort against Councilman David Fu that she led, the 2025 censure of Mayor Sharon Kwan, budget criticism that the city disputed, her complaint against a police officer) and a contentious May 2020 mayor selection; one publisher, and no official finding against her; none recorded",
+        "where": "HeySoCal.com / Arcadia Weekly WordPress search (heysocal.com/wp-json/wp/v2/posts?search=Verlato, 50 most recent posts, 2019-2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Verlato: no posts",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Verlato)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "page not found (HTTP 404); not searched",
+        "where": "FPPC enforcement decisions page (fppc.ca.gov/enforcement/enforcement-decisions.html)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available in this session (search budget used up)",
+        "where": "web search"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
