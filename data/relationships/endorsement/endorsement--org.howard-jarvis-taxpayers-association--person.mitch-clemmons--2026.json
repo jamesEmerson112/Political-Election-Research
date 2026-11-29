@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.howard-jarvis-taxpayers-association--person.mitch-clemmons--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mitch-clemmons",
+  "endorser": "org:howard-jarvis-taxpayers-association",
+  "citations": [
+    {
+      "source": "src:hjta-org-a3a24f1713",
+      "quote": "OFFICIAL HJTA-PAC CANDIDATE ENDORSEMENTS",
+      "locator": "Candidate Endorsements"
+    },
+    {
+      "source": "src:hjta-org-a3a24f1713",
+      "quote": "MITCH CLEMMONS Congressional District 41",
+      "locator": "Candidate Endorsements, U.S. Congress"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Endorsement by the association's political action committee (HJTA-PAC)."
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "ocgop-org-cc41737dbb",
+  "kind": "voter_guide",
+  "accessed": "2026-11-29",
+  "publisher": "Republican Party of Orange County",
+  "title": "2026 General Election Official Republican Voter Guide",
+  "url": "https://www.ocgop.org/endorsements",
+  "notes": "The address redirects to a hosted copy of the guide (linkjar.to/voter-guide-2026). Its text lists candidate names and district labels in separate runs, in the same order. Read 2026-11-29 through tools/research/fetch-text.mjs. Not archived: web.archive.org was unreachable from the research environment."
+}

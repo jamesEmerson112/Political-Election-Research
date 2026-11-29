@@ -38,6 +38,52 @@
           "where": "person record people/mitch-clemmons.json offices_held (empty, with its own search log of the certified list, FEC Form 2 statements of candidacy and the campaign site)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-41|endorsements|person:mitch-clemmons",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements page",
+          "where": "electmitchclemmons.com (/endorsements returned 404; home page and WordPress pages listing name no endorsements)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 41",
+          "where": "California Republican Party 2026 endorsements (cagop.org/endorsements): Mitch Clemmons (recorded)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "United States Congress, 41st District",
+          "where": "Republican Party of Orange County 2026 general election voter guide (ocgop.org/endorsements): recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Congressional District 41",
+          "where": "Howard Jarvis Taxpayers Association 2026 voting guide, HJTA-PAC candidate endorsements: recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "District 41",
+          "where": "Reform California CA statewide voter guide: recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Los Angeles County Republican Party endorsements",
+          "where": "lagop.org/endorsements (404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Los Angeles Hispanic Republican Club\" endorsements 2026",
+          "where": "web search: no published endorsement by the club found (a reference-work lead lists it; not citable)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Clemmons\" endorsed congress 41st Whittier Republican 2026; Orange County Republican Party endorsements Congress District 41",
+          "where": "web search (news): no elected-official, labor, business association or editorial board endorsement found"
+        }
+      ]
     }
   ],
   "measures": [],

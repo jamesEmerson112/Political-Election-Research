@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.republican-party-of-orange-county--person.mitch-clemmons--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mitch-clemmons",
+  "endorser": "org:republican-party-of-orange-county",
+  "citations": [
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "OFFICIAL REPUBLICAN VOTER GUIDE",
+      "locator": "guide header"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "PEDRO ANTONIO CASAS VOTE REPUBLICAN MITCH CLEMMONS",
+      "locator": "Federal Offices, third entry"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "United States Congress, 38th District United States Congress, 40th District United States Congress, 41st District",
+      "locator": "Federal Offices district labels, in the same order (third label: 41st District)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
