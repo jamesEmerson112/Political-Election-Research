@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:bob-smith",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "elected office, record in office",
+        "where": "bobsmithforcongress.com/the-choice/ (\"Years in elected office\": 0, \"First run for office\"; \"Bills authored into standalone law\": \"Not yet in office\")"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "biography, government programs, record",
+        "where": "bobsmithforcongress.com/about/ (Why Bob: Navy career and engineering; no government office, program or budget outcome documented in a government record)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues, record",
+        "where": "bobsmithforcongress.com/issues/ and home page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Bob Smith, District 24",
+        "where": "Secretary of State certified list of candidates, Nov. 3, 2026 general, PDF page 9 (ballot designation \"Defense Systems Engineer\")"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "prior office, record",
+        "where": "KEYT 2025-04-14 and 2026-06-02 articles; Noozhawk 2026-05-03 \"Meet the 4 Candidates\""
+      }
+    ]
+  }
+}
