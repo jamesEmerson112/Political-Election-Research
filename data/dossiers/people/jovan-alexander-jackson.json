@@ -1,6 +1,105 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jovan-alexander-jackson",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "no-cost-crisis-stabilization-centers",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Says on his campaign site that the state needs accessible, no-cost crisis stabilization centers where people can go voluntarily and stay as long as they need care, along with more community-based services, mobile crisis teams and 24/7 support lines.",
+        "title": "No-cost mental health crisis stabilization centers",
+        "citations": [
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "We need to build a more effective system that includes accessible, no-cost crisis stabilization centers where people can go voluntarily and receive care for as long as they truly need it—not just a matter of days.",
+            "locator": "Free Mental Healthcare"
+          },
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "In addition, expanding community-based mental health services, mobile crisis response teams, and 24/7 support lines can help intervene earlier and reduce the need for emergency hospitalization in the first place.",
+            "locator": "Free Mental Healthcare"
+          }
+        ]
+      },
+      {
+        "id": "multidisciplinary-teams-dispatched-by-type-of-emergency-call",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "Says on his campaign site that mental health clinicians, social workers, domestic violence advocates and crisis intervention specialists should be part of coordinated response systems, with teams dispatched based on the nature of the call.",
+        "title": "Multidisciplinary teams dispatched by type of emergency call",
+        "citations": [
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "We need to invest in a broader network of public safety professionals, including trained mental health clinicians, social workers, domestic violence advocates, and crisis intervention specialists who can respond with the right expertise at the right time.",
+            "locator": "Public Safety Reform"
+          },
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "This means building coordinated response systems where multidisciplinary teams are dispatched based on the nature of the call",
+            "locator": "Public Safety Reform"
+          }
+        ]
+      },
+      {
+        "id": "housing-and-hiring-access-after-incarceration",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "Says on his campaign site that he would expand housing access after incarceration by limiting overly broad background restrictions and supporting transitional housing, and encourage fair-chance hiring, job training and apprenticeship programs.",
+        "title": "Housing and hiring access after incarceration",
+        "citations": [
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "That starts with expanding access to stable housing by limiting overly broad background restrictions and supporting transitional housing programs that provide a bridge back into the community.",
+            "locator": "Criminal Justice Reform"
+          },
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "It also means opening doors to employment by encouraging fair-chance hiring practices, investing in job training and apprenticeship programs, and working with local businesses to create pathways to long-term careers rather than short-term work.",
+            "locator": "Criminal Justice Reform"
+          }
+        ]
+      },
+      {
+        "id": "expand-section-8-and-affordable-housing-supply",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "Says on his campaign site that he is committed to strengthening and growing programs like Section 8, increasing the supply of affordable housing and protecting renters from unfair practices.",
+        "title": "Expand Section 8 and the affordable housing supply",
+        "citations": [
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "I am committed to expanding access to housing by strengthening and growing programs like Section 8, while also investing in new solutions that serve people across all income levels—from working families and seniors to young adults just starting out.",
+            "locator": "Affordable Housing"
+          },
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "That means increasing the supply of affordable housing, partnering with local governments and developers to build sustainable communities, and cutting through unnecessary barriers that slow down construction. It also means protecting renters from unfair practices, supporting pathways to homeownership, and ensuring that no one is left behind because of rising costs.",
+            "locator": "Affordable Housing"
+          }
+        ]
+      },
+      {
+        "id": "simpler-welfare-applications-and-broader-food-assistance",
+        "as_of": "2026-11-29",
+        "summary": "Says on his campaign site that he is committed to increasing support for seniors through assistance programs, broadening food assistance, and improving outreach and simplifying application processes for safety-net programs.",
+        "title": "Simpler welfare applications and broader food and senior assistance",
+        "citations": [
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "This includes increasing support for seniors through enhanced assistance programs that help cover housing, healthcare, and daily living expenses, as well as broadening food assistance initiatives so that no one has to worry about where their next meal will come from.",
+            "locator": "Welfare Rights"
+          },
+          {
+            "source": "src:jovanjackson-com-e34b24da33",
+            "quote": "At the same time, improving outreach and simplifying application processes will ensure that those who need help can actually receive it without unnecessary obstacles.",
+            "locator": "Welfare Rights"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
