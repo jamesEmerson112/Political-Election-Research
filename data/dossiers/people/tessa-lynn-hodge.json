@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tessa-lynn-hodge",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Tessa Lynn Hodge\" OR \"Tessa Hodge\" controversy OR criticized OR complaint OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Obernolte Hodge 23rd congressional district 2026",
+        "where": "web search restricted to calmatters.org"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tessa Lynn Hodge",
+        "where": "https://ethics.house.gov/press-releases (House Committee on Ethics press releases, current listing page)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Hodge",
+        "where": "https://api.open.fec.gov/v1/legal/search/ (FEC enforcement matters; the request returned HTTP 429 rate limit, so no result was read)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tessa Lynn Hodge",
+        "where": "https://www.avdailynews.com/single-post/tessa-lynn-hodge-congressional-candidate-in-ca-23 (news profile)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
