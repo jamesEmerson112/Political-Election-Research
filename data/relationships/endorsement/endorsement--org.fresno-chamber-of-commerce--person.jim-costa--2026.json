@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.fresno-chamber-of-commerce--person.jim-costa--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-19",
+  "endorsee": "person:jim-costa",
+  "endorser": "org:fresno-chamber-of-commerce",
+  "citations": [
+    {
+      "source": "src:uschamber-com-88539dab6b",
+      "quote": "“The Fresno Chamber of Commerce endorses Jim Costa because he delivers for the Central Valley.",
+      "locator": "statement of Scott Miller, President and CEO of the Fresno Chamber of Commerce"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the U.S. Chamber of Commerce release, which quotes the Fresno Chamber's president; no announcement on the Fresno Chamber's own site was opened."
+}

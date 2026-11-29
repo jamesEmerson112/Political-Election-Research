@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-teachers--person.jim-costa--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jim-costa",
+  "endorser": "org:california-federation-of-teachers",
+  "citations": [
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "U.S. HOUSE",
+      "locator": "PDF page 2"
+    },
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "CD 21 Jim Costa*",
+      "locator": "PDF page 2, U.S. House (* Incumbent)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

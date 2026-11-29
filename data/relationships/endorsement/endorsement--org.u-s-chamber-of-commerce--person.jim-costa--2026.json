@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.u-s-chamber-of-commerce--person.jim-costa--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-19",
+  "endorsee": "person:jim-costa",
+  "endorser": "org:u-s-chamber-of-commerce",
+  "citations": [
+    {
+      "source": "src:uschamber-com-88539dab6b",
+      "quote": "Today, the U.S. Chamber of Commerce announced its endorsement of Rep. Jim Costa for California’s Twenty-First Congressional District."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
