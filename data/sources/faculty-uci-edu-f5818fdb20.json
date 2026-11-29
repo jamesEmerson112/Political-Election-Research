@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "faculty-uci-edu-f5818fdb20",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "publisher": "University of California, Irvine",
+  "title": "UC Irvine Faculty Profile System: David Tse-Chien Pan",
+  "url": "https://www.faculty.uci.edu/profile/?facultyId=5475",
+  "notes": "Official faculty profile at UC Irvine, a public university (the candidate's employer). The page states \"Last updated 12/16/2024\". Opened with tools/research/fetch-text.mjs on 2026-11-29 (requested as https://www.faculty.uci.edu/profile.cfm?faculty_id=5475, which redirects here). Not archived: web.archive.org was unreachable from the research environment."
+}
