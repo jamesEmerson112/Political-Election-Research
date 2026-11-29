@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:cameron-c-h-miller",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"C.H. Miller\"; \"Cameron Miller\" (bills, NIL, lottery, towing, 2024 council race, 2026 Assembly preview: no reported controversy)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"C.H. Miller\" (no results)",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Cameron \"C.H.\" Miller (biography and endorsements only)",
+        "where": "The Nevada Independent site search (results page lists only recent stories, not matches) and its 2026 voter guides (Clark County; Clark State Assembly), State Assembly District 7"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"C.H. Miller\"",
+        "where": "Las Vegas Sun search (HTTP 410, not readable) and Las Vegas Review-Journal (HTTP 403, blocked from this environment)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "reported dispute or allegation (none: moving family cited as the reason)",
+        "where": "The Nevada Independent, 2023 resignation article (Miller resigning to run for Las Vegas City Council)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
