@@ -32,6 +32,77 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "eliminate-the-federal-gas-tax",
+        "as_of": "2026-10-22",
+        "issue": "taxes",
+        "summary": "His campaign site says he wants to eliminate the federal gas tax, listed under the heading Affordability.",
+        "title": "Eliminate the federal gas tax",
+        "citations": [
+          {
+            "source": "src:jonkamerath-org-f7bea5c68a",
+            "quote": "Jon wants to eliminate the Federal gas tax and put a national ban on property tax for people's primary home.",
+            "locator": "Issues, Affordability"
+          }
+        ]
+      },
+      {
+        "id": "ban-property-taxes-on-primary-homes-nationwide",
+        "as_of": "2026-10-22",
+        "issue": "taxes",
+        "summary": "His campaign site says he wants a national ban on property tax for people's primary home, listed under the heading Affordability.",
+        "title": "Ban property taxes on primary homes nationwide",
+        "citations": [
+          {
+            "source": "src:jonkamerath-org-f7bea5c68a",
+            "quote": "Jon wants to eliminate the Federal gas tax and put a national ban on property tax for people's primary home.",
+            "locator": "Issues, Affordability"
+          }
+        ]
+      },
+      {
+        "id": "vote-against-any-bill-that-raises-taxes",
+        "as_of": "2026-10-22",
+        "issue": "taxes",
+        "summary": "In a signed \"Promise to the Taxpayers\" on his campaign site, he pledges to vote against any bill that would increase income taxes, inheritance taxes or any other form of taxation.",
+        "title": "Vote against any bill that raises taxes",
+        "citations": [
+          {
+            "source": "src:jonkamerath-org-dd3bbe1e83",
+            "quote": "I promise to the people of Nevada, and to the American people, that I will:",
+            "locator": "A Promise to the Taxpayers"
+          },
+          {
+            "source": "src:jonkamerath-org-dd3bbe1e83",
+            "quote": "Vote against any bill that will increase income taxes, inheritance taxes, and any other form of taxation.",
+            "locator": "A Promise to the Taxpayers"
+          }
+        ]
+      },
+      {
+        "id": "vote-against-any-bill-that-adds-to-the-national-debt",
+        "as_of": "2026-10-22",
+        "issue": "taxes",
+        "summary": "In the same \"Promise to the Taxpayers,\" he pledges to vote against any bill that adds to the national debt, which the page puts at over $40 trillion.",
+        "title": "Vote against any bill that adds to the national debt",
+        "citations": [
+          {
+            "source": "src:jonkamerath-org-dd3bbe1e83",
+            "quote": "I promise to the people of Nevada, and to the American people, that I will:",
+            "locator": "A Promise to the Taxpayers"
+          },
+          {
+            "source": "src:jonkamerath-org-dd3bbe1e83",
+            "quote": "Vote against any bill that adds to the national debt (which is over $40,000,000,000,000).",
+            "locator": "A Promise to the Taxpayers"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
