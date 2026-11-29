@@ -24,6 +24,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Laura Friedman Democratic\nMember, United States House of Representatives",
+          "locator": "PDF page 10 (Page 9 of 41), United States Representative District 30; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:clerk-house-gov-9f6152f6ee",
+          "quote": "California (CA) – 30th, Democrat",
+          "locator": "Member profile header for Laura Friedman"
+        },
+        {
+          "source": "src:friedman-house-gov-b707ef763d",
+          "quote": "Friedman proudly represents California’s 30th District",
+          "locator": "About page, Biography"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
