@@ -1,6 +1,106 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:aisha-wahab",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "recall-petition-drive-against-state-sen-wahab-2023-2024",
+        "date": "2024-05-23",
+        "resolution": {
+          "date": "2024-05-23",
+          "summary": "The recall did not go forward: proponents did not submit signatures by the May 23, 2024 deadline, CalMatters reported. An organizer told both outlets he planned another attempt.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-cb90070771",
+              "quote": "The organizers say they’ve learned lessons from the process and will try again to recall the Democratic senator from Fremont, whose first term runs until 2026."
+            },
+            {
+              "source": "src:localnewsmatters-org-668b41d3fc",
+              "quote": "He already plans to lead another recall effort and said this time he’ll run it with the help of professionals to avoid any pitfalls."
+            }
+          ]
+        },
+        "response": {
+          "summary": "Wahab told CalMatters it was disappointing that this was the organizers' third attempt, based on her civil rights bill, and said people were fundraising off the effort; an organizer called that allegation invalid. She told San José Spotlight the recall was a waste of time, money and effort and a distraction.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-cb90070771",
+              "quote": "“It’s disappointing to see that this is their third attempt, based on the fact that I carried a bill about civil rights and they’re not happy with it,” Wahab told CalMatters."
+            },
+            {
+              "source": "src:calmatters-org-cb90070771",
+              "quote": "Tandon said the latter allegation was “completely invalid.”"
+            },
+            {
+              "source": "src:localnewsmatters-org-668b41d3fc",
+              "quote": "“I think it’s a waste of time, money and effort and a distraction from the legitimate issues that we are genuinely focused on (to) help Californians,” she told San José Spotlight."
+            }
+          ]
+        },
+        "summary": "CalMatters reported that a recall effort against Wahab, provoked by her 2023 caste discrimination bill (vetoed by the Governor), did not submit the 42,802 valid signatures due May 23, 2024. Organizers told CalMatters and San José Spotlight that a missing line on the petition forms was the cause; the Secretary of State's office said it had told them on Feb. 20 the issue did not invalidate the petition. Organizers later cited her Public Safety committee work and other bills.",
+        "title": "Recall petition drive against state Sen. Wahab (2023-2024)",
+        "citations": [
+          {
+            "source": "src:calmatters-org-cb90070771",
+            "quote": "The current recall effort against state Sen. Aisha Wahab — provoked by her contentious 2023 caste discrimination bill — won’t move forward, after proponents say they were unable to submit signatures."
+          },
+          {
+            "source": "src:calmatters-org-cb90070771",
+            "quote": "The deadline was today to turn in 42,802 valid signatures of voters in the district, which includes parts of Alameda and Santa Clara counties."
+          },
+          {
+            "source": "src:calmatters-org-cb90070771",
+            "quote": "The Secretary of State’s office, which cleared the proponents to start collecting signatures in December, confirmed it was notified of the problem, but said it told the proponents on Feb. 20 that the issue was not enough to invalidate the petition."
+          },
+          {
+            "source": "src:calmatters-org-cb90070771",
+            "quote": "Now, recall organizers say the caste bill is no longer the reason, and instead take issue with Wahab’s work as the new chairperson of the Senate’s Public Safety committee and concerns over crime, including not responding to shooting deaths and vehicle fires in the district, and for introducing a bill that would prohibit asking housing applicants to disclose any criminal history."
+          },
+          {
+            "source": "src:localnewsmatters-org-668b41d3fc",
+            "quote": "ARECALL CAMPAIGN against Bay Area state Sen. Aisha Wahab has failed due to a petition flaw leading to thousands of invalid signatures, proponents said."
+          },
+          {
+            "source": "src:localnewsmatters-org-668b41d3fc",
+            "quote": "The recall efforts against Wahab — who represents District 10, including parts of Santa Clara and Alameda counties — began last December and were largely spurred by opposition to Senate Bill 403, a first-of-its-kind caste discrimination bill. Gov. Gavin Newsom vetoed that bill last October."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Wahab",
+        "where": "CalMatters WordPress posts API (search by name, 2 pages)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wahab; Wahab recall; Taliban",
+        "where": "Local News Matters (Bay City News) WordPress posts API"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wahab",
+        "where": "East Bay Times / Mercury News (Bay Area News Group) post listings by name; article bodies are not shown on the open pages, so headlines were leads only"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wahab",
+        "where": "Alameda County Democratic Party site (acdems.org) posts and resolutions page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wahab",
+        "where": "PBS/AP special-election report (2026-08-20)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "SB 1193 dispute",
+        "where": "Local News Matters (2026-04-25) on Alameda County supervisors opposing SB 1193: one publisher only and no county record read, so not recorded"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
