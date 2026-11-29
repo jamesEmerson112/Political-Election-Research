@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.small-property-owners-of-san-francisco--person.albert-chow--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:albert-chow",
+  "endorser": "org:small-property-owners-of-san-francisco",
+  "citations": [
+    {
+      "source": "src:albertchowsf-com-c0dfdd911a",
+      "quote": "Small Property Owners of San Francisco",
+      "locator": "Endorsements page, Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's endorsements page; the page does not name the 2026 election its rankings refer to. No endorser announcement was readable here."
+}
