@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:rudy-recile",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Recile",
+        "where": "FEC enforcement search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): one match, archived MUR 2361 (Legi-Tech, Inc.), an OCR word match unrelated to him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Recile",
+        "where": "CalMatters site search (calmatters.org WordPress search API): no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Recile",
+        "where": "Richmondside, May 27, 2026 article on the CA-8 primary"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Recile",
+        "where": "Contra Costa Herald profile, April 23, 2022"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Recile",
+        "where": "rudyforuscongress.com home page and issues pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "committee reports",
+        "where": "House Committee on Ethics (not applicable: he has not served in the House; ethics.house.gov/committee-reports returned 404)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
