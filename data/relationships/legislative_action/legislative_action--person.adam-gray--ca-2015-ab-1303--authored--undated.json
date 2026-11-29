@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2015-ab-1303--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2015-ab-1303",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1303—Gray—Subdivision Map Act: map expiration dates.",
+      "locator": "PDF page 339, history of A.B. No. 1303 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "1303 751 Gray . . . . . . . . . . . . . . . Subdivision Map Act: map expiration dates. . . . . . . . . . . . . . . . . . . Oct. 10, 2015",
+      "locator": "PDF page 1318, table of Assembly bills approved by Governor and chaptered—2015 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

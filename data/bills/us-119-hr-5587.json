@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5587",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-04-28",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3482b37673",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 186 (Roll no. 137). (text: CR H3073)</text>",
+        "locator": "actions, 2026-04-23"
+      },
+      {
+        "source": "src:govinfo-gov-3482b37673",
+        "quote": "<text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>",
+        "locator": "actions, 2026-04-28"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To amend the Geothermal Steam Act of 1970 to waive the requirement for a Federal drilling permit for certain activities, to exempt certain activities from the requirements of the National Environmental Policy Act of 1969, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3482b37673",
+        "quote": "<title>To amend the Geothermal Steam Act of 1970 to waive the requirement for a Federal drilling permit for certain activities, to exempt certain activities from the requirements of the National Environmental Policy Act of 1969, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "HEATS Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3482b37673",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>HEATS Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

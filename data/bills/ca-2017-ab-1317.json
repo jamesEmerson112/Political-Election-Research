@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1317",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-10-10",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1317 634 Gray . . . . . . . . . . . . . . . Carl Moyer Memorial Air Quality Standards Attainment Program. Oct. 10, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Carl Moyer Memorial Air Quality Standards Attainment Program",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1317 634 Gray . . . . . . . . . . . . . . . Carl Moyer Memorial Air Quality Standards Attainment Program. Oct. 10, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

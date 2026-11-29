@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2013-ab-2010",
+  "status": {
+    "value": "enacted",
+    "as_of": "2014-09-29",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "2010 808 Gray . . . . . . . . . . . . . . . Alcoholic beverages: beer returns: product quality: beer\nmanufacturers: duplicate licenses. . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2014",
+        "locator": "PDF page 1241, table of Assembly bills approved by Governor and chaptered—2014 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Alcoholic beverages: beer returns: product quality: beer manufacturers: duplicate licenses",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "2010 808 Gray . . . . . . . . . . . . . . . Alcoholic beverages: beer returns: product quality: beer\nmanufacturers: duplicate licenses. . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2014",
+        "locator": "PDF page 1241, table of Assembly bills approved by Governor and chaptered—2014 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

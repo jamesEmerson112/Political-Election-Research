@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-880",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-27",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "880 801 Gray . . . . . . . . . . . . . . . Tribal Nation Grant Fund. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 27, 2018",
+        "locator": "PDF page 1461, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Tribal Nation Grant Fund",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "880 801 Gray . . . . . . . . . . . . . . . Tribal Nation Grant Fund. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 27, 2018",
+        "locator": "PDF page 1461, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

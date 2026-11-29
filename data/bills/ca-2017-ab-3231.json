@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-3231",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-22",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "3231 682 Gray . . . . . . . . . . . . . . . Employment: public works: apprenticeship. . . . . . . . . . . . . . . . . . . Sep. 22, 2018",
+        "locator": "PDF page 1475, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Employment: public works: apprenticeship",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "3231 682 Gray . . . . . . . . . . . . . . . Employment: public works: apprenticeship. . . . . . . . . . . . . . . . . . . Sep. 22, 2018",
+        "locator": "PDF page 1475, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1067",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-07-10",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1067 49 Gray . . . . . . . . . . . . . . . State nut: almond, walnut, pistachio, and pecan. . . . . . . . . . . . . . . . Jul. 10, 2017",
+        "locator": "PDF page 1454, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "State nut: almond, walnut, pistachio, and pecan",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1067 49 Gray . . . . . . . . . . . . . . . State nut: almond, walnut, pistachio, and pecan. . . . . . . . . . . . . . . . Jul. 10, 2017",
+        "locator": "PDF page 1454, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

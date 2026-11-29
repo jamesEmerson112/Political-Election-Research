@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--us-119-hr-3419--cosponsored--2025-05-14",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "cosponsored",
+  "bill": "us-119-hr-3419",
+  "cycle": 2026,
+  "date": "2025-05-14",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-301ce205d5",
+      "quote": "<bioguideId>G000605</bioguideId>\n<fullName>Rep. Gray, Adam [D-CA-13]</fullName>\n<firstName>Adam</firstName>\n<lastName>Gray</lastName>\n<party>D</party>\n<state>CA</state>\n<district>13</district>\n<sponsorshipDate>2025-05-14</sponsorshipDate>\n<isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor is Rep. David G. Valadao (R-CA-22)."
+}

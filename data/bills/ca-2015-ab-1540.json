@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1540",
+  "status": {
+    "value": "enacted",
+    "as_of": "2015-10-06",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "1540 531 Gray . . . . . . . . . . . . . . . Tribal gaming: compact ratification. . . . . . . . . . . . . . . . . . . . . . . . . Oct. 6, 2015",
+        "locator": "PDF page 1320, table of Assembly bills approved by Governor and chaptered—2015 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Tribal gaming: compact ratification",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "1540 531 Gray . . . . . . . . . . . . . . . Tribal gaming: compact ratification. . . . . . . . . . . . . . . . . . . . . . . . . Oct. 6, 2015",
+        "locator": "PDF page 1320, table of Assembly bills approved by Governor and chaptered—2015 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

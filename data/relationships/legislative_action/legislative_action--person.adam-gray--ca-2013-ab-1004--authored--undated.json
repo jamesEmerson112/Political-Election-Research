@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2013-ab-1004--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2013-ab-1004",
+  "cycle": 2014,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "A.B. No. 1004—Gray—Criminal procedure. (Chaptered − Chapter 460,\nStatutes of 2013.)",
+      "locator": "PDF page 252, history of A.B. No. 1004 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "1004 460 Gray . . . . . . . . . . . . . . . Criminal procedure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 1, 2013",
+      "locator": "PDF page 1230, table of Assembly bills approved by Governor and chaptered—2013 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

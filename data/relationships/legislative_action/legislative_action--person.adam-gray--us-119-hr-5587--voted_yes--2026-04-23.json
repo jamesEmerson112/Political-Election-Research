@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--us-119-hr-5587--voted_yes--2026-04-23",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "voted_yes",
+  "bill": "us-119-hr-5587",
+  "cycle": 2026,
+  "date": "2026-04-23",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-5b8ca59476",
+      "quote": "<rollcall-num>137</rollcall-num>\n<legis-num>H R 5587</legis-num>\n<vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-5b8ca59476",
+      "quote": "<legislator name-id=\"G000605\" sort-field=\"Gray\" unaccented-name=\"Gray\" party=\"D\" state=\"CA\" role=\"legislator\">Gray</legislator>\n<vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote, Roll Call 137."
+}

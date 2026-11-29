@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2015-ab-1282--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2015-ab-1282",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1282—Gray.",
+      "locator": "PDF page 333, history of A.B. No. 1282 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "1282 287 Gray . . . . . . . . . . . . . . . Tribal gaming: compact ratification. . . . . . . . . . . . . . . . . . . . . . . . . Sep. 12, 2016",
+      "locator": "PDF page 1322, table of Assembly bills approved by Governor and chaptered—2016 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

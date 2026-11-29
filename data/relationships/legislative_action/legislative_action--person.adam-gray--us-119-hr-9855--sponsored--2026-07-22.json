@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--us-119-hr-9855--sponsored--2026-07-22",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "sponsored",
+  "bill": "us-119-hr-9855",
+  "cycle": 2026,
+  "date": "2026-07-22",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-aba749650b",
+      "quote": "<sponsors>\n<item>\n<bioguideId>G000605</bioguideId>\n<fullName>Rep. Gray, Adam [D-CA-13]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-4e3a8afe8b",
+      "quote": "By Mr. GRAY (for himself and Mr.\nROUZER):\nH.R. 9855.",
+      "locator": "Public Bills and Resolutions, Congressional Record, July 22, 2026 (House section)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

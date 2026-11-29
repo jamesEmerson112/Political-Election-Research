@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--us-119-hr-6387--voted_yes--2026-04-22",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "voted_yes",
+  "bill": "us-119-hr-6387",
+  "cycle": 2026,
+  "date": "2026-04-22",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-d1ae24a8e3",
+      "quote": "<rollcall-num>136</rollcall-num>\n<legis-num>H R 6387</legis-num>\n<vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-d1ae24a8e3",
+      "quote": "<legislator name-id=\"G000605\" sort-field=\"Gray\" unaccented-name=\"Gray\" party=\"D\" state=\"CA\" role=\"legislator\">Gray</legislator>\n<vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote, Roll Call 136."
+}

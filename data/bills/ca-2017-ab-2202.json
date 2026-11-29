@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2202",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-26",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2202 756 Gray . . . . . . . . . . . . . . . University of California: school of medicine: San Joaquin Valley\nRegional Medical Education Endowment Fund. . . . . . . . . . . . . Sep. 26, 2018",
+        "locator": "PDF page 1467, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "University of California: school of medicine: San Joaquin Valley Regional Medical Education Endowment Fund",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2202 756 Gray . . . . . . . . . . . . . . . University of California: school of medicine: San Joaquin Valley\nRegional Medical Education Endowment Fund. . . . . . . . . . . . . Sep. 26, 2018",
+        "locator": "PDF page 1467, table of Assembly bills approved by Governor and chaptered—2018 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

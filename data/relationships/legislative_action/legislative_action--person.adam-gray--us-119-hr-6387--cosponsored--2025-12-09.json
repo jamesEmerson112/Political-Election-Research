@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--us-119-hr-6387--cosponsored--2025-12-09",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "cosponsored",
+  "bill": "us-119-hr-6387",
+  "cycle": 2026,
+  "date": "2025-12-09",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-5f2c88854a",
+      "quote": "<bioguideId>G000605</bioguideId>\n<fullName>Rep. Gray, Adam [D-CA-13]</fullName>\n<firstName>Adam</firstName>\n<lastName>Gray</lastName>\n<party>D</party>\n<state>CA</state>\n<district>13</district>\n<sponsorshipDate>2025-12-09</sponsorshipDate>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cosponsor (not original); the sponsor is Rep. Gabe Evans (R-CO-8)."
+}

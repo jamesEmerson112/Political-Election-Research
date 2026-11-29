@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2013-ab-1218",
+  "status": {
+    "value": "enacted",
+    "as_of": "2013-08-28",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "1218 189 Gray . . . . . . . . . . . . . . . California State Auditor: duties. . . . . . . . . . . . . . . . . . . . . . . . . . . . Aug. 28, 2013",
+        "locator": "PDF page 1231, table of Assembly bills approved by Governor and chaptered—2013 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "California State Auditor: duties",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "1218 189 Gray . . . . . . . . . . . . . . . California State Auditor: duties. . . . . . . . . . . . . . . . . . . . . . . . . . . . Aug. 28, 2013",
+        "locator": "PDF page 1231, table of Assembly bills approved by Governor and chaptered—2013 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

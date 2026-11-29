@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3419",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-04-22",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-301ce205d5",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3023)</text>",
+        "locator": "actions, 2026-04-21"
+      },
+      {
+        "source": "src:govinfo-gov-301ce205d5",
+        "quote": "<latestAction>\n<actionDate>2026-04-22</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "To amend the Public Health Service Act to reauthorize the telehealth network and telehealth resource centers grant programs.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-301ce205d5",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>To amend the Public Health Service Act to reauthorize the telehealth network and telehealth resource centers grant programs.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

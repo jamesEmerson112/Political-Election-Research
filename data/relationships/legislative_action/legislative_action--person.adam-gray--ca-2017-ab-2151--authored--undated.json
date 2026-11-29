@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2017-ab-2151--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2017-ab-2151",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 2151—Gray (Coauthors: Bigelow and Brough) (Coauthor: Senator\nBerryhill).",
+      "locator": "PDF page 668, history of A.B. No. 2151 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "2151 295 Gray . . . . . . . . . . . . . . . Hunting: reduced−price antelope, elk, bear, and bighorn sheep tags:\nresident junior hunters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 7, 2018",
+      "locator": "PDF page 1466, table of Assembly bills approved by Governor and chaptered—2018 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

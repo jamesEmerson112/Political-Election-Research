@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2017-ab-1067--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2017-ab-1067",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 1067—Gray—State nut: almond, walnut, pistachio, and pecan.\n(Chaptered − Chapter 49, Statutes of 2017.)",
+      "locator": "PDF page 261, history of A.B. No. 1067 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "1067 49 Gray . . . . . . . . . . . . . . . State nut: almond, walnut, pistachio, and pecan. . . . . . . . . . . . . . . . Jul. 10, 2017",
+      "locator": "PDF page 1454, table of Assembly bills approved by Governor and chaptered—2017 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2013-ab-1181",
+  "status": {
+    "value": "enacted",
+    "as_of": "2013-09-09",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "1181 305 Gray . . . . . . . . . . . . . . . Public employee organizations: members: paid leaves of absence. . Sep. 9, 2013",
+        "locator": "PDF page 1231, table of Assembly bills approved by Governor and chaptered—2013 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Public employee organizations: members: paid leaves of absence",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "1181 305 Gray . . . . . . . . . . . . . . . Public employee organizations: members: paid leaves of absence. . Sep. 9, 2013",
+        "locator": "PDF page 1231, table of Assembly bills approved by Governor and chaptered—2013 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

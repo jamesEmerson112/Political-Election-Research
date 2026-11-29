@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1378",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-10-03",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1378 450 Gray . . . . . . . . . . . . . . . Tribal gaming: compact ratification. . . . . . . . . . . . . . . . . . . . . . . . . Oct. 3, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Tribal gaming: compact ratification",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1378 450 Gray . . . . . . . . . . . . . . . Tribal gaming: compact ratification. . . . . . . . . . . . . . . . . . . . . . . . . Oct. 3, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered—2017 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

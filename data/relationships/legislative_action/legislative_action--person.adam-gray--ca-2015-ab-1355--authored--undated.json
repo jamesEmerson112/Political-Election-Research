@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.adam-gray--ca-2015-ab-1355--authored--undated",
+  "type": "legislative_action",
+  "person": "person:adam-gray",
+  "action": "authored",
+  "bill": "ca-2015-ab-1355",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1355—Gray.",
+      "locator": "PDF page 348, history of A.B. No. 1355 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "1355 118 Gray . . . . . . . . . . . . . . . Gaming: Tribal Nation Grant Fund. . . . . . . . . . . . . . . . . . . . . . . . . . Aug. 17, 2016",
+      "locator": "PDF page 1322, table of Assembly bills approved by Governor and chaptered—2016 (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

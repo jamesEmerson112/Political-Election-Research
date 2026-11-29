@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6387",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-04-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5f2c88854a",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 220 - 198 (Roll no. 136). (text: CR 4/21/2026 H3013)</text>",
+        "locator": "actions, 2026-04-22"
+      },
+      {
+        "source": "src:govinfo-gov-5f2c88854a",
+        "quote": "<latestAction>\n<actionDate>2026-04-27</actionDate>\n<text>Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5f2c88854a",
+        "quote": "<title>To amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "FIRE Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5f2c88854a",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>FIRE Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
