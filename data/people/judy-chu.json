@@ -128,6 +128,26 @@
           "locator": "PDF page 9 (Page 8 of 41), United States Representative District 28 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Monterey Park (per her House biography and the House Clerk; the February 2026 Congressional Directory lists her as \"of Pasadena, CA\")",
+      "citations": [
+        {
+          "source": "src:chu-house-gov-e6cdeec021",
+          "quote": "Chu lives with her husband, Michael Eng, in the city of Monterey Park, where they have been residents for over 30 years.",
+          "locator": "Official House biography, last paragraph"
+        },
+        {
+          "source": "src:clerk-house-gov-43c1aca7ab",
+          "quote": "Hometown: Monterey Park",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "JUDY CHU, Democrat, of Pasadena, CA;",
+          "locator": "PDF page 42 (directory page 31), California, Twenty-Eighth District, Judy Chu biography"
+        }
+      ]
     }
   },
   "ids": [],
