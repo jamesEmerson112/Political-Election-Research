@@ -46,5 +46,39 @@
   "district": 46,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:lou-correa",
+        "votes": 139833
+      },
+      {
+        "person": "person:david-pan",
+        "votes": 55585
+      }
+    ],
+    "winners": [
+      "person:lou-correa"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-2445cfcdc5",
+        "quote": "\"Reporting\": \"100% (423 of 423) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2445cfcdc5",
+        "quote": "\"Name\": \"Lou Correa\", \"Party\": \"Dem\", \"Votes\": \"139,833\", \"Percent\": \"71.6\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2445cfcdc5",
+        "quote": "\"Name\": \"David Pan\", \"Party\": \"Rep\", \"Votes\": \"55,585\", \"Percent\": \"28.4\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
