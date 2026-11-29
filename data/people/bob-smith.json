@@ -3,6 +3,28 @@
   "id": "bob-smith",
   "name": "Bob Smith",
   "aliases": [],
+  "candidate_profile": {
+    "occupation": {
+      "value": "Defense systems engineer (ballot designation); Senior Engineering Fellow at a defense contractor (local news, April 2025)",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Bob Smith Republican\nDefense Systems Engineer",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 24: ballot designation, the candidate's self-description"
+        },
+        {
+          "source": "src:keyt-com-386c220ffd",
+          "quote": "retired U.S. Navy officer and Senior Engineering Fellow at a Washington D.C.-based defense contractor, Bob Smith announced his candidacy for the 24th Congressional District",
+          "locator": "first paragraph"
+        },
+        {
+          "source": "src:noozhawk-com-f6e61c2eae",
+          "quote": "Bob Smith, a defense systems engineer in Carpinteria",
+          "locator": "introduction"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA24345",
@@ -13,5 +35,5 @@
     "campaign_site": "https://bobsmithforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
