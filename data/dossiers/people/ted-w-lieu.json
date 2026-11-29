@@ -1,0 +1,211 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:ted-w-lieu",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "west-los-angeles-leasing-act-of-2016",
+        "kind": "legislation",
+        "bill": "us-114-hr-5936",
+        "date": "2016-09-29",
+        "summary": "Was an original cosponsor of H.R. 5936 (114th Congress), sponsored by Rep. Jeff Miller and introduced September 6, 2016, which authorizes the Department of Veterans Affairs to carry out leases at its West Los Angeles Campus, including enhanced-use leases for supportive housing that principally benefits veterans and their families; it became Public Law 114-226 on September 29, 2016. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 5936 (114th Congress): West Los Angeles Leasing Act of 2016",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "<sponsors> <item> <bioguideId>M001144</bioguideId> <fullName>Rep. Miller, Jeff [R-FL-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-33]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>33</district> <sponsorshipDate>2016-09-06</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "<introducedDate>2016-09-06</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "This bill authorizes the Department of Veterans Affairs (VA) to carry out the following leases at the VA's West Los Angeles Campus in Los Angeles, California:",
+            "locator": "summaries, Public Law version (2016-09-29)"
+          },
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "any enhanced-use lease of real property for supportive housing that principally benefits veterans and their families",
+            "locator": "summaries, Public Law version (2016-09-29)"
+          },
+          {
+            "source": "src:govinfo-gov-ed88b379ea",
+            "quote": "<actionDate>2016-09-29</actionDate> <text>Became Public Law No: 114-226.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "taiwan-assurance-implementation-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-1512",
+        "date": "2025-12-02",
+        "summary": "Was an original cosponsor of H.R. 1512 (119th Congress), sponsored by Rep. Ann Wagner and introduced February 21, 2025, which requires the State Department to review its guidance on relations with Taiwan and report to Congress every two years while the guidance is in effect (CRS summary of the introduced bill); it became Public Law 119-45 on December 2, 2025. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 1512 (119th Congress): Taiwan Assurance Implementation Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-f40256b0fc",
+            "quote": "<sponsors> <item> <bioguideId>W000812</bioguideId> <fullName>Rep. Wagner, Ann [R-MO-2]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-f40256b0fc",
+            "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-02-21</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-f40256b0fc",
+            "quote": "<introducedDate>2025-02-21</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-f40256b0fc",
+            "quote": "Under this bill, the State Department must review that guidance and report to Congress every two years while the guidance is in effect.",
+            "locator": "summaries, Introduced in House version (2025-02-21)"
+          },
+          {
+            "source": "src:govinfo-gov-f40256b0fc",
+            "quote": "<actionDate>2025-12-02</actionDate> <text>Became Public Law No: 119-45.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "miracle-on-ice-congressional-gold-medal-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-452",
+        "date": "2025-12-12",
+        "summary": "Cosponsored (from March 10, 2025) H.R. 452 (119th Congress), sponsored by Rep. Pete Stauber and introduced January 15, 2025, which provides for Congressional Gold Medals for the members of the 1980 U.S. Olympic men's ice hockey team; it became Public Law 119-53 on December 12, 2025. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 452 (119th Congress): Miracle on Ice Congressional Gold Medal Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-72a1154e62",
+            "quote": "<sponsors> <item> <bioguideId>S001212</bioguideId> <fullName>Rep. Stauber, Pete [R-MN-8]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-72a1154e62",
+            "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-03-10</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-72a1154e62",
+            "quote": "<introducedDate>2025-01-15</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-72a1154e62",
+            "quote": "This act provides for the award of Congressional Gold Medals to the members of the 1980 U.S. Olympic men's ice hockey team",
+            "locator": "summaries, Public Law version (2025-12-12)"
+          },
+          {
+            "source": "src:govinfo-gov-72a1154e62",
+            "quote": "<actionDate>2025-12-12</actionDate> <text>Became Public Law No: 119-53.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "trafficking-survivors-relief-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-4323",
+        "date": "2026-01-23",
+        "summary": "Cosponsored (from July 14, 2025) H.R. 4323 (119th Congress), sponsored by Rep. Russell Fry and introduced July 10, 2025, which establishes a process to vacate convictions and expunge arrest records for certain offenses committed by victims of human trafficking; it became Public Law 119-73 on January 23, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 4323 (119th Congress): Trafficking Survivors Relief Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-6ad438bb55",
+            "quote": "<sponsors> <item> <bioguideId>F000478</bioguideId> <fullName>Rep. Fry, Russell [R-SC-7]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-6ad438bb55",
+            "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-07-14</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-6ad438bb55",
+            "quote": "<introducedDate>2025-07-10</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-6ad438bb55",
+            "quote": "This act establishes a process to vacate convictions and expunge arrest records for certain criminal offenses committed by victims of human trafficking",
+            "locator": "summaries, Public Law version (2026-01-23)"
+          },
+          {
+            "source": "src:govinfo-gov-6ad438bb55",
+            "quote": "<actionDate>2026-01-23</actionDate> <text>Became Public Law No: 119-73.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "united-states-commission-on-international-religious-freedom-reauthorization-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-1744",
+        "date": "2026-11-03",
+        "summary": "Cosponsored (from March 10, 2025) H.R. 1744 (119th Congress), sponsored by Rep. Christopher H. Smith and introduced February 27, 2025, which reauthorizes the U.S. Commission on International Religious Freedom through 2028; it became Public Law 119-137 on November 3, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 1744 (119th Congress): United States Commission on International Religious Freedom Reauthorization Act of 2026",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-88aedad838",
+            "quote": "<sponsors> <item> <bioguideId>S000522</bioguideId> <fullName>Rep. Smith, Christopher H. [R-NJ-4]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-88aedad838",
+            "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-03-10</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-88aedad838",
+            "quote": "<introducedDate>2025-02-27</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-88aedad838",
+            "quote": "This act reauthorizes the U.S. Commission on International Religious Freedom through 2028.",
+            "locator": "summaries, Public Law version (2026-11-03)"
+          },
+          {
+            "source": "src:govinfo-gov-88aedad838",
+            "quote": "<actionDate>2026-11-03</actionDate> <text>Became Public Law No: 119-137.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Became Public Law, sponsor and cosponsors (bioguide L000582)",
+        "where": "govinfo bill status XML for every House-originated bill among the 142 public laws of the 119th Congress listed in govinfo PLAW/119 (associated bills from each law's MODS record): Lieu sponsored none and cosponsored H.R. 452, 1512, 1744 and 4323"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "West Los Angeles VA campus legislation named in his campaign biography",
+        "where": "govinfo public law listings for the 114th and 115th Congresses (titles containing Los Angeles), then bill status XML for H.R. 5936 (114th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislative accomplishments",
+        "where": "lieu.house.gov full biography and lieuforcongress.com/about-ted (name state bills on conversion therapy, tanning beds and subprime lending; their bill histories were not reachable: leginfo.legislature.ca.gov returns 403 and the 2011-12 Assembly Final History lists only Assembly measures)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "earlier Congresses (114th-118th) beyond H.R. 5936 not scanned; www.congress.gov and bioguide.congress.gov return 403",
+        "where": "official legislative records"
+      }
+    ]
+  }
+}
