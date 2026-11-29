@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jeff-frese",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, enacted legislation, programs, budgets (page says \"I'm not a politician.\"; its business history is self-described, not a government record)",
+        "where": "Campaign site https://freseforcongress.com/ (home page; /about and /meet-jeff return 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Frese: not listed",
+        "where": "Office of the Clerk, U.S. House, current Member List (clerk.house.gov/Members/ViewMemberList, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Frese: no bill authorship or coauthorship",
+        "where": "Assembly Weekly Histories of Nov. 30, 2014, 2016, 2018 and 2020 and Assembly Final History 2017-18 vols. 1-2 (clerk.assembly.ca.gov PDFs, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Frese, Jeffrey candidate filings",
+        "where": "FEC candidate H6CA10187 and Form 2 statement of candidacy (docquery.fec.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Frese",
+        "where": "FEC legal search API, Matters Under Review (api.open.fec.gov; 3 results, none naming him)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jeff Frese",
+        "where": "congress.gov and bioguide.congress.gov (blocked, 403); leginfo.legislature.ca.gov (blocked, 403); ballotpedia.org (blocked, 403)"
+      }
+    ]
+  }
+}
