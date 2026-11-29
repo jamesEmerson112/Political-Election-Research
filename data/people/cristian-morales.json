@@ -102,6 +102,58 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "institution": "Cornell",
+          "citations": [
+            {
+              "source": "src:forallvoices-com-cbf1677a7f",
+              "quote": "Inspired by his family, Cristian went on to earn a Master’s in Industrial and Labor Relations and a Bachelor of Science in Management from Cornell and Purdue.",
+              "locator": "Meet Cristian, Background. The page names both degrees and both schools in one phrase and does not say which school awarded which degree, so no degree is attached to either school; no years stated."
+            }
+          ]
+        },
+        {
+          "institution": "Purdue",
+          "citations": [
+            {
+              "source": "src:forallvoices-com-cbf1677a7f",
+              "quote": "Inspired by his family, Cristian went on to earn a Master’s in Industrial and Labor Relations and a Bachelor of Science in Management from Cornell and Purdue.",
+              "locator": "Meet Cristian, Background. The page names both degrees and both schools in one phrase and does not say which school awarded which degree, so no degree is attached to either school; no years stated."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "degree, school, year (both use the same phrase; neither says which school awarded which degree)",
+          "where": "campaign site forallvoices.com (Meet Cristian page and the campaign flyer PDF)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Education ('Candidate did not provide')",
+          "where": "iVoterGuide candidate profile 66532"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "education",
+          "where": "California SoS Official Voter Information Guide, June 7, 2022 primary, candidate statement for Governor (Cristian Raul Morales)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "education (refers to the campaign website's account only)",
+          "where": "NBC Los Angeles, 'Despite GOP challenge, Waters poised to become oldest in Congress' (nbclosangeles.com/news/local/congressional-district-43-maxine-waters-cristian-morales/3954907/)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Cristian Morales\" Cornell \"Industrial and Labor Relations\" Purdue",
+          "where": "web search"
+        }
+      ]
+    },
     "occupation": {
       "value": "Manufacturing Executive",
       "citations": [
