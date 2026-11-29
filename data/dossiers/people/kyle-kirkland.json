@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:kyle-kirkland",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, government outcomes",
+        "where": "Campaign site kirkland2026.com (About Kyle, Track Record 1984-2025, Business Record): business, trade association and nonprofit roles only; calls him a 'political outsider'; no public office, enacted legislation, program or budget"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "offices held",
+        "where": "Person record research (FEC Form 2, SoS certified list, San Joaquin Valley Sun 2025-11-19, Marek Warszawski column 2024-02-01, Fox News 2024-01-21): no public office found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kyle Kirkland California Gaming Association bill",
+        "where": "web search; PlayUSA 2023-07-05, 2024-01-11, 2024-08-16 and GGB News 2023-05-27: public statements on SB 549 (2023-24) and AB 341 (2023) as association president, recorded as legislative actions, not as outcomes he delivered in office"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kyle Kirkland",
+        "where": "ballotpedia.org (403), gvwire.com (bot check), cdcgaming.com (blocked): not readable from this environment"
+      }
+    ]
+  }
+}
