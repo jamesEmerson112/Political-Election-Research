@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.los-angeles-county-democratic-party--person.brad-sherman--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brad-sherman",
+  "endorser": "org:los-angeles-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:bradsherman-com-4056be7b34",
+      "quote": "Los Angeles County Democratic Party",
+      "locator": "BRAD'S ENDORSEMENTS, Coalition of Support"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
