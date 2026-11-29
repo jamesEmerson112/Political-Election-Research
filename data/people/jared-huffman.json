@@ -34,6 +34,65 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 2nd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2013-01-03",
+          "citations": [
+            {
+              "source": "src:huffman-house-gov-4795995bb9",
+              "quote": "REPRESENTATIVE JARED HUFFMAN (D-SAN RAFAEL) WAS SWORN IN AS A MEMBER OF THE 113TH CONGRESS ON JANUARY 3, 2013 TO REPRESENT CALIFORNIA'S SECOND DISTRICT."
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 113th Congress on November 6, 2012; reelected to each succeeding Congress.",
+              "locator": "California, Second District, page 21 (PDF page 32)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2012",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2006–12",
+              "locator": "California, Second District, page 21 (PDF page 32)"
+            },
+            {
+              "source": "src:huffman-house-gov-4795995bb9",
+              "quote": "Before serving in Congress, Jared represented the North Bay for six years in the California Assembly where he chaired the Water, Parks and Wildlife Committee."
+            }
+          ]
+        },
+        {
+          "office": "Director, Marin Municipal Water District",
+          "end": "2006",
+          "jurisdiction": "Marin Municipal Water District",
+          "start": "1994",
+          "citations": [
+            {
+              "source": "src:huffman-house-gov-4795995bb9",
+              "quote": "He also served 12 years in local government as a Director of the Marin Municipal Water District (MMWD), from 1994 to 2006."
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "board member, Marin Municipal Water District, 1994–2006",
+              "locator": "California, Second District, page 21 (PDF page 32)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
