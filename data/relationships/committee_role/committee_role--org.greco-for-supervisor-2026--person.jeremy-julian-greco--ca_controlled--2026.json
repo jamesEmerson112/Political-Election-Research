@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.greco-for-supervisor-2026--person.jeremy-julian-greco--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-4",
+  "subject": "person:jeremy-julian-greco",
+  "committee": "org:greco-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-5dd383f335",
+      "quote": "\"fppc_id\":\"1491969\",\"filer_name\":\"Greco for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:data-sf-gov-5dd383f335",
+      "quote": "\"candidate_name\":\"Greco, Jeremy\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:campaign-sfethics-org-26088ac45b",
+      "quote": "Candidate for Board of Supervisors D04",
+      "locator": "November 3, 2026 election committee page, header"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
