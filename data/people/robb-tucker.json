@@ -3,6 +3,22 @@
   "id": "robb-tucker",
   "name": "Robb Tucker",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Robb Tucker Republican",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 3 (party preference)"
+        },
+        {
+          "source": "src:yubanet-com-eba3d78506",
+          "quote": "Clarification, February 10, 2026 4:05 pm: Robb Tucker is a registered Republican."
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA03174",
@@ -13,5 +29,5 @@
     "campaign_site": "https://robbtucker.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
