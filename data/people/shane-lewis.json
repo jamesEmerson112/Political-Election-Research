@@ -28,6 +28,21 @@
           "locator": "PDF page 7 (list page 6 of 41), United States Representative District 18"
         }
       ]
+    },
+    "residence_city": {
+      "value": "San Jose",
+      "citations": [
+        {
+          "source": "src:shanelewisforcongress-com-df1c216049",
+          "quote": "For nearly 28 years, San Jose has been Shane's home, the place where he met the love of his life.",
+          "locator": "Proud Father, Husband and Believer"
+        },
+        {
+          "source": "src:api-open-fec-gov-d59356e9b8",
+          "quote": "\"address_city\":\"SAN JOSE\",\"address_state\":\"CA\"",
+          "locator": "results[0].address_city and address_state (candidate address from the Statement of Candidacy filed 2026-01-27)"
+        }
+      ]
     }
   },
   "ids": [
