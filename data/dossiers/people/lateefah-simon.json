@@ -1,0 +1,216 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:lateefah-simon",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "h-r-8880-2026-small-business-cybersecurity-assistance-evaluation-act-of-2026",
+        "kind": "legislation",
+        "bill": "us-119-hr-8880",
+        "date": "2026-06-23",
+        "summary": "Sponsored H.R. 8880, with Rep. Bresnahan as cosponsor, requiring the Comptroller General to evaluate federal cybersecurity assistance to small businesses; the House passed it by voice vote on June 23, 2026, and it went to a Senate committee on June 24, 2026; not enacted, and no measured outcome recorded, as of 2026-11-29.",
+        "title": "H.R. 8880 (2026): Small Business Cybersecurity Assistance Evaluation Act of 2026",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<sponsors> <item> <bioguideId>S001231</bioguideId> <fullName>Rep. Simon, Lateefah [D-CA-12]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<introducedDate>2026-05-19</introducedDate>",
+            "locator": "introducedDate"
+          },
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<fullName>Rep. Bresnahan, Robert P. [R-PA-8]</fullName>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<title>To require the Comptroller General to evaluate Federal cybersecurity assistance to small business concerns, and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<actionDate>2026-06-23</actionDate> <actionTime>15:37:44</actionTime> <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4146-4147)</text>",
+            "locator": "actions (House passage)"
+          },
+          {
+            "source": "src:govinfo-gov-36b8b2aec1",
+            "quote": "<latestAction> <actionDate>2026-06-24</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "h-r-825-2025-assisting-small-businesses-not-fraudsters-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-825",
+        "date": "2025-02-24",
+        "summary": "Co-sponsored, as an original cosponsor, Rep. Williams's H.R. 825, barring people convicted of defrauding the government from Small Business Administration assistance; the House passed it 405–0 on February 24, 2025, and it went to a Senate committee on February 25, 2025; not enacted, and no measured outcome recorded, as of 2026-11-29.",
+        "title": "H.R. 825 (2025): Assisting Small Businesses Not Fraudsters Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-f3a50dc80b",
+            "quote": "<fullName>Rep. Simon, Lateefah [D-CA-12]</fullName> <firstName>Lateefah</firstName> <lastName>Simon</lastName> <party>D</party> <state>CA</state> <district>12</district> <sponsorshipDate>2025-01-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-f3a50dc80b",
+            "quote": "<sponsors> <item> <bioguideId>W000816</bioguideId> <fullName>Rep. Williams, Roger [R-TX-25]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-f3a50dc80b",
+            "quote": "<title>To prohibit individuals convicted of defrauding the Government from receiving any assistance from the Small Business Administration, and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-f3a50dc80b",
+            "quote": "<actionDate>2025-02-24</actionDate> <actionTime>18:56:00</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 405 - 0 (Roll no. 43). (text: CR H737)</text>",
+            "locator": "actions (House passage)"
+          },
+          {
+            "source": "src:govinfo-gov-f3a50dc80b",
+            "quote": "<latestAction> <actionDate>2025-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "h-r-1634-2025-thinkdifferently-about-disability-employment-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-1634",
+        "date": "2025-06-03",
+        "summary": "Co-sponsored, as an original cosponsor, Rep. Stauber's H.R. 1634, providing for an SBA–National Council on Disability memorandum of understanding to increase employment of people with disabilities; the House passed it by voice vote on June 3, 2025, and it went to a Senate committee on June 4, 2025; not enacted, and no measured outcome recorded, as of 2026-11-29.",
+        "title": "H.R. 1634 (2025): ThinkDIFFERENTLY About Disability Employment Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-fee1fa4f1d",
+            "quote": "<fullName>Rep. Simon, Lateefah [D-CA-12]</fullName> <firstName>Lateefah</firstName> <lastName>Simon</lastName> <party>D</party> <state>CA</state> <district>12</district> <sponsorshipDate>2025-02-26</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-fee1fa4f1d",
+            "quote": "<sponsors> <item> <bioguideId>S001212</bioguideId> <fullName>Rep. Stauber, Pete [R-MN-8]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-fee1fa4f1d",
+            "quote": "<title>To provide for a memorandum of understanding between the Small Business Administration and the National Council on Disability to increase employment opportunities for individuals with disabilities, and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-fee1fa4f1d",
+            "quote": "<actionDate>2025-06-03</actionDate> <actionTime>16:14:15</actionTime> <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2399)</text>",
+            "locator": "actions (House passage)"
+          },
+          {
+            "source": "src:govinfo-gov-fee1fa4f1d",
+            "quote": "<latestAction> <actionDate>2025-06-04</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "h-r-5763-2025-main-street-parity-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-5763",
+        "date": "2026-01-20",
+        "summary": "Co-sponsored, as an original cosponsor, Rep. Williams's H.R. 5763, amending the Small Business Investment Act of 1958 loan criteria for plant acquisition, construction, conversion or expansion; the House passed it 383–8 on January 20, 2026, and it went to a Senate committee on January 26, 2026; not enacted, and no measured outcome recorded, as of 2026-11-29.",
+        "title": "H.R. 5763 (2025): Main Street Parity Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-51698d2a94",
+            "quote": "<fullName>Rep. Simon, Lateefah [D-CA-12]</fullName> <firstName>Lateefah</firstName> <lastName>Simon</lastName> <party>D</party> <state>CA</state> <district>12</district> <sponsorshipDate>2025-10-14</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-51698d2a94",
+            "quote": "<sponsors> <item> <bioguideId>W000816</bioguideId> <fullName>Rep. Williams, Roger [R-TX-25]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-51698d2a94",
+            "quote": "<title>To amend the Small Business Investment Act of 1958 to modify the criteria for loans for plant acquisition, construction, conversion or expansion, and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-51698d2a94",
+            "quote": "<actionDate>2026-01-20</actionDate> <actionTime>18:54:48</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 383 - 8 (Roll no. 32). (text: CR H930)</text>",
+            "locator": "actions (House passage)"
+          },
+          {
+            "source": "src:govinfo-gov-51698d2a94",
+            "quote": "<latestAction> <actionDate>2026-01-26</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "h-r-6329-2025-information-quality-assurance-act-of-2025",
+        "kind": "legislation",
+        "bill": "us-119-hr-6329",
+        "date": "2026-02-24",
+        "summary": "Co-sponsored, from February 24, 2026, Rep. McClain's H.R. 6329, requiring federal agencies to rely on the best reasonably available scientific, technical, demographic, economic and statistical information for rules and guidance; the House passed it 362–1 that day, and it went to a Senate committee on February 25, 2026; not enacted, and no measured outcome recorded, as of 2026-11-29.",
+        "title": "H.R. 6329 (2025): Information Quality Assurance Act of 2025",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-91a36c371a",
+            "quote": "<fullName>Rep. Simon, Lateefah [D-CA-12]</fullName> <firstName>Lateefah</firstName> <lastName>Simon</lastName> <party>D</party> <state>CA</state> <district>12</district> <sponsorshipDate>2026-02-24</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-91a36c371a",
+            "quote": "<sponsors> <item> <bioguideId>M001136</bioguideId> <fullName>Rep. McClain, Lisa C. [R-MI-9]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-91a36c371a",
+            "quote": "<title>To ensure that Federal agencies rely on the best reasonably available scientific, technical, demographic, economic, and statistical information and evidence to develop, issue or inform the public of the nature and bases of Federal agency rules and guidance, and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-91a36c371a",
+            "quote": "<actionDate>2026-02-24</actionDate> <actionTime>13:57:49</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 362 - 1 (Roll no. 71).</text>",
+            "locator": "actions (House passage)"
+          },
+          {
+            "source": "src:govinfo-gov-91a36c371a",
+            "quote": "<latestAction> <actionDate>2026-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "passed the House, signed into law, enacted, my bill",
+        "where": "simon.house.gov press releases, all listing pages (opened); bills her office describes as passed by the House"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, cosponsors, actions, latestAction, laws: none has become law",
+        "where": "govinfo.gov bill status XML for H.R. 825, 1634, 5763, 6329 and 8880, 119th Congress (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "bill numbers for the bills her office lists as passed",
+        "where": "clerk.house.gov roll call XML 2025/43, 2026/32, 2026/71 (via the bill status actions) and Congressional Record MODS metadata for 2025-02-24, 2025-06-03 and 2026-06-23 (govinfo.gov, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "outcomes from her 2016–2024 board service: not researched beyond the profile sources; no government record of a board outcome was opened",
+        "where": "BART Board and CSU Board of Trustees records"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lateefah Simon (not reachable from the research environment: HTTP 403)",
+        "where": "congress.gov, bioguide.congress.gov, ballotpedia.org"
+      }
+    ]
+  }
+}
