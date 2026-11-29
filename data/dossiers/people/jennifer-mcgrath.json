@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jennifer-mcgrath",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "campaign platform / issues",
+        "where": "jenniferforregent.com (campaign site): TLS certificate error / HTTP 502 on 2026-11-28 (HTTP 503 on 2026-11-09), not readable"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "priorities, plans",
+        "where": "NSHE regent biography (nshe.nevada.edu/regents/regents/jennifer-j-mcgrath): states general aims (improving student experiences and outcomes, modernizing the educational system), no specific proposal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath",
+        "where": "Nevada Current, 2026-04-16 and 2026-09-22 race previews: McGrath did not respond to interview requests"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath survey",
+        "where": "The Nevada Independent, 2026-09-22 Board of Regents issues article: 'McGrath did not respond to the survey'; 2026 general and primary voter guides list only a biography and endorsement"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath",
+        "where": "Las Vegas Review-Journal 2026 voter guide, Board of Regents District 2: experience statement only, no proposals"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath",
+        "where": "Las Vegas Review-Journal endorsement editorial (2026 general): one-line endorsement, no proposals"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath",
+        "where": "UNLV GPSA Board of Regents candidates town hall announcement (2026-10-21): McGrath not listed among committed candidates"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Regent McGrath",
+        "where": "NSHE Board of Regents special meeting minutes, 2026-01-23: official statements on the tuition vote (recorded in track_record), no campaign proposal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked or unavailable",
+        "where": "nvsos.gov (bot check) not tried; web search was unavailable this session"
+      }
+    ]
+  }
+}
