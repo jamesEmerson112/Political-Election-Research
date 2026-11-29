@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:john-t-kennedy",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "'Candidate website could not be found.'",
+        "where": "The Nevada Independent 2026 general election voter guide, Secretary of State (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "covers only Aguilar and Marchant",
+        "where": "The Nevada Independent, 2026-08-12 secretary of state issues comparison (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no proposals; name only",
+        "where": "Our Town Reno, 2026-05-18 (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no article about this candidate",
+        "where": "Nevada Current site search 'John Kennedy' (newest first, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked by a bot check",
+        "where": "lpnevada.org (Libertarian Party of Nevada)"
+      }
+    ]
+  }
+}
