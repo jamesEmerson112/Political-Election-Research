@@ -917,6 +917,42 @@
           "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403)"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-10|independent_expenditures|person:deandra-bryant",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "DEANDRA; BRYANT",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), Form 496 rows filed since 2025-01-01 whose candidate_last_name contains the candidate's name or whose district_number is 10: only Theo Ellington, Dion-Jay Brookter and J.R. Eppler are named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "form_type F496, candidate_last_name",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), every candidate name on Form 496 rows filed since 2025-06-01 (grouped list): the candidate does not appear"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "DEANDRA; BRYANT",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), Form 460 Schedule D independent expenditure rows (transaction code IND) filed since 2025-01-01 naming the candidate or District 10: only Theo Ellington, Dion-Jay Brookter ('Brooker') and J.R. Eppler are named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "DEANDRA; BRYANT",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), rows of any form filed since 2025-01-01 whose candidate_last_name contains the candidate's name or whose district_number is 10: one Schedule D row from United Educators of San Francisco Candidate PAC, a $500 monetary contribution (transaction code MON) to Bryant for Supervisor 2026, not an independent expenditure"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Supervisor 2026; District 10",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau): no primarily formed committee names the candidate"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "independent expenditures District 10",
+          "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403)"
+        }
+      ]
     }
   ],
   "measures": [],
