@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:john-garamendi",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fec-complaint-over-the-written-disclaimer-on-a-2009-television-ad",
+        "date": "2009-10",
+        "resolution": {
+          "summary": "On March 18, 2010 the Commission voted 6-0 to dismiss MUR 6226 and close the file, as the General Counsel's report of March 5, 2010 recommended; the FEC lists the disposition as Dismissed-Low Rated.",
+          "citations": [
+            {
+              "source": "src:fec-gov-114c063ac1",
+              "quote": "DISPOSITION: The Commission decided by a vote of 6-0 to dismiss MUR 6226, close the file, and approve the appropriate letters, as recommended in the General Counsel's Report dated March 5, 2010.",
+              "locator": "Summary"
+            },
+            {
+              "source": "src:fec-gov-114c063ac1",
+              "quote": "Dismissed-Low Rated",
+              "locator": "Disposition"
+            },
+            {
+              "source": "src:fec-gov-114c063ac1",
+              "quote": "03/18/2010 John Garamendi; Garamendi for Congress and Betty Ann Downing, in her official capacity as Treasurer; Case Closure (EPS)",
+              "locator": "Documents, Certifications"
+            }
+          ]
+        },
+        "response": {
+          "summary": "In a December 2009 response to the FEC, the committee's counsel said the ad was not reviewed by legal counsel before it aired and that the campaign substantially complied with the law through the ad's other spoken and written disclaimers, and asked the Commission to dismiss the complaint; the General Counsel's report summarizes the response the same way.",
+          "citations": [
+            {
+              "source": "src:fec-gov-83c5161b1c",
+              "quote": "The advertisement was not provided to legal counsel for reviewprior to being aired.",
+              "locator": "p. 2 (OCR text)"
+            },
+            {
+              "source": "src:fec-gov-8d670c36dc",
+              "quote": "The Committee responded by noting thatthe advertisement contains an oral",
+              "locator": "p. 2, line 4 (OCR text)"
+            },
+            {
+              "source": "src:fec-gov-8d670c36dc",
+              "quote": "it has substantially complied withthe requirementsof",
+              "locator": "p. 2, line 7 (OCR text)"
+            }
+          ]
+        },
+        "summary": "In October 2009 attorney Charles H. Bell, Jr. filed a complaint with the Federal Election Commission (MUR 6226) against Garamendi, Garamendi for Congress and its treasurer, on the subject of disclaimers. The FEC General Counsel's report says the complaint alleged that the committee's television advertisement did not include a written statement at its end that Garamendi approved it, and that the committee responded that the ad contained an oral 'stand by your ad' disclaimer and written 'paid for by' statements. The Office of General Counsel scored the matter as low-rated and recommended dismissal.",
+        "title": "FEC complaint over the written disclaimer on a 2009 television ad",
+        "citations": [
+          {
+            "source": "src:fec-gov-114c063ac1",
+            "quote": "COMPLAINANT: Bell, Charles H., Jr., Esq.",
+            "locator": "Summary"
+          },
+          {
+            "source": "src:fec-gov-114c063ac1",
+            "quote": "SUBJECT: Disclaimer",
+            "locator": "Summary"
+          },
+          {
+            "source": "src:fec-gov-114c063ac1",
+            "quote": "10/29/2009 Complaint",
+            "locator": "Documents"
+          },
+          {
+            "source": "src:fec-gov-8d670c36dc",
+            "quote": "Committee's advertisement does not conform to these requirements because it didnot",
+            "locator": "p. 2, line 1 (OCR text)"
+          },
+          {
+            "source": "src:fec-gov-8d670c36dc",
+            "quote": "The Committee responded by noting thatthe advertisement contains an oral",
+            "locator": "p. 2, line 4 (OCR text)"
+          },
+          {
+            "source": "src:fec-gov-8d670c36dc",
+            "quote": "The Office of the General Counsel scored MUR 6226",
+            "locator": "p. 1, line 19 (OCR text)"
+          },
+          {
+            "source": "src:fec-gov-8d670c36dc",
+            "quote": "The Office of General Counsel recommends that the Commission dismiss",
+            "locator": "p. 3 (OCR text)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Garamendi",
+        "where": "FEC enforcement search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): MUR 6226 names him as respondent; other matches name him only in lists of committees or recipients"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Garamendi",
+        "where": "CalMatters site search (calmatters.org WordPress search API, 20 results): no reports of a controversy involving him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Garamendi",
+        "where": "Richmondside, May 27, 2026 article on the CA-8 primary"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "committee reports",
+        "where": "House Committee on Ethics (ethics.house.gov/committee-reports returned 404; no other path tried)"
+      }
+    ]
+  }
+}
