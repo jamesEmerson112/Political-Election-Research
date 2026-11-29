@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.nanette-diaz-barragan--person.judy-chu--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:judy-chu",
+  "endorser": "person:nanette-diaz-barragan",
+  "citations": [
+    {
+      "source": "src:judychu-org-b7ca630d51",
+      "quote": "Congressmember Nanette Barragan",
+      "locator": "2026 ENDORSEMENTS list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The page lists \"Congressmember Nanette Barragan\"; she is the U.S. Representative recorded here as Nanette Diaz Barragán."
+}
