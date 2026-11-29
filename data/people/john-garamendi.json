@@ -24,6 +24,21 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "John Garamendi Democratic\nMember of Congress",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 8; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:clerk-house-gov-7be0f192b8",
+          "quote": "California (CA) – 8th, Democrat",
+          "locator": "Member profile header"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
