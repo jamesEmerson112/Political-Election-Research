@@ -39,6 +39,31 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 27th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th Congress on November\n5, 2024.",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Seventh District, George Whitesides biography"
+            },
+            {
+              "source": "src:clerk-house-gov-2a02c148c1",
+              "quote": "California (CA) – 27th, Democrat\n\nHometown: Agua Dulce\n\nOath of Office: Jan. 03, 2025",
+              "locator": "Member profile, Overview"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
