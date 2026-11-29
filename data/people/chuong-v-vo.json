@@ -101,6 +101,58 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Mayor of Cerritos",
+          "current": false,
+          "jurisdiction": "City of Cerritos",
+          "citations": [
+            {
+              "source": "src:vo4congress-com-aa4c158017",
+              "quote": "I’m Chuong Vo:  husband, dad, former Mayor of Cerritos, and a 28-year law-enforcement officer.",
+              "locator": "Meet Chuong Vo, first paragraph"
+            },
+            {
+              "source": "src:vo4congress-com-aa4c158017",
+              "quote": "On the Council and as Mayor, I focused on safe neighborhoods, responsive city services, and fiscal responsibility.",
+              "locator": "Meet Chuong Vo, second paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, Cerritos City Council (Mayor Pro Tem when his service ended)",
+          "current": false,
+          "end": "2025-03",
+          "jurisdiction": "City of Cerritos",
+          "citations": [
+            {
+              "source": "src:cerritos-gov-a10ef9083f",
+              "quote": "Newly elected members of the Cerritos City Council were officially seated and a new Mayor and Mayor Pro Tem selected during a special meeting of the City Council held March 26 at the Cerritos Center for the Performing Arts.",
+              "locator": "First paragraph"
+            },
+            {
+              "source": "src:cerritos-gov-a10ef9083f",
+              "quote": "The new Councilmembers succeed outgoing Mayor Naresh Solanki, Mayor Pro Tem Chuong Vo, and Councilmember Bruce W. Barrows.",
+              "locator": "Paragraph after the oath ceremonies"
+            },
+            {
+              "source": "src:vo4congress-com-aa4c158017",
+              "quote": "On the Council and as Mayor, I focused on safe neighborhoods, responsive city services, and fiscal responsibility.",
+              "locator": "Meet Chuong Vo, second paragraph"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "start year of council service and mayoral term dates: page now returns 404; no other city page read states them",
+          "where": "cerritos.gov councilmember biography for Chuong Vo"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
