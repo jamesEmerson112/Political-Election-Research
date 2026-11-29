@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "steve-manos",
+  "name": "Steve Manos",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA39145",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.manosforcongress.com"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
