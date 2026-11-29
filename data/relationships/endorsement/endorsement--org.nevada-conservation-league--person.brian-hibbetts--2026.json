@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-conservation-league--person.brian-hibbetts--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brian-hibbetts",
+  "endorser": "org:nevada-conservation-league",
+  "citations": [
+    {
+      "source": "src:nevadaconservationleague-org-04fd7634cb",
+      "quote": "NCL ENDORSEMENTS",
+      "locator": "2026 Election Cycle page"
+    },
+    {
+      "source": "src:nevadaconservationleague-org-04fd7634cb",
+      "quote": "Brian Hibbetts (AD 13)",
+      "locator": "NCL Endorsements, Nevada Legislature, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
