@@ -29,6 +29,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "University of San Diego",
+          "year": 1983,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., magna cum laude, University of San Diego, San Diego, CA, 1983;",
+              "locator": "PDF page 50 (directory page 39), California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "He attended the University of San Diego on scholarship, graduated Magna Cum Laude receiving a Bachelor of Arts in Political Science in 1983.",
+              "locator": "About Juan page, second paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "M.A., humanities",
+          "institution": "Fordham University",
+          "year": 1987,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Fordham University, New York, NY, 1987;",
+              "locator": "PDF page 50 (directory page 39), California, Fifty-second District, Juan Vargas biography; the degree is printed just before, broken across lines as \"M.A., hu-manities\""
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "In 1987, Juan earned a Master of Humanities from Fordham University in New York City",
+              "locator": "About Juan page, second paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Harvard Law School",
+          "year": 1991,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Harvard University, Cambridge, MA,",
+              "locator": "PDF page 50 (directory page 39), continued on PDF page 51 (directory page 40) with \"1991;\", California, Fifty-second District, Juan Vargas biography"
+            },
+            {
+              "source": "src:vargas-house-gov-9eca05d58a",
+              "quote": "in 1991 earned a Juris Doctorate from Harvard Law School",
+              "locator": "About Juan page, second paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Member of Congress",
       "citations": [
