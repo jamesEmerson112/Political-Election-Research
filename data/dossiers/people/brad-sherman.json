@@ -1,0 +1,178 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:brad-sherman",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "war-powers-act-enforcement-act",
+        "as_of": "2026-10-05",
+        "issue": "government",
+        "summary": "Told the Los Angeles Daily News questionnaire he introduced the War Powers Act Enforcement Act, which would make permanent law the language, included each year in the Defense Appropriations Act, that no federal funds may be used in contravention of the War Powers Resolution.",
+        "title": "War Powers Act Enforcement Act",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I introduced the War Powers Act Enforcement Act, which simply seeks to make permanent law the following language annually included in the Defense Appropriations Act: No Federal funds may be used in contravention of the War Powers Resolution (50 U.S.C. 1541 et seq.)."
+          }
+        ]
+      },
+      {
+        "id": "stop-offshore-drilling-along-the-southern-california-coast",
+        "as_of": "2026-10-05",
+        "issue": "energy",
+        "summary": "Wrote that he joined California colleagues to reintroduce the Southern California Coast and Ocean Protection Act, which would bar the administration of President Donald Trump from issuing oil and gas leases off the Southern California coast, and that he joined a bill to protect the whole West Coast.",
+        "title": "Stop offshore oil and gas leasing along the Southern California coast",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I strongly oppose an expansion of oil drilling off the coast of California. To preserve our local beaches and marine habitat, I joined my California colleagues to reintroduce the Southern California Coast and Ocean Protection Act. Our legislation will stop offshore drilling along the Southern California Coast by prohibiting the Trump Administration from issuing any oil and gas leases."
+          },
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I joined Rep. Jared Huffman, the top Democrat on the Natural Resources Committee, to introduce the West Coast Ocean Protection Act to protect the entire coastline of California, Oregon, and Washington."
+          }
+        ]
+      },
+      {
+        "id": "regulate-the-price-of-all-drugs-act",
+        "as_of": "2026-10-05",
+        "issue": "healthcare",
+        "summary": "Wrote that he authored the Regulate the Price of All Drugs Act, which he said would save Americans $300 billion a year, and that he cosponsored legislation to restore Medicaid (Medi-Cal) funding cut under President Donald Trump.",
+        "title": "Regulate the Price of All Drugs Act",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I also authored the Regulate the Price of All Drugs Act, which will save Americans $300 billion annually."
+          },
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I have cosponsored legislation to restore funding that President Trump cut from Medicaid (Medi-Cal)."
+          }
+        ]
+      },
+      {
+        "id": "pathway-to-citizenship-for-dreamers",
+        "as_of": "2026-10-05",
+        "issue": "immigration",
+        "summary": "Wrote that he joined colleagues to introduce the American Dream and Promise Act, which would provide a pathway to citizenship for Dreamers and extend protections to Temporary Protected Status holders and Deferred Enforced Departure beneficiaries.",
+        "title": "Pathway to citizenship for Dreamers (American Dream and Promise Act)",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I joined my colleagues to introduce the American Dream and Promise Act, providing a pathway to citizenship for Dreamers and extending protections to Temporary Protected Status (TPS) holders and Deferred Enforced Departure (DED) beneficiaries."
+          }
+        ]
+      },
+      {
+        "id": "john-lewis-voting-rights-advancement-act",
+        "as_of": "2026-10-05",
+        "issue": "civil-rights",
+        "summary": "Wrote that he joined House Democrats to introduce the John Lewis Voting Rights Advancement Act, to restore and modernize the protections of the Voting Rights Act of 1965, and that he has supported a constitutional amendment to overturn the Citizens United ruling.",
+        "title": "Restore Voting Rights Act protections (John Lewis Voting Rights Advancement Act)",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I was proud to join my House Democratic colleagues to introduce the John Lewis Voting Rights Advancement Act to protect the right to vote and safeguard our democracy by restoring and modernizing the full protections of the Voting Rights Act of 1965 (VRA)."
+          },
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "I have supported an amendment to the Constitution to overturn the Supreme Court’s disastrous Citizens United ruling"
+          }
+        ]
+      },
+      {
+        "id": "block-funds-for-the-birthright-citizenship-order",
+        "as_of": "2026-10-05",
+        "issue": "immigration",
+        "summary": "Wrote that he helped introduce the Born in the USA Act, which would block federal funds from being used to implement the birthright citizenship executive order of President Donald Trump.",
+        "title": "Block federal funds for the birthright citizenship executive order (Born in the USA Act)",
+        "citations": [
+          {
+            "source": "src:dailynews-com-7f26321e70",
+            "quote": "In the courts, I have joined amicus briefs opposing Trump’s unconstitutional birthright citizenship executive order, helped introduce the Born in the USA Act to block federal funds from implementing it"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues page",
+        "where": "bradsherman.com (campaign site: home and Meet Brad pages have no proposals; /issues returns 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the next term",
+        "where": "Los Angeles Daily News 2026 candidate questionnaire (2026-10-05, opened)"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "housing-unhoused-disabled-veterans-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-965",
+        "date": "2026-07-11",
+        "summary": "Sponsored H.R. 965, introduced February 4, 2025, to exclude certain disability benefits from income when determining eligibility for HUD-VASH supported housing; the House passed it by voice vote on February 10, 2025, and CRS lists its text as contained in H.R. 6644, which became Public Law 119-101 on July 11, 2026 (Section 602). No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 965 (119th Congress): Housing Unhoused Disabled Veterans Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-d832db0460",
+            "quote": "<sponsors> <item> <bioguideId>S000344</bioguideId> <fullName>Rep. Sherman, Brad [D-CA-32]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-d832db0460",
+            "quote": "<introducedDate>2025-02-04</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-d832db0460",
+            "quote": "<title>To amend section 3(b)(4) of the United States Housing Act of 1937 to exclude certain disability benefits from income for the purposes of determining eligibility for the supported housing program under section 8(o)(19), and for other purposes.</title>",
+            "locator": "titles (official title)"
+          },
+          {
+            "source": "src:govinfo-gov-d832db0460",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H603)</text>",
+            "locator": "actions, 2025-02-10"
+          },
+          {
+            "source": "src:govinfo-gov-d832db0460",
+            "quote": "is contained in the text of",
+            "locator": "notes (CRS): the text of H.R. 965 is contained in H.R. 6644, which became Public Law 119-101"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "(Sec. 602) This section provides statutory authority for excluding disability benefits from a veteran's income when determining eligibility for the HUD Veterans Affairs Supportive Housing (HUD-VASH) program.",
+            "locator": "summaries, Public Law version (2026-07-11), Title VI"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "becomes law, signed into law, passes",
+        "where": "sherman.house.gov press releases (list pages 1-8, September 2026 back to June 2025)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "became public law",
+        "where": "govinfo.gov bill status XML for H.R. 965 and H.R. 6644 (119th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Regulate the Price of All Drugs Act; War Powers Act Enforcement Act (bills named in his questionnaire): no bill numbers found",
+        "where": "sherman.house.gov site search; congress.gov (HTTP 403) and web search (budget used up) unavailable"
+      }
+    ]
+  }
+}
