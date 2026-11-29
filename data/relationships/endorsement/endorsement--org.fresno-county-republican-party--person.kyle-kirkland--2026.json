@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.fresno-county-republican-party--person.kyle-kirkland--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kyle-kirkland",
+  "endorser": "org:fresno-county-republican-party",
+  "citations": [
+    {
+      "source": "src:kirkland2026-com-ec545465a7",
+      "quote": "ORGANIZATION Fresno County Republican Party Official Party Endorsement",
+      "locator": "Endorsing Organizations: Parties, Unions & Political Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's endorsements page; the party's site (fresnogop.org) now lists only its endorsed candidates who won."
+}

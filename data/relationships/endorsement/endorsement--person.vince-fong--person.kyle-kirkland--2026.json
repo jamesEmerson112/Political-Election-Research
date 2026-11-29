@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.vince-fong--person.kyle-kirkland--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kyle-kirkland",
+  "endorser": "person:vince-fong",
+  "citations": [
+    {
+      "source": "src:kirkland2026-com-ec545465a7",
+      "quote": "ELECTED OFFICIAL Vince Fong US Congressman, District 20",
+      "locator": "Endorsing Leaders: Elected Officials & Community Voices"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's endorsements page; no announcement by the endorser was found. Taken in the guide's order: four political parties, then federal elected officials alphabetically by surname (Fong before McClintock)."
+}
