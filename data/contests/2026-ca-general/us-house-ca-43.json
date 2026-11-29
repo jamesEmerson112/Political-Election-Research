@@ -46,5 +46,39 @@
   "district": 43,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:maxine-waters",
+        "votes": 156332
+      },
+      {
+        "person": "person:cristian-morales",
+        "votes": 32080
+      }
+    ],
+    "winners": [
+      "person:maxine-waters"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-275134f078",
+        "quote": "\"Reporting\": \"100% (193 of 193) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-275134f078",
+        "quote": "\"Name\": \"Maxine Waters\", \"Party\": \"Dem\", \"Votes\": \"156,332\", \"Percent\": \"83.0\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-275134f078",
+        "quote": "\"Name\": \"Cristian Morales\", \"Party\": \"Rep\", \"Votes\": \"32,080\", \"Percent\": \"17.0\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
