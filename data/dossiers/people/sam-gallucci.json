@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sam-gallucci",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "pass-a-national-settlement-on-immigration",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site says he will fight to pass his vision for a \"National Settlement on Immigration,\" alongside a secure border and a legal, fair, humane system. In The Signal's primary questionnaire he said he supports enforcement aimed at people here illegally who have committed crimes and \"a practical, orderly process\" for those who have lived here peacefully.",
+        "title": "Pass a \"National Settlement on Immigration\"",
+        "citations": [
+          {
+            "source": "src:samgallucci-com-b480c24c4b",
+            "quote": "We need a secure border and a legal, fair, humane system. Sam will fight to pass his vision for a 'National Settlement on Immigration.'",
+            "locator": "Key Issues: Secure & Fair, Immigration"
+          },
+          {
+            "source": "src:signalscv-com-27fb80f798",
+            "quote": "I support strong, lawful enforcement operations targeting individuals here illegally who have committed crimes, threatened public safety, or endangered our communities. At the same time, we need a practical, orderly process for those who have lived here peacefully, worked hard, paid taxes, and contributed to our economy and community.",
+            "locator": "Sam Gallucci, answer to question 1"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Key Issues (ten issue summaries; the 'Read Full Policy' pages did not load: samgallucci.com/issues, /issues/affordability, /policy/affordability, /issues/immigration, /policies, /platform and /press return the site's 404 text); the other nine summaries state goals or values, not specific proposals",
+        "where": "samgallucci.com home page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "questionnaire answers (immigration enforcement, President Donald Trump's record, congressional oversight of Iran) and self-submitted bio",
+        "where": "signalscv.com/2026/05/the-signals-california-primary-preview-2"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Gallucci\" \"National Settlement on Immigration\" (no full text found)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "samgallucci.com issues policy",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
