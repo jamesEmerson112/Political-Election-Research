@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-sb-600",
+  "status": {
+    "value": "enacted",
+    "as_of": "2015-09-08",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "600 282 Pan . . . . . . . . . . . . . . . . Discrimination: citizenship: language: immigration status. . . . . . . . Sep. 8, 2015",
+        "locator": "PDF page 887, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "title": {
+    "value": "Discrimination: citizenship: language: immigration status",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "600 282 Pan . . . . . . . . . . . . . . . . Discrimination: citizenship: language: immigration status. . . . . . . . Sep. 8, 2015",
+        "locator": "PDF page 887, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

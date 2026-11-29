@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-sb-277",
+  "status": {
+    "value": "enacted",
+    "as_of": "2015-06-30",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "277 35 Pan . . . . . . . . . . . . . . . . Public health: vaccinations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Jun. 30, 2015",
+        "locator": "PDF page 883, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Public health: vaccinations",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "277 35 Pan . . . . . . . . . . . . . . . . Public health: vaccinations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Jun. 30, 2015",
+        "locator": "PDF page 883, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

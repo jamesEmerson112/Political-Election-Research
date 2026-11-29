@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2011-ab-2109--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2011-ab-2109",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 2109—Pan (Principal coauthor: Senator Wolk) (Coauthor: Fuentes).",
+      "locator": "PDF page 1300, history entry for A.B. No. 2109 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "2109 821 Pan . . . . . . . . . . . . . . . . Communicable disease: immunization exemption. . . . . . . . . . . . . . Sep. 30, 2012",
+      "locator": "PDF page 1781, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

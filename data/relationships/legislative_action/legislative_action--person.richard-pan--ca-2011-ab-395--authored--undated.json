@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2011-ab-395--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2011-ab-395",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 395—Pan.",
+      "locator": "PDF page 300, history entry for A.B. No. 395 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "395 461 Pan . . . . . . . . . . . . . . . . Newborn screening program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 4, 2011",
+      "locator": "PDF page 1765, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

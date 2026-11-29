@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-sb-852",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-09-28",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "852 207 Pan . . . . . . . . . . . . . . . . Health care: prescription drugs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 28, 2020",
+        "locator": "PDF page 643, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "Sep. 28—Chaptered by Secretary of State. Chapter 207, Statutes of 2020.",
+        "locator": "PDF page 278, history of S.B. No. 852"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Health care: prescription drugs",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "852 207 Pan . . . . . . . . . . . . . . . . Health care: prescription drugs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 28, 2020",
+        "locator": "PDF page 643, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2013-ab-980--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2013-ab-980",
+  "cycle": 2014,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "A.B. No. 980—Pan—Primary care clinics: abortion. (Chaptered − Chapter 663, Statutes of 2013.)",
+      "locator": "PDF page 247, history entry for A.B. No. 980 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "980 663 Pan . . . . . . . . . . . . . . . . Primary care clinics: abortion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 9, 2013",
+      "locator": "PDF page 1229, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

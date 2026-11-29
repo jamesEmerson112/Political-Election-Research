@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2013-ab-1559--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2013-ab-1559",
+  "cycle": 2014,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "A.B. No. 1559—Pan (Principal coauthors: Fox and Gatto) (Coauthors: Bloom, Brown, Chesbro, Maienschein, Nazarian, and Wieckowski) (Coauthors: Senators Fuller, Hill, Nielsen, Vidak, and Wyland).",
+      "locator": "PDF page 428, history entry for A.B. No. 1559 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "1559 565 Pan . . . . . . . . . . . . . . . . Newborn screening program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 25, 2014",
+      "locator": "PDF page 1237, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

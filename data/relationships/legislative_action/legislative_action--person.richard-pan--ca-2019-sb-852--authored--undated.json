@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2019-sb-852--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2019-sb-852",
+  "cycle": 2020,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-d10577102f",
+      "quote": "S.B. No. 852—Pan (Coauthor: Senator Hurtado) (Coauthor: Assembly Member Gabriel).",
+      "locator": "PDF page 278, history entry for S.B. No. 852 (author named first)"
+    },
+    {
+      "source": "src:senate-ca-gov-d10577102f",
+      "quote": "852 207 Pan . . . . . . . . . . . . . . . . Health care: prescription drugs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 28, 2020",
+      "locator": "PDF page 643, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

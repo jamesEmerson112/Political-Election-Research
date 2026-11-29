@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-sb-406",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-09-29",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "406 302 Pan . . . . . . . . . . . . . . . . Health care: omnibus bill. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2020",
+        "locator": "PDF page 640, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "Sep. 29—Chaptered by Secretary of State. Chapter 302, Statutes of 2020.",
+        "locator": "PDF page 139, history of S.B. No. 406"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Health care: omnibus bill",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "406 302 Pan . . . . . . . . . . . . . . . . Health care: omnibus bill. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 29, 2020",
+        "locator": "PDF page 640, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-sb-276",
+  "status": {
+    "value": "enacted",
+    "as_of": "2019-09-09",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "276 278 Pan . . . . . . . . . . . . . . . . Immunizations: medical exemptions. . . . . . . . . . . . . . . . . . . . . . . . Sep. 9, 2019",
+        "locator": "PDF page 638, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Immunizations: medical exemptions",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-d10577102f",
+        "quote": "276 278 Pan . . . . . . . . . . . . . . . . Immunizations: medical exemptions. . . . . . . . . . . . . . . . . . . . . . . . Sep. 9, 2019",
+        "locator": "PDF page 638, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

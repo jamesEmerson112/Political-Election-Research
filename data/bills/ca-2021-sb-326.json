@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-326",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-10-09",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "326 764 Pan . . . . . . . . . . . . . . . . Health care coverage: federal health care reforms. . . . . . . . . . . . . Oct. 9, 2021",
+        "locator": "PDF page 1027, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Health care coverage: federal health care reforms",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-01419b1225",
+        "quote": "326 764 Pan . . . . . . . . . . . . . . . . Health care coverage: federal health care reforms. . . . . . . . . . . . . Oct. 9, 2021",
+        "locator": "PDF page 1027, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

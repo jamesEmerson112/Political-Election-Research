@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2013-ab-906--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2013-ab-906",
+  "cycle": 2014,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "A.B. No. 906—Pan—Personal services contracts. (Chaptered − Chapter 744, Statutes of 2013.)",
+      "locator": "PDF page 229, history entry for A.B. No. 906 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25564fe981",
+      "quote": "906 744 Pan . . . . . . . . . . . . . . . . Personal services contracts. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 11, 2013",
+      "locator": "PDF page 1229, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2013-ab-980",
+  "status": {
+    "value": "enacted",
+    "as_of": "2013-10-09",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "980 663 Pan . . . . . . . . . . . . . . . . Primary care clinics: abortion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 9, 2013",
+        "locator": "PDF page 1229, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Primary care clinics: abortion",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25564fe981",
+        "quote": "980 663 Pan . . . . . . . . . . . . . . . . Primary care clinics: abortion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 9, 2013",
+        "locator": "PDF page 1229, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

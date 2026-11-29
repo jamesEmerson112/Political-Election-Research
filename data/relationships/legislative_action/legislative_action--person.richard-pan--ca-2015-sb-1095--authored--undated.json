@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2015-sb-1095--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2015-sb-1095",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-2673563f1a",
+      "quote": "S.B. No. 1095—Pan (Coauthors: Senators Beall, McGuire, and Nielsen) (Coauthors: Assembly Members Chiu, Gomez, Gonzalez, Maienschein, and Rodriguez).",
+      "locator": "PDF page 434, history entry for S.B. No. 1095 (author named first)"
+    },
+    {
+      "source": "src:senate-ca-gov-2673563f1a",
+      "quote": "1095 393 Pan . . . . . . . . . . . . . . . . Newborn screening program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 16, 2016",
+      "locator": "PDF page 892, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

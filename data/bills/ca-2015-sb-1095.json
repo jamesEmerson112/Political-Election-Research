@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-sb-1095",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-16",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "1095 393 Pan . . . . . . . . . . . . . . . . Newborn screening program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 16, 2016",
+        "locator": "PDF page 892, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "Sep. 16—Chaptered by Secretary of State. Chapter 393, Statutes of 2016.",
+        "locator": "PDF page 434, history of S.B. No. 1095"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Newborn screening program",
+    "citations": [
+      {
+        "source": "src:senate-ca-gov-2673563f1a",
+        "quote": "1095 393 Pan . . . . . . . . . . . . . . . . Newborn screening program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Sep. 16, 2016",
+        "locator": "PDF page 892, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

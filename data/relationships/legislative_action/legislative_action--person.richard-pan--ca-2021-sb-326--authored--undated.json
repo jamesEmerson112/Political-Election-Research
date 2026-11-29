@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2021-sb-326--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2021-sb-326",
+  "cycle": 2022,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "S.B. No. 326—Pan—Health care coverage: federal health care reforms. (Chapter − 764.)",
+      "locator": "PDF page 142, history entry for S.B. No. 326 (author named first)"
+    },
+    {
+      "source": "src:senate-ca-gov-01419b1225",
+      "quote": "326 764 Pan . . . . . . . . . . . . . . . . Health care coverage: federal health care reforms. . . . . . . . . . . . . Oct. 9, 2021",
+      "locator": "PDF page 1027, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

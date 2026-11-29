@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-678",
+  "status": {
+    "value": "enacted",
+    "as_of": "2011-10-02",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "678 397 Pan . . . . . . . . . . . . . . . . Medi−Cal: supplemental provider reimbursement. . . . . . . . . . . . . . Oct. 2, 2011",
+        "locator": "PDF page 1767, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Oct. 2—Chaptered by Secretary of State − Chapter 397, Statutes of 2011.",
+        "locator": "PDF page 476, history of A.B. No. 678"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Medi−Cal: supplemental provider reimbursement",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "678 397 Pan . . . . . . . . . . . . . . . . Medi−Cal: supplemental provider reimbursement. . . . . . . . . . . . . . Oct. 2, 2011",
+        "locator": "PDF page 1767, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

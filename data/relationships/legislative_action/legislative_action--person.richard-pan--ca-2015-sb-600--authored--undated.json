@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2015-sb-600--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2015-sb-600",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-2673563f1a",
+      "quote": "S.B. No. 600—Pan—Discrimination: citizenship: language: immigration status. (Chapter − 282.)",
+      "locator": "PDF page 192, history entry for S.B. No. 600 (author named first)"
+    },
+    {
+      "source": "src:senate-ca-gov-2673563f1a",
+      "quote": "600 282 Pan . . . . . . . . . . . . . . . . Discrimination: citizenship: language: immigration status. . . . . . . . Sep. 8, 2015",
+      "locator": "PDF page 887, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

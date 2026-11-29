@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.richard-pan--ca-2019-sb-276--authored--undated",
+  "type": "legislative_action",
+  "person": "person:richard-pan",
+  "action": "authored",
+  "bill": "ca-2019-sb-276",
+  "cycle": 2020,
+  "citations": [
+    {
+      "source": "src:senate-ca-gov-d10577102f",
+      "quote": "S.B. No. 276—Pan—Immunizations: medical exemptions. (Chapter − 278.)",
+      "locator": "PDF page 97, history entry for S.B. No. 276 (author named first)"
+    },
+    {
+      "source": "src:senate-ca-gov-d10577102f",
+      "quote": "276 278 Pan . . . . . . . . . . . . . . . . Immunizations: medical exemptions. . . . . . . . . . . . . . . . . . . . . . . . Sep. 9, 2019",
+      "locator": "PDF page 638, table of Senate bills approved by the Governor, chaptered, and filed with the Secretary of State (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
