@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lori-lane",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Lori Lane controversy OR ethics OR complaint OR criticism",
+        "where": "Web search limited to nevadacurrent.com, thenevadaindependent.com, lasvegassun.com, knpr.org"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lori Lane",
+        "where": "Nevada Current District 8 preview (2026-09-28); The Nevada Independent 2026 primary and general Board of Regents voter guides and issues preview (2026-09-22)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lori Lane",
+        "where": "Nevada Commission on Ethics opinions page (ethics.nv.gov/Opinions/Opinions/): opinions sit in a searchable database not readable as text here; no opinion naming the candidate on the page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lori Lane",
+        "where": "Las Vegas Review-Journal (reviewjournal.com) returns 403 here, nvcourts.gov returns 403 here: not searched"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "news coverage disputes",
+        "where": "Candidate website lorilovesnevada.com Lori-Lane-FAQ (her letter of 2026-10-01 correcting an AI-written article about the race: a correction request, not a documented controversy)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
