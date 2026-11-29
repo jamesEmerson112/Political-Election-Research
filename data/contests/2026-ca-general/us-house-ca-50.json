@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-50",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 50",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:scott-peters",
+      "ballot_designation": "Member of Congress",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 50\nScott Peters Democratic\nMember of Congress",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 50"
+        },
+        {
+          "source": "src:clerk-house-gov-f533a37dca",
+          "quote": "California (CA) – 50th, Democrat",
+          "locator": "Member profile header for Scott H. Peters"
+        }
+      ]
+    },
+    {
+      "person": "person:steve-cohen",
+      "ballot_designation": "Television News Consultant",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Steve Cohen Republican\nTelevision News Consultant",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 50"
+        },
+        {
+          "source": "src:clerk-house-gov-f533a37dca",
+          "quote": "California (CA) – 50th, Democrat",
+          "locator": "Member profile header: the current holder of California's 50th district seat is Scott H. Peters, another person"
+        }
+      ]
+    }
+  ],
+  "district": 50,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
