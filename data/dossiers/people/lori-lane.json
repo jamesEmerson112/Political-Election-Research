@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:lori-lane",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "enacted legislation, programs, budgets, official actions",
+        "where": "Candidate website lorilovesnevada.com (home, About-Me-Lori-Lane, About-Lori-Lane-Work, The-TLDR, Lori-Lane-Endorsements-Donations, PressRoom): legislation is proposed, not introduced or enacted; no office held"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lane",
+        "where": "Nevada Legislature current member lists (leg.state.nv.us): not a member"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record, office, program",
+        "where": "Sierra Nevada Ally questionnaire (2026-05-05); The Nevada Independent general voter guide and issues preview (2026-09-22); Nevada Current District 8 preview (2026-09-28)"
+      }
+    ]
+  }
+}
