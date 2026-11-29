@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:steve-manos",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Steve Manos\" ethics complaint OR investigation OR lawsuit OR criticized",
+        "where": "Web search for ethics complaints, investigations, lawsuits or criticism (result reviewed for this candidate; no matter documented by two independent publishers or an official record found)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Manos",
+        "where": "CalMatters search (calmatters.org/wp-json/wp/v2/posts?search=Manos): no article reporting a controversy involving him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Manos",
+        "where": "FEC legal search (api.open.fec.gov/v1/legal/search, MURs): not reachable, HTTP 429 rate limit"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "controversy / response",
+        "where": "https://www.manosforcongress.com (campaign site)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
