@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.juan-vargas--us-119-hr-975--sponsored--2025-02-04",
+  "type": "legislative_action",
+  "person": "person:juan-vargas",
+  "action": "sponsored",
+  "bill": "us-119-hr-975",
+  "cycle": 2026,
+  "date": "2025-02-04",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-00e6157947",
+      "quote": "<sponsors> <item> <bioguideId>V000130</bioguideId> <fullName>Rep. Vargas, Juan [D-CA-52]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-00e6157947",
+      "quote": "<actionDate>2025-02-04</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:govinfo-gov-00e6157947",
+      "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction> <relationshipDetails> <item> <type>Related bill</type> <identifiedBy>CRS</identifiedBy> </item> <item> <type>Contained in public law</type>",
+      "locator": "relatedBills"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The bill status record lists H.R. 6644 (21st Century ROAD to Housing Act, Public Law 119-101) as a related bill with the relationship \"Contained in public law\"."
+}

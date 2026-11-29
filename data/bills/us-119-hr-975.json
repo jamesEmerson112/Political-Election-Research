@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-975",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-00e6157947",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H601-602)</text>",
+        "locator": "actions, 2025-02-10"
+      },
+      {
+        "source": "src:govinfo-gov-00e6157947",
+        "quote": "<latestAction> <actionDate>2025-02-11</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.</text> </latestAction> </bill>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Federal Credit Union Act to modify the frequency of board of directors meetings, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-00e6157947",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Federal Credit Union Act to modify the frequency of board of directors meetings, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Credit Union Board Modernization Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-00e6157947",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Credit Union Board Modernization Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

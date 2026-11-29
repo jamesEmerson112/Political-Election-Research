@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-11008",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-11-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5be7352286",
+        "quote": "<latestAction> <actionDate>2026-11-11</actionDate> <text>Referred to the House Committee on the Judiciary.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To require U.S. Citizenship and Immigration Services to facilitate naturalization services for noncitizen veterans who have been removed from the United States or are inadmissible.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5be7352286",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To require U.S. Citizenship and Immigration Services to facilitate naturalization services for noncitizen veterans who have been removed from the United States or are inadmissible.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Strengthening Citizenship Services for Veterans Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5be7352286",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Strengthening Citizenship Services for Veterans Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

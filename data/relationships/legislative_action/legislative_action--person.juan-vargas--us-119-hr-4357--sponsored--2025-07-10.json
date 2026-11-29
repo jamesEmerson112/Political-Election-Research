@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.juan-vargas--us-119-hr-4357--sponsored--2025-07-10",
+  "type": "legislative_action",
+  "person": "person:juan-vargas",
+  "action": "sponsored",
+  "bill": "us-119-hr-4357",
+  "cycle": 2026,
+  "date": "2025-07-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-fe319712b7",
+      "quote": "<sponsors> <item> <bioguideId>V000130</bioguideId> <fullName>Rep. Vargas, Juan [D-CA-52]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-fe319712b7",
+      "quote": "<actionDate>2025-07-10</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
