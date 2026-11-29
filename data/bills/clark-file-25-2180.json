@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "clark-file-25-2180",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-04-15",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-cee1ca4a46",
+        "quote": "\"MatterHistoryActionDate\":\"2025-04-15T00:00:00\",\"MatterHistoryActionId\":383,\"MatterHistoryActionName\":\"Approved\",\"MatterHistoryActionText\":\"Approved (Resolution R-4-15-25-10).\"",
+        "locator": "MatterHistoryId 162416"
+      },
+      {
+        "source": "src:webapi-legistar-com-cee1ca4a46",
+        "quote": "\"MatterHistoryPassedFlag\":1,\"MatterHistoryPassedFlagName\":\"Pass\"",
+        "locator": "MatterHistoryId 162416"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Resolution on the creation of the \"Filipino Town\" cultural district within unincorporated Clark County (Resolution R-4-15-25-10)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-4949fb87cc",
+        "quote": "\"MatterFile\":\"25-2180\""
+      },
+      {
+        "source": "src:webapi-legistar-com-4949fb87cc",
+        "quote": "cultural district within unincorporated Clark County; or take other action as appropriate.",
+        "locator": "MatterTitle"
+      },
+      {
+        "source": "src:webapi-legistar-com-cee1ca4a46",
+        "quote": "\"MatterHistoryActionText\":\"Approved (Resolution R-4-15-25-10).\"",
+        "locator": "MatterHistoryId 162416"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

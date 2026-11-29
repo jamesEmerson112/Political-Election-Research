@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "clark-file-25-0014-021925",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-02-19",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-aa1a106f16",
+        "quote": "\"MatterHistoryActionDate\":\"2025-02-19T00:00:00\",\"MatterHistoryActionId\":383,\"MatterHistoryActionName\":\"Approved\"",
+        "locator": "MatterHistoryId 78228"
+      },
+      {
+        "source": "src:webapi-legistar-com-aa1a106f16",
+        "quote": "\"MatterHistoryPassedFlag\":1,\"MatterHistoryPassedFlagName\":\"Pass\"",
+        "locator": "MatterHistoryId 78228"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "ZC-25-0014, Shaquille O'Neal Foundation: zone change to reclassify 4.81 acres from RS2 and RS5.2 (residential single-family) to PF (Public Facility), north side of Kell Lane east of Lamb Boulevard, Sunrise Manor",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-d006d55629",
+        "quote": "\"MatterFile\":\"25-0014-021925\""
+      },
+      {
+        "source": "src:webapi-legistar-com-d006d55629",
+        "quote": "ZONE CHANGE to reclassify 4.81 acres from an RS2 (Residential Single-Family 2) Zone and an RS5.2 (Residential Single-Family 5.2) Zone to a PF (Public Facility) Zone within the Airport Environs (APZ-2) Overlay.",
+        "locator": "MatterTitle"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.tick-segerblom--clark-file-25-0014-021925--voted_yes--2025-02-19",
+  "type": "legislative_action",
+  "person": "person:tick-segerblom",
+  "action": "voted_yes",
+  "bill": "clark-file-25-0014-021925",
+  "cycle": 2025,
+  "date": "2025-02-19",
+  "citations": [
+    {
+      "source": "src:webapi-legistar-com-a93d05f93e",
+      "quote": "\"VotePersonName\":\"Tick Segerblom\",\"VoteValueId\":16,\"VoteValueName\":\"Voting Aye\"",
+      "locator": "EventItemId 78228 (Zoning Commission agenda item 27, 2025-02-19)"
+    },
+    {
+      "source": "src:tick4nevada-com-2fec67d678",
+      "quote": "The Clark County Commissioners unanimously endorsed plans for the new facility, which will be located near the intersection of Lamb and Lake Mead."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Clark County Zoning Commission roll call lists all seven commissioners as Voting Aye. The candidate's campaign news page names the approval of the Shaquille O'Neal Youth Development Complex."
+}

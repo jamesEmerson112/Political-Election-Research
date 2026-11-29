@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.tick-segerblom--clark-file-25-2180--voted_yes--2025-04-15",
+  "type": "legislative_action",
+  "person": "person:tick-segerblom",
+  "action": "voted_yes",
+  "bill": "clark-file-25-2180",
+  "cycle": 2025,
+  "date": "2025-04-15",
+  "citations": [
+    {
+      "source": "src:webapi-legistar-com-d738b83575",
+      "quote": "\"VotePersonName\":\"Tick Segerblom\",\"VoteValueId\":16,\"VoteValueName\":\"Voting Aye\"",
+      "locator": "EventItemId 162416 (agenda item 48, 2025-04-15)"
+    },
+    {
+      "source": "src:tick4nevada-com-2fec67d678",
+      "quote": "Thursday morning, Clark County Commissioner Tick Segerblom joined Filipino community leaders to unveil the street sign for Las Vegas’ new Filipino Town – a cultural district years in the making."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Board of County Commissioners roll call lists all seven commissioners (Segerblom, McCurdy, Gibson, Kirkpatrick, Naft, Becker, Jones) as Voting Aye; motion by William McCurdy II. Named on the candidate's campaign news page."
+}

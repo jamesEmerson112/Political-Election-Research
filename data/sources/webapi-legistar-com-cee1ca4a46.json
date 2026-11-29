@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "webapi-legistar-com-cee1ca4a46",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "Clark County, Nevada",
+  "title": "Clark County Board of Commissioners File 25-2180 legislative history (Legistar data)",
+  "url": "https://webapi.legistar.com/v1/clark/matters/106017/histories",
+  "notes": "Clark County Legistar web API (webapi.legistar.com/v1/clark), read with tools/research/fetch-text.mjs on 2026-11-28. Not archived: web.archive.org timed out from the research environment."
+}
