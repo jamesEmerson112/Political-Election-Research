@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.tanya-flanagan--person.cameron-c-h-miller--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:cameron-c-h-miller",
+  "endorser": "person:tanya-flanagan",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS AFL-CIO Culinary Laborers Tanya Flanagan (incumbent) Teamsters",
+      "locator": "State Assembly, District 7: Cameron \"C.H.\" Miller"
+    },
+    {
+      "source": "src:thenevadaindependent-com-1f258aa16e",
+      "quote": "ENDORSEMENTS AFL-CIO Culinary Laborers Tanya Flanagan (incumbent) Teamsters",
+      "locator": "State Assembly, District 7: Cameron \"C.H.\" Miller"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed by The Nevada Independent's voter guide; no announcement by the endorser was found."
+}

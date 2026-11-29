@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.cameron-c-h-miller--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-01",
+  "endorsee": "person:cameron-c-h-miller",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "The following recommendations were approved by the delegates at the 2026 Committee on Political Education (COPE) Conference on Friday, May 1, 2026.",
+      "locator": "PDF page 1, 2026 Primary Election Endorsements"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "AD 7: Cameron \"C.H.\" Miller",
+      "locator": "PDF page 1, State Assembly list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS AFL-CIO Culinary Laborers Tanya Flanagan (incumbent) Teamsters",
+      "locator": "State Assembly, District 7: Cameron \"C.H.\" Miller"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Primary election endorsement (COPE Conference)."
+}
