@@ -12,6 +12,34 @@
       "name": "Tya Mathis-Coleman"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/treasurer|legislation|person:drew-johnson",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Johnson: no legislator named Drew Johnson",
+          "where": "www.leg.state.nv.us current Assembly and Senate legislator lists"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "prior offices: unsuccessful 2024 run for U.S. House District 3 and 2022 run for Clark County Commission; no legislative office",
+          "where": "Nevada Current, Apr. 29, 2026 and Sept. 30, 2026 treasurer race articles"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "legislative office, bills, votes, testimony",
+          "where": "The Nevada Independent, May 8, 2026 and Aug. 10, 2026 treasurer race articles"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "bills he supported or opposed by number",
+          "where": "drewfornevada.com priorities pages and press releases (WordPress pages and posts API)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
