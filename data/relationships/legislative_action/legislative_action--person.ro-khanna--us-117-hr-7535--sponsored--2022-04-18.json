@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ro-khanna--us-117-hr-7535--sponsored--2022-04-18",
+  "type": "legislative_action",
+  "person": "person:ro-khanna",
+  "action": "sponsored",
+  "bill": "us-117-hr-7535",
+  "cycle": 2022,
+  "date": "2022-04-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-2bd7c889f8",
+      "quote": "<sponsors> <item> <bioguideId>K000389</bioguideId> <fullName>Rep. Khanna, Ro [D-CA-17]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-2bd7c889f8",
+      "quote": "<introducedDate>2022-04-18</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

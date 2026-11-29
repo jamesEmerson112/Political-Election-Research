@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-9694",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-07-15",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bc1d0f16b8",
+        "quote": "<actionDate>2026-07-15</actionDate> <text>Referred to the House Committee on the Judiciary.</text>",
+        "locator": "actions (latest House action)"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bc1d0f16b8",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Epstein Files Transparency Act II",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bc1d0f16b8",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Epstein Files Transparency Act II</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

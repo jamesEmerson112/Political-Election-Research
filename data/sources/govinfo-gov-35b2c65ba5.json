@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-35b2c65ba5",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 3949, 115th Congress (VALOR Act)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/115/hr/BILLSTATUS-115hr3949.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles, CRS summaries) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text (whitespace between elements collapsed). Not archived: web.archive.org was unreachable from the research environment."
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-115-hr-3949",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-11-21",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-35b2c65ba5",
+        "quote": "<laws> <item> <type>Public Law</type> <number>115-89</number>",
+        "locator": "laws"
+      },
+      {
+        "source": "src:govinfo-gov-35b2c65ba5",
+        "quote": "<actionDate>2017-11-21</actionDate> <text>Signed by President.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend title 38, United States Code, to provide for the designation of State approving agencies for multi-State apprenticeship programs for purposes of the educational assistance programs of the Department of Veterans Affairs.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-35b2c65ba5",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend title 38, United States Code, to provide for the designation of State approving agencies for multi-State apprenticeship programs for purposes of the educational assistance programs of the Department of Veterans Affairs.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "VALOR Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-35b2c65ba5",
+        "quote": "<titleType>Display Title</titleType> <title>VALOR Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

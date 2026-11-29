@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-7535",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-12-21",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2bd7c889f8",
+        "quote": "<actionDate>2022-12-21</actionDate> <text>Became Public Law No: 117-260.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "To encourage the migration of Federal Government information technology systems to quantum-resistant cryptography, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2bd7c889f8",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To encourage the migration of Federal Government information technology systems to quantum-resistant cryptography, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Quantum Computing Cybersecurity Preparedness Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2bd7c889f8",
+        "quote": "<titleType>Display Title</titleType> <title>Quantum Computing Cybersecurity Preparedness Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

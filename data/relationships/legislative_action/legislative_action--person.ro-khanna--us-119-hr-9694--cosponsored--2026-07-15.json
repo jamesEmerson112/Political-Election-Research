@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ro-khanna--us-119-hr-9694--cosponsored--2026-07-15",
+  "type": "legislative_action",
+  "person": "person:ro-khanna",
+  "action": "cosponsored",
+  "bill": "us-119-hr-9694",
+  "cycle": 2026,
+  "date": "2026-07-15",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-bc1d0f16b8",
+      "quote": "<bioguideId>K000389</bioguideId> <fullName>Rep. Khanna, Ro [D-CA-17]</fullName> <firstName>Ro</firstName> <lastName>Khanna</lastName> <party>D</party> <state>CA</state> <district>17</district> <sponsorshipDate>2026-07-15</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors (Khanna entry)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the bill's sponsor is Rep. Thomas Massie (R-KY-4)."
+}

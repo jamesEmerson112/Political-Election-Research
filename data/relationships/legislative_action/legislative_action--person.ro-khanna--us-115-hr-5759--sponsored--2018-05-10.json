@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ro-khanna--us-115-hr-5759--sponsored--2018-05-10",
+  "type": "legislative_action",
+  "person": "person:ro-khanna",
+  "action": "sponsored",
+  "bill": "us-115-hr-5759",
+  "cycle": 2018,
+  "date": "2018-05-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-81ea630599",
+      "quote": "<sponsors> <item> <bioguideId>K000389</bioguideId> <fullName>Rep. Khanna, Ro [D-CA-17]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-81ea630599",
+      "quote": "<introducedDate>2018-05-10</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

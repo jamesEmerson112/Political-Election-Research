@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-3599",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2022-04-06",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-29d3bb9507",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 410 - 15 (Roll no. 307).",
+        "locator": "actions (2021-09-29)"
+      },
+      {
+        "source": "src:govinfo-gov-29d3bb9507",
+        "quote": "<actionDate>2022-04-06</actionDate> <text>Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 343.</text>",
+        "locator": "actions (latest)"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To establish a Federal rotational cyber workforce program for the Federal cyber workforce, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-29d3bb9507",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To establish a Federal rotational cyber workforce program for the Federal cyber workforce, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Federal Rotational Cyber Workforce Program Act of 2021",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-29d3bb9507",
+        "quote": "<titleType>Display Title</titleType> <title>Federal Rotational Cyber Workforce Program Act of 2021</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
