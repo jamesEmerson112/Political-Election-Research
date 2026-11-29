@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "hilda-solis",
+  "name": "Hilda Solis",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA38139",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.hildasolis.com"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
