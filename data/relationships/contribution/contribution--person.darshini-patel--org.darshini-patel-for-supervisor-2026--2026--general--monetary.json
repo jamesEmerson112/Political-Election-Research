@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.darshini-patel--org.darshini-patel-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:darshini-patel",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 200000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:darshini-patel-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-9f366c5220",
+      "locator": "Form 460 Schedule A, transaction INC270 (2026-03-10, $2,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"Darshini Patel\", occupation \"Candidate for San Francisco Board of Directors\", employer \"City and County of San Francisco\"."
+}

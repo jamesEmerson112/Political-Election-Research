@@ -41,6 +41,27 @@
           "where": "sfelections.org and public.netfile.com"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-supervisor-district-8|contributions|person:darshini-patel",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1488280, form_type A and C, end_date <= 2026-10-28",
+          "where": "San Francisco Ethics Commission Form 460 itemized transactions on DataSF (data.sf.gov/resource/pitq-e56w), committee FPPC 1488280 (Darshini Patel for Supervisor 2026), Schedules A and C of every filing for periods ending on or before 2026-10-28 (latest versions as published: 217336681, 217902593, 217703463, 217859271): 285 Schedule A rows; 2 recordable donors (the candidate, $2,000, and United Educators of San Francisco Candidate PAC, $500); all others are private individuals under the threshold. Individual contributors below the $10,000 privacy threshold in data/config.json are not recorded; individual donors were screened only against candidates and public figures already in the dataset, matched by name plus the occupation or employer on the row, or by name on the candidate's own committee."
+        },
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1488280, all form types grouped by filing",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w): no Schedule C rows; no loans (Schedule B1) itemized; no Form 497 rows for this committee"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not searched: both hosts refuse automated requests (HTTP 403)",
+          "where": "sfelections.org and public.netfile.com"
+        }
+      ]
     }
   ],
   "measures": [],
