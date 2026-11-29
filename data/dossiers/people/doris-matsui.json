@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:doris-matsui",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "connect-act-telehealth",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Says she is seeking to make all telehealth services permanent for Medicare beneficiaries through the CONNECT Act.",
+        "title": "Permanent Medicare telehealth through the CONNECT Act",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "She is also fighting for permanence for all telehealth services for Medicare beneficiaries through the CONNECT Act.",
+            "locator": "Health, Telehealth"
+          }
+        ]
+      },
+      {
+        "id": "epipen-act-60-dollar-cap",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Proposes, through her EPIPEN Act, limiting what patients pay for EpiPens to $60 for a two-pack.",
+        "title": "EPIPEN Act: $60 cap for a two-pack",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "She’s fighting to cap out-of-pocket costs for lifesaving medicines, including through her EPIPEN Act to limit what patients pay for EpiPens to $60 for a two-pack",
+            "locator": "Health, Rx Drug Costs"
+          }
+        ]
+      },
+      {
+        "id": "public-health-funding-2-billion",
+        "as_of": "2026-11-29",
+        "issue": "public-health",
+        "summary": "Says she is working to increase public health infrastructure funding to $2 billion a year.",
+        "title": "$2 billion a year for public health infrastructure",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "Doris is working to increase funding to $2 billion a year to build our public health infrastructure so we’re ready for any future threats.",
+            "locator": "Health, Public Health Funding"
+          }
+        ]
+      },
+      {
+        "id": "restore-affordable-connectivity-program",
+        "as_of": "2026-11-29",
+        "issue": "technology",
+        "summary": "Says she is working to restore the Affordable Connectivity Program, which gave low-income families monthly broadband discounts before it lapsed.",
+        "title": "Restore the Affordable Connectivity Program",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "Leading efforts to restore the Affordable Connectivity Program which provided monthly broadband discounts to low-income families before Republicans allowed it to lapse.",
+            "locator": "Technology & Media, Broadband Access"
+          }
+        ]
+      },
+      {
+        "id": "broadcast-freedom-and-independence-act",
+        "as_of": "2026-11-29",
+        "issue": "technology",
+        "summary": "Introduced the Broadcast Freedom and Independence Act, which her campaign says would prevent federal officials from pressuring local newsrooms and protect broadcasters from political retaliation.",
+        "title": "Broadcast Freedom and Independence Act",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "When President Trump and FCC Chairman Carr acted to ignore the law and pressure broadcasters, Doris the introduced the Broadcast Freedom and Independence Act to: Prevent federal officials from pressuring local newsrooms. Protect broadcasters from political retaliation. Defend the independence of local journalism.",
+            "locator": "Technology & Media, First Amendment"
+          }
+        ]
+      },
+      {
+        "id": "trees-act-city-trees",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "Authored the TREES Act, which would provide federal funding to plant city trees in low-income neighborhoods.",
+        "title": "TREES Act: federal funding for city trees",
+        "citations": [
+          {
+            "source": "src:matsuiforcongress-com-127e3f2ff9",
+            "quote": "Doris authored the TREES Act which would provide federal funding to plant city trees in low-income neighborhoods to provide shade from the summer heat and reduce energy bills.",
+            "locator": "Environment, Protecting Public Lands"
+          }
+        ]
+      }
+    ]
+  }
+}
