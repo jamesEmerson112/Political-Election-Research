@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jim-costa",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "multinational-species-conservation-funds-semipostal-stamp-reauthorization-act",
+        "kind": "legislation",
+        "bill": "us-117-hr-6023",
+        "date": "2022-05-16",
+        "summary": "Sponsored H.R. 6023, introduced November 18, 2021, which directs the U.S. Postal Service to sell each copy of the Multinational Species Conservation Fund Semipostal Stamp and notify Congress when all copies have been sold; it became Public Law 117-127 on May 16, 2022 (CRS summary). No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 6023 (117th Congress): Multinational Species Conservation Funds Semipostal Stamp Reauthorization Act of 2021",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-7137ef0bc6",
+            "quote": "<sponsors> <item> <bioguideId>C001059</bioguideId> <fullName>Rep. Costa, Jim [D-CA-16]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-7137ef0bc6",
+            "quote": "<actionDate>2021-11-18</actionDate> <text>Introduced in House</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-7137ef0bc6",
+            "quote": "This bill directs the U.S. Postal Service to sell each copy of the Multinational Species Conservation Fund Semipostal Stamp and notify Congress when all copies have been sold.",
+            "locator": "summaries, Public Law version (2022-05-16)"
+          },
+          {
+            "source": "src:govinfo-gov-7137ef0bc6",
+            "quote": "<latestAction> <actionDate>2022-05-16</actionDate> <text>Became Public Law No: 117-127.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "respect-for-child-survivors-act",
+        "kind": "legislation",
+        "bill": "us-117-hr-9043",
+        "date": "2023-01-05",
+        "summary": "Sponsored H.R. 9043, introduced September 29, 2022, the House bill identical to S. 4926 (sponsor Sen. John Cornyn); S. 4926, which requires the FBI to use multidisciplinary teams in child abuse investigations and reauthorizes children's advocacy center grants through FY2028, passed the House 385-28 and became Public Law 117-354 on January 5, 2023 (CRS summary). No measured outcome recorded as of 2026-11-29.",
+        "title": "Respect for Child Survivors Act (H.R. 9043 and identical S. 4926, 117th Congress)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-2be6aba885",
+            "quote": "<sponsors> <item> <bioguideId>C001059</bioguideId> <fullName>Rep. Costa, Jim [D-CA-16]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-2be6aba885",
+            "quote": "<actionDate>2022-09-29</actionDate> <text>Introduced in House</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-2be6aba885",
+            "quote": "<title>Respect for Child Survivors Act</title> <congress>117</congress> <number>4926</number> <type>S</type> <latestAction> <actionDate>2023-01-05</actionDate> <text>Became Public Law No: 117-354.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-52e4cc1dab",
+            "quote": "<fullName>Sen. Cornyn, John [R-TX]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-52e4cc1dab",
+            "quote": "This act requires the Federal Bureau of Investigation (FBI) to use a multidisciplinary team with investigations of child abuse and related crimes. The act also reauthorizes grants for children's advocacy centers (CACs).",
+            "locator": "summaries, Public Law version (2023-01-05)"
+          },
+          {
+            "source": "src:govinfo-gov-52e4cc1dab",
+            "quote": "This section modifies and reauthorizes through FY2028 grants for regional and local CACs",
+            "locator": "summaries, Public Law version (2023-01-05), Sec. 3"
+          },
+          {
+            "source": "src:govinfo-gov-52e4cc1dab",
+            "quote": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 385 - 28 (Roll no. 534).",
+            "locator": "actions, 2022-12-21"
+          },
+          {
+            "source": "src:govinfo-gov-52e4cc1dab",
+            "quote": "<actionDate>2023-01-05</actionDate> <text>Became Public Law No: 117-354.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "victims-of-child-abuse-act-reauthorization-act-of-2013",
+        "kind": "legislation",
+        "bill": "us-113-hr-3706",
+        "date": "2014-08-08",
+        "summary": "Co-sponsored, as an original cosponsor, H.R. 3706 (sponsor Rep. Ted Poe), introduced December 11, 2013, to reauthorize subtitle A of the Victims of Child Abuse Act of 1990; the identical Senate bill S. 1799 became Public Law 113-163 on August 8, 2014. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 3706 (113th Congress): Victims of Child Abuse Act Reauthorization Act of 2013",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-a432a73f56",
+            "quote": "<fullName>Rep. Poe, Ted [R-TX-2]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-a432a73f56",
+            "quote": "<fullName>Rep. Costa, Jim [D-CA-16]</fullName> <firstName>Jim</firstName> <lastName>Costa</lastName> <party>D</party> <state>CA</state> <district>16</district> <sponsorshipDate>2013-12-11</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-a432a73f56",
+            "quote": "<title>To reauthorize subtitle A of the Victims of Child Abuse Act of 1990.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-a432a73f56",
+            "quote": "<title>Victims of Child Abuse Act Reauthorization Act of 2013</title> <congress>113</congress> <number>1799</number> <type>S</type> <latestAction> <actionDate>2014-08-08</actionDate> <text>Became Public Law No: 113-163.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+            "locator": "relatedBills"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Bills Introduced that Have Become Law; Notable Co-Sponsored Legislation Signed into Law",
+        "where": "costa.house.gov/achievements (117th Congress Achievements page)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "signed into law",
+        "where": "costa.house.gov/about/full-biography; costa.house.gov press releases of 2014-07-29 and 2022-12-22"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, related bills, latest action",
+        "where": "govinfo.gov BILLSTATUS XML for H.R. 6023, H.R. 9043, H.R. 7419 (117th), S. 4926 (117th), H.R. 3706 (113th); congress.gov and bioguide.congress.gov answer 403 from this environment"
+      }
+    ]
+  }
+}
