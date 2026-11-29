@@ -1,6 +1,79 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:albert-chow",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "criticism-of-remarks-in-a-recall-campaign-ad",
+        "date": "2025-08",
+        "response": {
+          "summary": "Chow told The San Francisco Standard that he rejected those claims and was \"all about inclusion.\" The recall campaign's lead organizer, Jamie Hughes, told the Chronicle the point of Chow's comments was that the district needs a supervisor who represents the constituents who live there now.",
+          "citations": [
+            {
+              "source": "src:sfstandard-com-237e6dc9e5",
+              "quote": "Chow, who has lived in the Sunset for 50 years, rejected those claims. “In fact, I am all about inclusion,” Chow said. “Because we are not included by Joel Engardio.”"
+            },
+            {
+              "source": "src:sfchronicle-com-fd473473f3",
+              "quote": "Jamie Hughes, the recall campaign’s lead organizer, said the point of Chow’s comments in the ad was that “we need a supervisor who represents the constituents that live here now and not the ones you dream of having.”"
+            }
+          ]
+        },
+        "summary": "The San Francisco Chronicle reported in August 2025 that in a campaign ad for the recall of Supervisor Joel Engardio, Chow, a recall organizer, said Engardio wanted \"a new demographic\" in the Sunset. The Chronicle reported that Yelp CEO Jeremy Stoppelman, who it said gave $175,000 to help Engardio keep his seat, responded that the recall campaign was \"straight-up nativist.\" The San Francisco Standard reported that an Engardio campaign email characterized Chow's remarks as anti-immigrant and homophobic, and SFist wrote that Chow's choice of words struck many as a race-based dogwhistle.",
+        "title": "Criticism of remarks in a recall campaign ad",
+        "citations": [
+          {
+            "source": "src:sfchronicle-com-fd473473f3",
+            "quote": "In a recent campaign ad, Chow, a recall organizer, accused Engardio and his allies of wanting to displace people with longstanding ties to the Sunset."
+          },
+          {
+            "source": "src:sfchronicle-com-fd473473f3",
+            "quote": "“He wants new people here, a new demographic, a different type of people with a whole different set of values and visions for this part of the city,” Chow said in the ad."
+          },
+          {
+            "source": "src:sfchronicle-com-fd473473f3",
+            "quote": "The ad’s language rankled Yelp CEO Jeremy Stoppelman, a prolific donor in San Francisco politics who gave $175,000 to help Engardio keep his seat next month. Responding to the ad in an Aug. 21 X post, Stoppelman said “the recall Joel campaign is straight-up nativist” and called the rhetoric in the ad ugly and dangerous."
+          },
+          {
+            "source": "src:sfstandard-com-237e6dc9e5",
+            "quote": "In one campaign email, Engardio’s team singled out Albert Chow, a Sunset merchant and recall supporter, for calling Engardio’s desire to bring new people into the district “dangerous,” characterizing Chow’s remarks as anti-immigrant and homophobic."
+          },
+          {
+            "source": "src:sfist-com-474afa1800",
+            "quote": "But Chow’s choice of words strikes many as a race-based dogwhistle to the primarily Chinese American D4 voter base."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Albert Chow recall ad \"new demographic\" Engardio",
+        "where": "San Francisco Chronicle (2025-08-27, updated 2025-08-29), The San Francisco Standard (2025-09-09) and SFist (2025-08-27) articles on the Engardio recall campaign"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Albert Chow",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=Albert Chow): Nothing Found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Albert Chow",
+        "where": "Bay City News (Local News Matters) District 4 forum report (2026-03-20)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Albert Chow",
+        "where": "Mission Local District 4 coverage (2025-11 People of Parkside Sunset tax returns article; 2026-03 candidates and controversies; 2026-04 GrowSF article; 2026-05 campaign trail articles). The nonprofit tax-return matter was found only in Mission Local among the outlets opened here (also San Francisco Examiner 2026 District 4 article, Bay City News, Richmond Review/Sunset Beacon); no official record was readable (IRS Tax Exempt Organization Search, apps.irs.gov, HTTP 403), so it is not recorded as a controversy"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Albert Chow",
+        "where": "Richmond Review/Sunset Beacon District 4 articles (2026-03-12, 2026-07-12)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
