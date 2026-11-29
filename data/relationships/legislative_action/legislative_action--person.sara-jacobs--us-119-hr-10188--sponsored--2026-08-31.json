@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sara-jacobs--us-119-hr-10188--sponsored--2026-08-31",
+  "type": "legislative_action",
+  "person": "person:sara-jacobs",
+  "action": "sponsored",
+  "bill": "us-119-hr-10188",
+  "cycle": 2026,
+  "date": "2026-08-31",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-839a200778",
+      "quote": "<sponsors> <item> <bioguideId>J000305</bioguideId> <fullName>Rep. Jacobs, Sara [D-CA-51]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-839a200778",
+      "quote": "<actionDate>2026-08-31</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:sarajacobs-house-gov-328f302edf",
+      "quote": "Rep. Sara Jacobs (CA-51) and Rep. Don Bacon (NE-02) introduced bipartisan legislation to restore and protect press access at the Pentagon",
+      "locator": "press release, first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

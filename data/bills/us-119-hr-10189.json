@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-10189",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-08-31",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c264b2f9cc",
+        "quote": "<latestAction> <actionDate>2026-08-31</actionDate> <text>Referred to the House Committee on Armed Services.</text> </latestAction>",
+        "locator": "latestAction (the bill's own; the first latestAction element in the file belongs to a related bill)"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "To amend title 10, United States Code, to direct the Secretary of Defense to establish an artificial intelligence incident and vulnerability reporting program, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c264b2f9cc",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend title 10, United States Code, to direct the Secretary of Defense to establish an artificial intelligence incident and vulnerability reporting program, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Defense AI Reliability and Reporting Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c264b2f9cc",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Defense AI Reliability and Reporting Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

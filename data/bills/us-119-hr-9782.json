@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-9782",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-07-20",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c4c93eef02",
+        "quote": "<latestAction> <actionDate>2026-07-20</actionDate> <text>Referred to the Committee on Foreign Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To require the development of metrics and indicators to assess the quality of governance of the security sectors of security partner countries, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c4c93eef02",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To require the development of metrics and indicators to assess the quality of governance of the security sectors of security partner countries, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Security Sector Governance Compacts Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c4c93eef02",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Security Sector Governance Compacts Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

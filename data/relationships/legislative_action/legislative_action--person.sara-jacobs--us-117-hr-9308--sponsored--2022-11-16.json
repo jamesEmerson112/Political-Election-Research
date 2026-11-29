@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sara-jacobs--us-117-hr-9308--sponsored--2022-11-16",
+  "type": "legislative_action",
+  "person": "person:sara-jacobs",
+  "action": "sponsored",
+  "bill": "us-117-hr-9308",
+  "cycle": 2026,
+  "date": "2022-11-16",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-8f09edbabe",
+      "quote": "<sponsors> <item> <bioguideId>J000305</bioguideId> <fullName>Rep. Jacobs, Sara [D-CA-53]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-8f09edbabe",
+      "quote": "<actionDate>2022-11-16</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Introduced while she represented the 53rd District; became Public Law 117-314 on 2022-12-27."
+}

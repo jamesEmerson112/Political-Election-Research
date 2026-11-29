@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-9308",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-12-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8f09edbabe",
+        "quote": "<actionDate>2022-12-27</actionDate> <text>Became Public Law No: 117-314.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-8f09edbabe",
+        "quote": "<laws> <item> <type>Public Law</type> <number>117-314</number>",
+        "locator": "laws"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 6401 El Cajon Boulevard in San Diego, California, as the \"Susan A. Davis Post Office\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8f09edbabe",
+        "quote": "<title>To designate the facility of the United States Postal Service located at 6401 El Cajon Boulevard in San Diego, California, as the \"Susan A. Davis Post Office\".</title>",
+        "locator": "bill title"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

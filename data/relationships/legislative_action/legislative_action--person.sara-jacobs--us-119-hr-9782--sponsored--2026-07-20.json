@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sara-jacobs--us-119-hr-9782--sponsored--2026-07-20",
+  "type": "legislative_action",
+  "person": "person:sara-jacobs",
+  "action": "sponsored",
+  "bill": "us-119-hr-9782",
+  "cycle": 2026,
+  "date": "2026-07-20",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-c4c93eef02",
+      "quote": "<sponsors> <item> <bioguideId>J000305</bioguideId> <fullName>Rep. Jacobs, Sara [D-CA-51]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-c4c93eef02",
+      "quote": "<actionDate>2026-07-20</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:sarajacobs-house-gov-e716eacf8b",
+      "quote": "The Security Sector Governance Compacts Act would tie U.S. security assistance to the quality of a partner’s security sector governance, rewarding progress with greater support.",
+      "locator": "press release, first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
