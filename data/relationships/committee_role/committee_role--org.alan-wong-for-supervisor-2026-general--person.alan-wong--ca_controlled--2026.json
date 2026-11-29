@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.alan-wong-for-supervisor-2026-general--person.alan-wong--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-4",
+  "subject": "person:alan-wong",
+  "committee": "org:alan-wong-for-supervisor-2026-general",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-5dd383f335",
+      "quote": "\"fppc_id\":\"1489126\",\"filer_name\":\"Alan Wong for Supervisor 2026 General\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:data-sf-gov-5dd383f335",
+      "quote": "\"candidate_name\":\"Wong, Alan\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:campaign-sfethics-org-51cc2d951e",
+      "quote": "Candidate for Board of Supervisors D04",
+      "locator": "November 3, 2026 election committee page, header"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
