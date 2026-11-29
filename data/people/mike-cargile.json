@@ -3,6 +3,28 @@
   "id": "mike-cargile",
   "name": "Mike Cargile",
   "aliases": [],
+  "candidate_profile": {
+    "occupation": {
+      "value": "Small businessman",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mike Cargile Republican\nSmall Businessman",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 35 (ballot designation, the candidate's self-description)"
+        },
+        {
+          "source": "src:dailybulletin-com-8af68dfed8",
+          "quote": "Current job title: Small businessman",
+          "locator": "Questionnaire answers"
+        },
+        {
+          "source": "src:cargileforcongress-com-a199313a0d",
+          "quote": "Mike Cargile is a husband, a father, an Army veteran, and a small businessman.",
+          "locator": "Statement"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H0CA35146",
@@ -15,5 +37,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
