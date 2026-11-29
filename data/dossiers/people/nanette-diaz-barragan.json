@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:nanette-diaz-barragan",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "john-lewis-nimhd-research-endowment-revitalization-act",
+        "kind": "legislation",
+        "bill": "us-117-hr-189",
+        "date": "2022-03-18",
+        "summary": "Sponsored H.R. 189, introduced January 5, 2021, which expands eligibility for National Institute on Minority Health and Health Disparities research endowments to former centers of excellence (CRS summary); passed the House and Senate by voice vote and became Public Law 117-104 on March 18, 2022. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 189 (117th Congress): John Lewis NIMHD Research Endowment Revitalization Act of 2021",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "<sponsors> <item> <bioguideId>B001300</bioguideId> <fullName>Rep. Barragan, Nanette Diaz [D-CA-44]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "<actionDate>2021-01-05</actionDate> <text>Introduced in House</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "This bill expands eligibility for research endowments available through the National Institute on Minority Health and Health Disparities to include former centers of excellence at health professional schools and biomedical and behavioral research institutions that meet criteria related to the inclusion of underrepresented minority individuals in programs and activities.",
+            "locator": "summaries (CRS summary, Public Law version)"
+          },
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.(text: CR H1751)</text>",
+            "locator": "actions, 2021-04-14"
+          },
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "<actionDate>2022-02-17</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration: CR S800)</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-6b5faadb35",
+            "quote": "<latestAction> <actionDate>2022-03-18</actionDate> <text>Became Public Law No: 117-104.</text> </latestAction>",
+            "locator": "latestAction"
+          }
+        ]
+      },
+      {
+        "id": "pfc-james-anderson-jr-post-office-building",
+        "kind": "legislation",
+        "bill": "us-117-hr-1095",
+        "date": "2022-12-27",
+        "summary": "Sponsored H.R. 1095, introduced February 18, 2021, which designates the U.S. Postal Service facility at 101 South Willowbrook Avenue in Compton as the PFC James Anderson, Jr., Post Office Building; passed the House by voice vote on July 12, 2022 and became Public Law 117-268 on December 27, 2022.",
+        "title": "H.R. 1095 (117th Congress): PFC James Anderson, Jr., Post Office Building, Compton",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-ef9ba82c46",
+            "quote": "<sponsors> <item> <bioguideId>B001300</bioguideId> <fullName>Rep. Barragan, Nanette Diaz [D-CA-44]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-ef9ba82c46",
+            "quote": "<actionDate>2021-02-18</actionDate> <text>Introduced in House</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-ef9ba82c46",
+            "quote": "<p>This act designates the facility of the United States Postal Service located at 101 South Willowbrook Avenue in Compton, California, as the PFC James Anderson, Jr., Post Office Building.</p>",
+            "locator": "summaries (CRS summary, Public Law version)"
+          },
+          {
+            "source": "src:govinfo-gov-ef9ba82c46",
+            "quote": "<actionDate>2022-07-12</actionDate> <actionTime>15:34:30</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-ef9ba82c46",
+            "quote": "<latestAction> <actionDate>2022-12-27</actionDate> <text>Became Public Law No: 117-268.</text> </latestAction>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills she sponsored that became law: H.R. 189 (2022-03-18 release) and the Compton post office bill (2022-07-13 release, 2024-08-08 reprint)",
+        "where": "barragan.house.gov press releases (site WordPress search: \"signed into law\", \"becomes law\", \"her bill\", \"Public Law\", \"passed the House\")"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, actions, public law numbers",
+        "where": "govinfo.gov bill status XML for H.R. 189 and H.R. 1095 (117th Congress, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "enacted bills: the bills tab content is not in the page text",
+        "where": "barragan.house.gov Accomplishments for CA-44 and Accomplishments in the 115th Congress pages (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked from the research environment; a full sponsored-and-enacted list could not be pulled",
+        "where": "congress.gov (403) and bioguide.congress.gov (403)"
+      }
+    ]
+  }
+}
