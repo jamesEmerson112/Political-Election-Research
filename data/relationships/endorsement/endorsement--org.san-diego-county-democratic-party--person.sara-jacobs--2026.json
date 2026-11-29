@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-diego-county-democratic-party--person.sara-jacobs--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sara-jacobs",
+  "endorser": "org:san-diego-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:sarajacobsforca-com-b080e82453",
+      "quote": "Local Groups\nSan Diego County Democratic Party",
+      "locator": "Supporters page, Local Groups"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the campaign's supporters page; the county party's own list was not read."
+}
