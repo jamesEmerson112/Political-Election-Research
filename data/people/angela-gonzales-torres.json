@@ -90,6 +90,44 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "President, Historic Highland Park Neighborhood Council",
+          "current": false,
+          "citations": [
+            {
+              "source": "src:latimes-com-8ae318e7a9",
+              "quote": "Gonzales-Torres, a community activist and former president of the Historic Highland Park Neighborhood Council",
+              "locator": "Article body"
+            },
+            {
+              "source": "src:angela4congress-com-755b00ffb8",
+              "quote": "From her time as President of the Highland Park Neighborhood Council",
+              "locator": "About page, campaign biography"
+            },
+            {
+              "source": "src:theintercept-com-112f362591",
+              "quote": "Gonzales-Torres, a former Highland Park neighborhood council president",
+              "locator": "Article body"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "board roster, term dates",
+          "where": "hhpnc.org (Historic Highland Park Neighborhood Council site; unreachable from the research environment)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "neighborhood council term start and end dates; other elected or appointed offices",
+          "where": "angela4congress.com/about, Los Angeles Times 2025-09-04, The American Prospect 2025-09-04, The Intercept 2025-09-04, NBC Los Angeles 2026-10-08"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
