@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.govern-for-california-courage-committee--org.theo-ellington-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:govern-for-california-courage-committee",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 100000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:theo-ellington-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-f4aeeef71f",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC675\",\"transaction_last_name\":\"GOVERN FOR CALIFORNIA COURAGE COMMITTEE\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction INC675 (2026-01-05, $500.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-f4aeeef71f",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC750\",\"transaction_last_name\":\"GOVERN FOR CALIFORNIA COURAGE COMMITTEE\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction INC750 (2026-01-23, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
