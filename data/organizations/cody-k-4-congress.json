@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "cody-k-4-congress",
+  "name": "Cody K 4 Congress",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00901827",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "candidate_committee",
+  "last_verified": "2026-11-29"
+}

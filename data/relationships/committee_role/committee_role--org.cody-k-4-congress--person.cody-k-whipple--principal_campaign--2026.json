@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.cody-k-4-congress--person.cody-k-whipple--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-4",
+  "subject": "person:cody-k-whipple",
+  "committee": "org:cody-k-4-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-0e08f18541",
+      "quote": "7. I hereby designate the following named political committee as my Principal Campaign Committee for the",
+      "locator": "Form 2 (FEC-1884450), page 1, line 7 (form label)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0e08f18541",
+      "quote": "Cody K 4 Congress 4004 Whipple Ranch Road 4004 Whipple Ranch Road Hiko NV 89017 NV 2026 NV 04 House REPUBLICAN PARTY",
+      "locator": "Form 2 (FEC-1884450), page 1, line 7 committee name and address, year of election 2026; lines 4-6 party, office and district"
+    },
+    {
+      "source": "src:fec-gov-b7917b84d1",
+      "quote": "CODY K 4 CONGRESS ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00901827",
+      "locator": "Committee profile header"
+    },
+    {
+      "source": "src:fec-gov-b7917b84d1",
+      "quote": "WHIPPLE, CODY K Authorizing candidate",
+      "locator": "Committee profile, About this committee"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
