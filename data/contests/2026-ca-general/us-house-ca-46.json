@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-46",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 46",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:lou-correa",
+      "ballot_designation": "United States Congressmember",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 46 Lou Correa Democratic United States Congressmember",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 46"
+        },
+        {
+          "source": "src:clerk-house-gov-2b97967473",
+          "quote": "J. Luis Correa California (CA) – 46th, Democrat",
+          "locator": "Member profile header: the holder of California's 46th district seat"
+        }
+      ]
+    },
+    {
+      "person": "person:david-pan",
+      "ballot_designation": "Professor",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 46 Lou Correa Democratic United States Congressmember David Pan Republican Professor",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 46"
+        },
+        {
+          "source": "src:clerk-house-gov-2b97967473",
+          "quote": "J. Luis Correa California (CA) – 46th, Democrat",
+          "locator": "Member profile header: the current holder of California's 46th district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 46,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
