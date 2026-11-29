@@ -1,6 +1,81 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:joe-males",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "court-annulment-of-2020-hemet-city-council-election",
+        "date": "2021-05-20",
+        "resolution": {
+          "summary": "The staff report says no appeal was filed and the District 4 seat became vacant on May 30, 2021; Valley News reported that the Council then decided at its June 8, 2021 meeting to call a special election to fill the seat.",
+          "citations": [
+            {
+              "source": "src:hemetca-civicweb-net-cd29e87d2e",
+              "quote": "Here, the judgment was entered on May 20, 2021, and took effect 10 days after as no appeal was filed. Therefore, the District 4 City Council seat became vacant on May 30, 2021.",
+              "locator": "PDF page 676, Staff Report #21-156 (item 15.C), Discussion"
+            },
+            {
+              "source": "src:myvalleynews-com-7ef7e3fda7",
+              "quote": "The court-ordered annulment of Hemet City Mayor Pro Tem Joe Males’ November 2020 election led the council to call for a special election to fill his open seat in November or earlier.The decision was made by the four remaining council members following a heated and sometimes emotional discussion at the June 8 meeting",
+              "locator": "Article, first paragraphs (June 11, 2021)"
+            }
+          ]
+        },
+        "response": {
+          "summary": "In an interview published by the Hemet & San Jacinto Chronicle in October 2021, when he was running again for the seat, Males said he \"got bounced over a technicality that was really nobody's fault.\"",
+          "citations": [
+            {
+              "source": "src:hsjchronicle-com-f8dcd1f255",
+              "quote": "Instead, I got bounced over a technicality that was really nobody’s fault.",
+              "locator": "Interview, answer to the question on the street drug situation"
+            }
+          ]
+        },
+        "summary": "A City of Hemet staff report (No. 21-156) says Males won the November 2020 District 4 council race with 3,605 of 6,339 votes, that Kenneth Graff filed an election contest in Riverside Superior Court (Case No. CVSW2001682), and that the judgment entered May 20, 2021 annulled and set aside Males' election. Valley News reported that the ruling followed a finding that Males was not eligible because he did not live in the district as of the last filing date, and that Males admitted in the case that he had rented a home in the district but had not yet moved in.",
+        "title": "Court annulment of his 2020 Hemet City Council election",
+        "citations": [
+          {
+            "source": "src:hemetca-civicweb-net-cd29e87d2e",
+            "quote": "Candidate Males received 3,605 votes (57%), Candidate Madrid received 1,959 votes (31%), and Candidate Shinde received 775 votes (12%).",
+            "locator": "PDF page 675, Staff Report #21-156 (item 15.C), Background"
+          },
+          {
+            "source": "src:hemetca-civicweb-net-cd29e87d2e",
+            "quote": "On December 23, 2020, Kenneth Graff initiated an election",
+            "locator": "PDF page 675, Staff Report #21-156 (item 15.C), Background"
+          },
+          {
+            "source": "src:hemetca-civicweb-net-cd29e87d2e",
+            "quote": "contest, Riverside Superior Court Case No. CVSW2001682. The Court held the trial in the case on March 16, 2021, a decision was issued in favor of Mr. Graff on April 28, 2021, and judgement was entered by the Court on May 20, 2021. The judgement granted the election contest and annulled and set aside the election of Joe Males to the Hemet City Council.",
+            "locator": "PDF page 676, Staff Report #21-156 (item 15.C), Background"
+          },
+          {
+            "source": "src:myvalleynews-com-d0ab96c5d0",
+            "quote": "The minute order annulling his election followed a ruling that Males was not eligible to run for the District 4 seat because he did not live in the area as of the last filing date.Males admitted he had rented a home in the district but had yet to move into it before filing as a candidate for the open district seat in the court case.",
+            "locator": "Article, first paragraphs (May 20, 2021)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Males",
+        "where": "FEC enforcement search, closed MURs by respondent (https://www.fec.gov/data/legal/search/enforcement/?case_respondents=Males): 0 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Joe Males, District 4 vacancy",
+        "where": "City of Hemet CivicWeb portal, City Council agenda packets (June 8, 2021 packet, Staff Report #21-156)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Joe Males Hemet City Council election annulment",
+        "where": "Valley News (May 20 and June 11, 2021); Hemet & San Jacinto Chronicle (2021 interview)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
