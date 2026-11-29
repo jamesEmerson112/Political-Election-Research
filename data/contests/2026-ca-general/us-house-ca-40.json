@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-40",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 40",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:ken-calvert",
+      "ballot_designation": "U.S. Representative",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 40\nKen Calvert Republican\nU.S. Representative",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 40"
+        },
+        {
+          "source": "src:clerk-house-gov-2fd091f852",
+          "quote": "California (CA) – 40th, Republican",
+          "locator": "Member profile header for Young Kim: the current holder of California's 40th district seat is another person"
+        },
+        {
+          "source": "src:clerk-house-gov-1b17d228a0",
+          "quote": "California (CA) – 41st, Republican",
+          "locator": "Member profile header for Ken Calvert: he currently holds the 41st district seat"
+        }
+      ]
+    },
+    {
+      "person": "person:young-kim",
+      "ballot_designation": "United States Representative, 40th District",
+      "incumbent": true,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Young Kim Republican\nUnited States Representative, 40th District",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 40"
+        },
+        {
+          "source": "src:clerk-house-gov-2fd091f852",
+          "quote": "California (CA) – 40th, Republican",
+          "locator": "Member profile header for Young Kim"
+        }
+      ]
+    }
+  ],
+  "district": 40,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
