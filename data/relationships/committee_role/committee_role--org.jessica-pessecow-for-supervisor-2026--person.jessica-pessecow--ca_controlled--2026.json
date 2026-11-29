@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.jessica-pessecow-for-supervisor-2026--person.jessica-pessecow--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-10",
+  "subject": "person:jessica-pessecow",
+  "committee": "org:jessica-pessecow-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"fppc_id\":\"pending\",\"filer_name\":\"Jessica Pessecow for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"candidate_name\":\"Pessecow, Jessica\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The Ethics Commission filer list shows this committee's FPPC id as \"pending\"; no FPPC id is recorded."
+}
