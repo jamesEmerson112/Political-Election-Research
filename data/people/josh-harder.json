@@ -39,6 +39,61 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 9th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 9th District for the 118th Congress on November 8, 2022; reelected\nto the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+            },
+            {
+              "source": "src:clerk-house-gov-617165dc13",
+              "quote": "California (CA) – 9th, Democrat",
+              "locator": "Member profile header for Josh Harder"
+            },
+            {
+              "source": "src:clerk-house-gov-617165dc13",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Josh Harder"
+            },
+            {
+              "source": "src:harder-house-gov-dbcd34b870",
+              "quote": "Now, Josh proudly represents California's 9th Congressional District",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2018-11-06",
+          "jurisdiction": "California's 10th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2019",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 10th Dis-\ntrict for the 116th Congress on November 6, 2018; reelected to the 117th Congress on Novem-\nber 3, 2020",
+              "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+            },
+            {
+              "source": "src:localnewsmatters-org-355f96d2d7",
+              "quote": "The congressman is U.S. Rep. Josh Harder, a Democrat who has served in Congress since 2019.",
+              "locator": "Opening section"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
