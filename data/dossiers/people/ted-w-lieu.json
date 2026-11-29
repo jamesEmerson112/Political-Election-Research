@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:ted-w-lieu",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues or platform: none listed (home page and About Ted biography only; /issues returns 404)",
+        "where": "lieuforcongress.com (campaign site, opened; tedlieu.com now serves an unrelated gambling site)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign proposals: chief of staff lists platform themes (affordability, the environment, bodily autonomy, voting rights), no specific proposal",
+        "where": "Daily Bruin, 2026-05-28 candidates article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign platform: general themes only (civil rights, humane immigration policies, regulating artificial intelligence)",
+        "where": "Daily Bruin, 2026-06-08 and 2026-11-03 articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "recent releases, including the 2026-11-04 re-election statement summary (no campaign proposal listed)",
+        "where": "lieu.house.gov press releases list (official office site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ted Lieu",
+        "where": "CalMatters site search (no results)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
