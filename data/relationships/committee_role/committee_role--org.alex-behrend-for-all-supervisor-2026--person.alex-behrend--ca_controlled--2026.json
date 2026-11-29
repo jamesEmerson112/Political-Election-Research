@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.alex-behrend-for-all-supervisor-2026--person.alex-behrend--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-6",
+  "subject": "person:alex-behrend",
+  "committee": "org:alex-behrend-for-all-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-c5d926886b",
+      "quote": "\"fppc_id\":\"1493283\",\"filer_name\":\"Alex Behrend for All - Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\",\"is_terminated\":false,\"city\":\"San Francisco\",\"state\":\"CA\",\"zip\":\"94103\",\"candidate_name\":\"Behrend, Alex\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1493283"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The only committee on the Ethics Commission filer list naming the candidate; it filed Form 460 reports for the periods 2026-01-01 to 2026-09-19, 2026-09-20 to 2026-10-17 and 2026-10-18 to 2026-10-28 (DataSF pitq-e56w, fppc_id 1493283)."
+}
