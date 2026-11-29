@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-fernando-valley-republican-assembly--person.larry-thompson--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:larry-thompson",
+  "endorser": "org:san-fernando-valley-republican-assembly",
+  "citations": [
+    {
+      "source": "src:larrythompsonforcongress-com-83d669b733",
+      "quote": "SAN FERNANDO VALLEY REPUBLICAN ASSEMBLY",
+      "locator": "ENDORSED (home page endorsement list)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
