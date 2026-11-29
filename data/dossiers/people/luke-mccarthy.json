@@ -1,6 +1,131 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:luke-mccarthy",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "e-bike-scooter-helmet-ordinance",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said he would push for regulation of electric bicycles and scooters, including ordinances requiring helmets and eye protection for riders under 18, like Henderson's March 2026 ordinance, the Nevada Current reported.",
+        "title": "Helmet and eye-protection rules for young e-bike and scooter riders",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "McCarthy emphasized the need for better regulation of electric bicycles and scooters, including ordinances making helmets and eye protection mandatory for riders under 18, similar to the ordinance passed by the City of Henderson in March.",
+            "locator": "Public Safety"
+          },
+          {
+            "source": "src:nevadacurrent-com-a23c7e08ac",
+            "quote": "McCarthy emphasized the need for better regulation of electric bicycles and scooters, including ordinances making helmets and eye protection mandatory for riders under 18, similar to the ordinance passed by the City of Henderson in March.",
+            "locator": "Luke McCarthy section"
+          }
+        ]
+      },
+      {
+        "id": "data-center-moratorium",
+        "as_of": "2026-09-29",
+        "issue": "ai",
+        "summary": "Said he would support a citywide moratorium on data centers in the City of Las Vegas, the Nevada Current reported.",
+        "title": "Citywide moratorium on data centers",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "McCarthy said would support a city-wide moratorium on data centers in the City of Las Vegas, although he noted that the construction of one is unlikely in Ward 2 due to the high costs of land.",
+            "locator": "Data Centers"
+          },
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "“We need to hit a pause button,” McCarthy said.",
+            "locator": "Data Centers"
+          }
+        ]
+      },
+      {
+        "id": "building-code-elevator-parking-review",
+        "as_of": "2026-09-29",
+        "issue": "housing",
+        "summary": "Said the city should review building codes, including elevator requirements and parking minimums, to attract more housing construction, the Nevada Current reported.",
+        "title": "Review elevator requirements and parking minimums in building codes",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "McCarthy said the City of Las Vegas should review restrictive building codes — including elevator requirements and parking minimums — to attract more housing construction across all price points.",
+            "locator": "Housing"
+          }
+        ]
+      },
+      {
+        "id": "pause-institutional-home-buying",
+        "as_of": "2026-09-29",
+        "issue": "housing",
+        "summary": "Said he supported pausing institutional investors and hedge funds from buying single-family homes in the City of Las Vegas, the Nevada Current reported.",
+        "title": "Pause institutional investors' purchases of single-family homes",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "McCarthy said he supported pausing the ability of institutional investors and hedge funds from purchasing single-family homes in the City of Las Vegas.",
+            "locator": "Housing"
+          }
+        ]
+      },
+      {
+        "id": "tax-abatements-pro-sports-teams",
+        "as_of": "2026-09-29",
+        "issue": "taxes",
+        "summary": "Said he would support using tax abatements to bring more professional sports teams to the city, the Nevada Current reported.",
+        "title": "Tax abatements to attract professional sports teams",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "McCarthy said he would support using tax abatements to lure more sports teams to the city.",
+            "locator": "Economic Development"
+          }
+        ]
+      },
+      {
+        "id": "increase-police-first-responder-funding",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said he would advocate for increased funding for the Las Vegas Metropolitan Police Department and first responders, the Nevada Current reported.",
+        "title": "More funding for Metro police and first responders",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Both McCarthy and Nordstrom said they would advocate for increased funding for the Las Vegas Metro Police Department and first responders to further support public safety.",
+            "locator": "Public Safety"
+          }
+        ]
+      },
+      {
+        "id": "closest-unit-dispatch",
+        "as_of": "2026-09-29",
+        "issue": "public-safety",
+        "summary": "Said the city-county interlocal agreement should be reviewed and favored dispatching the closest available unit regardless of city or county boundaries, the Nevada Current reported.",
+        "title": "Dispatch the closest unit across city and county lines",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-7488efdd7f",
+            "quote": "Both candidates favored dispatching the closest available unit, regardless of city or county boundaries.",
+            "locator": "Public Safety"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, plans",
+        "where": "luke4vegas.com About page (cached 2026-11-09: priorities listed only as public safety, community development, economic growth); luke4vegas.com/real-plans and /realplans now return Wix 404 pages"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate proposals",
+        "where": "Nevada Current 2026-04-15 and 2026-09-29; The Nevada Independent 2026-09-29 (survey tool not readable as text); Las Vegas Review-Journal 2025-03-08 (cached)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
