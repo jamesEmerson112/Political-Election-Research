@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:michael-macdougall",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "bring-annual-financial-report-current",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes working from day one to bring Nevada's annual financial report into full compliance and make the annual reports current.",
+        "title": "Bring the annual financial report current",
+        "citations": [
+          {
+            "source": "src:michaelmacdougall-com-6d49e14ec8",
+            "quote": "On day one as your controller, I will work to bring us into full compliance. Making our annual reports current will allow us to take a clear look at our state’s finances, accurately address problems and have better information on how to enact solutions.",
+            "locator": "Pillar 1: The Annual Report"
+          }
+        ]
+      },
+      {
+        "id": "state-audit",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Named conducting a state audit as one of his top priorities if elected, the Nevada Current reported.",
+        "title": "State audit",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-5fa4ac81d0",
+            "quote": "If elected, MacDougall said his top priorities as the next state controller would be to conduct a state audit, improve access to public transportation, and recover millions in uncollected tax revenues."
+          }
+        ]
+      },
+      {
+        "id": "public-transit-access",
+        "as_of": "2026-11-28",
+        "issue": "transportation",
+        "summary": "Proposes using the Controller's seat on the State Board of Transportation to improve access to public transportation in every county.",
+        "title": "Public transportation access through the Board of Transportation",
+        "citations": [
+          {
+            "source": "src:michaelmacdougall-com-6d49e14ec8",
+            "quote": "As Controller, I will use this role to improve access to public transportation in every county. I will push for transit that gets more Nevadans to work, healthcare, and school safely and on time.",
+            "locator": "Pillar 2: Public Transit"
+          },
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "The controller also sits on a state transportation board, a position MacDougall said he would use to advocate for better access to public transportation."
+          }
+        ]
+      },
+      {
+        "id": "reduced-or-free-transit-fares-for-young-people",
+        "as_of": "2026-11-28",
+        "issue": "transportation",
+        "summary": "Said he would like to explore reduced or free public transportation fares for young people, the Nevada Current reported.",
+        "title": "Reduced or free transit fares for young people",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-5fa4ac81d0",
+            "quote": "“I’d like to explore giving reduced or free fares to young people to encourage long term use of public transportation,” MacDougall said."
+          },
+          {
+            "source": "src:nevadacurrent-com-6b2a4dc64e",
+            "quote": "MacDougall said he wants to make public transportation more accessible and affordable, including reduced or free fares for young people."
+          }
+        ]
+      },
+      {
+        "id": "bus-stop-heat-and-cold-protection",
+        "as_of": "2026-11-28",
+        "issue": "transportation",
+        "summary": "Named heat protections in summer and cold protections in winter at bus stops as something to look at, the Nevada Current reported.",
+        "title": "Heat and cold protection at bus stops",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-5fa4ac81d0",
+            "quote": "One of the biggest things we can look at is heat protections at bus stops in the summer and cold protections at bus stops in the winter."
+          }
+        ]
+      },
+      {
+        "id": "uncollected-tax-revenue",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Proposes reducing the uncollected tax revenue owed to the state by reviewing who owes it, how much is recoverable and how to encourage early payment, and by increasing enforcement staffing.",
+        "title": "Uncollected tax revenue",
+        "citations": [
+          {
+            "source": "src:michaelmacdougall-com-6d49e14ec8",
+            "quote": "As Controller I will work on bringing that number down by taking a critical look at where that money will come from, who owes the money, how much of it is recoverable and when, and how to encourage early pay.",
+            "locator": "Pillar 3: Collecting Taxes"
+          },
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "\"We need to make it a focused point of enforcement, and one of the ways you do that is increasing staffing there,\" MacDougall said."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "priorities and proposals",
+        "where": "michaelmacdougall.com home, about, priorities and press pages (/issues returns 404)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Michael MacDougall controller",
+        "where": "Nevada Current, Apr. 23 and Sept. 25, 2026; The Nevada Independent, Oct. 2, 2026; Our Town Reno, May 20, 2026; nevadacurrent.com and thenevadaindependent.com site searches"
+      }
+    ]
+  }
+}
