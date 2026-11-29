@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.seiu-cope-service-employees-international-union-committee-on-political-education--person.dina-titus--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 122888,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-09-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:seiu-cope-service-employees-international-union-committee-on-political-education",
+  "target": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-474798870a",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx 500022201 ($311.94, estimated staff salaries and benefits for canvass, 2026-09-28)"
+    },
+    {
+      "source": "src:docquery-fec-gov-73abc5ff48",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx 500022301 ($311.94, 2026-10-04), tx 500022315 ($605.00, 2026-10-12), estimated staff salaries and benefits for canvass"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The last line's calendar YTD for the office is $1,228.88. A $65,300 mailer estimate dated 2026-10-26 (24-hour report) falls after the cutoff and is not included."
+}

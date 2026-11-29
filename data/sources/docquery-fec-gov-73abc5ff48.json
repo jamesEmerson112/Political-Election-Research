@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-73abc5ff48",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00004036",
+    "filing_id": "FEC-2040114",
+    "form": "F3X",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, Pre-General 2026, SEIU COPE (Service Employees International Union Committee On Political Education) (FEC-2040114), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2040114.fec"
+}

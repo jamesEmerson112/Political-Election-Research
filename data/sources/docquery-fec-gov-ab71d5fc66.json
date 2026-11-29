@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-ab71d5fc66",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00802389",
+    "filing_id": "FEC-1895998",
+    "form": "F3X",
+    "period": {
+      "end": "2025-05-31",
+      "start": "2025-05-01"
+    },
+    "system": "fec"
+  },
+  "published": "2025-06-18",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, June Monthly 2025, GiveGreen United Action (FEC-1895998), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1895998.fec"
+}

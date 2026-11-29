@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.moveon-org-political-action--person.dina-titus--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 3286,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:moveon-org-political-action",
+  "target": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-22d4376129",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx 500079811 ($32.86, text messages, disseminated 2026-08-28, disbursed 2026-10-05)"
+    },
+    {
+      "source": "src:docquery-fec-gov-d0d8e60e42",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx 500079811 ($32.86) reported as a memo entry (not yet paid); same transaction, not added twice"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

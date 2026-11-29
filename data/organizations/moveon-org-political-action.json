@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "moveon-org-political-action",
+  "name": "MoveOn.org Political Action",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00341396",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-22d4376129",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00341396",
+    "filing_id": "FEC-2039844",
+    "form": "F3X",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, Pre-General 2026, MoveOn.org Political Action (FEC-2039844), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2039844.fec"
+}

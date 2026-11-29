@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "seiu-cope-service-employees-international-union-committee-on-political-education",
+  "name": "SEIU COPE (Service Employees International Union Committee On Political Education)",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00004036",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

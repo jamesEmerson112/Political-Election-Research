@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.sierra-club-independent-action--person.dina-titus--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 1000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-03-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:sierra-club-independent-action",
+  "target": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-aba0199680",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, P2026: tx 500146880 ($10.00, website endorsement, 2026-03-19)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

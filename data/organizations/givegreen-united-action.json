@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "givegreen-united-action",
+  "name": "GiveGreen United Action",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00802389",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

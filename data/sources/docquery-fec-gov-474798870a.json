@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-474798870a",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00004036",
+    "filing_id": "FEC-2033857",
+    "form": "F3X",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-09-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, October Monthly 2026, SEIU COPE (Service Employees International Union Committee On Political Education) (FEC-2033857), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2033857.fec"
+}

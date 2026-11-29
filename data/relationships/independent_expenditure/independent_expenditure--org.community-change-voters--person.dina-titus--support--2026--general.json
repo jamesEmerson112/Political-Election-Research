@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.community-change-voters--person.dina-titus--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 1802684,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:community-change-voters",
+  "target": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-2580cc3bcc",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx E-2046 ($11,284.78, persuasion and GOTV calls, 2026-09-30); memo line E-2103 ($78.95 in-kind staff) not added"
+    },
+    {
+      "source": "src:docquery-fec-gov-88f2b44db3",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026: tx E-2234 ($6,742.06, mail production and postage, 2026-10-09)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Memo entry E-2103 ($78.95, in-kind staff from Community Change Action) is excluded, as in the FEC's processed totals; the filer's calendar YTD for the office including it is $18,105.79."
+}

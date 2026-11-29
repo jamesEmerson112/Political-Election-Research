@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-d0d8e60e42",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00341396",
+    "filing_id": "FEC-2027973",
+    "form": "F3X",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, October Quarterly 2026, MoveOn.org Political Action (FEC-2027973), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2027973.fec"
+}

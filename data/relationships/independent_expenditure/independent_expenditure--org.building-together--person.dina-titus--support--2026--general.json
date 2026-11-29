@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.building-together--person.dina-titus--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 37740,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:building-together",
+  "target": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-bfccee32fc",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026, Non-Contribution Account: tx 500034231 ($222.70, text messaging, disbursed 2026-09-30)"
+    },
+    {
+      "source": "src:docquery-fec-gov-672ca9d944",
+      "locator": "Form 3X Schedule E (line 24), support H8NV03036, G2026, Non-Contribution Account: tx 500038164 ($154.70, text messaging, disbursed 2026-10-14)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "A further $8,309.43 estimated text-messaging cost (24-hour report FEC-2044596, disseminated 2026-10-29) falls after the cutoff and is not included."
+}
