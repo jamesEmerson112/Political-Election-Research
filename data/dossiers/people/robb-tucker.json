@@ -1,6 +1,97 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:robb-tucker",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "abstention-on-a-2025-pride-month-proclamation",
+        "date": "2025-05-27",
+        "resolution": {
+          "summary": "The Board approved the proclamation on a 4-0 roll call vote with Tucker abstaining.",
+          "citations": [
+            {
+              "source": "src:legistar-granicus-com-1a53215b9c",
+              "quote": "Abstain: Supervisor Tucker.",
+              "locator": "p. 4, item 13 (SR 25-1700)"
+            }
+          ]
+        },
+        "response": {
+          "summary": "At the meeting, according to YubaNet and the minutes, Tucker said he did not know whether symbolic resolutions that are somewhat controversial were what the county should be doing, and clarified his belief that controversial items should not be on the consent agenda.",
+          "citations": [
+            {
+              "source": "src:yubanet-com-667aa32158",
+              "quote": "“I just don’t know if these symbolic resolutions that are somewhat controversial is what we should be doing here at the county.”"
+            },
+            {
+              "source": "src:legistar-granicus-com-1a53215b9c",
+              "quote": "Supervisor Tucker\nwanted to clarify his belief that controversial items should not be on the consent agenda.",
+              "locator": "p. 4, item 13 (SR 25-1700)"
+            }
+          ]
+        },
+        "summary": "The Board of Supervisors' summary minutes for May 27, 2025 record that Tucker asked for a proclamation declaring June as Pride Month in Nevada County to be pulled from the consent calendar, said he believed it was controversial and should not be on consent, and abstained when the Board approved it 4-0. YubaNet's editor wrote in a commentary that the abstention was inconsistent with the position he had stated; a Sierra Thread opinion article reported that the abstention drew praise from residents who favor a focus on practical issues.",
+        "title": "Abstention on a 2025 Pride Month proclamation",
+        "citations": [
+          {
+            "source": "src:legistar-granicus-com-1a53215b9c",
+            "quote": "Supervisor Tucker requested Agenda Item #13 (SR 25-1700) be pulled from the\nconsent calendar.",
+            "locator": "p. 4, consent calendar"
+          },
+          {
+            "source": "src:legistar-granicus-com-1a53215b9c",
+            "quote": "ACTION TAKEN: Supervisor Tucker provided comments that he believes the proclamation is\na controversial one and that it should not be on consent.",
+            "locator": "p. 4, item 13 (SR 25-1700)"
+          },
+          {
+            "source": "src:legistar-granicus-com-1a53215b9c",
+            "quote": "approve the proclamation declaring June as Pride Month in Nevada County. On a roll\ncall vote, Ayes: Supervisor Hall, Supervisor Swarthout, Supervisor Hoek, and Supervisor\nBullock. Abstain: Supervisor Tucker.",
+            "locator": "p. 4, item 13 (SR 25-1700)"
+          },
+          {
+            "source": "src:yubanet-com-667aa32158",
+            "quote": "He abstained on the vote that passed 4-0."
+          },
+          {
+            "source": "src:yubanet-com-667aa32158",
+            "quote": "So why abstain? That is inconsistent with the position he articulated this morning."
+          },
+          {
+            "source": "src:sierrathread-com-d2455f68cf",
+            "quote": "District 2 Supervisor Robb Tucker’s decision to pull the item from the consent agenda and abstain from the vote drew praise from residents who value his focus on practical solutions."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Robb Tucker\" Nevada County supervisor controversy OR complaint OR lawsuit OR criticism",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "matters with Tucker or Robb Tucker for Congress as respondent (none found among results reviewed)",
+        "where": "FEC legal search API (MURs), full-text query \"Robb Tucker\"; top 15 of 270 results reviewed"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Pride Month proclamation, Tucker",
+        "where": "yubanet.com and sierrathread.com articles on the May 27, 2025 Board meeting"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tucker votes and statements",
+        "where": "Nevada County Board of Supervisors summary minutes, May 27 and June 24, 2025 (legistar.granicus.com)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements on controversies",
+        "where": "robbtucker.com home, about, platform and endorsements pages"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
