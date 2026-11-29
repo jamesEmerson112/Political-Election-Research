@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.end-citizens-united--person.pete-aguilar--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:pete-aguilar",
+  "endorser": "org:end-citizens-united",
+  "citations": [
+    {
+      "source": "src:endcitizensunited-org-7d84117956",
+      "quote": "Pete Aguilar\nU.S. REPRESENTATIVE, CA-33",
+      "locator": "ECU Endorsed, Federal Candidates"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
