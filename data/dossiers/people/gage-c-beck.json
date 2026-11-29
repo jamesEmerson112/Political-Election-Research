@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:gage-c-beck",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Beck: not listed; no legislative office",
+        "where": "Nevada Legislature member lists (Assembly current, 83rd 2025, 82nd 2023; Senate current and 83rd 2025)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "bio states only the candidacy (\"privacy accountability and lower spending\"); no office, program or record named",
+        "where": "Instagram @gage4nv (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no article about Beck found among the results; no documented program, budget or office outcome",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"Gage Beck\") and The Nevada Independent article search (search=\"Gage Beck\")"
+      }
+    ]
+  }
+}
