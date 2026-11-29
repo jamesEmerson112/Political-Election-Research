@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.ventura-county-republican-party--person.sam-gallucci--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sam-gallucci",
+  "endorser": "org:ventura-county-republican-party",
+  "citations": [
+    {
+      "source": "src:venturagop-org-e26f872fa5",
+      "quote": "These candidates and ballot measures were endorsed for the 2026 Primary Election by the Ventura County Republican Party",
+      "locator": "Candidate Endorsements"
+    },
+    {
+      "source": "src:venturagop-org-e26f872fa5",
+      "quote": "United States House of Representatives\nDistrict 24\n\nBob Smith\n\nDistrict 26\n\nSam Gallucci",
+      "locator": "Candidate Endorsements, Statewide, Federal & State Offices"
+    },
+    {
+      "source": "src:samgallucci-com-b480c24c4b",
+      "quote": "Ventura Republican Party\n\nOfficial Party Endorsement",
+      "locator": "Endorsed By Our Community section"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
