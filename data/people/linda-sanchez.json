@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "linda-sanchez",
+  "name": "Linda Sánchez",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H2CA39078",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.voteforlinda.com",
+    "official_site": "https://lindasanchez.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
