@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1960",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-07-09",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Jul. 9—Approved by the Governor. Jul. 9—Chaptered by Secretary of State − Chapter 71, Statutes of 2018.",
+        "locator": "PDF page 548, A.B. No. 1960"
+      }
+    ]
+  },
+  "title": {
+    "value": "Estates and trusts (amend Section 21110 of the Probate Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 21110 of the Probate Code, relating to estates and trusts.",
+        "locator": "PDF page 548, A.B. No. 1960"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

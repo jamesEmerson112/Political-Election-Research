@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jay-obernolte--ca-2017-ab-2350--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jay-obernolte",
+  "action": "authored",
+  "bill": "ca-2017-ab-2350",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 2350—Obernolte",
+      "locator": "PDF page 791, A.B. No. 2350"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

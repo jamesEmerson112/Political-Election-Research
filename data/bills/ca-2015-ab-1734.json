@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1734",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-07-25",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Jul. 25—Approved by the Governor. Jul. 25—Chaptered by Secretary of State − Chapter 95, Statutes of 2016.",
+        "locator": "PDF page 512, A.B. No. 1734"
+      }
+    ]
+  },
+  "title": {
+    "value": "Mining (amend Section 3913 of the Public Resources Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 3913 of the Public Resources Code, relating to mining.",
+        "locator": "PDF page 512, A.B. No. 1734"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

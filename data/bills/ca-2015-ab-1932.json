@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1932",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-24",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 24—Approved by the Governor. Sep. 24—Chaptered by Secretary of State − Chapter 561, Statutes of 2016.",
+        "locator": "PDF page 639, A.B. No. 1932"
+      }
+    ]
+  },
+  "title": {
+    "value": "Vehicles (add Section 11223 to the Vehicle Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to add Section 11223 to the Vehicle Code, relating to vehicles.",
+        "locator": "PDF page 639, A.B. No. 1932"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

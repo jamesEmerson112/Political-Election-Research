@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1773",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-26",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 26—Approved by the Governor. Sep. 26—Chaptered by Secretary of State − Chapter 659, Statutes of 2016.",
+        "locator": "PDF page 539, A.B. No. 1773"
+      }
+    ]
+  },
+  "title": {
+    "value": "Renewable energy (amend Section 2830 of the Public Utilities Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 2830 of the Public Utilities Code, relating to renewable energy.",
+        "locator": "PDF page 539, A.B. No. 1773"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

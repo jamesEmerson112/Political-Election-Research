@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-2503",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-30",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 30—Approved by the Governor. Sep. 30—Chaptered by Secretary of State − Chapter 885, Statutes of 2016.",
+        "locator": "PDF page 957, A.B. No. 2503"
+      }
+    ]
+  },
+  "title": {
+    "value": "Workers’ compensation (amend Section 4610 of the Labor Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 4610 of the Labor Code, relating to workers’ compensation.",
+        "locator": "PDF page 957, A.B. No. 2503"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

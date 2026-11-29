@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4464",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-11-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-559aef6209",
+        "quote": "<actionDate>2026-11-19</actionDate> <actionTime>09:43:52</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 401 - 0 (Roll no. 327).</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-559aef6209",
+        "quote": "<actionDate>2026-11-19</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on the Budget.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend the Congressional Budget Act of 1974 respecting the scoring of preventive health savings.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-559aef6209",
+        "quote": "<titleType>Official Title from EH (Engrossed in House) bill text</titleType> <titleTypeCode>259</titleTypeCode> <title>To amend the Congressional Budget Act of 1974 respecting the scoring of preventive health savings.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Preventive Health Savings Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-559aef6209",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Preventive Health Savings Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

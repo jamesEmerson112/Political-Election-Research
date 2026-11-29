@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2710",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-08-20",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Aug. 20—Approved by the Governor. Aug. 20—Chaptered by Secretary of State − Chapter 176, Statutes of 2018.",
+        "locator": "PDF page 997, A.B. No. 2710"
+      }
+    ]
+  },
+  "title": {
+    "value": "Criminal procedure (amend Sections 817 and 1526 of the Penal Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Sections 817 and 1526 of the Penal Code, relating to criminal procedure.",
+        "locator": "PDF page 997, A.B. No. 2710"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

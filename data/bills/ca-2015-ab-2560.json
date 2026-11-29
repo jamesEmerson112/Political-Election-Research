@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-2560",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-12",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 12—Approved by the Governor. Sep. 12—Chaptered by Secretary of State − Chapter 302, Statutes of 2016.",
+        "locator": "PDF page 990, A.B. No. 2560"
+      }
+    ]
+  },
+  "title": {
+    "value": "Professions and vocations (amend Section 5096.21 of the Business and Professions Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 5096.21 of the Business and Professions Code, relating to professions and vocations.",
+        "locator": "PDF page 990, A.B. No. 2560"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2350",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-14",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Sep. 14—Approved by the Governor. Sep. 14—Chaptered by Secretary of State − Chapter 390, Statutes of 2018.",
+        "locator": "PDF page 791, A.B. No. 2350"
+      }
+    ]
+  },
+  "title": {
+    "value": "Unclaimed property (amend Section 1564.5 of the Code of Civil Procedure, and to add Section 16378 to the Government Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 1564.5 of the Code of Civil Procedure, and to add Section 16378 to the Government Code, relating to unclaimed property, and making an appropriation therefore.",
+        "locator": "PDF page 791, A.B. No. 2350"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

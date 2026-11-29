@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-2385",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-06-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2acab1021a",
+        "quote": "<actionDate>2026-06-25</actionDate> <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "To establish the National Artificial Intelligence Research Resource, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2acab1021a",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To establish the National Artificial Intelligence Research Resource, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "CREATE AI Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2acab1021a",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>CREATE AI Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

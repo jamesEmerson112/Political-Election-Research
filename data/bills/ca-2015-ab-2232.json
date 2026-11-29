@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-2232",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-07-22",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Jul. 22—Approved by the Governor. Jul. 22—Chaptered by Secretary of State − Chapter 74, Statutes of 2016.",
+        "locator": "PDF page 808, A.B. No. 2232"
+      }
+    ]
+  },
+  "title": {
+    "value": "Court records (amend Section 68152 of the Government Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 68152 of the Government Code, relating to court records.",
+        "locator": "PDF page 808, A.B. No. 2232"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

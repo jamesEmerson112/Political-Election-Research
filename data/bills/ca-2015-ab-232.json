@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-232",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-11-30",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 232—Obernolte—Hospitals: seismic safety. (Chaptered − Chapter 555, Statutes of 2015.)",
+        "locator": "PDF page 98, A.B. No. 232"
+      }
+    ]
+  },
+  "title": {
+    "value": "Hospitals: seismic safety",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 232—Obernolte—Hospitals: seismic safety. (Chaptered − Chapter 555, Statutes of 2015.)",
+        "locator": "PDF page 98, A.B. No. 232"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

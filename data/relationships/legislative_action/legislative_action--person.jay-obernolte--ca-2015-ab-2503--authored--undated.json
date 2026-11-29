@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jay-obernolte--ca-2015-ab-2503--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jay-obernolte",
+  "action": "authored",
+  "bill": "ca-2015-ab-2503",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 2503—Obernolte",
+      "locator": "PDF page 957, A.B. No. 2503"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

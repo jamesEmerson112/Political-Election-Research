@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1775",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-14",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 14—Approved by the Governor. Sep. 14—Chaptered by Secretary of State − Chapter 348, Statutes of 2016.",
+        "locator": "PDF page 540, A.B. No. 1775"
+      }
+    ]
+  },
+  "title": {
+    "value": "Taxation (amend Sections 18601, 18633, 18633.5, and 23281 of the Revenue and Taxation Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Sections 18601, 18633, 18633.5, and 23281 of the Revenue and Taxation Code, relating to taxation.",
+        "locator": "PDF page 540, A.B. No. 1775"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

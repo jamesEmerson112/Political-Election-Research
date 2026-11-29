@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hjres-89",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-06-12",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8a0dce8513",
+        "quote": "<actionDate>2025-06-12</actionDate> <text>Became Public Law No: 119-17.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8a0dce8513",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

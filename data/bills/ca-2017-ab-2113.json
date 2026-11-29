@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2113",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-07-09",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Jul. 9—Approved by the Governor. Jul. 9—Chaptered by Secretary of State − Chapter 73, Statutes of 2018.",
+        "locator": "PDF page 644, A.B. No. 2113"
+      }
+    ]
+  },
+  "title": {
+    "value": "Estates and trusts (amend Section 1600 of the Probate Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 1600 of the Probate Code, relating to estates and trusts.",
+        "locator": "PDF page 644, A.B. No. 2113"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

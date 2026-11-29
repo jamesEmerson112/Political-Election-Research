@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jay-obernolte--us-119-hr-2385--sponsored--2025-03-26",
+  "type": "legislative_action",
+  "person": "person:jay-obernolte",
+  "action": "sponsored",
+  "bill": "us-119-hr-2385",
+  "cycle": 2026,
+  "date": "2025-03-26",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-2acab1021a",
+      "quote": "<sponsors> <item> <bioguideId>O000019</bioguideId> <fullName>Rep. Obernolte, Jay [R-CA-23]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-2acab1021a",
+      "quote": "<actionDate>2025-03-26</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

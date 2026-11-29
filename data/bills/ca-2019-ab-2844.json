@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-ab-2844",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-09-28",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "Sep. 28—Approved by the Governor. Sep. 28—Chaptered by Secretary of State − Chapter 221, Statutes of 2020.",
+        "locator": "PDF page 770, A.B. No. 2844"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Guardians and conservators (amends Probate Code Section 2620)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "An act to amend Section 2620 of the Probate Code, relating to guardians and conservators.",
+        "locator": "PDF page 770, A.B. No. 2844"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

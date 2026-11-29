@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1593",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-07-25",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Jul. 25—Approved by the Governor. Jul. 25—Chaptered by Secretary of State − Chapter 92, Statutes of 2016.",
+        "locator": "PDF page 418, A.B. No. 1593"
+      }
+    ]
+  },
+  "title": {
+    "value": "Pupil attendance (amend Section 48205 of the Education Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to amend Section 48205 of the Education Code, relating to pupil attendance.",
+        "locator": "PDF page 418, A.B. No. 1593"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jay-obernolte--ca-2019-ab-2759--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jay-obernolte",
+  "action": "authored",
+  "bill": "ca-2019-ab-2759",
+  "cycle": 2020,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "A.B. No. 2759—Obernolte.",
+      "locator": "PDF page 749, A.B. No. 2759"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

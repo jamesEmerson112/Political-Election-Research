@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1403",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-11-30",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "A.B. No. 1403—Obernolte—Military and overseas voters. (Chaptered − Chapter 797, Statutes of 2017.)",
+        "locator": "PDF page 326, A.B. No. 1403"
+      }
+    ]
+  },
+  "title": {
+    "value": "Military and overseas voters",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "A.B. No. 1403—Obernolte—Military and overseas voters. (Chaptered − Chapter 797, Statutes of 2017.)",
+        "locator": "PDF page 326, A.B. No. 1403"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

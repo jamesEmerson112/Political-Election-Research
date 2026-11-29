@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2198",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-08-24",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Aug. 24—Approved by the Governor. Aug. 24—Chaptered by Secretary of State − Chapter 186, Statutes of 2018.",
+        "locator": "PDF page 699, A.B. No. 2198"
+      }
+    ]
+  },
+  "title": {
+    "value": "State government (amend Section 11862 of the Government Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 11862 of the Government Code, relating to state government.",
+        "locator": "PDF page 699, A.B. No. 2198"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

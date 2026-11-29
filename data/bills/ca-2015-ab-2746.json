@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-2746",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-13",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 13—Approved by the Governor. Sep. 13—Chaptered by Secretary of State − Chapter 334, Statutes of 2016.",
+        "locator": "PDF page 1093, A.B. No. 2746"
+      }
+    ]
+  },
+  "title": {
+    "value": "The Public Utilities Commission (add Section 311.2 to the Public Utilities Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "An act to add Section 311.2 to the Public Utilities Code, relating to the Public Utilities Commission.",
+        "locator": "PDF page 1093, A.B. No. 2746"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

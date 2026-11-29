@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-359",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-03-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8567b54990",
+        "quote": "<actionDate>2025-03-24</actionDate> <actionTime>18:57:38</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 405 - 0 (Roll no. 72). (text: CR H1196)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-8567b54990",
+        "quote": "<actionDate>2025-03-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To amend the Energy Policy Act of 2005 to require reporting relating to certain cost-share requirements, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8567b54990",
+        "quote": "<titleType>Official Titles from EH (Engrossed in House) bill text</titleType> <titleTypeCode>259</titleTypeCode> <title>To amend the Energy Policy Act of 2005 to require reporting relating to certain cost-share requirements, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Cost-Share Accountability Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8567b54990",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Cost-Share Accountability Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

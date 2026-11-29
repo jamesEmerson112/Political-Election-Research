@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2535",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-17",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Sep. 17—Approved by the Governor. Sep. 17—Chaptered by Secretary of State − Chapter 435, Statutes of 2018.",
+        "locator": "PDF page 900, A.B. No. 2535"
+      }
+    ]
+  },
+  "title": {
+    "value": "Toll violations (amend Section 40254 of the Vehicle Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 40254 of the Vehicle Code, relating to toll violations.",
+        "locator": "PDF page 900, A.B. No. 2535"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

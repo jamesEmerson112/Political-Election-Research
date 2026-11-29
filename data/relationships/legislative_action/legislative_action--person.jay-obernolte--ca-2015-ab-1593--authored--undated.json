@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jay-obernolte--ca-2015-ab-1593--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jay-obernolte",
+  "action": "authored",
+  "bill": "ca-2015-ab-1593",
+  "cycle": 2016,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1593—Obernolte and Alejo (Coauthors: Travis Allen, Baker, Chang, Chávez, Gallagher, Cristina Garcia, Hadley, Kim, Lackey, Linder, Mayes, Mullin, Patterson, Wagner, and Wilk) (Coauthors: Senators Anderson, Bates, Cannella, Fuller, Leno, Morrell, Runner, and Vidak)",
+      "locator": "PDF page 418, A.B. No. 1593"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Joint authors: Obernolte and Alejo."
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2595",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-26",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Sep. 26—Approved by the Governor. Sep. 26—Chaptered by Secretary of State − Chapter 766, Statutes of 2018.",
+        "locator": "PDF page 934, A.B. No. 2595"
+      }
+    ]
+  },
+  "title": {
+    "value": "Wards (amend Section 731 of the Welfare and Institutions Code)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "An act to amend Section 731 of the Welfare and Institutions Code, relating to wards.",
+        "locator": "PDF page 934, A.B. No. 2595"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

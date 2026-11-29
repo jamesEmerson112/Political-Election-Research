@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-250",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-11-30",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 250—Obernolte—Telehealth: marriage and family therapist interns and trainees. (Chaptered − Chapter 50, Statutes of 2015.)",
+        "locator": "PDF page 101, A.B. No. 250"
+      }
+    ]
+  },
+  "title": {
+    "value": "Telehealth: marriage and family therapist interns and trainees",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 250—Obernolte—Telehealth: marriage and family therapist interns and trainees. (Chaptered − Chapter 50, Statutes of 2015.)",
+        "locator": "PDF page 101, A.B. No. 250"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

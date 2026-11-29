@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2019-ab-2920",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-09-28",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "Sep. 28—Approved by the Governor. Sep. 28—Chaptered by Secretary of State − Chapter 222, Statutes of 2020.",
+        "locator": "PDF page 791, A.B. No. 2920"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Hazardous waste (amends Health and Safety Code Section 25160.2)",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+        "quote": "An act to amend Section 25160.2 of the Health and Safety Code, relating to hazardous waste.",
+        "locator": "PDF page 791, A.B. No. 2920"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
