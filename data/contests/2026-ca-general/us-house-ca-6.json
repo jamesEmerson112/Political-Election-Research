@@ -51,5 +51,39 @@
   "district": 6,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:richard-pan",
+        "votes": 164074
+      },
+      {
+        "person": "person:kevin-kiley",
+        "votes": 114569
+      }
+    ],
+    "winners": [
+      "person:richard-pan"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-44e0706b0e",
+        "quote": "\"Reporting\": \"100% (309 of 309) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-44e0706b0e",
+        "quote": "\"Name\": \"Richard Pan\", \"Party\": \"Dem\", \"Votes\": \"164,074\", \"Percent\": \"58.9\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-44e0706b0e",
+        "quote": "\"Name\": \"Kevin Kiley\", \"Party\": \"NPP\", \"Votes\": \"114,569\", \"Percent\": \"41.1\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
