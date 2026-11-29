@@ -3,6 +3,23 @@
   "id": "zoe-lofgren",
   "name": "Zoe Lofgren",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Zoe Lofgren Democratic",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 18"
+        },
+        {
+          "source": "src:clerk-house-gov-31e5346f82",
+          "quote": "California (CA) – 18th, Democrat",
+          "locator": "Member profile header"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA16049",
@@ -17,5 +34,5 @@
     "official_site": "https://lofgren.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
