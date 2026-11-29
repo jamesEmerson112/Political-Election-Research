@@ -107,6 +107,20 @@
           "locator": "Form 2, line 4 (party affiliation)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Redding",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-17302aecb8",
+          "quote": "Littau, Robin, , , Redding 96049",
+          "locator": "Form 2, line 1 (candidate name and address; street address not recorded)"
+        },
+        {
+          "source": "src:anewscafe-com-2db626698c",
+          "quote": "After that, I lived in Sacramento for 15 years, then moved to this beautiful City of Redding 8 years ago with my four children, to plant roots and make this our home."
+        }
+      ]
     }
   },
   "ids": [
