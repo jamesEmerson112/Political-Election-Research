@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-82",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-01-05",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7a20b6bbe2",
+        "quote": "<latestAction> <actionDate>2025-01-05</actionDate> <text>Became Public Law No: 118-273.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend title II of the Social Security Act to repeal the Government pension offset and windfall elimination provisions.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7a20b6bbe2",
+        "quote": "<title>To amend title II of the Social Security Act to repeal the Government pension offset and windfall elimination provisions.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Social Security Fairness Act of 2023",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7a20b6bbe2",
+        "quote": "<titleType>Short Titles from ENR (Enrolled) bill text</titleType> <titleTypeCode>147</titleTypeCode> <title>Social Security Fairness Act of 2023</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

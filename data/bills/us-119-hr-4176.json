@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4176",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-06-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1f6e2c3efd",
+        "quote": "<latestAction> <actionDate>2025-06-27</actionDate> <text>Referred to the Subcommittee on Border Security and Enforcement.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To amend the Homeland Security Act of 2002 to require law enforcement officers and agents of the Department of Homeland Security engaged in border security or immigration enforcement to display or wear certain insignia and provide identification, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1f6e2c3efd",
+        "quote": "<title>To amend the Homeland Security Act of 2002 to require law enforcement officers and agents of the Department of Homeland Security engaged in border security or immigration enforcement to display or wear certain insignia and provide identification, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "No Secret Police Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-1f6e2c3efd",
+        "quote": "<titleType>Short Title(s) as Introduced</titleType> <titleTypeCode>101</titleTypeCode> <title>No Secret Police Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

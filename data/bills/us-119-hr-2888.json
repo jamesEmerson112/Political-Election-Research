@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-2888",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-04-10",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5e666a823d",
+        "quote": "<latestAction> <actionDate>2025-04-10</actionDate> <text>Referred to the Committee on Ways and Means, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To terminate certain tariffs imposed pursuant to emergency authorities and require congressional approval for the imposition of similar tariffs, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5e666a823d",
+        "quote": "<title>To terminate certain tariffs imposed pursuant to emergency authorities and require congressional approval for the imposition of similar tariffs, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Stopping a Rogue President on Trade Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5e666a823d",
+        "quote": "<titleType>Short Title(s) as Introduced</titleType> <titleTypeCode>101</titleTypeCode> <title>Stopping a Rogue President on Trade Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

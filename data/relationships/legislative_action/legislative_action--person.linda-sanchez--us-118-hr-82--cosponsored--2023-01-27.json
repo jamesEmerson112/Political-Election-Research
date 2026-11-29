@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.linda-sanchez--us-118-hr-82--cosponsored--2023-01-27",
+  "type": "legislative_action",
+  "person": "person:linda-sanchez",
+  "action": "cosponsored",
+  "bill": "us-118-hr-82",
+  "cycle": 2026,
+  "date": "2023-01-27",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-7a20b6bbe2",
+      "quote": "<bioguideId>S001156</bioguideId> <fullName>Rep. Sánchez, Linda T. [D-CA-38]</fullName> <firstName>Linda</firstName> <lastName>Sánchez</lastName> <party>D</party> <state>CA</state> <middleName>T.</middleName> <district>38</district> <sponsorshipDate>2023-01-27</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cosponsor; the bill's sponsor is Rep. Garret Graves (R-LA-6). It became Public Law 118-273 on January 5, 2025 (see the bill record)."
+}

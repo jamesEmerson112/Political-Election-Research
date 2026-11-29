@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.linda-sanchez--us-119-hr-2888--sponsored--2025-04-10",
+  "type": "legislative_action",
+  "person": "person:linda-sanchez",
+  "action": "sponsored",
+  "bill": "us-119-hr-2888",
+  "cycle": 2026,
+  "date": "2025-04-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-5e666a823d",
+      "quote": "<sponsors> <item> <bioguideId>S001156</bioguideId> <fullName>Rep. Sánchez, Linda T. [D-CA-38]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-5e666a823d",
+      "quote": "<introducedDate>2025-04-10</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-db17a4d136",
+      "quote": "Tariff: terminate certain tariffs imposed pursuant to emergency authorities and require congressional approval for imposition of similar tariffs (see H.R. 2888), H1599 [10AP]",
+      "locator": "Bills and resolutions introduced"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

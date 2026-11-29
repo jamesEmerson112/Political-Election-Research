@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.linda-sanchez--us-119-hr-3501--sponsored--2025-05-19",
+  "type": "legislative_action",
+  "person": "person:linda-sanchez",
+  "action": "sponsored",
+  "bill": "us-119-hr-3501",
+  "cycle": 2026,
+  "date": "2025-05-19",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-5ade9f9b4b",
+      "quote": "<sponsors> <item> <bioguideId>S001156</bioguideId> <fullName>Rep. Sánchez, Linda T. [D-CA-38]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-5ade9f9b4b",
+      "quote": "<introducedDate>2025-05-19</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-db17a4d136",
+      "quote": "Medicare: provide for certain cognitive impairment detection in annual wellness visit and initial preventive physical examination (see H.R. 3501), H2146 [19MY]",
+      "locator": "Bills and resolutions introduced"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

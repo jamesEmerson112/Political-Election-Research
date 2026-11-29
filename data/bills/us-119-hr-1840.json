@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1840",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-03-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6e1d3e294e",
+        "quote": "<latestAction> <actionDate>2025-03-04</actionDate> <text>Referred to the House Committee on Ways and Means.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To provide for phase-out of de minimis treatment under the Tariff Act of 1930, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6e1d3e294e",
+        "quote": "<title>To provide for phase-out of de minimis treatment under the Tariff Act of 1930, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Closing the De Minimis Loophole Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6e1d3e294e",
+        "quote": "<titleType>Short Title(s) as Introduced</titleType> <titleTypeCode>101</titleTypeCode> <title>Closing the De Minimis Loophole Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

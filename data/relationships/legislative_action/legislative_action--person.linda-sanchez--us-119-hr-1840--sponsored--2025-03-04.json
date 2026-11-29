@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.linda-sanchez--us-119-hr-1840--sponsored--2025-03-04",
+  "type": "legislative_action",
+  "person": "person:linda-sanchez",
+  "action": "sponsored",
+  "bill": "us-119-hr-1840",
+  "cycle": 2026,
+  "date": "2025-03-04",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-6e1d3e294e",
+      "quote": "<sponsors> <item> <bioguideId>S001156</bioguideId> <fullName>Rep. Sánchez, Linda T. [D-CA-38]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-6e1d3e294e",
+      "quote": "<introducedDate>2025-03-04</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:govinfo-gov-db17a4d136",
+      "quote": "Foreign trade: phase-out de minimis treatment of low-value shipments entering U.S. (see H.R. 1840), H975 [4MR]",
+      "locator": "Bills and resolutions introduced"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

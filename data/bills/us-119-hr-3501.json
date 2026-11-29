@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3501",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-05-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ade9f9b4b",
+        "quote": "<latestAction> <actionDate>2025-05-19</actionDate> <text>Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text> </latestAction>",
+        "locator": "latestAction (bill status file updated 2026-10-20)"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "Would provide for cognitive impairment detection in the Medicare annual wellness visit and initial preventive physical examination.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ade9f9b4b",
+        "quote": "<title>To amend title XVIII of the Social Security Act to provide for certain cognitive impairment detection in the Medicare annual wellness visit and initial preventive physical examination.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "To amend title XVIII of the Social Security Act to provide for certain cognitive impairment detection in the Medicare annual wellness visit and initial preventive physical examination.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ade9f9b4b",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>To amend title XVIII of the Social Security Act to provide for certain cognitive impairment detection in the Medicare annual wellness visit and initial preventive physical examination.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
