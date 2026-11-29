@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:scott-alan-meyers",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Scott Alan Meyers: offices held",
+        "where": "U.S. House Clerk candidate financial disclosure, Filing ID 10076579, Schedule E (positions): lists only 'Owner Law Offices of Scott A. Meyers'; no public office"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Alan Meyers",
+        "where": "California Secretary of State, Certified List of Candidates, Nov. 3, 2026 general, U.S. Representative District 30 (ballot designation 'Small Business Owner')"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Meyers",
+        "where": "JNS, 2026-03-13, 'California Republicans strategize to limit antisemitic influence in key congressional race' (describes him as an attorney recruited by the California Republican Party; no office held)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Alan Meyers",
+        "where": "The Signal (signalscv.com), May 2026 California Primary Preview, 30th District (lists him as 'a small business owner (R)'; only Friedman answered the paper's questions)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Meyers",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Scott%20Meyers): no article about this candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Alan Meyers on CA-30",
+        "where": "The John Phillips Show episode page on omny.fm, published Aug. 7, 2026 (audio; the show's description names crime and homelessness as topics, no proposals in the candidate's own words in text)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign website",
+        "where": "No campaign website found (an earlier profile pass's web searches found none; web search unavailable in this pass); ballotpedia.org blocked (HTTP 403)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislation, programs or budgets",
+        "where": "No elected or appointed public office found in the sources above, so no government outcomes to record"
+      }
+    ]
+  }
+}
