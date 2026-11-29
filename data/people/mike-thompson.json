@@ -44,6 +44,82 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 4th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 4th District for the 118th Congress on\nNovember 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography"
+            },
+            {
+              "source": "src:clerk-house-gov-035db87f08",
+              "quote": "California (CA) – 4th, Democrat",
+              "locator": "Member profile header for Mike Thompson"
+            },
+            {
+              "source": "src:mikethompson-house-gov-2510543e74",
+              "quote": "Rep. Mike Thompson represents California’s 4th Congressional District",
+              "locator": "Biography page, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 5th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 5th District for the 113th Congress on November 6, 2012;",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography (he was later elected to the 4th District)"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "1998-11-03",
+          "jurisdiction": "California's 1st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 1st District for the 106th Congress on November 3, 1998;",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography (he was later elected to the 5th and 4th Districts)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "1998",
+          "jurisdiction": "California's 2nd State Senate District",
+          "office_ref": "office:california-state-senator",
+          "start": "1990",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Senate, 1990–98",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography"
+            },
+            {
+              "source": "src:mikethompson-house-gov-2510543e74",
+              "quote": "Thompson was elected to the California State Senate, where he represented the 2nd District and chaired the Budget Committee.",
+              "locator": "Biography page, fifth paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
