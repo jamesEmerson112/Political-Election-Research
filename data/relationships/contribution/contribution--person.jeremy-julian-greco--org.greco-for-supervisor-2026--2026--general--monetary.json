@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.jeremy-julian-greco--org.greco-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:jeremy-julian-greco",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 15000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:greco-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-b21da57f36",
+      "locator": "Form 460 Schedule A, transaction 5VviGSWiUNK3 (2026-06-21, $150.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"Jeremy Greco\" (no occupation or employer given) on the candidate's own committee's filing."
+}
