@@ -1,6 +1,85 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:nanette-diaz-barragan",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "congressional-hispanic-caucus-staff-departures-2023",
+        "date": "2023-02",
+        "resolution": {
+          "date": "2023-02",
+          "summary": "A syndicated report on Yahoo News, citing three people familiar with the situation, said she was staying on as caucus chair after House Democratic leaders including Pete Aguilar worked to cool tensions within the caucus.",
+          "citations": [
+            {
+              "source": "src:yahoo-com-dd0c226bf0",
+              "quote": "Rep. Nanette Barragán is staying on as Hispanic Caucus chair after leaders like No. 3 House Democrat Pete Aguilar worked to cool temperatures within the bloc over the ouster of a top staffer, according to three people familiar with the situation."
+            }
+          ]
+        },
+        "response": {
+          "date": "2023-02",
+          "summary": "In a statement her spokesman sent to CBS News, and that she gave The Hill, she said Usyk was no longer with the caucus and that she does not comment on confidential personnel matters; she later told Semafor the staff move was made in collaboration with the rest of the caucus and had not diminished its operations.",
+          "citations": [
+            {
+              "source": "src:cbsnews-com-2ae0244487",
+              "quote": "Barragán did not reply to text messages sent by CBS News seeking comment, but in a statement emailed by her spokesman, she said, \"Jacky is no longer with the CHC. We wish her well in her future endeavors. We do not comment on internal confidential personnel matters.\""
+            },
+            {
+              "source": "src:thehill-com-a5f9dd536f",
+              "quote": "“Jacky is no longer with the CHC. We wish her well in her future endeavors. We do not comment on internal confidential personnel matters,” Barragán told The Hill."
+            },
+            {
+              "source": "src:semafor-com-e0874bb790",
+              "quote": "Asked about their concerns, Barragán told Semafor that the staff move was “made in collaboration” with the rest of the CHC and had not diminished their operations."
+            }
+          ]
+        },
+        "summary": "CBS News and The Hill reported in February 2023 that, weeks after she became Congressional Hispanic Caucus chair, she fired its executive director, Jacky Usyk, leaving the caucus with no political staff; CBS News reported that some members were considering ousting her as chair. The Hill cited LegiStorm data ranking her personal office's staff turnover third highest in the House from 2001 to 2021.",
+        "title": "Dismissal of the Congressional Hispanic Caucus executive director and staff departures (2023)",
+        "citations": [
+          {
+            "source": "src:cbsnews-com-2ae0244487",
+            "quote": "Some members of the Congressional Hispanic Caucus (CHC) are considering ousting Rep. Nanette Barragán, Democrat of California, as their leader after she fired the group's executive director on Thursday, multiple people familiar with the situation tell CBS News."
+          },
+          {
+            "source": "src:cbsnews-com-2ae0244487",
+            "quote": "Several of those lawmakers and senior staff for CHC members raised concerns about Barragan's ability to lead the caucus on Thursday, hours after she fired the caucus's executive director, Jacky Usyk, who had been on the job for less than three weeks."
+          },
+          {
+            "source": "src:thehill-com-a5f9dd536f",
+            "quote": "The Congressional Hispanic Caucus (CHC) has no political staffers on the active payroll after Chairwoman Rep. Nanette Diaz Barragán (D-Calif.) fired Executive Director Jacky Usyk on Thursday."
+          },
+          {
+            "source": "src:thehill-com-a5f9dd536f",
+            "quote": "According to Legistorm, a website that tracks Congressional staff, Barragán’s personal office had the third highest turnover rate of any House office from 2001 to 2021."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Nanette Barragán\" controversy ethics complaint staff report: the 2023 Hispanic Caucus staff departures; no House Ethics Committee matter naming her found in the results",
+        "where": "web search (controversy, ethics complaint, staff, lawsuit)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Hispanic Caucus executive director firing, response and outcome",
+        "where": "CBS News (2023-02-09), The Hill, Semafor (2023-02-23), Yahoo News syndicated report (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (403 bot check); not used",
+        "where": "m.washingtontimes.com 2023-02-13 article"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (403) from the research environment",
+        "where": "ballotpedia.org, congress.gov"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
