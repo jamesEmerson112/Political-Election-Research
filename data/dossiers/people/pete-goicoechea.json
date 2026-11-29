@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:pete-goicoechea",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "campaign website",
+        "where": "The Nevada Independent 2026 primary and general Board of Regents voter guides: no campaign website listed for Goicoechea; web search for a campaign site or social page found none"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals, plans, priorities as regent",
+        "where": "The Nevada Independent issues preview (2026-09-22): answers on the tuition increase, the IDEA committee, collective bargaining and PEBP are views on past decisions and state programs, not proposals he says he will pursue"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals",
+        "where": "Nevada Current District 8 preview (2026-09-28): says he does not have a strong online campaign presence; no proposals reported"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate questionnaire",
+        "where": "Sierra Nevada Ally (sierranevadaally.org/profile/pete-goicoechea/): HTTP 403, could not be read"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Goicoechea",
+        "where": "NSHE regent page and Board of Regents minutes, January 23, 2026 (official actions, recorded in the track record, not campaign promises)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
