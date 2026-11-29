@@ -75,6 +75,52 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "biography: birth, education, offices, residence",
+          "where": "campaign site voteforhouston.com: home page, /me (Meet Houston Brignano), /why, /ca36 and /solutions (every page in the site's sitemap.xml except /events, /observer and /privacy)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Houston Brignano",
+          "where": "iVoterGuide candidate profile, 2026 general (Education, Work & Military, Political offices held: each 'Candidate did not provide')"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Brignano, Houston (H6CA36208)",
+          "where": "FEC Form 2 statement of candidacy, image 202511069792579354"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Houston Brignano",
+          "where": "Secretary of State certified list of candidates, 2026 general (ballot designation 'Technology Executive' only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Brignano",
+          "where": "Daily Bruin, 2026-05-28 (candidates for the 36th district: Brignano did not respond), 2026-06-08 (primary results) and 2026-11-03 (general results)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Houston Brignano\" Marine Iraq Lomita OR Torrance OR \"Redondo Beach\" congress",
+          "where": "web search (news); results were an aggregator profile and unrelated Congressional Record pages; ballotpedia.org blocked (403)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Brignano\" Republican Ted Lieu challenger 2026 Daily Breeze OR Easy Reader",
+          "where": "web search (news); Daily Bruin articles and an Easy Reader page that does not name him; ballotpedia.org blocked (403)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "school, degree",
+          "where": "voteforhouston.com/me says only that he joined the Marine Corps 'right out of high school'; no school or degree named"
+        }
+      ]
+    },
     "occupation": {
       "value": "Technology Executive",
       "citations": [
