@@ -53,6 +53,26 @@
           "locator": "Member profile header"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Irvine",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "DAVE MIN, Democrat, of Irvine, CA;",
+          "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49)"
+        },
+        {
+          "source": "src:clerk-house-gov-e0efad87e0",
+          "quote": "Hometown: Irvine",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:min-house-gov-0ac9f5673d",
+          "quote": "who lives in Irvine with his wife Jane and their three children",
+          "locator": "About page, paragraph 2"
+        }
+      ]
     }
   },
   "ids": [],
