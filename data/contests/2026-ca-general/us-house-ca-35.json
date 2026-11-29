@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-35",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 35",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:norma-j-torres",
+      "ballot_designation": "U.S. Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 35\nNorma J. Torres Democratic\nU.S. Representative",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 35"
+        },
+        {
+          "source": "src:clerk-house-gov-24c59a2c45",
+          "quote": "California (CA) – 35th, Democrat",
+          "locator": "Member profile header for Norma J. Torres"
+        }
+      ]
+    },
+    {
+      "person": "person:mike-cargile",
+      "ballot_designation": "Small Businessman",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mike Cargile Republican\nSmall Businessman",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 35"
+        },
+        {
+          "source": "src:clerk-house-gov-24c59a2c45",
+          "quote": "California (CA) – 35th, Democrat",
+          "locator": "Member profile header: the current holder of California's 35th district seat is Norma J. Torres, another person"
+        }
+      ]
+    }
+  ],
+  "district": 35,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
