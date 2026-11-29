@@ -46,5 +46,39 @@
   "district": 13,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:adam-gray",
+        "votes": 110114
+      },
+      {
+        "person": "person:kevin-lincoln",
+        "votes": 65105
+      }
+    ],
+    "winners": [
+      "person:adam-gray"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-ec8b8c6a0d",
+        "quote": "\"Reporting\": \"100% (974 of 974) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-ec8b8c6a0d",
+        "quote": "\"Name\": \"Adam Gray\", \"Party\": \"Dem\", \"Votes\": \"110,114\", \"Percent\": \"62.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-ec8b8c6a0d",
+        "quote": "\"Name\": \"Kevin Lincoln\", \"Party\": \"Rep\", \"Votes\": \"65,105\", \"Percent\": \"37.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
