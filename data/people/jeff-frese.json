@@ -3,6 +3,18 @@
   "id": "jeff-frese",
   "name": "Jeff Frese",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jeff Frese Republican",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 10 (party preference)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA10187",
@@ -13,5 +25,5 @@
     "campaign_site": "https://freseforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
