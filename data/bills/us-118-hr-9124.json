@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-9124",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-01-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bddf38dbda",
+        "quote": "<latestAction> <actionDate>2025-01-04</actionDate> <text>Became Public Law No: 118-259.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "To name the Department of Veterans Affairs community-based outpatient clinic in Auburn, California, as the \"Louis A. Conter VA Clinic\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bddf38dbda",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To name the Department of Veterans Affairs community-based outpatient clinic in Auburn, California, as the \"Louis A. Conter VA Clinic\".</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

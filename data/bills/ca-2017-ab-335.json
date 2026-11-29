@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-335",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-10-06",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "335 523 Kiley . . . . . . . . . . . . . . . Parole: placement at release. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 6, 2017",
+        "locator": "PDF page 1448, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Parole: placement at release",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "335 523 Kiley . . . . . . . . . . . . . . . Parole: placement at release. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 6, 2017",
+        "locator": "PDF page 1448, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

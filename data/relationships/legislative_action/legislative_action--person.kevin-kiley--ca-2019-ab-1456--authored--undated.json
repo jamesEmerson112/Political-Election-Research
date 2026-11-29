@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kevin-kiley--ca-2019-ab-1456--authored--undated",
+  "type": "legislative_action",
+  "person": "person:kevin-kiley",
+  "action": "authored",
+  "bill": "ca-2019-ab-1456",
+  "cycle": 2020,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "A.B. No. 1456—Kiley—State highways: Route 193: relinquishment. (Chaptered − Chapter 629, Statutes of 2019.)",
+      "locator": "PDF page 362, history entry for A.B. No. 1456 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-25cc8c492a",
+      "quote": "1456 629 Kiley . . . . . . . . . . . . . . . State highways: Route 193: relinquishment. . . . . . . . . . . . . . . . . . . Oct. 8, 2019",
+      "locator": "PDF page 1017, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

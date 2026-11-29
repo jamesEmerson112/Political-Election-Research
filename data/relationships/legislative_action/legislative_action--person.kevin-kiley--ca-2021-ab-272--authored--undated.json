@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kevin-kiley--ca-2021-ab-272--authored--undated",
+  "type": "legislative_action",
+  "person": "person:kevin-kiley",
+  "action": "authored",
+  "bill": "ca-2021-ab-272",
+  "cycle": 2022,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-4b62f60924",
+      "quote": "A.B. No. 272—Kiley—Enrollment agreements. (Chaptered − Chapter 146, Statutes of 2021.)",
+      "locator": "PDF page 137, history entry for A.B. No. 272 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-4b62f60924",
+      "quote": "272 146 Kiley . . . . . . . . . . . . . . . Enrollment agreements. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Aug. 31, 2021",
+      "locator": "PDF page 1386, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

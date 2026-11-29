@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-2128",
+  "status": {
+    "value": "enacted",
+    "as_of": "2018-09-27",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2128 816 Kiley . . . . . . . . . . . . . . . School employees: dismissal or suspension: hearings: evidence. . . Sep. 27, 2018",
+        "locator": "PDF page 1466, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "Sep. 27—Chaptered by Secretary of State − Chapter 816, Statutes of 2018.",
+        "locator": "PDF page 657, history of A.B. No. 2128"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "School employees: dismissal or suspension: hearings: evidence",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "2128 816 Kiley . . . . . . . . . . . . . . . School employees: dismissal or suspension: hearings: evidence. . . Sep. 27, 2018",
+        "locator": "PDF page 1466, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2017-ab-1354",
+  "status": {
+    "value": "enacted",
+    "as_of": "2017-07-24",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1354 130 Kiley . . . . . . . . . . . . . . . Pupil instruction: repeal of programs. . . . . . . . . . . . . . . . . . . . . . . . Jul. 24, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Pupil instruction: repeal of programs",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+        "quote": "1354 130 Kiley . . . . . . . . . . . . . . . Pupil instruction: repeal of programs. . . . . . . . . . . . . . . . . . . . . . . . Jul. 24, 2017",
+        "locator": "PDF page 1456, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

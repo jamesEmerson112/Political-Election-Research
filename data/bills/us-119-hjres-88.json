@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hjres-88",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-06-12",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-05eebcefd4",
+        "quote": "<latestAction> <actionDate>2025-06-12</actionDate> <text>Became Public Law No: 119-16.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-05eebcefd4",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

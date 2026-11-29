@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kevin-kiley--ca-2017-ab-2128--authored--undated",
+  "type": "legislative_action",
+  "person": "person:kevin-kiley",
+  "action": "authored",
+  "bill": "ca-2017-ab-2128",
+  "cycle": 2018,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "A.B. No. 2128—Kiley (Coauthor: Baker).",
+      "locator": "PDF page 657, history entry for A.B. No. 2128 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-1d54eb9105",
+      "quote": "2128 816 Kiley . . . . . . . . . . . . . . . School employees: dismissal or suspension: hearings: evidence. . . Sep. 27, 2018",
+      "locator": "PDF page 1466, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

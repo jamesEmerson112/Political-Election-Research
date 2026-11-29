@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.kevin-kiley--us-118-hr-9124--sponsored--2024-07-24",
+  "type": "legislative_action",
+  "person": "person:kevin-kiley",
+  "action": "sponsored",
+  "bill": "us-118-hr-9124",
+  "cycle": 2024,
+  "date": "2024-07-24",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-bddf38dbda",
+      "quote": "<sponsors> <item> <bioguideId>K000401</bioguideId> <fullName>Rep. Kiley, Kevin [R-CA-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-bddf38dbda",
+      "quote": "<introducedDate>2024-07-24</introducedDate>",
+      "locator": "introducedDate"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
