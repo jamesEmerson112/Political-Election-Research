@@ -59,6 +59,84 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 39th Congressional District (41st District, 2013–2023)",
+          "office_ref": "office:us-representative-california",
+          "start": "2013-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 41st District for the 113th Con-\ngress on November 6, 2012; reelected to each succeeding Congress; elected to the 39th District\nfor the 118th Congress on November 8, 2022; reelected to the 119th Congress on November\n5, 2024.",
+              "locator": "PDF page 46 (directory page 35), California, Thirty-Ninth District, Mark Takano biography"
+            },
+            {
+              "source": "src:history-house-gov-1110ca4f2f",
+              "quote": "elected as a Democrat to the One Hundred Thirteenth and to the six succeeding Congresses (January 3, 2013-present)",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:clerk-house-gov-686a855c4c",
+              "quote": "California (CA) – 39th, Democrat",
+              "locator": "Member profile header for Mark Takano"
+            }
+          ]
+        },
+        {
+          "office": "Ranking Member, House Committee on Veterans' Affairs",
+          "current": true,
+          "citations": [
+            {
+              "source": "src:takano-house-gov-a019bff294",
+              "quote": "He serves as Ranking Member of the House Committee on Veterans’ Affairs",
+              "locator": "About Mark biography"
+            }
+          ]
+        },
+        {
+          "office": "Chair, House Committee on Veterans' Affairs",
+          "current": false,
+          "end": "2023",
+          "start": "2019",
+          "citations": [
+            {
+              "source": "src:history-house-gov-1110ca4f2f",
+              "quote": "chair, Committee on Veterans' Affairs (One Hundred Sixteenth and One Hundred Seventeenth Congresses)",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:takano-house-gov-a019bff294",
+              "quote": "As former Chairman of the House Committee on Veterans’ Affairs",
+              "locator": "About Mark biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Riverside Community College District Board of Trustees",
+          "end": "2012",
+          "first_elected": "1990",
+          "jurisdiction": "Riverside Community College District",
+          "start": "1990",
+          "citations": [
+            {
+              "source": "src:history-house-gov-1110ca4f2f",
+              "quote": "member of the Riverside Community College district board of trustees, 1990-2012",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:takano-house-gov-a019bff294",
+              "quote": "In 1990, Mark was elected to the Riverside Community College District’s Board of Trustees.",
+              "locator": "About Mark biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
