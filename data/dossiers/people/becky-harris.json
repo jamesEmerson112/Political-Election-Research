@@ -1,6 +1,63 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:becky-harris",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "county-land-acquisition-for-attainable-homes",
+        "as_of": "2026-11-29",
+        "summary": "KTNV reported she said the county needs to acquire available land at reasonable costs to build attainable homes.",
+        "title": "County acquisition of land for attainable homes",
+        "citations": [
+          {
+            "source": "src:ktnv-com-c0fc6a05a1",
+            "quote": "She also said the county needs to acquire available land at reasonable costs to build attainable homes."
+          }
+        ]
+      },
+      {
+        "id": "rental-housing-with-on-site-job-training",
+        "as_of": "2026-11-29",
+        "summary": "KTNV reported she favors an apartment-style development with affordable rents, job training and on-site job placement services, from which residents could later move into homes of their own.",
+        "title": "Affordable rental development with on-site job training and placement",
+        "citations": [
+          {
+            "source": "src:ktnv-com-c0fc6a05a1",
+            "quote": "For example, she favors an apartment-style development where people could rent at affordable rates while also undergoing job training, with job placement services on site."
+          }
+        ]
+      },
+      {
+        "id": "data-center-siting-with-buffers",
+        "as_of": "2026-11-29",
+        "summary": "KTNV reported she would work to limit data centers' impact on neighborhoods through location, buffers and transitions, and does not support a moratorium.",
+        "title": "Data center siting with buffers and transitions, without a moratorium",
+        "citations": [
+          {
+            "source": "src:ktnv-com-c0fc6a05a1",
+            "quote": "Harris says she'd work to make sure data centers have as little impact on neighborhoods as possible, but says she doesn't believe in a moratorium."
+          },
+          {
+            "source": "src:ktnv-com-c0fc6a05a1",
+            "quote": "if you can find the right location, and then you can put in the right buffers and transitions, you're able to put those kinds of uses."
+          }
+        ]
+      },
+      {
+        "id": "working-with-developers-on-affordable-housing",
+        "as_of": "2026-11-29",
+        "summary": "Nevada Current reported that, rather than requiring developers to include an affordable housing component, she favors working with developers to see where such projects make sense.",
+        "title": "Working with developers on affordable housing instead of a requirement",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-76d77dc3bd",
+            "quote": "Rather than requiring developers to include an affordable housing component in their communities, Harris said she favors working with developers to “see where those types of projects make sense.”"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
