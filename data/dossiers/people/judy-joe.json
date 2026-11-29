@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:judy-joe",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "KNPR site search (www.knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search): HTTP 410, not readable"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com): host blocked (HTTP 403) from this environment, not searched"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "The Nevada Independent, 2026-05-16 'Assessor, recorder, public administrator: Who's running in Clark County down-ballot races?', 2026-09-19 'These small Clark County offices do important things. Here's who's running for them.' and its 2026 Clark County voter guide (County Assessor section)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Judy Joe",
+        "where": "Clark County Legistar Web API, matters whose title contains the name (webapi.legistar.com/v1/clark/matters): no matters returned"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "offices held",
+        "where": "Nevada Legislature current Assembly and Senate member lists (www.leg.state.nv.us): not a member; this project's person record lists no offices held"
+      }
+    ]
+  }
+}
