@@ -42,6 +42,93 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 1st Congressional District",
+          "current": true,
+          "first_elected": "2026-06-02",
+          "jurisdiction": "California's 1st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2026-06-10",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a325fcbf51",
+              "quote": "elected as a Republican to the One Hundred Nineteenth Congress, by special election, to fill the vacancy caused by the death of United States Representative Doug LaMalfa (June 2, 2026-present).",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:gallagher-house-gov-396211438b",
+              "quote": "James was elected in June to the 119th Congress, by special election, to fill the vacancy caused by the death of CA District 1 Representative Doug LaMalfa."
+            },
+            {
+              "source": "src:shastascout-org-50f168471b",
+              "quote": "Gallagher, a former California Assembly member from Yuba City, was sworn in on June 10."
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Assembly (3rd Assembly District)",
+          "current": false,
+          "end": "2026-05",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2014-12",
+          "citations": [
+            {
+              "source": "src:gallagher-house-gov-396211438b",
+              "quote": "Prior to being elected to Congress, James served in the California State Assembly from December 2014 - May 2026, where he served as Assembly Minority Leader for 4 years."
+            },
+            {
+              "source": "src:history-house-gov-a325fcbf51",
+              "quote": "member of the California state assembly, 2014-2026, minority leader, 2022-2025;",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:electjamesgallagher-com-4528af0283",
+              "quote": "James Gallagher has represented California’s Third Assembly District since 2014 and served as Assembly Minority Leader from 2022-2025."
+            }
+          ]
+        },
+        {
+          "office": "Assembly Minority Leader, California State Assembly",
+          "current": false,
+          "end": "2025",
+          "jurisdiction": "California",
+          "start": "2022",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a325fcbf51",
+              "quote": "member of the California state assembly, 2014-2026, minority leader, 2022-2025;",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:electjamesgallagher-com-4528af0283",
+              "quote": "James Gallagher has represented California’s Third Assembly District since 2014 and served as Assembly Minority Leader from 2022-2025."
+            }
+          ]
+        },
+        {
+          "office": "Member of the Sutter County Board of Supervisors",
+          "current": false,
+          "end": "2014",
+          "jurisdiction": "Sutter County, California",
+          "start": "2009",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a325fcbf51",
+              "quote": "member of the Sutter County, Calif., board of supervisors, 2009-2014;",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:gallagher-house-gov-396211438b",
+              "quote": "Before being election to the State Assembly, he proudly served his community for 6 years as a member of the Sutter County Board of Supervisors."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
