@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:sydney-kamlager-dove",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "campaign issues or platform page",
+        "where": "kamlagerdove.com and www.kamlagerdove.com (no response), sydneykamlagerdove.com and www.sydneykamlagerdove.com (HTTP 502): no campaign site could be read"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues pages",
+        "where": "kamlager-dove.house.gov/issues/congress, /economy, /education, /energy, /health, /veterans (official office pages: no stated proposals, only links to press releases)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "About page",
+        "where": "kamlager-dove.house.gov/about (official biography; describes past work and the L.E.A.D. priorities Land, Economic Justice, Art, and Democracy, with no specific proposal)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kamlager-Dove",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts): no 2026 campaign platform coverage"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign platform",
+        "where": "web search unavailable (search budget used up); ballotpedia.org blocked"
+      }
+    ]
+  }
+}
