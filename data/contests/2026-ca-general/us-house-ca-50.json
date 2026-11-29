@@ -46,5 +46,39 @@
   "district": 50,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:scott-peters",
+        "votes": 198428
+      },
+      {
+        "person": "person:steve-cohen",
+        "votes": 112625
+      }
+    ],
+    "winners": [
+      "person:scott-peters"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-59c28a5522",
+        "quote": "\"Reporting\": \"100% (713 of 713) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-59c28a5522",
+        "quote": "\"Name\": \"Scott Peters\", \"Party\": \"Dem\", \"Votes\": \"198,428\", \"Percent\": \"63.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-59c28a5522",
+        "quote": "\"Name\": \"Steve Cohen\", \"Party\": \"Rep\", \"Votes\": \"112,625\", \"Percent\": \"36.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
