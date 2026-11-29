@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jim-desmond",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Jim Desmond\" (one result about a plane he bought from two donors, Oct. 18, 2026; the story says the sale does not appear to violate campaign finance or ethics rules; no second independent publisher or official record found, so not recorded)",
+        "where": "timesofsandiego.com (WordPress search, 50 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Jim Desmond\" (one result about his supervisor office's advertising spending, Oct. 19, 2026; no second independent publisher or official record found, so not recorded)",
+        "where": "voiceofsandiego.org (WordPress search, 50 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Jim Desmond\" (no ethics, court or audit matter reported)",
+        "where": "calmatters.org (WordPress search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Desmond\" (no ethics, audit or court finding about him)",
+        "where": "countynewscenter.com (County of San Diego news, WordPress search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements on any allegation (none found)",
+        "where": "campaign website (endorsements, issues, news pages)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available: the session's web search budget was used up",
+        "where": "web search"
+      }
+    ]
+  }
+}
