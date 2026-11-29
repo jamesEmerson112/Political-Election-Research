@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-fraternal-order-of-police--person.adam-gray--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:adam-gray",
+  "endorser": "org:california-fraternal-order-of-police",
+  "citations": [
+    {
+      "source": "src:adamgrayforcongress-com-305f5e8038",
+      "quote": "Congressman Adam Gray announced today that he secured the endorsement of the California Fraternal Order of Police (CAFOP) in his re-election campaign in California’s 13th Congressional District.",
+      "locator": "Press release \"ADAM GRAY SECURES ENDORSEMENT FROM CALIFORNIA FRATERNAL ORDER OF POLICE\" (listing excerpt)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

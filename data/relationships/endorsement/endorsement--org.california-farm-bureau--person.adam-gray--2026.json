@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-farm-bureau--person.adam-gray--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:adam-gray",
+  "endorser": "org:california-farm-bureau",
+  "citations": [
+    {
+      "source": "src:adamgrayforcongress-com-305f5e8038",
+      "quote": "Congressman Adam Gray announced receiving the endorsement of the California Farm Bureau in his re-election campaign for California’s 13th Congressional District.",
+      "locator": "Press release \"California Farm Bureau Endorses Adam Gray for Re-Election in CA-13\" (listing excerpt)"
+    },
+    {
+      "source": "src:calmatters-org-c52c5ad5f4",
+      "quote": "The California Farm Bureau, which rarely backs Democrats, endorsed him in April, citing his ability to work across party lines to deliver on water access and grants to improve farm technology.",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

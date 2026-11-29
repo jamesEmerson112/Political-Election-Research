@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.modesto-police-officers-association--person.adam-gray--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:adam-gray",
+  "endorser": "org:modesto-police-officers-association",
+  "citations": [
+    {
+      "source": "src:adamgrayforcongress-com-305f5e8038",
+      "quote": "Congressman Adam Gray today announced the endorsement of the Modesto Police Officers’ Association (MPOA) in his campaign for re-election to California’s 13th Congressional District.",
+      "locator": "Press release \"Modesto Police Officers' Association Endorses Congressman Adam Gray for Re-Election\" (listing excerpt)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

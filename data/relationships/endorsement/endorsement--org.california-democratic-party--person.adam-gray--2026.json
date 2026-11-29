@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.adam-gray--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-02",
+  "endorsee": "person:adam-gray",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 13 - Adam Gray",
+      "locator": "p. 1, U.S. Congress"
+    },
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "2026 General Election Endorsements & Ballot Measure Positions\nAugust 2, 2026",
+      "locator": "p. 1, heading"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
