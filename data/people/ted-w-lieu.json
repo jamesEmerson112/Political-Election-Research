@@ -26,6 +26,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "Stanford University",
+          "year": 1991,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., political science, Stanford University, Palo Alto, CA, 1991;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted would go on to attend Stanford for his undergraduate degrees in Computer Science and Political Science, and then Georgetown University, where he received his law degree magna cum laude after serving as Editor-in-Chief of the law review.",
+              "locator": "Meet Ted, paragraph on family and education"
+            }
+          ]
+        },
+        {
+          "degree": "B.S., computer science",
+          "institution": "Stanford University",
+          "year": 1991,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.S., computer science, Stanford University, Palo Alto, CA, 1991;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted would go on to attend Stanford for his undergraduate degrees in Computer Science and Political Science, and then Georgetown University, where he received his law degree magna cum laude after serving as Editor-in-Chief of the law review.",
+              "locator": "Meet Ted, paragraph on family and education"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Georgetown University Law Center",
+          "year": 1994,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Georgetown University Law Center, 1994;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted would go on to attend Stanford for his undergraduate degrees in Computer Science and Political Science, and then Georgetown University, where he received his law degree magna cum laude after serving as Editor-in-Chief of the law review.",
+              "locator": "Meet Ted, paragraph on family and education"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
