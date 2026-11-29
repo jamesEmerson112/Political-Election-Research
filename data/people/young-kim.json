@@ -3,6 +3,18 @@
   "id": "young-kim",
   "name": "Young Kim",
   "aliases": [],
+  "candidate_profile": {
+    "birth_date": {
+      "value": "1962-10-18",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "YOUNG KIM, Republican, of Anaheim Hills, CA; born in Incheon, South Korea, October\n18, 1962",
+          "locator": "PDF page 46 (directory page 35), California, Fortieth District, Young Kim biography"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H8CA39240",
@@ -18,5 +30,5 @@
     "official_site": "https://youngkim.house.gov"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
