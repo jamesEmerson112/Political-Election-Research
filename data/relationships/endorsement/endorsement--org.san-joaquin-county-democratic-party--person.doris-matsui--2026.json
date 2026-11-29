@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-joaquin-county-democratic-party--person.doris-matsui--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:doris-matsui",
+  "endorser": "org:san-joaquin-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:matsuiforcongress-com-6ec5c8bbe3",
+      "quote": "Sacramento County Democratic Party San Joaquin County Democratic Party",
+      "locator": "Democratic Party Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

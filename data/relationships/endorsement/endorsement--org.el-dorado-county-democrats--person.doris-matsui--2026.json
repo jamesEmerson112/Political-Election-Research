@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.el-dorado-county-democrats--person.doris-matsui--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:doris-matsui",
+  "endorser": "org:el-dorado-county-democrats",
+  "citations": [
+    {
+      "source": "src:matsuiforcongress-com-6ec5c8bbe3",
+      "quote": "Democratic Party Organizations California Democratic Party El Dorado County Democrats",
+      "locator": "Democratic Party Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
