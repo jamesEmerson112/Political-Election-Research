@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:maxine-waters",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "haiti-debt-relief-and-earthquake-recovery-act-of-2010",
+        "kind": "legislation",
+        "bill": "us-111-hr-4573",
+        "date": "2010-04-26",
+        "summary": "Sponsored H.R. 4573, introduced February 2, 2010, which urges the Secretary of the Treasury to direct the U.S. executive directors at the International Monetary Fund and other multilateral development institutions to seek cancellation of all remaining debts owed by Haiti to those institutions; it became Public Law 111-158 on April 26, 2010 (CRS summary). No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 4573 (111th Congress): Haiti Debt Relief and Earthquake Recovery Act of 2010",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-e41e47d4f3",
+            "quote": "<sponsors> <item> <bioguideId>W000187</bioguideId> <fullName>Rep. Waters, Maxine [D-CA-35]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-e41e47d4f3",
+            "quote": "<introducedDate>2010-02-02</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-e41e47d4f3",
+            "quote": "Amends the the International Financial Institutions Act to urge the Secretary of the Treasury to direct the U.S. Executive Director at the International Monetary Fund (IMF)",
+            "locator": "summaries, Public Law version"
+          },
+          {
+            "source": "src:govinfo-gov-e41e47d4f3",
+            "quote": "(1) cancellation of all remaining debts owed by Haiti to such institutions;",
+            "locator": "summaries, Public Law version"
+          },
+          {
+            "source": "src:govinfo-gov-e41e47d4f3",
+            "quote": "<actionDate>2010-04-26</actionDate> <text>Became Public Law No: 111-158.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "signed into law, passed House",
+        "where": "waters.house.gov 'Rep. Waters' Legislation' issue page and its archive pages (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Maxine Waters bill \"signed into law\" (lead to H.R. 4573, 111th Congress)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "became public law",
+        "where": "govinfo.gov bill status XML for H.R. 4573 (111th), H.R. 6241 and H.R. 6830 (119th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsored legislation lists (403, not searched)",
+        "where": "congress.gov and bioguide.congress.gov"
+      }
+    ]
+  }
+}
