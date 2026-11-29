@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.donald-trump--person.marty-odonnell--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-04-14",
+  "endorsee": "person:marty-odonnell",
+  "endorser": "person:donald-trump",
+  "citations": [
+    {
+      "source": "src:rollcall-com-0d8ec5972f",
+      "quote": "It is my Great Honor to endorse America First Patriot, Marty O'Donnell, who is running to represent the incredible people of Nevada’s 3rd Congressional District.",
+      "locator": "Truth Social post, April 14, 2026 @ 3:15 PM ET (repeated June 8, October 26 and November 3, 2026)"
+    },
+    {
+      "source": "src:rollcall-com-0d8ec5972f",
+      "quote": "These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP",
+      "locator": "Truth Social post, November 3, 2026 @ 8:35 AM ET (list includes \"Marty O'Donnell for U.S. Congress (NV-03)\")"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "President Donald Trump's own Truth Social posts, read in the Roll Call Factba.se archive because truthsocial.com is not reachable here."
+}
