@@ -54,6 +54,80 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "jurisdiction": "California's 22nd Congressional District (21st District, 2021-2023)",
+          "office_ref": "office:us-representative-california",
+          "start": "2021-01-03",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a18e46ea31",
+              "quote": "elected as a Republican to the One Hundred Seventeenth and to the two succeeding Congresses (January 3, 2021-present)",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:clerk-house-gov-36d4ebca7c",
+              "quote": "California (CA) – 22nd, Republican",
+              "locator": "Member profile header for David G. Valadao"
+            },
+            {
+              "source": "src:valadao-house-gov-783ce952b9",
+              "quote": "In 2020, Valadao was elected to return to Washington to serve in the House of Representatives. Due to redistricting, Rep. Valadao was reelected to serve his fifth term in the U.S. House of Representatives as the representative for California's 22nd Congressional District",
+              "locator": "Biography page"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 22nd District for the\n118th Congress on November 8, 2022",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Second District, David G. Valadao biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "end": "2019-01-03",
+          "first_elected": "2012",
+          "jurisdiction": "California's 21st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2013-01-03",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a18e46ea31",
+              "quote": "elected as a Republican to the One Hundred Thirteenth and to the two succeeding Congresses (January 3, 2013-January 3, 2019); was an unsuccessful candidate for reelection to the One Hundred Sixteenth Congress in 2018",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:valadao-house-gov-783ce952b9",
+              "quote": "In 2012, Valadao was elected to represent California’s 21st Congressional District",
+              "locator": "Biography page"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2012",
+          "first_elected": "2010",
+          "jurisdiction": "30th Assembly District",
+          "office_ref": "office:california-assembly-member",
+          "start": "2010",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a18e46ea31",
+              "quote": "member of the California state assembly, 2010-2012",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:valadao-house-gov-783ce952b9",
+              "quote": "In 2010, Valadao was elected to represent California’s 30th State Assembly District.",
+              "locator": "Biography page"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
