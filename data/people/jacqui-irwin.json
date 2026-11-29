@@ -86,6 +86,32 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Bachelor of Science in Systems Engineering",
+          "institution": "University of California, San Diego",
+          "citations": [
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "Assemblymember Irwin holds a Bachelor of Science in Systems Engineering from UC San Diego."
+            },
+            {
+              "source": "src:jacquiirwin-com-ee9a4d1716",
+              "quote": "Assemblymember Irwin holds a Bachelor of Science in Systems Engineering from UC San Diego."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "graduation year (not stated; justfacts.votesmart.org returned HTTP 403)",
+          "where": "irwin.asmdc.org/biography and jacquiirwin.com/about-jacqui"
+        }
+      ]
+    },
     "occupation": {
       "value": "California State Assemblymember",
       "citations": [
