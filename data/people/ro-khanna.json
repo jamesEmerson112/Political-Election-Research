@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "ro-khanna",
+  "name": "Ro Khanna",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H4CA12055",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.rokhanna.com/",
+    "official_site": "https://khanna.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
