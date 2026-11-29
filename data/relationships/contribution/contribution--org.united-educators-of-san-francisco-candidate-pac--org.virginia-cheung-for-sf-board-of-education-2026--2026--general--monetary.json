@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.united-educators-of-san-francisco-candidate-pac--org.virginia-cheung-for-sf-board-of-education-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:united-educators-of-san-francisco-candidate-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:virginia-cheung-for-sf-board-of-education-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a06ed2e5ad",
+      "locator": "Form 460 Schedule A: transaction BkDjMfGyaEO2 (2026-09-01, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing prints the donor's name as \"United Educators of San Francisco\"; its committee_id, 1311218, is the United Educators of San Francisco Candidate PAC in the DataSF filer registry (4c8t-ngau)."
+}
