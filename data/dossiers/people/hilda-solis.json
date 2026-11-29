@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:hilda-solis",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for the U.S. House (the page states general aims, e.g. to \"fight for the people and democracy in the Congress\", without specific proposals)",
+        "where": "hildasolis.com home page (Solis for Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "congressional proposals (these pages, last updated 2021-2022 per the sitemap, describe her county motions and record as Supervisor; the Priorities page holds placeholder text about another candidate)",
+        "where": "hildasolis.com page sitemap: Priorities, Jobs, Housing, Health, Homelessness, Public Safety, Transportation, Environmental Justice, Fighting COVID-19, Meet Hilda pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign proposals for Congress (none stated)",
+        "where": "hildasolis.com News page and post sitemap (11 posts, incl. the 2025-08-29 campaign launch post)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate questionnaire (pages return 404)",
+        "where": "calmatters.org/california-voter-guide-2026/congress/district-38/ and /us-house/district-38/"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available in this session (search budget used up); no debate transcripts or interviews were searched",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
