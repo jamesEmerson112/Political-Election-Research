@@ -46,5 +46,39 @@
   "district": 10,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:mark-desaulnier",
+        "votes": 219927
+      },
+      {
+        "person": "person:jeff-frese",
+        "votes": 95070
+      }
+    ],
+    "winners": [
+      "person:mark-desaulnier"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-dd7548541d",
+        "quote": "\"Reporting\": \"100% (728 of 728) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-dd7548541d",
+        "quote": "\"Name\": \"Mark DeSaulnier\", \"Party\": \"Dem\", \"Votes\": \"219,927\", \"Percent\": \"69.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-dd7548541d",
+        "quote": "\"Name\": \"Jeff Frese\", \"Party\": \"Rep\", \"Votes\": \"95,070\", \"Percent\": \"30.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
