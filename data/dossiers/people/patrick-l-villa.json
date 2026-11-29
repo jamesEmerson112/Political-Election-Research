@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:patrick-l-villa",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "offices held, programs, outcomes",
+        "where": "villafornevada.com home and About Patrick pages (campaign site): lists faculty and department-chair roles at the College of Southern Nevada, no documented program or policy outcome"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa experience",
+        "where": "Las Vegas Review-Journal 2026 voter guide, Board of Regents District 2 (candidate's experience statement: roles and committee service, no documented outcome)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "Nevada Current (2026-04-16 and 2026-09-22 race previews) and The Nevada Independent (2026-09-22 Board of Regents issues article): no documented outcome of an official action"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "NSHE Board of Regents special meeting minutes, 2026-01-23 (not named as presenter or speaker)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Political Offices Held",
+        "where": "iVoterGuide candidate profile ('Candidate did not provide')"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "Nevada Legislature current member lists (www.leg.state.nv.us): never a legislator"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov and silverstateelection.nv.gov (bot check) not tried; web search was unavailable this session"
+      }
+    ]
+  }
+}
