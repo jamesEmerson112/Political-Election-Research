@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.maxine-waters--us-119-hr-6241--sponsored--2025-11-20",
+  "type": "legislative_action",
+  "person": "person:maxine-waters",
+  "action": "sponsored",
+  "bill": "us-119-hr-6241",
+  "cycle": 2026,
+  "date": "2025-11-20",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-fab80a3542",
+      "quote": "<sponsors> <item> <bioguideId>W000187</bioguideId> <fullName>Rep. Waters, Maxine [D-CA-43]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-fab80a3542",
+      "quote": "<introducedDate>2025-11-20</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

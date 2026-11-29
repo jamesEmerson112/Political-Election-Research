@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6241",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-11-20",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fab80a3542",
+        "quote": "<latestAction> <actionDate>2025-11-20</actionDate> <text>Referred to the House Committee on Energy and Commerce.</text> </latestAction>",
+        "locator": "latestAction (no later action in the bill status file served 2026-11-29)"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend the Public Health Service Act to authorize grants to provide treatment for diabetes in urban and rural communities.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fab80a3542",
+        "quote": "<title>To amend the Public Health Service Act to authorize grants to provide treatment for diabetes in urban and rural communities.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Urban and Rural Diabetes Initiative Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fab80a3542",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Urban and Rural Diabetes Initiative Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

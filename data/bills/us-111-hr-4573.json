@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-111-hr-4573",
+  "status": {
+    "value": "enacted",
+    "as_of": "2010-04-26",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e41e47d4f3",
+        "quote": "<actionDate>2010-04-26</actionDate> <text>Became Public Law No: 111-158.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To urge the Secretary of the Treasury to instruct the United States Executive Directors at the International Monetary Fund, the World Bank, the Inter-American Development Bank, and other multilateral development institutions to use the voice, vote, and influence of the United States to cancel immediately and completely Haiti's debts to such institutions, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e41e47d4f3",
+        "quote": "<titleType>Official Titles as Amended by House</titleType> <title>To urge the Secretary of the Treasury to instruct the United States Executive Directors at the International Monetary Fund, the World Bank, the Inter-American Development Bank, and other multilateral development institutions to use the voice, vote, and influence of the United States to cancel immediately and completely Haiti's debts to such institutions, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Haiti Debt Relief and Earthquake Recovery Act of 2010",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e41e47d4f3",
+        "quote": "<titleType>Short Titles as Enacted</titleType> <title>Haiti Debt Relief and Earthquake Recovery Act of 2010</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
