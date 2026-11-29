@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mike-cargile",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Other political positions held (answer: \"None\")",
+        "where": "Inland Valley Daily Bulletin (SCNG) 2026 election questionnaire for Mike Cargile, 2026-10-05"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record in public office, programs, budgets",
+        "where": "Campaign site pages: home, About (about-me), Mike Cargile, Statement (statement-1), Issues and each issue page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "offices held",
+        "where": "Person record for Mike Cargile in this dataset (offices_held: empty list with search log)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Cargile",
+        "where": "dailybulletin.com site search"
+      }
+    ]
+  }
+}
