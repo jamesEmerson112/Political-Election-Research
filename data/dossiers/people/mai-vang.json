@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mai-vang",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "city-property-immigration-enforcement-resolution",
+        "kind": "legislation",
+        "bill": "sac-file-2026-00837",
+        "date": "2026-04-28",
+        "summary": "Co-sponsored, with Vice Mayor Karina Talamantes and Mayor Pro Tem Eric Guerra, a proposal to bar the use of City property for civil immigration enforcement; the City Council adopted Resolution 2026-0101 on April 28, 2026 (8 ayes, 1 absent); no measured outcome is recorded here.",
+        "title": "Resolution on City property and immigration enforcement",
+        "citations": [
+          {
+            "source": "src:sacramento-legistar1-com-d324d04450",
+            "quote": "Councilmember Sponsor: Councilmember Mai Vang, Vice Mayor Karina Talamantes, Mayor Pro Tem Eric Guerra",
+            "locator": "p. 3, Councilmember Proposal Request Submission"
+          },
+          {
+            "source": "src:sacramento-legistar1-com-aeb7549dc6",
+            "quote": "On February 10, the Law and Legislation Committee discussed a proposal to prohibit the use of City property for civil immigration-related enforcement activity, establish implementation and reporting procedures for City departments, and provide optional standardized signage and informational materials for private property owners. Staff was directed to review these items and return to City Council.",
+            "locator": "p. 2"
+          },
+          {
+            "source": "src:sacramento-legistar1-com-e76e7071f7",
+            "quote": "On April 28, 2026, Council adopted Resolution No. 2026-0101 directing the City Manager to prohibit the use of City facilities and City property for immigration enforcement activities.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:sacramento-legistar1-com-e76e7071f7",
+            "quote": "Adopted by the City of Sacramento City Council on April 28, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Talamantes, Vang, and Mayor McCarty Noes: None Abstain: None Absent: Member Pluckebaum",
+            "locator": "p. 6, Resolution 2026-0101"
+          }
+        ]
+      },
+      {
+        "id": "sacramento-immigration-platform-2026",
+        "kind": "legislation",
+        "bill": "sac-file-2025-02007",
+        "date": "2026-01-27",
+        "summary": "Presented, with Vice Mayor Karina Talamantes and Mayor Pro Tem Eric Guerra, an update to the City's Immigration Platform, its policy and legislative agenda on immigration; the City Council adopted it as Resolution 2026-0018 on January 27, 2026 (8 ayes, Mayor McCarty absent).",
+        "title": "Update to the City of Sacramento's Immigration Platform",
+        "citations": [
+          {
+            "source": "src:sacramento-legistar1-com-44d58a57ca",
+            "quote": "Presenter: Vice Mayor Karina Talamantes, (916) 808-7003, ktalamantes@cityofsacramento.org, District 3; Mayor Pro Tem Eric Guerra, (916) 808-7006, eguerra@cityofsacramento.org, District 6; Councilmember Mai Vang, (916) 808-7008, mvang@cityofsacramento.org, District 8",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:sacramento-legistar1-com-44d58a57ca",
+            "quote": "Recommendation: Adopt a Resolution approving an Immigration Platform that establishes the policy and legislative agenda for the City on immigration matters.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:sacramento-legistar1-com-aeb7549dc6",
+            "quote": "Adopted by the City of Sacramento City Council on January 27, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Pluckebaum, Talamantes, and Vang Noes: None Abstain: None Absent: Mayor McCarty",
+            "locator": "p. 8, attached Resolution 2026-0018"
+          }
+        ]
+      }
+    ]
+  }
+}
