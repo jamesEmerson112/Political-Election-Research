@@ -1,6 +1,62 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:manny-kess",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Manny Kess\"; Kess",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=): one result, 'First-time candidate goes up against high-visibility firebrand in GOP treasurer primary' (2022-05-19)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kess bankruptcy; tax liens",
+        "where": "Nevada Current 2022-05-19 and Las Vegas Review-Journal 2022-05-15 ('Fiore versus Kess for Republican nod for treasurer'): both mention his restaurant closing after the 2008 recession and a later Chapter 7 bankruptcy (Nevada Current also mentions state tax liens) as biographical background in a candidate profile; neither reports a finding, complaint or dispute, so not recorded, the same standard applied to Segerblom's background items"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Manny Kess",
+        "where": "The Nevada Independent 2026 general election guide, Clark County (thenevadaindependent.com/elections/2026/general/clark-county)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Manny Kess",
+        "where": "The Nevada Independent site search (returned no result list in the fetch tool)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Manny Kess",
+        "where": "Las Vegas Sun site search (HTTP 410, not readable)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess",
+        "where": "Clark County Legistar web API (webapi.legistar.com/v1/clark), matter titles: no matters"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Manny Kess",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com blocked, HTTP 403); only pages cached earlier (2022-05-15 profile, 2026 voter guide index) were read"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "court records",
+        "where": "nvcourts.gov: blocked (HTTP 403) in this session, not searched"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response to criticism",
+        "where": "votekess.com home, About and Issues pages: no response to any reported matter"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
