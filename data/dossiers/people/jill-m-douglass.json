@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jill-m-douglass",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Douglass (member lists, bill sponsors)",
+        "where": "NELIS, Legislators Who Served in the 83rd (2025) Session; Assembly History final volumes for the 2025 and 2023 sessions (no Douglass)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "public office held (article states she has never held public office)",
+        "where": "The Nevada Independent, AD37 election preview (2026-08-28)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record, programs, accomplishments",
+        "where": "campaign site jilldouglass.com home page (describes a community program she founded, Bear Hugs for Hurts, but no government record of it); /meet-jill/, /agenda/ and /latest/ returned HTTP 500"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Jill M. Douglass",
+        "where": "Las Vegas Review-Journal 2026 voter guide (AD37 entry) and iVoterGuide candidate profile (political offices: party chair only)"
+      }
+    ]
+  }
+}
