@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:al-rojas",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Al Rojas\"",
+        "where": "Nevada Current site search: two results (2024-03-29 Assembly primary preview; 2026-05-20 trail closure, his public comment); no controversy"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Al Rojas\"",
+        "where": "KNPR site search: no results"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Al Rojas, State Senate District 21",
+        "where": "The Nevada Independent 2026 Clark State Senate and Clark County voter guides: no controversy reported (the publisher's site search returns no results text here)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Al Rojas",
+        "where": "Las Vegas Sun 2026 legislative endorsements (2026-10-14) and Las Vegas Weekly midterm endorsements (2026-10-15): race listed, no controversy reported; Las Vegas Sun site search refused the request (HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "court, ethics or audit records (hosts blocked from the research environment)",
+        "where": "Nevada courts (nvcourts.gov, 403), Nevada Secretary of State (nvsos.gov, bot check), Las Vegas Review-Journal (403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "web search unavailable (session search budget used up)",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "controversy, criticism",
+        "where": "Campaign site alrojasfornevada.com (all pages in its sitemap): no response to any controversy"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
