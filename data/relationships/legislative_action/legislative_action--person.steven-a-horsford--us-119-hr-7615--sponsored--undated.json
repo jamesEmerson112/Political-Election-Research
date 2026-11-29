@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.steven-a-horsford--us-119-hr-7615--sponsored--undated",
+  "type": "legislative_action",
+  "person": "person:steven-a-horsford",
+  "action": "sponsored",
+  "bill": "us-119-hr-7615",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:govinfo-gov-a3f7c8ebd2",
+      "quote": "<sponsors> <item> <bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:stevenhorsford-com-224b56eb9a",
+      "quote": "Returning Illegal Tariff Money:  Introduced the RELIEF Act to refund Nevada families and small business for tariffs the courts have found unlawful.",
+      "locator": "Priorities"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

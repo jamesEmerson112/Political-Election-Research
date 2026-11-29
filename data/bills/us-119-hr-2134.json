@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-2134",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-03-14",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5b41446c6a",
+        "quote": "<latestAction> <actionDate>2025-03-14</actionDate> <text>Referred to the House Committee on Natural Resources.</text> </latestAction> </bill>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To provide for conservation and economic development in the State of Nevada, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5b41446c6a",
+        "quote": "<title>To provide for conservation and economic development in the State of Nevada, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Southern Nevada Economic Development and Conservation Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5b41446c6a",
+        "quote": "<title>Southern Nevada Economic Development and Conservation Act</title>",
+        "locator": "titles (short title as introduced)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

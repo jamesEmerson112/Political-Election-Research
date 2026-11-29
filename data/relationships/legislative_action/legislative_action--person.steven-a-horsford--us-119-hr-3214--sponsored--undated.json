@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.steven-a-horsford--us-119-hr-3214--sponsored--undated",
+  "type": "legislative_action",
+  "person": "person:steven-a-horsford",
+  "action": "sponsored",
+  "bill": "us-119-hr-3214",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:govinfo-gov-d86cbb8921",
+      "quote": "<sponsors> <item> <bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:stevenhorsford-com-224b56eb9a",
+      "quote": "Taking on Corporate Landlords:  Introduced the HOME Act to break Wall Street’s grip on Nevada’s housing market and give families a real shot at owning a home.",
+      "locator": "Priorities"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

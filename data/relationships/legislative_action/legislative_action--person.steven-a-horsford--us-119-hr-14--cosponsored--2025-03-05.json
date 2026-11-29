@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.steven-a-horsford--us-119-hr-14--cosponsored--2025-03-05",
+  "type": "legislative_action",
+  "person": "person:steven-a-horsford",
+  "action": "cosponsored",
+  "bill": "us-119-hr-14",
+  "cycle": 2026,
+  "date": "2025-03-05",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-70d1d0fb1c",
+      "quote": "<bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName> <firstName>Steven</firstName> <lastName>Horsford</lastName> <party>D</party> <state>NV</state> <district>4</district> <sponsorshipDate>2025-03-05</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:stevenhorsford-com-224b56eb9a",
+      "quote": "Passing the John Lewis Voting Rights Act:  I’m an original cosponsor of the bill to restore the federal protections the Supreme Court has stripped away,",
+      "locator": "Priorities, Protecting Democracy"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

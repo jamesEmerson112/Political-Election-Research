@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.steven-a-horsford--us-119-hr-618--sponsored--undated",
+  "type": "legislative_action",
+  "person": "person:steven-a-horsford",
+  "action": "sponsored",
+  "bill": "us-119-hr-618",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:govinfo-gov-cf2713c495",
+      "quote": "<sponsors> <item> <bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

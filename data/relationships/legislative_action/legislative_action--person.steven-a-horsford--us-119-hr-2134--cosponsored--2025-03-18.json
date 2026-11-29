@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.steven-a-horsford--us-119-hr-2134--cosponsored--2025-03-18",
+  "type": "legislative_action",
+  "person": "person:steven-a-horsford",
+  "action": "cosponsored",
+  "bill": "us-119-hr-2134",
+  "cycle": 2026,
+  "date": "2025-03-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-5b41446c6a",
+      "quote": "<bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName> <firstName>Steven</firstName> <lastName>Horsford</lastName> <party>D</party> <state>NV</state> <district>4</district> <sponsorshipDate>2025-03-18</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:thenevadaindependent-com-23f7fa1cab",
+      "quote": "Horsford: Yes. Horsford co-sponsors the bill.",
+      "locator": "Question 10, Clark County lands bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

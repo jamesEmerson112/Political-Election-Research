@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-7577",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-02-13",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-31035334c6",
+        "quote": "<latestAction> <actionDate>2026-02-13</actionDate> <text>Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text> </latestAction> </bill>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Fair Labor Standards Act of 1938 to adjust the minimum wage for tipped workers and to amend the Internal Revenue Code of 1986 to expand and make permanent the qualified tip deduction.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-31035334c6",
+        "quote": "<title>To amend the Fair Labor Standards Act of 1938 to adjust the minimum wage for tipped workers and to amend the Internal Revenue Code of 1986 to expand and make permanent the qualified tip deduction.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "TIP Improvement Act of 2026",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-31035334c6",
+        "quote": "<title>TIP Improvement Act of 2026</title>",
+        "locator": "titles (short title as introduced)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

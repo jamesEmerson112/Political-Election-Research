@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "stevenhorsford-com-224b56eb9a",
+  "kind": "candidate_website",
+  "accessed": "2026-11-29",
+  "published": "2026-04-21",
+  "publisher": "Nevadans for Steven Horsford (campaign committee)",
+  "title": "Priorities",
+  "url": "https://stevenhorsford.com/priorities/",
+  "notes": "Campaign site priorities page, read on 2026-11-29 through the site's WordPress pages API (wp-json/wp/v2/pages?slug=priorities) with tools/research/fetch-text.mjs, because the rendered page hides the section text. Not archived: web.archive.org was unreachable from the research environment."
+}
