@@ -16,6 +16,39 @@
       "name": "Marty O'Donnell"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-3|legislation|person:jon-kamerath",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Kamerath",
+          "where": "Nevada Legislature member lists, current Assembly and Senate (www.leg.state.nv.us/App/Legislator/A/Assembly/Current and /Senate/Current): not listed; the former-member pages returned HTTP 500"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Jon Kamerath offices held",
+          "where": "person record offices_held (searched 2026-11-04: FEC candidate page H4NV03241 and web searches): no office found"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Kamerath",
+          "where": "Independent American Party of Nevada home page (www.iapn.org), October 5, 2026 release: lists him only as the party's candidate for U.S. House District 3; no office or bills named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Kamerath",
+          "where": "Nevada Current site search (nevadacurrent.com/?s=Kamerath): one 2024 primary-field article; The Nevada Independent site search: two articles, neither naming an office held or a bill"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "campaign site",
+          "where": "kamerathforcongress.com: connection refused through the research proxy (not reachable)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
