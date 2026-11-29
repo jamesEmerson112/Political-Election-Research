@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4775",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-07-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ad4730b5d",
+        "quote": "<latestAction> <actionDate>2025-07-25</actionDate> <text>Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology,",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To ensure small business concerns indirectly owned or controlled by certain foreign entities are ineligible to receive SBIR or STTR awards, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ad4730b5d",
+        "quote": "<title>To ensure small business concerns indirectly owned or controlled by certain foreign entities are ineligible to receive SBIR or STTR awards, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "SBIR/STTR Foreign Interference Safeguard Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5ad4730b5d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>SBIR/STTR Foreign Interference Safeguard Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

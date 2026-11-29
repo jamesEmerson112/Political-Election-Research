@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-832",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-40aaa0690d",
+        "quote": "<actionDate>2025-02-24</actionDate>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-40aaa0690d",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 396 - 15 (Roll no. 44). (text: CR H739)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-40aaa0690d",
+        "quote": "<latestAction> <actionDate>2025-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To clarify the primary functions and duties of the Office of Advocacy of the Small Business Administration, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-40aaa0690d",
+        "quote": "<title>To clarify the primary functions and duties of the Office of Advocacy of the Small Business Administration, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Small Business Advocacy Improvements Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-40aaa0690d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Small Business Advocacy Improvements Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

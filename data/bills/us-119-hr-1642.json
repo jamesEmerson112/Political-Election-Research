@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1642",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-06-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bd8542947c",
+        "quote": "<actionDate>2025-06-03</actionDate>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-bd8542947c",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 396 - 5 (Roll no. 146). (text: CR H2392)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-bd8542947c",
+        "quote": "<latestAction> <actionDate>2025-06-04</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Small Business Act to include requirements relating to graduates of career and technical education programs for small business development centers and women's business centers, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bd8542947c",
+        "quote": "<title>To amend the Small Business Act to include requirements relating to graduates of career and technical education programs for small business development centers and women's business centers, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bd8542947c",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Connecting Small Businesses with Career and Technical Education Graduates Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

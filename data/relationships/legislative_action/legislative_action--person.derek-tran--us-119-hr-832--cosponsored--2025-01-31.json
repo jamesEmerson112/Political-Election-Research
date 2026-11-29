@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.derek-tran--us-119-hr-832--cosponsored--2025-01-31",
+  "type": "legislative_action",
+  "person": "person:derek-tran",
+  "action": "cosponsored",
+  "bill": "us-119-hr-832",
+  "cycle": 2026,
+  "date": "2025-01-31",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-40aaa0690d",
+      "quote": "<bioguideId>T000491</bioguideId> <fullName>Rep. Tran, Derek [D-CA-45]</fullName>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-40aaa0690d",
+      "quote": "<sponsorshipDate>2025-01-31</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors (Tran entry)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor."
+}

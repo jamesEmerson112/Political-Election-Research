@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.derek-tran--us-119-hr-5788--sponsored--2025-10-17",
+  "type": "legislative_action",
+  "person": "person:derek-tran",
+  "action": "sponsored",
+  "bill": "us-119-hr-5788",
+  "cycle": 2026,
+  "date": "2025-10-17",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-8719e3cdb8",
+      "quote": "<sponsors> <item> <bioguideId>T000491</bioguideId> <fullName>Rep. Tran, Derek [D-CA-45]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-8719e3cdb8",
+      "quote": "<introducedDate>2025-10-17</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5788",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-01-26",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8719e3cdb8",
+        "quote": "<actionDate>2026-01-20</actionDate> <actionTime>16:08:20</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H933)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-8719e3cdb8",
+        "quote": "<latestAction> <actionDate>2026-01-26</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend title V of the Small Business Investment Act of 1958 to require an annual portfolio risk analysis of loans guaranteed under such title, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8719e3cdb8",
+        "quote": "<title>To amend title V of the Small Business Investment Act of 1958 to require an annual portfolio risk analysis of loans guaranteed under such title, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "504 Program Risk Oversight Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8719e3cdb8",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>504 Program Risk Oversight Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
