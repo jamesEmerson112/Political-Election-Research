@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:joseph-lombardo",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "2025-session-bill-actions",
+        "kind": "executive_action",
+        "date": "2025-06-13",
+        "summary": "Signed 518 and vetoed 87 of the 605 bills he received from the 83rd (2025) Session of the Nevada Legislature, according to the Governor's office statement at the end of the signing period on June 13, 2025.",
+        "title": "Bill actions after the 83rd (2025) Session",
+        "citations": [
+          {
+            "source": "src:gov-nv-gov-4991b21b84",
+            "quote": "In total, Governor Lombardo received 605 bills, ultimately signing 518 bills into law and vetoing 87 bills."
+          }
+        ]
+      },
+      {
+        "id": "ab-540-2025-nevada-attainable-housing-account",
+        "kind": "legislation",
+        "date": "2025-06-09",
+        "summary": "Signed AB 540 (2025), introduced by the Assembly Committee on Government Affairs and named by his office the Nevada Housing Access and Attainability Act, creating the Nevada Attainable Housing Account with a $133,000,000 appropriation; passed 42-0 (Assembly) and 15-6 (Senate), approved June 9, 2025 (Chapter 432). No measured outcome recorded as of 2026-11-28.",
+        "title": "AB 540 (2025): Nevada Attainable Housing Account",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-71a977774a",
+            "quote": "Assembly Committee on Government Affairs",
+            "locator": "Primary Sponsor"
+          },
+          {
+            "source": "src:leg-state-nv-us-71a977774a",
+            "quote": "Approved by the Governor. Chapter 432.",
+            "locator": "Bill History, Jun 09, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-71a977774a",
+            "quote": "Yeas: 42, Nays: 0",
+            "locator": "Final Passage Votes, Assembly (2nd Reprint), May 28, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-71a977774a",
+            "quote": "Yeas: 15, Nays: 6",
+            "locator": "Final Passage Votes, Senate (3rd Reprint), Jun 02, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-139a6429ec",
+            "quote": "bill appropriates $133,000,000 to the Account.",
+            "locator": "page 2, Legislative Counsel's Digest"
+          },
+          {
+            "source": "src:gov-nv-gov-4991b21b84",
+            "quote": "Assembly Bill 540, the Nevada Housing Access and Attainability Act"
+          }
+        ]
+      },
+      {
+        "id": "sb-460-2025-education-bill",
+        "kind": "legislation",
+        "date": "2025-06-10",
+        "summary": "Signed SB 460 (2025), a bill revising provisions relating to education that his office called a bipartisan education reform package; passed 21-0 (Senate) and 38-4 (Assembly), approved June 10, 2025 (Chapter 506). No measured outcome recorded as of 2026-11-28.",
+        "title": "SB 460 (2025): education bill",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-81e2bf6761",
+            "quote": "Revises provisions relating to education. (BDR 34-16)",
+            "locator": "Summary"
+          },
+          {
+            "source": "src:leg-state-nv-us-81e2bf6761",
+            "quote": "Approved by the Governor.",
+            "locator": "Bill History, Jun 10, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-81e2bf6761",
+            "quote": "Chapter 506.",
+            "locator": "Bill History, Jun 11, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-81e2bf6761",
+            "quote": "Yeas: 21, Nays: 0",
+            "locator": "Final Passage Votes, Senate (As Introduced), Jun 01, 2025"
+          },
+          {
+            "source": "src:leg-state-nv-us-81e2bf6761",
+            "quote": "Yeas: 38, Nays: 4",
+            "locator": "Final Passage Votes, Assembly (1st Reprint), Jun 02, 2025"
+          },
+          {
+            "source": "src:gov-nv-gov-4991b21b84",
+            "quote": "Senate Bill 460, the landmark bipartisan education reform package"
+          }
+        ]
+      },
+      {
+        "id": "2025-special-session-bills-signed",
+        "kind": "executive_action",
+        "date": "2025-12-01",
+        "summary": "Signed all 13 bills sent to him from the 2025 Special Session, including AB 4 on public safety and criminal justice, AB 1 creating a statewide cybersecurity framework and SB 3 creating the Silver State General Assistance Program, according to his office's December 2, 2025 release.",
+        "title": "Bills signed from the 2025 Special Session",
+        "citations": [
+          {
+            "source": "src:gov-nv-gov-7e076e4a67",
+            "quote": "Yesterday, Governor Joe Lombardo announced that he signed all of the bills sent to his desk from the 2025 Special Session. Governor Lombardo signed 13 bills into law"
+          },
+          {
+            "source": "src:gov-nv-gov-7e076e4a67",
+            "quote": "AB 4: Enhancing Public Safety, Criminal Justice, and Juvenile Justice"
+          },
+          {
+            "source": "src:gov-nv-gov-7e076e4a67",
+            "quote": "AB 1: Establishing a Statewide Cybersecurity Framework"
+          },
+          {
+            "source": "src:gov-nv-gov-7e076e4a67",
+            "quote": "SB 3: Creating the Silver State General Assistance Program"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "bills signed and vetoed, 2025 regular and special sessions",
+        "where": "gov.nv.gov press releases (June 13, 2025 and December 2, 2025)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "SB460 and AB540 (83rd Session) sponsors, votes, outcomes",
+        "where": "leg.state.nv.us NELIS 83rd (2025) Session bill overviews and AB540 enrolled text"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record as governor",
+        "where": "gov.nv.gov/about/governor-joe-lombardo/ (official biography; no outcomes beyond offices held)"
+      }
+    ]
+  }
+}
