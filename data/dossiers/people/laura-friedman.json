@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:laura-friedman",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "condition-ice-funding-on-reforms",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Told The Signal she will not support further funding for Immigration and Customs Enforcement until there is what she called wholesale reform: no masks, clear identification, warrants to enter homes and adherence to due process.",
+        "title": "No new ICE funding without reforms (no masks, identification, warrants, due process)",
+        "citations": [
+          {
+            "source": "src:signalscv-com-2fd34a3c51",
+            "quote": "I will not support giving Immigration and Customs Enforcement another cent until there has been wholesale reform. That means no masks, clear identification, warrants to enter homes and adherence to due process.",
+            "locator": "30th Congressional District section, Laura Friedman's answers, question 1"
+          }
+        ]
+      },
+      {
+        "id": "immigration-reform-asylum-and-daca",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Told The Signal she wants immigration reform that includes a timely and effective asylum process and a path forward for long-standing residents who have followed the law and paid taxes, such as DACA recipients.",
+        "title": "Immigration reform with a timely asylum process and a path for DACA recipients",
+        "citations": [
+          {
+            "source": "src:signalscv-com-2fd34a3c51",
+            "quote": "We also need commonsense immigration reform that builds a fair and orderly system, benefits Americans, and helps to grow our economy. That includes a timely and effective asylum process and a path forward for long-standing members of our communities who have been following the law and paying taxes, like DACA recipients.",
+            "locator": "30th Congressional District section, Laura Friedman's answers, question 1"
+          }
+        ]
+      },
+      {
+        "id": "national-film-tax-credit",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "Told The Signal that a national film tax credit, rather than a tariff on films, is what she supports for the film and TV industry; her House office announced the Motion Picture, Television, and Entertainment Revitalization Act on September 24, 2026.",
+        "title": "National film and television production tax credit",
+        "citations": [
+          {
+            "source": "src:signalscv-com-2fd34a3c51",
+            "quote": "I appreciate the president recognizing the importance of our film and TV industry. However, his 100% tariff on films would raise costs. As a former producer, I know what works without harming consumers: a national film tax credit.",
+            "locator": "30th Congressional District section, Laura Friedman's answers, question 2"
+          },
+          {
+            "source": "src:friedman-house-gov-ba627d78a6",
+            "quote": "Today, September 24, 2026, U.S. Congresswoman Laura Friedman (CA-30) announced the bipartisan, bicameral Motion Picture, Television, and Entertainment Revitalization Act, legislation to create a national film tax credit and bring hundreds of thousands of good-paying production jobs back to the United States.",
+            "locator": "paragraph 1"
+          }
+        ]
+      }
+    ]
+  }
+}
