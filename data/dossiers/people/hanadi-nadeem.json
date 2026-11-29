@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:hanadi-nadeem",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Nadeem",
+        "where": "thenevadaindependent.com site search (results include the 2025 profile and the Oct. 16, 2024 report on her opponent's website; no controversy about her own conduct)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "SB179 absence (lead from Wikipedia's Hanadi Nadeem article)",
+        "where": "thenevadaindependent.com \"Behind the Bar\", May 30, 2025: reports that 10 Democratic Assembly members were absent for the SB179 vote but does not name them; the Senate History shows the Assembly vote as Yeas 28, Nays 4, Excused 10 without names; no source naming Nadeem was opened, so nothing recorded"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Nadeem; SB179; Islamophobic",
+        "where": "nevadacurrent.com site searches (no controversy about her)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Nadeem",
+        "where": "knpr.org site search (AED bill coverage only)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "nadeem in article URLs",
+        "where": "lasvegassun.com article sitemaps for September, October and November 2024 (no matching article); lasvegassun.com search (HTTP 410) and reviewjournal.com (403) not searchable"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "court, ethics or agency findings",
+        "where": "no official record found; nvsos.gov (blocked) not searched"
+      }
+    ]
+  }
+}
