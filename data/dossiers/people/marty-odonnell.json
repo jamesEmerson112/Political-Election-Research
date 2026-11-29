@@ -1,6 +1,40 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:marty-odonnell",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "vote-to-authorize-war-in-iran",
+        "as_of": "2026-11-28",
+        "summary": "The Nevada Current reported that at a campaign office opening in August 2026 O'Donnell said that, if elected, he would \"absolutely, in a heartbeat\" vote to authorize President Donald Trump's war in Iran, and that the president needs to be able to take quick military action because Congress is slow.",
+        "title": "Vote to authorize the war in Iran",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-c3331317af",
+            "quote": "At a campaign office opening last weekend, O’Donnell, in audio provided to the Current, said that if elected, he would “absolutely, in a heartbeat” vote to authorize President Donald Trump’s war in Iran, and said the president “needs to be able to do quick military action” because Congress is slow."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "martyforcongress.vote (About, Priorities, Endorsements pages): connection refused through the research proxy on 2026-11-28; only the home page text cached on 2026-11-04 was readable (general values, no specific proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "policy proposals",
+        "where": "The Nevada Independent, October 18, 2026 profile (says his website promises protections for workers as automation and AI disrupt the labor force; O'Donnell: \"I don't have the solution\"; not recorded, no specific proposal)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "issues",
+        "where": "Nevada Current, August 13, 2026 (O'Donnell declined an interview and written questions on issues)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
