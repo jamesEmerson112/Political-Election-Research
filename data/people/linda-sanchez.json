@@ -44,6 +44,49 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 38th Congressional District",
+          "current": true,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 38th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 38th District for the 113th Congress on November 6, 2012; reelected to each succeeding Congress.",
+              "locator": "California, Representatives, Thirty-Eighth District, page 35 (PDF page 46)"
+            },
+            {
+              "source": "src:clerk-house-gov-e7920da882",
+              "quote": "California (CA) – 38th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 39th Congressional District",
+          "current": false,
+          "first_elected": "2002-11-05",
+          "jurisdiction": "California's 39th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 39th District for the 108th Congress on November 5, 2002; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Thirty-Eighth District, page 35 (PDF page 46)"
+            },
+            {
+              "source": "src:clerk-house-gov-e7920da882",
+              "quote": "California (CA) – 38th, Democrat",
+              "locator": "Member profile header: she now represents the 38th District"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
