@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.culinary-workers-union-local-226--person.becky-harris--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:becky-harris",
+  "endorser": "org:culinary-workers-union-local-226",
+  "citations": [
+    {
+      "source": "src:nevadacurrent-com-bf8f2ca530",
+      "quote": "Harris has been endorsed by the Culinary union, known nationally for its grassroots organizing, usually for Democrats."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.forward-party--person.becky-harris--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:becky-harris",
+  "endorser": "org:forward-party",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-183c41e069",
+      "quote": "Her endorsements include Ironworkers Local 433, the Forward Party, American Federation of Government Employees, Clark County Firefighters – IAFF Local 1908 as well as Nevada Veterans United."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
