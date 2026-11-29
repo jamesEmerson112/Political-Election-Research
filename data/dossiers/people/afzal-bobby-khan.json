@@ -1,6 +1,85 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:afzal-bobby-khan",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "federal-wire-fraud-conviction-2022",
+        "date": "2022-09-07",
+        "resolution": {
+          "date": "2022-09-07",
+          "summary": "The U.S. Attorney's Office said the judge sentenced him to 24 months in prison and three years of supervised release and ordered forfeiture of $1.1 million, with restitution to be determined later.",
+          "citations": [
+            {
+              "source": "src:justice-gov-a4fe6e8e98",
+              "quote": "In addition to the prison term, Judge Martini sentenced Khan to three years of supervised release and ordered forfeiture of $1.1 million. Restitution will be determined at a later date."
+            }
+          ]
+        },
+        "response": {
+          "date": "2025-08-09",
+          "summary": "The Las Vegas Review-Journal reported in 2025 that Khan continues to claim he was not responsible and says he was a victim of lawfare; he told the newspaper, \"I am a convicted felon,\" and that he is putting his past out there.",
+          "citations": [
+            {
+              "source": "src:reviewjournal-com-8afa426c9f",
+              "quote": "though he continues to claim he was not responsible and says he was a victim of lawfare"
+            },
+            {
+              "source": "src:reviewjournal-com-8afa426c9f",
+              "quote": "“I don’t care about what people have to say about my past,” Khan said. “I’m putting my past out there. I am a convicted felon."
+            }
+          ]
+        },
+        "summary": "The U.S. Attorney's Office for the District of New Jersey announced on September 7, 2022 that Afzal Khan, aka \"Bobby Khan,\" who had pleaded guilty to one count of wire fraud, was sentenced to 24 months in prison; the office said documents filed in the case and statements in court showed that from 2013 to 2014 he, through his car dealership Emporio Motor Group of Ramsey, New Jersey, engaged in acts to defraud lenders and customers. The Las Vegas Review-Journal reported in 2025 that he served eight months in prison for wire fraud and had appeared on the FBI's Most Wanted list.",
+        "title": "Federal wire fraud conviction (2022)",
+        "citations": [
+          {
+            "source": "src:justice-gov-a4fe6e8e98",
+            "quote": "An Atlantic County, New Jersey, man was sentenced today to 24 months in prison for his role in engaging in a pattern of fraudulent activity through his auto dealership"
+          },
+          {
+            "source": "src:justice-gov-a4fe6e8e98",
+            "quote": "Afzal Khan, aka “Bobby Khan,” 40, of Egg Harbor Township, New Jersey, previously pleaded guilty by videoconference before U.S. District Judge William J. Martini to Count One of an indictment charging him with wire fraud."
+          },
+          {
+            "source": "src:justice-gov-a4fe6e8e98",
+            "quote": "From at least December 2013 through September 2014, Khan, through his car dealership, Emporio Motor Group of Ramsey, New Jersey, engaged in acts to defraud lenders and customers."
+          },
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "Bobby Khan, a former celebrity car dealer who served eight months in prison for wire fraud, is making a congressional bid in Nevada’s 1st Congressional District against Rep. Dina Titus."
+          },
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "Khan appeared on the FBI’s Most Wanted list for allegedly defrauding people through his high-end car dealership in New Jersey"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Bobby Khan wire fraud, FBI Most Wanted",
+        "where": "Las Vegas Review-Journal, 2025-08-09 article (read from the shared cache; www.reviewjournal.com answers 403 today)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Afzal\" \"Bobby\" Khan car dealer New Jersey wire fraud sentenced",
+        "where": "Web search; U.S. Attorney's Office, District of New Jersey, press release 22-328 of 2022-09-07 (justice.gov, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Bobby Khan; Khan",
+        "where": "Nevada Current site search and KNPR site search (no article on him); The Nevada Independent CD1 articles (Khan not covered)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "his response",
+        "where": "Campaign site bobbykhanforcongress.com did not load (HTTP 502) on 2026-11-29; response taken from his interview with the Las Vegas Review-Journal"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
