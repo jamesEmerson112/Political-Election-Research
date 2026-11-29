@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.teamsters-joint-council-42--person.shea-m-backus--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:shea-m-backus",
+  "endorser": "org:teamsters-joint-council-42",
+  "citations": [
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "Teamsters Joint Council 42 proudly endorses the following candidates who will stand up for working families.",
+      "locator": "Endorsements page introduction"
+    },
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "AD 35 Joe Spica AD 37 Shea Backus AD 41 Vinny Spotleson",
+      "locator": "Nevada Teamsters Endorsements, General Election, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

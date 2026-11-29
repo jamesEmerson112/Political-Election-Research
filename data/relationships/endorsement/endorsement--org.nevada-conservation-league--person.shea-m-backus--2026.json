@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-conservation-league--person.shea-m-backus--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:shea-m-backus",
+  "endorser": "org:nevada-conservation-league",
+  "citations": [
+    {
+      "source": "src:nevadaconservationleague-org-04fd7634cb",
+      "quote": "NCL ENDORSEMENTS",
+      "locator": "2026 Election Cycle page"
+    },
+    {
+      "source": "src:nevadaconservationleague-org-04fd7634cb",
+      "quote": "Shea Backus (AD 37)",
+      "locator": "NCL Endorsements, Nevada Legislature, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

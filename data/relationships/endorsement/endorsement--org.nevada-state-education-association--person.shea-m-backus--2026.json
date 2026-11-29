@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.shea-m-backus--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:shea-m-backus",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "SHEA BACKUS ASSEMBLY DISTRICT 37",
+      "locator": "PDF page 1"
+    },
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "Shea Backus Assembly District 37",
+      "locator": "Educator Votes 2026, Meet the Candidates list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "General election endorsement list."
+}
