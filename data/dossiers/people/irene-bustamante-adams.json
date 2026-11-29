@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:irene-bustamante-adams",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "revamp-governance-policies",
+        "as_of": "2026-04-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told the Nevada Current that, if reelected, she plans to prioritize revamping the district's governance policies.",
+        "title": "Revamp the district's governance policies",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "If reelected, Bustamante Adams said she plans to prioritize revamping the district’s governance policies, developing a strategic plan to boost student outcomes, and improving budget efficiency.",
+            "locator": "section \"Irene Bustamante Adams\""
+          }
+        ]
+      },
+      {
+        "id": "strategic-plan-for-student-outcomes",
+        "as_of": "2026-04-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told the Nevada Current she plans to develop a strategic plan to boost student outcomes, with parts focused on pre-K literacy and early intervention, career readiness and dual credit programs.",
+        "title": "Strategic plan on pre-K literacy, career readiness and dual credit",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "If reelected, Bustamante Adams said she plans to prioritize revamping the district’s governance policies, developing a strategic plan to boost student outcomes, and improving budget efficiency.",
+            "locator": "section \"Irene Bustamante Adams\""
+          },
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "Part of the strategic plan will focus on pre-K literacy and early intervention, career readiness, and dual credit programs, said Bustamante Adams.",
+            "locator": "section \"Irene Bustamante Adams\""
+          }
+        ]
+      },
+      {
+        "id": "operational-efficiency-report",
+        "as_of": "2026-04-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told the Nevada Current she plans to improve budget efficiency, and said the board planned an operational efficiency report on areas such as purchasing, transportation and food service by June 2026.",
+        "title": "Improve budget efficiency, starting with an operational efficiency report",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "If reelected, Bustamante Adams said she plans to prioritize revamping the district’s governance policies, developing a strategic plan to boost student outcomes, and improving budget efficiency.",
+            "locator": "section \"Irene Bustamante Adams\""
+          },
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "Bustamante Adams said the board plans to produce an operational efficiency report—covering areas such as purchasing, transportation, and food service—by June, outlining where the district can improve its use of taxpayer dollars.",
+            "locator": "section \"Irene Bustamante Adams\""
+          }
+        ]
+      },
+      {
+        "id": "align-education-with-regional-industry",
+        "as_of": "2026-04-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told the Nevada Current that students lack individual career plans and that she wants to align student education with regional industry needs to create a workforce pipeline.",
+        "title": "Career plans aligned with regional industry needs",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "Nationally, 70% of the students go directly into the workforce, but there’s not a career plan for each one, and so we need to work together as a team to develop that process",
+            "locator": "section \"Irene Bustamante Adams\""
+          },
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "adding that she wants to focus on aligning student education with regional industry needs to create a workforce pipeline.",
+            "locator": "section \"Irene Bustamante Adams\""
+          }
+        ]
+      },
+      {
+        "id": "expand-threat-assessment-teams",
+        "as_of": "2026-07-30",
+        "issue": "public-safety",
+        "summary": "Bustamante Adams told Las Vegas Weekly she would keep advocating for expanding multidisciplinary threat assessment and behavioral intervention teams across schools, funded through existing safety allocations, state grants and federal resources.",
+        "title": "Expand threat assessment and behavioral intervention teams",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "IBA: I would continue to advocate for expanding multidisciplinary threat assessment and behavioral intervention teams across schools. Funding should come through a combination of existing safety allocations, state grants and federal resources while ensuring investments remain sustainable.",
+            "locator": "answer on a new safety initiative"
+          }
+        ]
+      },
+      {
+        "id": "employee-retention-leadership-development",
+        "as_of": "2026-07-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told Las Vegas Weekly she would strengthen employee retention by expanding leadership development, mentoring and career advancement opportunities, using workforce data to address staffing shortages.",
+        "title": "Staff retention through leadership development and mentoring",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "IBA: I would strengthen employee retention by expanding leadership development, mentoring and career advancement opportunities while using workforce data to strategically address staffing shortages where students are most impacted.",
+            "locator": "answer on balancing staffing levels"
+          }
+        ]
+      },
+      {
+        "id": "mental-health-workforce-partnerships",
+        "as_of": "2026-07-30",
+        "issue": "education",
+        "summary": "Bustamante Adams told Las Vegas Weekly the district must strengthen recruitment partnerships with Nevada colleges and universities, expand internship pipelines and pursue grant funding to grow the mental health workforce, while partnering with community providers.",
+        "title": "College recruitment partnerships for school mental health staff",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "IBA: We must strengthen recruitment partnerships with Nevada colleges and universities, expand internship pipelines and pursue grant funding to grow the workforce. At the same time, schools should continue partnering with community providers to increase student access to services.",
+            "locator": "answer on mental health support"
+          }
+        ]
+      }
+    ]
+  }
+}
