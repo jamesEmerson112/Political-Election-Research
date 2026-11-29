@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.allied-pilots-association-political-action-committee--org.titus-for-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:allied-pilots-association-political-action-committee",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:titus-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-8b14969d9b",
+      "locator": "FEC-1901662 Schedule A, line 11c, transaction 26086716 (2025-06-09, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

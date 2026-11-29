@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-association-for-justice-political-action-committee-aaj-pac--org.titus-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-association-for-justice-political-action-committee-aaj-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:titus-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-03fdc57c66",
+      "locator": "FEC-1959168 Schedule A, line 11c, transaction 27532452 (2025-12-15, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-8ed5822eb5",
+      "locator": "FEC-2026035 Schedule A, line 11c, transaction 29184780 (2026-09-29, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Transaction 29184780 ($2,500.00) was earmarked through Democratic Congressional Campaign Committee (C00347864), per the memo entry that follows it."
+}

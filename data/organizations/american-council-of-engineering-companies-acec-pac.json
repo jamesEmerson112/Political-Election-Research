@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-council-of-engineering-companies-acec-pac",
+  "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+  "aliases": [
+    "American Council Of Engineering Companies PAC (ACEC PAC)",
+    "American Council of Engineering Companies PAC (ACEC PAC)"
+  ],
+  "ids": [
+    {
+      "id": "C00010868",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

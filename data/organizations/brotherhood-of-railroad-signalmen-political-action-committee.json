@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "brotherhood-of-railroad-signalmen-political-action-committee",
+  "name": "BROTHERHOOD OF RAILROAD SIGNALMEN POLITICAL ACTION COMMITTEE",
+  "aliases": [
+    "Brotherhood Of Railroad Signalmen PAC",
+    "Brotherhood of Railroad Signalmen PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00011262",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}
