@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.daniel-andrews--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:daniel-andrews",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:andrews4nevada-com-b79ad8f4db",
+      "quote": "2026 Honored to be endorsed by the NV AFL-CIO",
+      "locator": "2026 ENDORSEMENTS & DISTINCTIONS"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Nevada State AFL-CIO page the campaign links (nvaflcio.org) answered HTTP 429 on 2026-11-28, so the campaign's list is cited."
+}
