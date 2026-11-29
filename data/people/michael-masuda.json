@@ -80,6 +80,42 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "elected / appointed office",
+          "where": "https://www.votemasuda.com/ and https://www.votemasuda.com/about (campaign site biography)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "office / elected / council / board",
+          "where": "Turlock Journal, 2025-08-20 interview and 2026-05-09 debate transcript (\"I'm an engineer, not a politician\"; describes civil-service work at the State Department, no elected or appointed office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "office / elected",
+          "where": "Turlock Journal, 2025-11-22 opinion piece by the candidate"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "office / elected",
+          "where": "myMotherLode.com, 2026-03-02 town hall report"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Masuda",
+          "where": "FEC candidate record H6CA05377 (challenger, no prior candidacies listed)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Michael Masuda Amador County council OR board OR commission elected office",
+          "where": "web search"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
