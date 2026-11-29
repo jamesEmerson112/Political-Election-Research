@@ -1,0 +1,181 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mike-thompson",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "h-r-227-2025-26-clergy-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-227",
+        "date": "2026-10-20",
+        "summary": "Co-sponsored, as an original cosponsor of Rep. Vince Fong's H.R. 227, the Clergy Act, which allows a period in which members of the clergy may revoke their exemption from Social Security coverage; the House passed it 350-5 on April 27, 2026 with his yes vote, the Senate passed it by unanimous consent on September 30, 2026, and it became Public Law 119-125 on October 20, 2026; no measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 227 (119th Congress): Clergy Act (Public Law 119-125)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "<fullName>Rep. Fong, Vince [R-CA-20]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "<fullName>Rep. Thompson, Mike [D-CA-4]</fullName> <firstName>Mike</firstName> <lastName>Thompson</lastName> <party>D</party> <state>CA</state> <district>4</district> <sponsorshipDate>2025-01-07</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To allow a period in which members of the clergy may revoke their exemption from Social Security coverage, and for other purposes.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 350 - 5 (Roll no. 139).",
+            "locator": "actions, 2026-04-27"
+          },
+          {
+            "source": "src:clerk-house-gov-46b7db167d",
+            "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+            "locator": "vote-data"
+          },
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+            "locator": "actions, 2026-09-30"
+          },
+          {
+            "source": "src:govinfo-gov-3cd00d5262",
+            "quote": "<actionDate>2026-10-20</actionDate> <text>Became Public Law No: 119-125.",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-5863-2023-24-federal-disaster-tax-relief-act-of-2023",
+        "kind": "legislation",
+        "bill": "us-118-hr-5863",
+        "date": "2024-12-12",
+        "summary": "Co-sponsored, from November 2, 2023, Rep. W. Gregory Steube's H.R. 5863, the Federal Disaster Tax Relief Act of 2023, to provide tax relief with respect to certain federal disasters; the House passed it 382-7 on May 21, 2024, the Senate passed it by voice vote on December 4, 2024, and it became Public Law 118-148 on December 12, 2024; no measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 5863 (118th Congress): Federal Disaster Tax Relief Act of 2023 (Public Law 118-148)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "<sponsors> <item> <bioguideId>S001214</bioguideId> <fullName>Rep. Steube, W. Gregory [R-FL-17]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "<fullName>Rep. Thompson, Mike [D-CA-4]</fullName> <firstName>MIKE</firstName> <lastName>THOMPSON</lastName> <party>D</party> <state>CA</state> <district>4</district> <sponsorshipDate>2023-11-02</sponsorshipDate>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To provide tax relief with respect to certain Federal disasters.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 382 - 7 (Roll no. 219).",
+            "locator": "actions, 2024-05-21"
+          },
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+            "locator": "actions, 2024-12-04"
+          },
+          {
+            "source": "src:govinfo-gov-e1edeadd74",
+            "quote": "<actionDate>2024-12-12</actionDate> <text>Became Public Law No: 118-148.",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-735-2021-22-arturo-l-ibleto-post-office-building",
+        "kind": "legislation",
+        "bill": "us-117-hr-735",
+        "date": "2022-06-24",
+        "summary": "Sponsored H.R. 735, designating the U.S. Postal Service facility at 502 East Cotati Avenue in Cotati, California, as the Arturo L. Ibleto Post Office Building; the House passed it 422-4 on February 8, 2022, the Senate passed it by unanimous consent on May 25, 2022, and it became Public Law 117-155 on June 24, 2022.",
+        "title": "H.R. 735 (117th Congress): Arturo L. Ibleto Post Office Building, Cotati (Public Law 117-155)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-d143e0b30f",
+            "quote": "<sponsors> <item> <bioguideId>T000460</bioguideId> <fullName>Rep. Thompson, Mike [D-CA-5]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-d143e0b30f",
+            "quote": "<titleType>Display Title</titleType> <title>To designate the facility of the United States Postal Service located at 502 East Cotati Avenue in Cotati, California, as the \"Arturo L. Ibleto Post Office Building\".</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-d143e0b30f",
+            "quote": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 422 - 4, 1 Present (Roll no. 41).",
+            "locator": "actions, 2022-02-08"
+          },
+          {
+            "source": "src:govinfo-gov-d143e0b30f",
+            "quote": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+            "locator": "actions, 2022-05-25"
+          },
+          {
+            "source": "src:govinfo-gov-d143e0b30f",
+            "quote": "<actionDate>2022-06-24</actionDate> <text>Became Public Law No: 117-155.",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "h-r-8-2021-22-bipartisan-background-checks-act-of-2021",
+        "kind": "legislation",
+        "bill": "us-117-hr-8",
+        "date": "2021-03-11",
+        "summary": "Sponsored H.R. 8, the Bipartisan Background Checks Act of 2021, to require a background check for every firearm sale; the House passed it 227-203 on March 11, 2021 with his yes vote, and its last recorded action, on May 25, 2022, placed it on the Senate Legislative Calendar; it did not become law.",
+        "title": "H.R. 8 (117th Congress): Bipartisan Background Checks Act of 2021 (passed the House)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-34d205bc05",
+            "quote": "<sponsors> <item> <bioguideId>T000460</bioguideId> <fullName>Rep. Thompson, Mike [D-CA-5]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-34d205bc05",
+            "quote": "<titleType>Official Title as Introduced</titleType> <title>To require a background check for every firearm sale.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-34d205bc05",
+            "quote": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 227 - 203 (Roll no. 75).",
+            "locator": "actions, 2021-03-11"
+          },
+          {
+            "source": "src:clerk-house-gov-4250737c05",
+            "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+            "locator": "vote-data"
+          },
+          {
+            "source": "src:govinfo-gov-34d205bc05",
+            "quote": "<latestAction> <actionDate>2022-05-25</actionDate> <text>Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 390.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "sponsor/cosponsor, House and Senate actions, public law number",
+        "where": "govinfo.gov bill status XML (BILLSTATUS) for bills named in his House office and campaign pages: H.R. 227 (119th), H.R. 18 (119th), H.R. 4206 (119th), H.R. 6900 (119th), H.R. 8 (117th), H.R. 735 (117th), H.R. 5863 (118th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "laws he names (used as leads; claims were recorded only where the bill status record confirms the outcome)",
+        "where": "House office Accomplishments page (mikethompson.house.gov/about/accomplishments) and home page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: both hosts refuse requests from the research environment (HTTP 403)",
+        "where": "congress.gov and bioguide.congress.gov"
+      }
+    ]
+  }
+}
