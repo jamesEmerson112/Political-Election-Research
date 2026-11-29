@@ -47,6 +47,101 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "estate-planning-outreach",
+        "as_of": "2026-10-16",
+        "issue": "government",
+        "summary": "Murphy told the Nevada Current he would increase outreach to seniors so fewer people die without a will; he told The Nevada Independent he wants a program teaching basic estate planning, and the Review-Journal reported he proposed a public education campaign about the office's duties.",
+        "title": "Increase outreach and estate-planning education",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-9885a2f870",
+            "quote": "If elected, Murphy says he’ll increase outreach to seniors in an attempt to ensure fewer people die without a will."
+          },
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "He also wants to create a program teaching people about basic estate planning, so that people would not be forced to leave their belongings to the state."
+          },
+          {
+            "source": "src:reviewjournal-com-f451cfcb3c",
+            "quote": "He proposed launching an educational campaign to inform the public about the office’s duties so they can better prepare for death."
+          },
+          {
+            "source": "src:nevadacurrent-com-cbb4689bb4",
+            "quote": "Both candidates say that if elected, they’ll increase outreach to the community in an effort to reduce the number of people who die without a will."
+          }
+        ]
+      },
+      {
+        "id": "investigator-body-cameras",
+        "as_of": "2026-10-16",
+        "issue": "government",
+        "summary": "Murphy told the Nevada Current and The Nevada Independent he would equip the office's investigators with body cameras.",
+        "title": "Body cameras for the office's investigators",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-9885a2f870",
+            "quote": "He says he’d also like to have investigators fitted with bodycams and the ability to barcode, or “bag and tag” inventory in the field."
+          },
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "If elected, Murphy said he wants to modernize the office and provide body cameras for public administration investigators to bring back trust to the post."
+          }
+        ]
+      },
+      {
+        "id": "barcode-field-inventory",
+        "as_of": "2026-10-16",
+        "issue": "government",
+        "summary": "Murphy told the Nevada Current he would give investigators the ability to barcode inventory collected in the field.",
+        "title": "Barcode (\"bag and tag\") estate inventory in the field",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-cbb4689bb4",
+            "quote": "Murphy says he’d like to have investigators fitted with bodycams and the ability to barcode, or “bag and tag” inventory in the field."
+          }
+        ]
+      },
+      {
+        "id": "private-partnerships",
+        "as_of": "2026-01-24",
+        "issue": "government",
+        "summary": "The Review-Journal reported that Murphy wants the office to partner with private entities to streamline its processes and reduce the number of cases.",
+        "title": "Partner with private entities to streamline processes",
+        "citations": [
+          {
+            "source": "src:reviewjournal-com-f451cfcb3c",
+            "quote": "Murphy said he wants the office to partner with private entities to streamline its processes and reduce the number of cases."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "plans, priorities",
+        "where": "campaign site murphyforclarkcounty.com home page ('Michael Murphy's Priorities'): restoring public trust, oversight and accountability, constituent service, modernizing systems; general aims naming no mechanism, not recorded as promises"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "plans, priorities",
+        "where": "Las Vegas Review-Journal 2026-01-24 (copy read earlier; reviewjournal.com blocked, HTTP 403, in this session): the campaign release's aims to 'implement oversight to prevent abuse, waste and mismanagement' and 'overhaul and modernize the office's internal systems' name no mechanism and are not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "plans, priorities",
+        "where": "The Nevada Independent 2026-10-28: his comment that the audit 'provided a roadmap' is an assessment, not a stated proposal, and is not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "plans, priorities",
+        "where": "Nevada Current 2026-05-12 and 2026-10-16: his view that the office should be appointed or nonpartisan is a stated belief, not a proposal he says he would pursue, and is not recorded"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
