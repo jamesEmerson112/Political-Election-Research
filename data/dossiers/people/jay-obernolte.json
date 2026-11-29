@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jay-obernolte",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Jay Obernolte controversy OR ethics complaint OR criticized OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Obernolte Hodge 23rd congressional district 2026",
+        "where": "web search restricted to calmatters.org"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jay Obernolte",
+        "where": "https://ethics.house.gov/press-releases (House Committee on Ethics press releases, current listing page)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Obernolte",
+        "where": "https://api.open.fec.gov/v1/legal/search/ (FEC enforcement matters; the request returned HTTP 429 rate limit, so no result was read)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Obernolte STOCK Act late disclosure OR \"Office of Congressional Ethics\" OR FEC complaint Obernolte",
+        "where": "web search"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
