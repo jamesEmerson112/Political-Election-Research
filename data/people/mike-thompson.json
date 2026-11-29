@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mike-thompson",
+  "name": "Mike Thompson",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA01109",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://mikethompson.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
