@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-1095",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-12-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ef9ba82c46",
+        "quote": "<latestAction> <actionDate>2022-12-27</actionDate> <text>Became Public Law No: 117-268.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "Designates the facility of the United States Postal Service located at 101 South Willowbrook Avenue in Compton, California, as the PFC James Anderson, Jr., Post Office Building.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ef9ba82c46",
+        "quote": "<p>This act designates the facility of the United States Postal Service located at 101 South Willowbrook Avenue in Compton, California, as the PFC James Anderson, Jr., Post Office Building.</p>",
+        "locator": "summaries (CRS summary, Public Law version)"
+      }
+    ]
+  },
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 101 South Willowbrook Avenue in Compton, California, as the \"PFC James Anderson, Jr., Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ef9ba82c46",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To designate the facility of the United States Postal Service located at 101 South Willowbrook Avenue in Compton, California, as the \"PFC James Anderson, Jr., Post Office Building\".</title>",
+        "locator": "titles (the bill has no short title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

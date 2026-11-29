@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-189",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-03-18",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b5faadb35",
+        "quote": "<latestAction> <actionDate>2022-03-18</actionDate> <text>Became Public Law No: 117-104.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend the Public Health Service Act to provide that the authority of the Director of the National Institute on Minority Health and Health Disparities to make certain research endowments applies with respect to both current and former centers of excellence, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b5faadb35",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend the Public Health Service Act to provide that the authority of the Director of the National Institute on Minority Health and Health Disparities to make certain research endowments applies with respect to both current and former centers of excellence, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "John Lewis NIMHD Research Endowment Revitalization Act of 2021",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b5faadb35",
+        "quote": "<titleType>Short Titles as Enacted</titleType> <title>John Lewis NIMHD Research Endowment Revitalization Act of 2021</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

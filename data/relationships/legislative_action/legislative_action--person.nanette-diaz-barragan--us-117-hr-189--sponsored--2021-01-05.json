@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.nanette-diaz-barragan--us-117-hr-189--sponsored--2021-01-05",
+  "type": "legislative_action",
+  "person": "person:nanette-diaz-barragan",
+  "action": "sponsored",
+  "bill": "us-117-hr-189",
+  "cycle": 2026,
+  "date": "2021-01-05",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-6b5faadb35",
+      "quote": "<sponsors> <item> <bioguideId>B001300</bioguideId> <fullName>Rep. Barragan, Nanette Diaz [D-CA-44]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-6b5faadb35",
+      "quote": "<actionDate>2021-01-05</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Passed the House by voice vote on 2021-04-14 and the Senate by voice vote on 2022-02-17; became Public Law 117-104 on 2022-03-18 (bill status actions)."
+}
