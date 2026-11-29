@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sonja-shaw--ca-2023-ab-1955--publicly_opposed--undated",
+  "type": "legislative_action",
+  "person": "person:sonja-shaw",
+  "action": "publicly_opposed",
+  "bill": "ca-2023-ab-1955",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:catholicworldreport-com-b1eb8f1d16",
+      "quote": "Sonja Shaw, president of the Chino Valley Unified School District, said in a May 24 statement following the proposal of the bill: “Parental notification policies are crucial because they foster trust between parents and schools.”"
+    },
+    {
+      "source": "src:catholicworldreport-com-b1eb8f1d16",
+      "quote": "AB 1955 also puts in place protections for teachers against administration in relation to parental notification, which Shaw says is “misleading.”"
+    },
+    {
+      "source": "src:catholicworldreport-com-b1eb8f1d16",
+      "quote": "“In addition, claiming teachers face retaliation is absurd. Teachers never handled parental notifications — district admins did,” she stated. “This provision is a smokescreen for a nonexistent problem. Children’s safety should never be second to unfounded fears of adults being retaliated against. This narrative is misleading and dangerous.”"
+    },
+    {
+      "source": "src:qvoicenews-com-790e6bf891",
+      "quote": "Sonja Shaw, Chino Valley Unified board of education president, attends a June 2024 hearing in Sacramento to voice opposition to AB 1955, which would ban “forced outing” policies in school districts.",
+      "locator": "Photo caption"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "As Chino Valley Unified School District board president (not a legislator): a public statement on the bill reported by Catholic World Report (CNA) on 2024-07-17, and attendance at a June 2024 Sacramento hearing to voice opposition reported by Q Voice News. Her statement itself was not found in a primary source here."
+}

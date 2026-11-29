@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-ab-1955",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-07-15",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "AB 1955 by Assemblymember Christopher Ward (D-San Diego) – Support Academic Futures and Educators for Today’s Youth Act."
+      }
+    ]
+  },
+  "title": {
+    "value": "Support Academic Futures and Educators for Today’s Youth Act",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "AB 1955 by Assemblymember Christopher Ward (D-San Diego) – Support Academic Futures and Educators for Today’s Youth Act."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
