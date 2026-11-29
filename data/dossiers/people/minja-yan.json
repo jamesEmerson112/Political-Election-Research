@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:minja-yan",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "no public office held before the 2026 election, so no enacted legislation, programs or budgets of her own",
+        "where": "person record offices_held (searched 2026-11-09) and Nevada Legislature 2025 member lists (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record claims: led the Clark County Chinatown Redevelopment Plan input process, community work against two federal public-lands bills, regional policy advocacy; campaign statements only, no government record of an outcome opened",
+        "where": "voteminja.com 'Meet Minja' (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "describes a political newcomer who served on a Regional Transportation Commission board for regional growth as an Urban Land Institute member; no outcome attributed to her",
+        "where": "The Nevada Independent, 'Who is Minja Yan' (2026-07-29, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no outcome of a program, law or budget attributed to her",
+        "where": "The Nevada Independent, District F election preview (2026-09-25, opened)"
+      }
+    ]
+  }
+}
