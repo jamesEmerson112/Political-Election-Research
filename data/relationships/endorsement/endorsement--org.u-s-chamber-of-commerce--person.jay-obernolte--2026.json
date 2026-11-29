@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.u-s-chamber-of-commerce--person.jay-obernolte--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-09-25",
+  "endorsee": "person:jay-obernolte",
+  "endorser": "org:u-s-chamber-of-commerce",
+  "citations": [
+    {
+      "source": "src:uschamber-com-69d4a4843f",
+      "quote": "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Rep. Jay Obernolte for California's Twenty-Third District."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
