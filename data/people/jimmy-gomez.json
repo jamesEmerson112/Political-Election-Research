@@ -24,6 +24,60 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "institution": "Riverside Community College",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: attended Riverside Community College, 1993–96",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Fourth District, Jimmy Gomez biography"
+            },
+            {
+              "source": "src:gomez-house-gov-d7379371cc",
+              "quote": "Congressman Gomez attended Riverside Community College",
+              "locator": "Biography page, official House biography"
+            }
+          ]
+        },
+        {
+          "degree": "B.A., political science (urban planning minor)",
+          "institution": "University of California, Los Angeles",
+          "year": 1999,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., political science\nmajor with urban planning minor, University of California at Los Angeles, Los Angeles, CA,\n1999",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Fourth District, Jimmy Gomez biography"
+            },
+            {
+              "source": "src:gomez-house-gov-d7379371cc",
+              "quote": "receiving a B.A. in Political Science from the University of California, Los Angeles (UCLA)",
+              "locator": "Biography page, official House biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.P.P. (the House biography calls it an M.A. in Public Policy)",
+          "institution": "Harvard John F. Kennedy School of Government",
+          "year": 2003,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.P.P., Harvard John F. Kennedy School of Government, Cambridge, MA, 2003",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Fourth District, Jimmy Gomez biography"
+            },
+            {
+              "source": "src:gomez-house-gov-d7379371cc",
+              "quote": "an M.A. in Public Policy from Harvard University's John F. Kennedy School of Government",
+              "locator": "Biography page, official House biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
