@@ -34,6 +34,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., mathematics",
+          "institution": "University of California, Los Angeles",
+          "year": 1974,
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "B.A., University of California, Los Angeles, Calif., 1974",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., math, University of California Los Angeles, Los Angeles, CA, 1974",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Eighth District, Judy Chu biography"
+            }
+          ]
+        },
+        {
+          "degree": "Ph.D., psychology",
+          "institution": "California School of Professional Psychology, Los Angeles",
+          "year": 1979,
+          "citations": [
+            {
+              "source": "src:history-house-gov-64d42d7f8b",
+              "quote": "Ph.D., California School of Professional Psychology, Los Angeles, Calif., 1979",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Ph.D., psy-\nchology, California School of Professional Psychology, Los Angeles, CA, 1979",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Eighth District, Judy Chu biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "United States Representative",
       "citations": [
