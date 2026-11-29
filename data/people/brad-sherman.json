@@ -143,6 +143,70 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "1996-11-05",
+          "jurisdiction": "California's 32nd Congressional District (earlier the 24th, 27th and 30th districts)",
+          "office_ref": "office:us-representative-california",
+          "start": "1997",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 24th District for the 105th Congress on November\n5, 1996; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43), election history"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 27th District for the 108th Con-\ngress on November 5, 2002; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43), election history"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 30th District\nfor the 113th Congress on November 6, 2012; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43), election history"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "to the 32nd District for the 118th Congress on November 8, 2022; reelected to the 119th Con-\ngress on November 5, 2024.",
+              "locator": "California, Representatives, Thirty-second District, page 33 (PDF page 44), election history"
+            },
+            {
+              "source": "src:sherman-house-gov-5f4e210e4a",
+              "quote": "Sherman is currently serving his fifteenth term in Congress and has served in the House of Representatives since 1997.",
+              "locator": "About Brad Sherman, first paragraph"
+            },
+            {
+              "source": "src:clerk-house-gov-3b272cb848",
+              "quote": "California (CA) – 32nd, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Board of Equalization (chairman 1991–1995)",
+          "end": "1996",
+          "jurisdiction": "California",
+          "office_ref": "office:california-board-of-equalization-member",
+          "start": "1991",
+          "citations": [
+            {
+              "source": "src:sherman-house-gov-5f4e210e4a",
+              "quote": "Congressman Sherman's public service career includes serving on the California State Board of Equalization from 1991 to 1996. He was Chairman of the Board from 1991 to 1995.",
+              "locator": "About Brad Sherman"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Board of Equalization, 1991–96 (chairman,\n1991–95)",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43), professional history"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
