@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-b1c7fc4f25",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00900613",
+    "filing_id": "202602029825903753",
+    "form": "F3",
+    "period": {
+      "end": "2025-12-31",
+      "start": "2025-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-02-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Gallucci for Congress 2026, report covering 10/01/2025 through 12/31/2025 (Image 202602029825903753)",
+  "url": "https://docquery.fec.gov/pdf/753/202602029825903753/202602029825903753.pdf"
+}

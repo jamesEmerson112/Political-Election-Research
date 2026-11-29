@@ -110,6 +110,25 @@
           "locator": "PDF page 9 (list page 8 of 41), United States Representative District 26 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Oxnard",
+      "citations": [
+        {
+          "source": "src:patch-com-dabdb855f8",
+          "quote": "Town of Residence\nOxnard",
+          "locator": "2021 recall candidate questionnaire answers"
+        },
+        {
+          "source": "src:kclu-org-649f6c11f3",
+          "quote": "Kevin Paffrath of Ventura, Sam Gallucci of Oxnard and Daniel Mercuiri of Simi Valley are among the 41 people meeting filing guidelines to make the ballot."
+        },
+        {
+          "source": "src:docquery-fec-gov-b1c7fc4f25",
+          "quote": "Oxnard CA 93036",
+          "locator": "PDF page 10, Schedule A (Image# 202602029825903762), Transaction ID PA226, receipt dated 12/22/2025 from contributor 'Gallucci, Sam': contributor city"
+        }
+      ]
     }
   },
   "ids": [
