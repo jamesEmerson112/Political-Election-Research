@@ -12,6 +12,34 @@
       "name": "Samantha Mota"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-37|legislation|person:samantha-mota",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "offices held, legislative record",
+          "where": "motaforcongress.com/about (campaign biography and timeline: Climate Action Santa Monica, appointed to Santa Monica's Public Safety Reform & Oversight Commission in January 2021, Santa Monica City Council candidate in 2022; no elected or legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Samantha Mota candidate statement",
+          "where": "santamonica.gov, General Election 2022 candidate page (City Council candidate statement; a commission member, not a legislator)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Mota",
+          "where": "FEC Form 2 statement of candidacy (docquery.fec.gov image 202508199789515359): first federal candidacy, no office held"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills named on the campaign site",
+          "where": "motaforcongress.com/issues and its 13 issue pages: federal bills she says she would support, co-sponsor or champion if elected (recorded as promises, not as legislative actions); the About page says she championed the City of Santa Monica incorporating \"Assembly Bill 551\" into its ordinances, but names no session, so the bill cannot be identified from the page and no action on a bill in a legislature is described"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
