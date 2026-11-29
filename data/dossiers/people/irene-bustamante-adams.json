@@ -1,6 +1,57 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:irene-bustamante-adams",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Irene Bustamante Adams: any complaint, investigation, lawsuit, ethics matter or reported dispute; none reported (the article reports campaign criticism between the candidates only)",
+        "where": "Nevada Current, 2026-04-30 District F race article (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Irene Bustamante Adams: any complaint, investigation, lawsuit, ethics matter or reported dispute; none reported",
+        "where": "The Nevada Independent: 2026-06-11 primary results, 2026-08-26 election preview, 2026-11-06 general results, the 2026 Clark County voter guide page, and the site search page (thenevadaindependent.com/?s=..., no results in page text) (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Irene Bustamante Adams: none reported",
+        "where": "Las Vegas Weekly, 2026-07-30 candidate Q&A (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Irene Bustamante Adams: none reported",
+        "where": "Las Vegas Sun, 2026-01-09 board officer election article (opened); Las Vegas Sun site search (lasvegassun.com/search, HTTP 410, not usable)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Irene Bustamante Adams: no result describing a complaint, investigation, lawsuit or ethics matter",
+        "where": "KNPR site search (www.knpr.org/search?q=Bustamante+Adams, opened): 11 results, 2015-2026, on her legislative leadership, bills and board role"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "HTTP 403 from this session; not read",
+        "where": "Nevada Current WordPress search (nevadacurrent.com/wp-json/wp/v2/posts?search=...)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "host blocked from this session (403); not read",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "nvsos.gov blocked from this session (bot check); Commission on Ethics opinions not searched",
+        "where": "Nevada Secretary of State (nvsos.gov) and Nevada Commission on Ethics records"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "same outlets, searches and date range (through 2026-11-28) applied to both candidates in the District F contest; web search was unavailable for further queries in this session",
+        "where": "Scope"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
