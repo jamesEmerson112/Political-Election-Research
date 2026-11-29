@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:scott-alan-meyers",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Scott Meyers",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Scott%20Meyers): no article about this candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics, investigation, complaint",
+        "where": "House Committee on Ethics press releases archive (ethics.house.gov/press-releases): no matter naming the candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "30th Congressional District",
+        "where": "The Signal (signalscv.com), May 2026 California Primary Preview, 30th District section"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "web search",
+        "where": "Web search unavailable in this pass (session search budget exhausted); ballotpedia.org blocked (HTTP 403)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Scott Meyers",
+        "where": "JNS, 2026-03-13, 'California Republicans strategize to limit antisemitic influence in key congressional race' (the controversy it reports concerns another primary candidate, not Meyers)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "License Status, Disciplinary and Administrative History",
+        "where": "State Bar of California attorney profile #137374 (apps.calbar.ca.gov): status Active, admitted 12/7/1988, no discipline listed"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
