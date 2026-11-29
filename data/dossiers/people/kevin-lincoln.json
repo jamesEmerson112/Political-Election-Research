@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kevin-lincoln",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Lincoln",
+        "where": "Stocktonia WordPress search API (stocktonia.org/wp-json/wp/v2/posts?search=Kevin Lincoln, 50 most recent posts, 2024-11 to 2026-11)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln open meeting allegation",
+        "where": "Stocktonia, \"Harry Black's sudden resignation: what happened\" (Jan. 13, 2025): reports an allegation by a former council member that some councilmembers, including then-Mayor Lincoln, violated open meeting laws; one publisher and no official finding located, so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln police staffing",
+        "where": "CalMatters (Oct. 2026): reports Democrats' criticism of police staffing during his tenure and his response; campaign criticism in one publisher, not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln ethics, complaint, investigation, lawsuit, fine",
+        "where": "Stocktonia (Oct. 22 and Oct. 23, 2026; Nov. 7, 2025), Turlock Journal (Dec. 2025), FOX40 race coverage"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "censure, investigation, Lincoln",
+        "where": "City of Stockton Legistar web API (council matters and events, 2021-2024)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response, statement",
+        "where": "kevinlincolnforcongress.com (home, Meet Kevin, Issues, Endorsements pages)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
