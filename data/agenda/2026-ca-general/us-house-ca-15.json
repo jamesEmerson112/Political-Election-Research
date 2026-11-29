@@ -43,6 +43,42 @@
           "where": "https://ivoterguide.com/candidate/92381/race/30366/election/1454 (iVoterGuide profile: political offices held \"Candidate did not provide\")"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/us-house-ca-15|committee|person:charles-hoelter",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "H6CA15194",
+          "where": "https://docquery.fec.gov/cgi-bin/fecimg/?H6CA15194 (FEC reports image index for the candidate, text fetched 2026-11-03; a refresh on 2026-11-28 got HTTP 403): only a Statement of Candidacy (Form 2) filed 02/06/2026; no Statement of Organization or other document of an authorized committee"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Form 2 lines 7-8",
+          "where": "https://docquery.fec.gov/pdf/989/202602069825933989/202602069825933989.pdf (Form 2 image 202602069825933989): the text layer shows the words \"Hoelterforuscongress\" near the committee name fields but no FEC committee ID; no committee by that name is registered (see the FEC search below)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "H6CA15194",
+          "where": "https://www.fec.gov/data/candidate/H6CA15194/ (FEC candidate overview): \"We don't have HOELTER, CHARLES for 2025–2026.\"; no principal committee listed"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "hoelter",
+          "where": "https://www.fec.gov/data/search/?search=hoelter (FEC candidate and committee search): CANDIDATES (1), COMMITTEES (0)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "hoelterforuscongress",
+          "where": "https://www.fec.gov/data/search/?search=hoelterforuscongress (FEC candidate and committee search): no candidates or committees"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "California House District 15, 2026",
+          "where": "https://www.fec.gov/data/elections/house/CA/15/2026/ (FEC election page, Candidate financial totals; the table shows only candidates who registered and filed a financial report): Hoelter not listed"
+        }
+      ]
     }
   ],
   "measures": [],
