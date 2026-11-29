@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-c426bacc25",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00030718",
+    "filing_id": "FEC-2036374",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, PRE-GENERAL 2026 report, original, NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE (FEC-2036374), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2036374.fec"
+}

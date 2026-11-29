@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.national-association-of-realtors-political-action-committee--person.scott-wiener--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 6451200,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:national-association-of-realtors-political-action-committee",
+  "target": "person:scott-wiener",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-c426bacc25",
+      "locator": "FEC-2036374 Schedule E (line 24), transaction E065D9757AD634ED5AA1 (disseminated 2026-10-09, $38,900.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c426bacc25",
+      "locator": "FEC-2036374 Schedule E (line 24), transaction E31D60C708FF249FFAE1 (disseminated 2026-10-09, $16,612.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c426bacc25",
+      "locator": "FEC-2036374 Schedule E (line 24), transaction E5C6D2FFC00EB4165B60 (disseminated 2026-10-09, $1,800.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c426bacc25",
+      "locator": "FEC-2036374 Schedule E (line 24), transaction EF9DD3062A2CA452EA26 (disseminated 2026-10-09, $7,200.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.charter-schools-action-pac--person.scott-wiener--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 5032239,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:charter-schools-action-pac",
+  "target": "person:scott-wiener",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-e6f6f23baf",
+      "locator": "FEC-2036199 Schedule E (line 24), transaction SE.6121 (disseminated 2026-10-08, $31,965.09)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e6f6f23baf",
+      "locator": "FEC-2036199 Schedule E (line 24), transaction SE.6123 (disseminated 2026-10-08, $14,367.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e6f6f23baf",
+      "locator": "FEC-2036199 Schedule E (line 24), transaction SE.6125 (disseminated 2026-10-08, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e6f6f23baf",
+      "locator": "FEC-2036199 Schedule E (line 24), transaction SE.6127 (disseminated 2026-10-08, $1,490.30)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

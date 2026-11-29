@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.common-sense-sf--person.scott-wiener--oppose--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 3020000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "oppose",
+  "spender": "org:common-sense-sf",
+  "target": "person:scott-wiener",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-40da66458a",
+      "locator": "FEC-1996302 Schedule E (line 24), transaction 500005846 (disseminated 2026-05-14, $12,600.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-40da66458a",
+      "locator": "FEC-1996302 Schedule E (line 24), transaction 500014156 (disseminated 2026-05-14, $12,600.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-40da66458a",
+      "locator": "FEC-1996302 Schedule E (line 24), transaction 500006661 (disseminated 2026-05-19, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code P2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-3e75d64402",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00392928",
+    "filing_id": "FEC-2009980",
+    "form": "F3XA",
+    "period": {
+      "end": "2026-05-13",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-08-27",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, PRE-PRIMARY 2026 report, amendment 2, SAN FRANCISCO DEMOCRATIC COUNTY CENTRAL COMMITTEE (FEC-2009980), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2009980.fec"
+}

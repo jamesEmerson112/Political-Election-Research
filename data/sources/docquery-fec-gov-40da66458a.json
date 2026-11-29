@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-40da66458a",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00942847",
+    "filing_id": "FEC-1996302",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-05-14"
+    },
+    "system": "fec"
+  },
+  "published": "2026-07-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JULY QUARTERLY 2026 report, original, COMMON SENSE SF (FEC-1996302), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1996302.fec"
+}

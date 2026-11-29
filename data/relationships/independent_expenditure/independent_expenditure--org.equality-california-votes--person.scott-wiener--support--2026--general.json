@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.equality-california-votes--person.scott-wiener--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 16652662,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-10-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:equality-california-votes",
+  "target": "person:scott-wiener",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-64d113ad77",
+      "locator": "FEC-2034601 Schedule E (line 24), transaction XEALC64 (disseminated 2026-10-01, $65,526.62)"
+    },
+    {
+      "source": "src:docquery-fec-gov-64d113ad77",
+      "locator": "FEC-2034601 Schedule E (line 24), transaction XEALC65 (disseminated 2026-10-01, $61,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-64d113ad77",
+      "locator": "FEC-2034601 Schedule E (line 24), transaction XEALC67 (disseminated 2026-10-08, $40,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

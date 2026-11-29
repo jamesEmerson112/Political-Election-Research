@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-b7c120da48",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00701797",
+    "filing_id": "FEC-2048751",
+    "form": "F3XA",
+    "period": {
+      "end": "2026-05-31",
+      "start": "2026-05-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-11-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JUNE MONTHLY 2026 report, amendment 1, EQUALITY CALIFORNIA VOTES (FEC-2048751), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2048751.fec"
+}

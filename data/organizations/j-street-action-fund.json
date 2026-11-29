@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "j-street-action-fund",
+  "name": "J STREET ACTION FUND",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00815753",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

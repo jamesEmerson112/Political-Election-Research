@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "san-francisco-democratic-county-central-committee",
+  "name": "SAN FRANCISCO DEMOCRATIC COUNTY CENTRAL COMMITTEE",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00392928",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "political_party",
+  "last_verified": "2026-11-29"
+}

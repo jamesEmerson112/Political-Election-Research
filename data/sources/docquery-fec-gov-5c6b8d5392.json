@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-5c6b8d5392",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00550970",
+    "filing_id": "FEC-2014821",
+    "form": "F3XA",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-09-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JULY QUARTERLY 2026 report, amendment 1, EQUALITY PAC (FEC-2014821), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2014821.fec"
+}

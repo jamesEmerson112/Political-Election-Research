@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-e8342113c0",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00815753",
+    "filing_id": "FEC-1984645",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-05-31",
+      "start": "2026-05-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-06-18",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JUNE MONTHLY 2026 report, original, J STREET ACTION FUND (FEC-1984645), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1984645.fec"
+}
