@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:tick-segerblom",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "medical-marijuana-establishments-sb-374-2013",
+        "kind": "legislation",
+        "date": "2013-06-12",
+        "summary": "As the first-listed sponsor, introduced Senate Bill 374 in the 2013 Nevada Legislature, which provided for the registration of medical marijuana establishments to cultivate or dispense marijuana and imposed an excise tax on each sale; the Statutes of Nevada record it as Chapter 547, approved June 12, 2013.",
+        "title": "Senate Bill 374 (2013): registration of medical marijuana establishments",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-8022bf4be6",
+            "quote": "Senate Bill No. 374–Senators Segerblom, Hutchison; and Manendo",
+            "locator": "2013 Statutes of Nevada, page 3695"
+          },
+          {
+            "source": "src:leg-state-nv-us-8022bf4be6",
+            "quote": "CHAPTER 547",
+            "locator": "2013 Statutes of Nevada, page 3695"
+          },
+          {
+            "source": "src:leg-state-nv-us-8022bf4be6",
+            "quote": "[Approved: June 12, 2013]",
+            "locator": "2013 Statutes of Nevada, page 3695 (Chapter 547)"
+          },
+          {
+            "source": "src:leg-state-nv-us-8022bf4be6",
+            "quote": "providing for the registration of medical marijuana establishments authorized to cultivate or dispense marijuana or manufacture",
+            "locator": "2013 Statutes of Nevada, page 3695 (Chapter 547, title)"
+          },
+          {
+            "source": "src:leg-state-nv-us-6c285ada0e",
+            "quote": "imposing an excise tax on each sale of",
+            "locator": "page 1"
+          }
+        ]
+      },
+      {
+        "id": "ordinance-deleting-county-vagrancy-chapter-2020",
+        "kind": "legislation",
+        "date": "2020-02-18",
+        "summary": "Moved approval, at the Board of County Commissioners' February 18, 2020 meeting, of an ordinance to delete Clark County Code Chapter 12.32, which prohibited vagrancy and related acts; the county's Legistar record shows the item approved as recommended.",
+        "title": "Ordinance deleting Clark County Code Chapter 12.32 (vagrancy)",
+        "citations": [
+          {
+            "source": "src:webapi-legistar-com-6b2b85f58d",
+            "quote": "to delete Clark County Code Chapter 12.32 prohibiting vagrancy and other related acts",
+            "locator": "HIST-1368083, item 42, 2020-02-18"
+          },
+          {
+            "source": "src:webapi-legistar-com-6b2b85f58d",
+            "quote": "Moved by Tick Segerblom, no second required.",
+            "locator": "HIST-1368083, item 42, 2020-02-18"
+          },
+          {
+            "source": "src:webapi-legistar-com-b5ea0823aa",
+            "quote": "(For possible action) (Approved)",
+            "locator": "HIST-1368084, item 42 vote, 2020-02-18"
+          }
+        ]
+      },
+      {
+        "id": "indigenous-peoples-day-resolution-2020",
+        "kind": "executive_action",
+        "date": "2020-10-06",
+        "summary": "Moved approval, at the Board of County Commissioners' October 6, 2020 meeting, of a resolution designating the second Monday in October as Indigenous Peoples' Day in Clark County; the county's Legistar record shows the item approved.",
+        "title": "Resolution designating the second Monday in October as Indigenous Peoples' Day",
+        "citations": [
+          {
+            "source": "src:webapi-legistar-com-c7d57e8f5b",
+            "quote": "a resolution designating the second (2nd) Monday in October as Indigenous Peoples' Day.",
+            "locator": "HIST-1404709, item 89, 2020-10-06"
+          },
+          {
+            "source": "src:webapi-legistar-com-c7d57e8f5b",
+            "quote": "Moved by Tick Segerblom, no second required.",
+            "locator": "HIST-1404709, item 89, 2020-10-06"
+          },
+          {
+            "source": "src:webapi-legistar-com-52110df425",
+            "quote": "(For possible action) (Approved)",
+            "locator": "HIST-1404710, item 89 vote, 2020-10-06"
+          }
+        ]
+      },
+      {
+        "id": "filipino-town-cultural-district-resolution-2025",
+        "kind": "legislation",
+        "bill": "clark-file-25-2180",
+        "date": "2025-04-15",
+        "summary": "Voted with the six other commissioners on April 15, 2025 to approve Resolution R-4-15-25-10 creating the \"Filipino Town\" cultural district in unincorporated Clark County; his campaign site describes him unveiling the district's street sign.",
+        "title": "Resolution creating the \"Filipino Town\" cultural district",
+        "citations": [
+          {
+            "source": "src:webapi-legistar-com-cee1ca4a46",
+            "quote": "\"MatterHistoryActionText\":\"Approved (Resolution R-4-15-25-10).\"",
+            "locator": "MatterHistoryId 162416"
+          },
+          {
+            "source": "src:webapi-legistar-com-d738b83575",
+            "quote": "\"VotePersonName\":\"Tick Segerblom\",\"VoteValueId\":16,\"VoteValueName\":\"Voting Aye\"",
+            "locator": "EventItemId 162416"
+          },
+          {
+            "source": "src:webapi-legistar-com-4949fb87cc",
+            "quote": "cultural district within unincorporated Clark County; or take other action as appropriate.",
+            "locator": "MatterTitle, File 25-2180"
+          },
+          {
+            "source": "src:tick4nevada-com-2fec67d678",
+            "quote": "Thursday morning, Clark County Commissioner Tick Segerblom joined Filipino community leaders to unveil the street sign for Las Vegas’ new Filipino Town – a cultural district years in the making."
+          }
+        ]
+      }
+    ]
+  }
+}
