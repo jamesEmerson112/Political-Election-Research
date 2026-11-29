@@ -61,6 +61,25 @@
           "locator": "PDF page 4 (list page 3 of 41), United States Representative District 3 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Elk Grove",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-7b4e651021",
+          "quote": "Hometown: Elk Grove",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-f5e5a65e18",
+          "quote": "AMI BERA, Democrat, of Elk Grove, CA",
+          "locator": "Pages 24-25, member entry"
+        },
+        {
+          "source": "src:fox40-com-666c3cd66a",
+          "quote": "Bera, who lives in Elk Grove"
+        }
+      ]
     }
   },
   "ids": [],
