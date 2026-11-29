@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.reform-california--person.ricardo-cabrera--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ricardo-cabrera",
+  "endorser": "org:reform-california",
+  "citations": [
+    {
+      "source": "src:reformcalifornia-org-3fe7a839f9",
+      "quote": "District 51: Ricardo Cabrera",
+      "locator": "CA Statewide Voter Guide, U.S. Congress races"
+    },
+    {
+      "source": "src:reformcalifornia-org-3fe7a839f9",
+      "quote": "NOTE: If we do not make a recommendation on a candidate or ballot measure, we either could not support the measure or candidates running in that race, or do not have enough information to make an informed recommendation.",
+      "locator": "note at the end of the guide"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed as Reform California's recommendation in its voter guide; his name carries no asterisk (the guide marks paid candidate appearances with *)."
+}

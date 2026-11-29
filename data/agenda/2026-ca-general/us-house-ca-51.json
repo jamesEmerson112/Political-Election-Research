@@ -53,6 +53,47 @@
           "where": "https://www.fec.gov/data/candidate/H6CA51140/ (FEC candidate overview: House candidate, California 51, Republican Party; no 2025-2026 financial data)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-51|endorsements|person:ricardo-cabrera",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements page",
+          "where": "https://www.cabreraforcongress2026.com/ (campaign site linked from KPBS): HTTP 404, a Wix \"Reconnect Your Domain\" page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 51",
+          "where": "https://cagop.org/endorsements/ (California Republican Party 2026 endorsements): CD 51: RICARDO CABRERA (recorded)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "District 51",
+          "where": "https://www.sandiegorepublicans.org/voter-guides/san-diego (Republican Party of San Diego County voter guide): recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "District 51",
+          "where": "https://www.reformcalifornia.org/smo-guides/california (Reform California voter guide): recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Top endorsements",
+          "where": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-us-congressional-races-explainer-districts-48-49-50-51-52 (KPBS candidate overview): the \"Top endorsements\" field shows no names in the page text"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cabrera",
+          "where": "https://timesofsandiego.com/wp-json/wp/v2/posts?search=Ricardo%20Cabrera&per_page=50 and https://calmatters.org/wp-json/wp/v2/posts?search=Ricardo%20Cabrera&per_page=50 (news searches): no endorsement reported"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CA 51 / CD 51 / District 51",
+          "where": "California Democratic Party, California Federation of Labor Unions, California Federation of Teachers, California Teachers Association, AFSCME California PEOPLE and End Citizens United endorsement lists (cached PDFs and pages): they list his opponent, not him"
+        }
+      ]
     }
   ],
   "measures": [],
