@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.monthanus-ratanapakdee-for-san-francisco-supervisor-2026--person.monthanus-ratanapakdee--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-2",
+  "subject": "person:monthanus-ratanapakdee",
+  "committee": "org:monthanus-ratanapakdee-for-san-francisco-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a931ceb2bb",
+      "quote": "\"fppc_id\":\"1492774\",\"filer_name\":\"Monthanus Ratanapakdee for San Francisco Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\",\"is_terminated\":false,\"city\":\"San Jose\",\"state\":\"CA\",\"zip\":\"95110\",\"candidate_name\":\"Ratanapakdee, Monthanus\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1492774"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "This is the candidate's active committee; it filed the Form 460 reports for the periods 2026-01-01 to 2026-09-19, 2026-09-20 to 2026-10-17 and 2026-10-18 to 2026-10-28 (DataSF pitq-e56w). Her earlier committee, 'Monthanus Ratanapakdee for District 2 Supervisor 2026' (FPPC 1484703), is listed as TERMINATED; its last Form 460 period ended 2026-06-26, so it is not linked to this contest."
+}
