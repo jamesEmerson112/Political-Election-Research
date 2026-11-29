@@ -1,6 +1,73 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:maxine-waters",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "state-attorney-general-damages-for-robinson-patman-price-discrimination",
+        "as_of": "2025-12-18",
+        "issue": "government",
+        "summary": "Her office said she introduced the Fair Competition for Small Business Act of 2025 (H.R. 6830), which would amend the Clayton Act so state attorneys general can seek monetary damages on behalf of their constituents for price discrimination that violates the Robinson-Patman Act.",
+        "title": "Let state attorneys general seek damages for price discrimination under the Robinson-Patman Act",
+        "citations": [
+          {
+            "source": "src:waters-house-gov-fa3ebc2978",
+            "quote": "The Fair Competition for Small Business Act protects small businesses and addresses this legal gap by amending the Clayton Act to explicitly authorize state attorney generals to bring civil actions for damages when violating the Robinson-Patman Act"
+          },
+          {
+            "source": "src:waters-house-gov-fa3ebc2978",
+            "quote": "“The Fair Competition for Small Business Act would permit state attorneys general to seek monetary damages on behalf of their constituents for these discriminatory practices and give them a vital tool to promote marketplace competition, fairness, and affordability.”"
+          },
+          {
+            "source": "src:govinfo-gov-7be65d802a",
+            "quote": "<sponsors> <item> <bioguideId>W000187</bioguideId> <fullName>Rep. Waters, Maxine [D-CA-43]</fullName>",
+            "locator": "sponsors"
+          }
+        ]
+      },
+      {
+        "id": "diabetes-grants-for-underserved-urban-and-rural-communities",
+        "as_of": "2025-11-23",
+        "issue": "healthcare",
+        "summary": "Her office said she introduced the Urban and Rural Diabetes Initiative Act (H.R. 6241), which would establish grants to public and non-profit healthcare providers for diabetes prevention, care and treatment programs in medically underserved urban and rural communities.",
+        "title": "Grants for diabetes prevention and care in underserved urban and rural communities",
+        "citations": [
+          {
+            "source": "src:waters-house-gov-2131e44f42",
+            "quote": "This bill will establish an initiative to provide grants to public and non-profit healthcare providers for diabetes prevention, care, and treatment programs in medically underserved urban and rural communities."
+          },
+          {
+            "source": "src:govinfo-gov-fab80a3542",
+            "quote": "<sponsors> <item> <bioguideId>W000187</bioguideId> <fullName>Rep. Waters, Maxine [D-CA-43]</fullName>",
+            "locator": "sponsors"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "campaign site (maxinewaters.com and www.maxinewaters.com: connection refused; citizensforwaters.com: did not load)",
+        "where": "campaign websites"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Maxine Waters 2026 campaign website (none found)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislation she introduced and is urging",
+        "where": "waters.house.gov 'Rep. Waters' Legislation' issue page and press releases of 2025 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Waters proposals (none reported; the article covers her age, record and committee role)",
+        "where": "NBC Los Angeles, 2026-10-12 CA-43 race article"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
