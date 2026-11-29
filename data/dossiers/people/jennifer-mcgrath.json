@@ -97,5 +97,46 @@
         "where": "nvsos.gov (bot check) not tried; web search was unavailable this session"
       }
     ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "vote-for-tuition-and-fee-increase-2026-27-through-2028-29",
+        "kind": "budget",
+        "date": "2026-01-23",
+        "summary": "Voted for the Board of Regents' January 23, 2026 motion raising tuition and fees for 2026-27 through 2028-29 (3.0%, 4.0% and 5.0% a year at UNLV, UNR and NSU); the motion carried 8-5, with no measured outcome recorded as of 2026-11-29.",
+        "title": "Vote for the tuition and fee increase for academic years 2026-27 through 2028-29",
+        "citations": [
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "The Board of Regents approved the following tuition and fee increases presented as Option 1 in the reference material: UNLV, UNR, NSU: 3.0% for Academic Year 2026-27; 4.0% for Academic Year 2027-28; 5.0% for Academic Year 2028-29.",
+            "locator": "p. 5, item 3 (Agenda Item 5)"
+          },
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "Upon a roll call vote, the motion carried. Vice Chair Goodman and Regents Arrascada, Brager, Brown, Del Carlo, Fernandez, Goicoechea, and McGrath voted yes. Chair Brooks and Regents Bautista, Boylan, Carvalho, and Downs voted no.",
+            "locator": "p. 9, item 3 (Agenda Item 5)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Regent McGrath votes and motions",
+        "where": "NSHE Board of Regents special meeting minutes, 2026-01-23 (official record): the tuition and fee vote is recorded; the meeting's other items (police critical labor shortage designations, faculty code amendments, self-supporting budget, differential and student fees, salary schedule, a Carson City property purchase, a TMCC construction agreement, a CSN IT contract) were routine approvals, not recorded"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McGrath record as regent",
+        "where": "Nevada Current race previews (2026-04-16, 2026-09-22); NSHE regent biography (nshe.nevada.edu/regents/regents/jennifer-j-mcgrath)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign record",
+        "where": "jenniferforregent.com (TLS certificate error / HTTP 502 on 2026-11-28; not readable)"
+      }
+    ]
   }
 }
