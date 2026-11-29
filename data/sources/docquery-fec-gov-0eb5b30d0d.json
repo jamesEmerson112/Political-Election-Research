@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-0eb5b30d0d",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00527226",
+    "filing_id": "FEC-2024643",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X electronic filing FEC-2024643, We Vote - Nosotros Votamos - PPAMM Committee, October Quarterly 2026 report (2026-07-01 to 2026-09-30)",
+  "url": "https://docquery.fec.gov/dcdev/posted/2024643.fec"
+}

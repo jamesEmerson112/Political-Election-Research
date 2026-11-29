@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.alice-b-toklas-lgbtq-democratic-club-federal-pac--person.kevin-mullin--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 35775,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-04-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:alice-b-toklas-lgbtq-democratic-club-federal-pac",
+  "target": "person:kevin-mullin",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-5d9e9a8f5f",
+      "quote": "SE\u001cC00705277\u001cBE20\u001c",
+      "locator": "Form 3X Pre-Primary 2026 (FEC-1978443), Schedule E line 24, transaction BE20"
+    },
+    {
+      "source": "src:docquery-fec-gov-5d9e9a8f5f",
+      "quote": "P2026\u001c\u001c20260513\u001c332.61\u001c20260513\u001c332.61\u001cNewspaper ad\u001c\u001cC00795005\u001cS\u001c\u001cMullin\u001cKevin",
+      "locator": "Form 3X Pre-Primary 2026 (FEC-1978443), Schedule E line 24, transaction BE20: newspaper ad, $332.61"
+    },
+    {
+      "source": "src:docquery-fec-gov-8a5648991b",
+      "quote": "SE\u001cC00705277\u001cBE22\u001c",
+      "locator": "Form 3X July Quarterly 2026 (FEC-1994308), Schedule E line 24, transaction BE22"
+    },
+    {
+      "source": "src:docquery-fec-gov-8a5648991b",
+      "quote": "P2026\u001c\u001c20260514\u001c25.14\u001c20260514\u001c357.75\u001cGraphic Design Services\u001c\u001cC00795005\u001cS\u001c\u001cMullin\u001cKevin",
+      "locator": "Form 3X July Quarterly 2026 (FEC-1994308), Schedule E line 24, transaction BE22: graphic design, $25.14 paid 2026-05-14; per-election aggregate $357.75"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of transactions BE20 ($332.61) and BE22 ($25.14), equal to the $357.75 per-election aggregate printed on BE22. BE22 also appears on the Pre-Primary report as a memo entry (debt incurred 2026-05-12); it is counted once. No Schedule E items for Mullin on this committee's October Quarterly (FEC-2027466), Pre-General (FEC-2035251) or 48-hour (FEC-2017570) reports."
+}

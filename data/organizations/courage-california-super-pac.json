@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "courage-california-super-pac",
+  "name": "Courage California Super PAC",
+  "aliases": [
+    "Courage Campaign Super PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00523498",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

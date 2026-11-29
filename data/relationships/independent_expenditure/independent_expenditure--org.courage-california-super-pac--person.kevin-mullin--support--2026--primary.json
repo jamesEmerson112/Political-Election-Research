@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.courage-california-super-pac--person.kevin-mullin--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 15556,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-04-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:courage-california-super-pac",
+  "target": "person:kevin-mullin",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-5c51ae0f93",
+      "quote": "SE\u001cC00523498\u001c500826262\u001c",
+      "locator": "Form 3X Pre-Primary 2026 (FEC-1978781), Schedule E line 24, transaction 500826262"
+    },
+    {
+      "source": "src:docquery-fec-gov-5c51ae0f93",
+      "quote": "P2026\u001c\u001c20260505\u001c155.56\u001c20260505\u001c155.56\u001cVoter Guide\u001c\u001c\u001cS\u001cH2CA14162\u001cMullin\u001cKevin\u001c\u001c\u001c\u001cH\u001c15\u001cCA\u001cKao\u001cIrene\u001c\u001c\u001c\u001c20260521\u001cX\u001c*",
+      "locator": "Form 3X Pre-Primary 2026 (FEC-1978781), Schedule E line 24, transaction 500826262: voter guide, $155.56, memo entry"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Reported as a memo entry (memo code X) with debts to Courage Campaign for voter guides on Schedule D; no payment of this item appears on the committee's July Quarterly (FEC-1996634), October Quarterly (FEC-2026386) or Pre-General (FEC-2039331) reports, so the amount is the reported obligation."
+}

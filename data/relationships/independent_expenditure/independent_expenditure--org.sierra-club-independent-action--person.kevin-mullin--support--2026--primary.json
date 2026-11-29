@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.sierra-club-independent-action--person.kevin-mullin--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 1000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-03-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:sierra-club-independent-action",
+  "target": "person:kevin-mullin",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-aba0199680",
+      "quote": "SE\u001cC00483693\u001c500146884\u001c",
+      "locator": "Form 3X April Monthly 2026 (FEC-1967946), Schedule E line 24, transaction 500146884"
+    },
+    {
+      "source": "src:docquery-fec-gov-aba0199680",
+      "quote": "P2026\u001c\u001c20260319\u001c10.00\u001c20260319\u001c10.00\u001cWebsite Endorsement\u001c\u001c\u001cS\u001cH2CA14162\u001cMULLIN\u001cKEVIN",
+      "locator": "Form 3X April Monthly 2026 (FEC-1967946), Schedule E line 24, transaction 500146884: website endorsement, $10.00"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "No further Schedule E items for Mullin on the committee's May through October Monthly and Pre-General 2026 reports (FEC-1975842, 1982890, 1998781, 2005795, 2011775, 2030224, 2034134)."
+}

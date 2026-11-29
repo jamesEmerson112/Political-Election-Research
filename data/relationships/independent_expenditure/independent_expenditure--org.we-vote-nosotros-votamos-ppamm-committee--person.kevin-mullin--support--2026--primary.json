@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.we-vote-nosotros-votamos-ppamm-committee--person.kevin-mullin--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 1312,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-04-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:we-vote-nosotros-votamos-ppamm-committee",
+  "target": "person:kevin-mullin",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-75cc14e320",
+      "quote": "SE\u001cC00527226\u001cBE209\u001c",
+      "locator": "Form 3X Pre-Primary 2026, Amendment 1 (FEC-1994171), Schedule E line 24, transaction BE209"
+    },
+    {
+      "source": "src:docquery-fec-gov-75cc14e320",
+      "quote": "P2026\u001c\u001c20260501\u001c13.12\u001c20260507\u001c13.12\u001cVoter Guide\u001c\u001c\u001cS\u001c\u001cMullin\u001cKevin\u001c\u001c\u001c\u001cH\u001c15\u001cCA\u001cParise\u001cJoanne\u001c\u001c\u001c\u001c20260713\u001cX\u001c",
+      "locator": "Form 3X Pre-Primary 2026, Amendment 1 (FEC-1994171), Schedule E line 24, transaction BE209: voter guide, memo entry"
+    },
+    {
+      "source": "src:docquery-fec-gov-0eb5b30d0d",
+      "quote": "SE\u001cC00527226\u001cBE209\u001c",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2024643), Schedule E line 24, transaction BE209"
+    },
+    {
+      "source": "src:docquery-fec-gov-0eb5b30d0d",
+      "quote": "P2026\u001c\u001c20260501\u001c13.12\u001c20260721\u001c13.12\u001cVoter Guide\u001c\u001c\u001cS\u001c\u001cMullin\u001cKevin",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2024643), Schedule E line 24, transaction BE209: voter guide, $13.12 paid 2026-07-21"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "One voter-guide expenditure (transaction BE209, disseminated 2026-05-01): a memo entry on the amended Pre-Primary report and the payment on the October Quarterly report; counted once. The committee's July Quarterly report (FEC-1994182) has no Schedule E item for Mullin."
+}
