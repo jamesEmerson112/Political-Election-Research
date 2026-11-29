@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.judy-chu--us-119-hr-7053--cosponsored--2026-01-14",
+  "type": "legislative_action",
+  "person": "person:judy-chu",
+  "action": "cosponsored",
+  "bill": "us-119-hr-7053",
+  "cycle": 2026,
+  "date": "2026-01-14",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-b860ef2841",
+      "quote": "<bioguideId>C001080</bioguideId> <fullName>Rep. Chu, Judy [D-CA-28]</fullName> <firstName>Judy</firstName> <lastName>Chu</lastName> <party>D</party> <state>CA</state> <district>28</district> <sponsorshipDate>2026-01-14</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor."
+}

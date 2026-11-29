@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.judy-chu--us-112-hres-683--sponsored--2012-06-08",
+  "type": "legislative_action",
+  "person": "person:judy-chu",
+  "action": "sponsored",
+  "bill": "us-112-hres-683",
+  "cycle": 2026,
+  "date": "2012-06-08",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f6d7c1b03c",
+      "quote": "<sponsors> <item> <bioguideId>C001080</bioguideId> <fullName>Rep. Chu, Judy [D-CA-32]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f6d7c1b03c",
+      "quote": "<actionDate>2012-06-08</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "A simple House resolution: it takes effect when the House agrees to it and does not go to the Senate or the President. The bill status lists Chu as the sponsor (then representing CA-32)."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-8604",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-11-29",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f697c15304",
+        "quote": "<latestAction> <actionDate>2026-04-30</actionDate> <text>Referred to the House Committee on Oversight and Government Reform.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Language Access Board Act of 2026",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f697c15304",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Language Access Board Act of 2026</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

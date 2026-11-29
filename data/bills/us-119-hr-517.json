@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-517",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-07-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e993ef70f1",
+        "quote": "<actionDate>2025-07-24</actionDate> <text>Became Public Law No: 119-29.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Filing Relief for Natural Disasters Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e993ef70f1",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Filing Relief for Natural Disasters Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

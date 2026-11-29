@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-112-hres-683",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2012-06-18",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f6d7c1b03c",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by voice vote.(text: CR H3715-3716)</text>",
+        "locator": "actions, 2012-06-18"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "title": {
+    "value": "Expressing the regret of the House of Representatives for the passage of laws that adversely affected the Chinese in the United States, including the Chinese Exclusion Act.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f6d7c1b03c",
+        "quote": "<titleType>Display Title</titleType> <title>Expressing the regret of the House of Representatives for the passage of laws that adversely affected the Chinese in the United States, including the Chinese Exclusion Act.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.judy-chu--us-119-hr-6938--voted_yes--2026-01-08",
+  "type": "legislative_action",
+  "person": "person:judy-chu",
+  "action": "voted_yes",
+  "bill": "us-119-hr-6938",
+  "cycle": 2026,
+  "date": "2026-01-08",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-930a76ff79",
+      "quote": "<rollcall-num>7</rollcall-num> <legis-num>H R 6938</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-930a76ff79",
+      "quote": "<legislator name-id=\"C001080\" sort-field=\"Chu\" unaccented-name=\"Chu\" party=\"D\" state=\"CA\" role=\"legislator\">Chu</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 7)."
+}

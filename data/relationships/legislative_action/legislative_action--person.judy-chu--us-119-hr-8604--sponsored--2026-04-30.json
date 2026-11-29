@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.judy-chu--us-119-hr-8604--sponsored--2026-04-30",
+  "type": "legislative_action",
+  "person": "person:judy-chu",
+  "action": "sponsored",
+  "bill": "us-119-hr-8604",
+  "cycle": 2026,
+  "date": "2026-04-30",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f697c15304",
+      "quote": "<sponsors> <item> <bioguideId>C001080</bioguideId> <fullName>Rep. Chu, Judy [D-CA-28]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f697c15304",
+      "quote": "<actionDate>2026-04-30</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

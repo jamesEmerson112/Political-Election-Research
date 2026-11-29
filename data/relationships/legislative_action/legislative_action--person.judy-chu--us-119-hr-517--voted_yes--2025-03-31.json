@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.judy-chu--us-119-hr-517--voted_yes--2025-03-31",
+  "type": "legislative_action",
+  "person": "person:judy-chu",
+  "action": "voted_yes",
+  "bill": "us-119-hr-517",
+  "cycle": 2026,
+  "date": "2025-03-31",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-86ffb388b8",
+      "quote": "<rollcall-num>84</rollcall-num> <legis-num>H R 517</legis-num> <vote-question>On Motion to Suspend the Rules and Pass, as Amended</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-86ffb388b8",
+      "quote": "<legislator name-id=\"C001080\" sort-field=\"Chu\" unaccented-name=\"Chu\" party=\"D\" state=\"CA\" role=\"legislator\">Chu</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 84, motion to suspend the rules and pass, as amended)."
+}
