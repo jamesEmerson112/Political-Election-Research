@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:tom-mcclintock",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "suspension-of-district-staff-office-hours-after-protests-2025",
+        "date": "2025-02",
+        "response": {
+          "summary": "McClintock said in a statement that the staff office hours had been disrupted by people protesting President Donald Trump's policies and were suspended until tempers cooled, told the Turlock Journal it was his decision rather than party leadership's, and pointed to his two district offices, tele-town-hall calls and staff phone lines.",
+          "citations": [
+            {
+              "source": "src:cbsnews-com-61a193efb7",
+              "quote": "\"In recent weeks, they have been disrupted by people wanting to protest Trump's policies,\" McClintock said in a statement. \"When some of those encounters became heated, I agreed with our staff to suspend them until tempers cooled.\"",
+              "locator": "Article body"
+            },
+            {
+              "source": "src:turlockjournal-com-85d3b69a82",
+              "quote": "“No, that’s my decision, not theirs,” said McClintock, referring to Republican leadership.",
+              "locator": "Article body"
+            },
+            {
+              "source": "src:turlockjournal-com-85d3b69a82",
+              "quote": "“We maintain two district offices in Modesto and El Dorado Hills that serve constituents,” McClintock Said. “We just did a tele-town-hall conference call with constituents last week and will continue conducting them. And our staff is always available by phone.”",
+              "locator": "Article body"
+            }
+          ]
+        },
+        "summary": "The Turlock Journal reported that McClintock's office canceled staff office hours scheduled for February 25, 2025 in Oakdale, Riverbank and Modesto and February 27 in Mariposa, and CBS Sacramento reported that his office confirmed the suspension and that a staff member said there was no plan to reschedule them; CBS Sacramento quoted a protest organizer who said the cancellation showed he did not want to hear from constituents.",
+        "title": "Suspension of district staff office hours after protests (2025)",
+        "citations": [
+          {
+            "source": "src:turlockjournal-com-85d3b69a82",
+            "quote": "Staff from the nine-term Congressman’s office was slated to attend meetings Feb. 25 in Oakdale, Riverbank, and Modesto, and in Mariposa on Feb. 27, but those meetings were abruptly canceled.",
+            "locator": "Second paragraph"
+          },
+          {
+            "source": "src:cbsnews-com-61a193efb7",
+            "quote": "The congressman canceled district office hours events in Modesto, Oakdale, Riverbank and Mariposa.",
+            "locator": "Article body"
+          },
+          {
+            "source": "src:cbsnews-com-61a193efb7",
+            "quote": "A staff member said there is no plan to reschedule the hours in the immediate future.",
+            "locator": "Article body"
+          },
+          {
+            "source": "src:cbsnews-com-61a193efb7",
+            "quote": "\"It says he doesn't want to hear from us. He doesn't care what our views are.\"",
+            "locator": "Quote from Gina Abrams, Indivisible El Dorado"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Tom McClintock controversy OR criticism OR complaint OR ethics, 2025-2026",
+        "where": "web search (results used only as leads; each article opened before use)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tom McClintock",
+        "where": "Turlock Journal, CBS Sacramento and myMotherLode.com articles found by that search (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "official records",
+        "where": "no court, ethics or agency finding found in the opened sources; congress.gov (403) and ballotpedia.org (403) blocked"
+      }
+    ]
+  }
+}
