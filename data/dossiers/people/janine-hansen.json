@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:janine-hansen",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Janine Hansen ethics, complaint, lawsuit, investigation, fine",
+        "where": "The Nevada Independent: Lieutenant Governor voter guide entry (2026), 'Where do Nevada lieutenant governor candidates stand on the issues?' (2026-08-21), launch story (2025-10-20); Nevada Current (2026-10-02); FOX5 'Got a Minute?' interviews (2026-10-22, 2026-10-23); janinehansen.com home and BIOGRAPHY pages; iapn.org home page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Janine Hansen",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Janine+Hansen): legislative hearing coverage and older campaign stories; no complaint, finding or lawsuit about her"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Janine Hansen",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search?q=Janine%20Hansen): no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Hansen",
+        "where": "Nevada Commission on Ethics (www.ethics.nv.gov) Opinions page, recent complaint cases: no case naming her (she has held no public office)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Janine Hansen\" Nevada lawsuit OR complaint OR controversy OR court; \"Janine Hansen\" Independent American Party (Nevada Independent, Las Vegas Sun, Nevada Current, KNPR, Nevada Appeal, KTVN)",
+        "where": "web search: candidate guides and race coverage; Las Vegas Sun, 'Assemblyman leaves committee room when his aunt testifies' (2011-03-02), a family and party story, not a documented controversy; not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked hosts",
+        "where": "court records (nvcourts.gov, 403), Nevada Secretary of State (nvsos.gov, bot check), www.reviewjournal.com (403) and web.archive.org (timeout) could not be searched"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
