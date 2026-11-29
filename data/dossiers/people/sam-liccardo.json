@@ -1,6 +1,116 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sam-liccardo",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "public-records-lawsuit-over-personal-email-and-text-accounts-as-san-jose-mayor",
+        "date": "2022-02",
+        "resolution": {
+          "summary": "The First Amendment Coalition, one of the petitioners, said in a release dated August 30, 2023 that a court ruling (\"a court ruled Tuesday\") found that the city and the former mayor violated the Public Records Act by failing to adequately search his personal emails and texts, and failed to set forth in detail the search procedures they followed. The ruling itself could not be read here (the posted copy is a scanned image without text).",
+          "citations": [
+            {
+              "source": "src:firstamendmentcoalition-org-b6ad72ef74",
+              "quote": "August 30, 2023",
+              "locator": "press release dateline"
+            },
+            {
+              "source": "src:firstamendmentcoalition-org-b6ad72ef74",
+              "quote": "The City of San Jose and its former Mayor Sam Liccardo violated the California Public Records Act by failing to adequately search through Liccardo’s personal emails and texts, a court ruled Tuesday in an order that affirms allegations brought by the First Amendment Coalition and San José Spotlight in a 2022 lawsuit.",
+              "locator": "press release, first paragraph"
+            },
+            {
+              "source": "src:firstamendmentcoalition-org-b6ad72ef74",
+              "quote": "Today’s decision in response to those declarations found the city and former mayor failed “to set forth in detail the procedures they followed to locate the records requested by the Petitioners.”",
+              "locator": "press release"
+            }
+          ]
+        },
+        "response": {
+          "summary": "According to the court's July 3, 2023 order, the respondents (the city and Liccardo) denied any failure to comply with the Public Records Act and argued that a proper search was made and that more than 8,900 pages of public records were produced.",
+          "citations": [
+            {
+              "source": "src:firstamendmentcoalition-org-323f19cd18",
+              "quote": "Respondents deny any\nfailure to comply with the CPRA. Respondents argue a proper search for responsive records\nwas made, and that more than 8,900 pages ofpublic records were produced.",
+              "locator": "p. 2, I. Introduction"
+            }
+          ]
+        },
+        "summary": "San José Spotlight and the First Amendment Coalition filed a California Public Records Act petition on February 3, 2022 (Santa Clara County Superior Court, case 22CV394443) against the City of San Jose and then-Mayor Liccardo. In its July 3, 2023 order the court described the petitioners' contention that public records on Liccardo's personal email and text accounts were not produced, found that the respondents had not furnished evidence of how those accounts were searched, ordered the city to produce listed records, and ordered Liccardo and a staff member to file declarations describing their search procedures.",
+        "title": "Public records lawsuit over personal email and text accounts as San Jose mayor",
+        "citations": [
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "Cas_e No. 22CV394443",
+            "locator": "p. 1, caption"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-b6ad72ef74",
+            "quote": "FAC and San José Spotlight filed suit on February 3, 2022 to shed light on Liccardo’s use of personal email and text messages to do city business.",
+            "locator": "press release"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "Petitioners\ncontend that Respondents were aware ofpublic records connected to Liccardo's personal email\naccounts and text messages, but such public records were not produced.",
+            "locator": "p. 2, I. Introduction"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "ReSpondents have not furnished evidence ofhow searches through emails and text\nmessages from Liccardo's personal accounts were conducted.",
+            "locator": "p. 13, VII. Adequacy of the search for responsive records"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "The Court ORDERS San Jose to produce the public records identiﬁed in Exhibit A,",
+            "locator": "p. 20, XII. Disposition"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "The Court ORDERS Liccardo and Hadnot to ﬁle declarations within 30 days of service\nofthis Order describing in detail (l) the procedures they used for searching Liccardo's private\nemail and text message accounts,",
+            "locator": "p. 20, XII. Disposition"
+          },
+          {
+            "source": "src:firstamendmentcoalition-org-323f19cd18",
+            "quote": "Dated July 3, 2023",
+            "locator": "p. 20"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo",
+        "where": "FEC enforcement search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo; Liccardo controversy, ethics, lawsuit, apology, Thanksgiving, dinner",
+        "where": "San José Spotlight site search (sanjosespotlight.com/?s=): the single-word search returns 1,404 results sorted by date; multi-word searches returned 0 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo",
+        "where": "CalMatters site search (calmatters.org/?s=): no results rendered"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo",
+        "where": "First Amendment Coalition site search and case page (firstamendmentcoalition.org): San Jose Spotlight v. City of San Jose filings and releases"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sam Liccardo",
+        "where": "en.wikipedia.org/wiki/Sam_Liccardo (reference work, used only as a lead; its other items, a 2019 late condo disclosure and Google nondisclosure agreements, were not confirmed in a primary source here)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Liccardo",
+        "where": "Not reachable or not available: web search (session search budget used up), ballotpedia.org (HTTP 403), www.congress.gov (HTTP 403); House Ethics Committee and FPPC enforcement records were not searched"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
