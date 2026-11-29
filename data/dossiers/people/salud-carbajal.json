@@ -1,6 +1,84 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:salud-carbajal",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "dhs-accusation-over-ice-employee-business-card-at-carpinteria-raid",
+        "date": "2025-07",
+        "response": {
+          "date": "2025-07-14",
+          "summary": "In a statement quoted by the Santa Barbara Independent, Carbajal called the DHS claims \"a blatant attempt to distort what occurred in Carpinteria,\" said the ICE public affairs specialist voluntarily gave him his card in full public view of cameras and reporters, and said DHS and ICE used \"a disturbing and disproportionate level of force\"; on X he said he had the legal right to oversee federal operations but was denied entry, according to CalCoastNews.",
+          "citations": [
+            {
+              "source": "src:independent-com-5d765a987a",
+              "quote": "In his statement released on Monday, he called the DHS’s claims “a blatant attempt to distort what occurred in Carpinteria.”"
+            },
+            {
+              "source": "src:independent-com-5d765a987a",
+              "quote": "In response to my questions, an ICE Public Affairs specialist voluntarily gave me his card in full public view of the dozens of TV cameras, reporters, and livestreaming smartphones that were around us to film the interaction.”"
+            },
+            {
+              "source": "src:independent-com-5d765a987a",
+              "quote": "“DHS and ICE conducted their raid using a disturbing and disproportionate level of force, both on the farm workers they were targeting and the peaceful protesters who gathered to defend their neighbors,” he said."
+            },
+            {
+              "source": "src:calcoastnews-com-18d32fbbde",
+              "quote": "“As a member of Congress, I have the legal right to oversee federal operations,” Carbajal added. “Yet, I was denied entry.”"
+            }
+          ]
+        },
+        "summary": "The Santa Barbara Independent and CalCoastNews reported that the Department of Homeland Security and ICE accused Carbajal of \"doxxing\" an ICE public affairs employee during the July 10, 2025 federal raid at the Glass House Farms site in Carpinteria by showing protesters the employee's business card; DHS said the employee was later hit by a thrown rock and needed stitches. ICE also said on X that Carbajal was \"part of a violent mob of protestors,\" according to CalCoastNews. Carbajal, who said he was denied entry, disputed the claims.",
+        "title": "DHS accusation over an ICE employee's business card at the July 2025 Carpinteria raid",
+        "citations": [
+          {
+            "source": "src:independent-com-5d765a987a",
+            "quote": "The DHS alleges that U.S. Congressmember Salud Carbajal, who joined the crowd of protestors, doxxed the employee — an ICE public affairs specialist — by showing protestors his business card, “making a target out of him.”"
+          },
+          {
+            "source": "src:independent-com-5d765a987a",
+            "quote": "That particular agent, it said, “had to go to the emergency room and get stitches for his injury.”"
+          },
+          {
+            "source": "src:calcoastnews-com-18d32fbbde",
+            "quote": "U.S. Immigration and Customs Enforcement on Sunday accused Congressman Salud Carbajal of doxing an ICE employee during a raid at a cannabis farm in Carpinteria."
+          },
+          {
+            "source": "src:calcoastnews-com-18d32fbbde",
+            "quote": "“Rep. Salud Carbajal was part of a violent mob of protestors attempting to obstruct federal law enforcement as they executed a criminal search warrant at a marijuana facility,” Ice posted Sunday on X."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Salud Carbajal controversy, criticized, ethics, complaint",
+        "where": "web search (results: Santa Barbara Independent, KEYT, Noozhawk, edhat, CalCoastNews, KCLU, national outlets)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Carbajal ICE raid Carpinteria doxxing business card",
+        "where": "web search; Santa Barbara Independent 2025-07-15 and CalCoastNews 2025-07-14 articles (recorded); Washington Times and Cannabis Business Times articles (HTTP 403, not read)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics finding, House Ethics Committee, FEC enforcement",
+        "where": "web search (no Ethics Committee finding or enforcement action found)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "press releases",
+        "where": "carbajal.house.gov press releases list (first page, Oct.-Nov. 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Department of Justice\" review of Carbajal (July 2025)",
+        "where": "web search (only partisan outlets; no official record or two independent reports found; not recorded)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
