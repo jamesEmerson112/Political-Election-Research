@@ -3,6 +3,80 @@
   "id": "jim-desmond",
   "name": "Jim Desmond",
   "aliases": [],
+  "candidate_profile": {
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member, San Diego County Board of Supervisors, District 5",
+          "current": true,
+          "jurisdiction": "County of San Diego",
+          "start": "2019-01-07",
+          "citations": [
+            {
+              "source": "src:countynewscenter-com-3d33809e2c",
+              "quote": "Jim Desmond will represent the County’s Fifth Supervisorial District, which covers a swath of North County including Oceanside, Carlsbad, Vista, Palomar Mountain and Borrego Springs. Superior Court Judge Timothy Casserly administered the oath of office to Desmond.",
+              "locator": "County News Center, Jan. 7, 2019 (swearing-in ceremony \"Monday\")"
+            },
+            {
+              "source": "src:sandiegocounty-gov-1e6c7c39df",
+              "quote": "2019\tCox, Greg\tJacob, Dianne\tGaspar, Kristin\tFletcher, Nathan\tDesmond, Jim",
+              "locator": "Board of Supervisors History table, row 2019 (District 5 column)"
+            },
+            {
+              "source": "src:sandiegocounty-gov-eea1fe3ad4",
+              "quote": "Jim Desmond\n\nDistrict 5",
+              "locator": "current Board of Supervisors roster"
+            }
+          ]
+        },
+        {
+          "office": "Mayor of San Marcos",
+          "current": false,
+          "end": "2018",
+          "first_elected": "2006",
+          "jurisdiction": "City of San Marcos",
+          "citations": [
+            {
+              "source": "src:laprensa-org-273bfa7d6a",
+              "quote": "Desmond was first elected to the San Marcos City Council in 2004, then won his first election as Mayor in 2006. He was re-elected in 2010 and again in 2014."
+            },
+            {
+              "source": "src:laprensa-org-273bfa7d6a",
+              "quote": "The Mayor will be termed out at the end of 2018, and Supervisor Bill Horn, who has represented District 5 for 24 years, will also term out at the end of the year."
+            },
+            {
+              "source": "src:laprensa-org-3fe0c53368",
+              "quote": "Desmond has served on the Board of Supervisors since 2018, and had previously served 12 years as San Marcos Mayor and 2 years on the San Marcos City Council, all of which are within the 48th District."
+            }
+          ]
+        },
+        {
+          "office": "Member, San Marcos City Council",
+          "current": false,
+          "first_elected": "2004",
+          "jurisdiction": "City of San Marcos",
+          "citations": [
+            {
+              "source": "src:laprensa-org-273bfa7d6a",
+              "quote": "Desmond was first elected to the San Marcos City Council in 2004, then won his first election as Mayor in 2006. He was re-elected in 2010 and again in 2014."
+            },
+            {
+              "source": "src:laprensa-org-3fe0c53368",
+              "quote": "Desmond has served on the Board of Supervisors since 2018, and had previously served 12 years as San Marcos Mayor and 2 years on the San Marcos City Council, all of which are within the 48th District."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "biography (blocked: Cloudflare bot check, HTTP 403)",
+          "where": "supervisorjimdesmond.com (official county supervisor site)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA49128",
@@ -11,5 +85,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
