@@ -1,6 +1,190 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:xavier-becerra",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "federal-fraud-case-over-funds-taken-from-becerras-dormant-campaign-account",
+        "date": "2025-11-12",
+        "resolution": {
+          "date": "2026-05-14",
+          "summary": "CalMatters reported that McCluskie and lobbyist Greg Campbell pleaded guilty to conspiracy to commit bank and wire fraud. The AP reported that Williamson pleaded guilty on May 14, 2026 to three of the 23 counts, and CapRadio reported that she and her co-defendants agreed to pay $225,000 in restitution to Becerra.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-d67473f32a",
+              "quote": "Campbell and McCluskie each pleaded guilty to one count of conspiracy to commit bank and wire fraud and are cooperating with investigators, according to newly unsealed court records."
+            },
+            {
+              "source": "src:wtop-com-1fbd661761",
+              "quote": "A top California Democratic political aide pleaded guilty Thursday to charges including conspiracy to commit bank fraud related to a scheme to steal campaign funds from Xavier Becerra when he served as the federal health secretary."
+            },
+            {
+              "source": "src:wtop-com-1fbd661761",
+              "quote": "In the agreement, she admits to three of the 23 counts of which she was initially charged."
+            },
+            {
+              "source": "src:kalw-org-33f74a37cc",
+              "quote": "She and her co-defendants have agreed to pay $500,000 to the IRS, and $225,000 in restitution to Becerra"
+            }
+          ]
+        },
+        "response": {
+          "date": "2025-11-12",
+          "summary": "In a November 2025 statement, Becerra called the accusations against a long-serving trusted advisor \"a gut punch\" and said he had cooperated with the U.S. Justice Department. CalMatters reported that he has said he approved the payments believing they were for account maintenance and legal compliance.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-d67473f32a",
+              "quote": "The news today of formal accusations of impropriety by a long-serving trusted advisor are a gut punch,"
+            },
+            {
+              "source": "src:calmatters-org-d67473f32a",
+              "quote": "He added that he had fully cooperated with the U.S. Justice Department and would continue to do so."
+            },
+            {
+              "source": "src:calmatters-org-2a2a174c4f",
+              "quote": "Asked by reporters about the case over the past several months, Becerra has said he approved the payments believing they were for account maintenance and legal compliance."
+            }
+          ]
+        },
+        "summary": "CalMatters and The Associated Press reported in November 2025 that a federal indictment accused Dana Williamson, Gov. Gavin Newsom's former chief of staff, and co-conspirators including Becerra's former chief of staff Sean McCluskie of taking $225,000 from one of Becerra's dormant state campaign accounts for McCluskie. The AP reported that Becerra is not implicated in the indictment. CalMatters reported in May 2026 that prosecutors have considered him a victim, while opponents criticized his judgment.",
+        "title": "Federal fraud case over funds taken from Becerra's dormant campaign account",
+        "citations": [
+          {
+            "source": "src:calmatters-org-d67473f32a",
+            "quote": "worked with Greg Campbell, a prominent Sacramento lobbyist, and Sean McCluskie, the former chief of staff to former U.S. Health and Human Services Secretary Xavier Becerra, as well as two other unnamed co-conspirators to steal $225,000 from an unnamed former official’s dormant campaign account for McCluskie’s personal use."
+          },
+          {
+            "source": "src:abc7news-com-74ec119d79",
+            "quote": "It alleges that Williamson developed a plan with Sean McCluskie, a longtime Becerra aide, to siphon money from one of Becerra's dormant state campaign accounts to give to McCluskie to pad his salary after he accepted a job as his chief of staff in Washington."
+          },
+          {
+            "source": "src:abc7news-com-74ec119d79",
+            "quote": "He is not implicated in the indictment."
+          },
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "Becerra has not been implicated in the federal indictment and prosecutors have considered him a victim in the case, but opponents have criticized his judgment and said his connection to it makes him unfit for office."
+          }
+        ]
+      },
+      {
+        "id": "criticism-of-hhs-placements-of-unaccompanied-migrant-children",
+        "date": "2023-02",
+        "response": {
+          "date": "2026-05",
+          "summary": "CalMatters reported that Becerra said what employers did after children left his agency's care \"was not on my watch\" and called claims about lost children a \"Trump lie.\" Fox News reported that he contested that the minors had been \"lost,\" arguing they were with vetted sponsors.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-2a2a174c4f",
+              "quote": "What employers did after they left our care, after they left our jurisdiction, where the exploitation of children may have occurred, was not on my watch"
+            },
+            {
+              "source": "src:calmatters-org-2a2a174c4f",
+              "quote": "Becerra has repeatedly called that a “Trump lie.”"
+            },
+            {
+              "source": "src:foxnews-com-9e6bb5aa2d",
+              "quote": "However, Becerra contested that unaccompanied minors had been \"lost,\" arguing they were in the custody of vetted sponsors, but just did not pick up the phone when officials made their follow-up calls."
+            }
+          ]
+        },
+        "summary": "CalMatters reported that a 2023 New York Times investigation found the Department of Health and Human Services under Becerra missed or ignored warning signs of labor trafficking among unaccompanied migrant children placed with adult sponsors, and that a 2024 HHS inspector general report found caseworkers had failed to document vetting of sponsors in 16% of cases; Fox News also reported the 16% figure. CalMatters reported that opponents, including Antonio Villaraigosa and Matt Mahan, raised it during the campaign, and The San Joaquin Valley Sun reported that Steve Hilton did too; the Sun wrote that the inspector general did not conclude Becerra personally directed abuse.",
+        "title": "Criticism of HHS placements of unaccompanied migrant children",
+        "citations": [
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "The investigation found Becerra’s agency missed or ignored warning signs of labor trafficking and failed to stay in contact with the minors."
+          },
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "But a 2024 audit by an independent watchdog validated the Times investigation and concluded Becerra’s agency did miss critical safety checks before releasing children to adult sponsors."
+          },
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "The report by the Department of Health and Human Services’ Office of the Inspector General found that caseworkers had in 16% of cases failed to document background checks and other vetting of the adults."
+          },
+          {
+            "source": "src:foxnews-com-9e6bb5aa2d",
+            "quote": "Meanwhile, in February 2024, HHS's Office of Inspector General indicated it had indeed found gaps in sponsor screening and follow-up, including missing documentation for required safety checks in 16% of sampled case files and untimely or undocumented follow-up calls in many cases."
+          },
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "Opponents have seized on the report repeatedly during debates. Former Los Angeles Mayor Antonio Villaraigosa has run ads about it since last fall."
+          },
+          {
+            "source": "src:calmatters-org-2a2a174c4f",
+            "quote": "“The experience we got from Secretary Becerra didn’t lead to better outcomes,” San Jose Mayor Matt Mahan said during a CNN debate last week. “It led to 85,000 migrant children who were lost.”"
+          },
+          {
+            "source": "src:sjvsun-com-20a61269c0",
+            "quote": "Hilton alleged that Becerra pressured the Department of Health and Human Services to move children out of crowded shelters and place them with adult sponsors more quickly."
+          },
+          {
+            "source": "src:sjvsun-com-20a61269c0",
+            "quote": "Reality check: The inspector general’s findings documented deficiencies in the federal program but did not conclude that Becerra personally directed abuse or characterize the facilities as “abuse camps.”"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "Xavier Becerra controversy 2026 governor campaign",
+        "where": "Web search (result titles used only to find articles; articles opened with fetch-text)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Xavier Becerra lawsuit OR complaint OR FPPC OR \"fact check\"",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Xavier Becerra",
+        "where": "CalMatters, AP (via ABC7/WTOP), CapRadio (via KALW), Newsweek, Fox News, San Joaquin Valley Sun articles opened with fetch-text"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Becerra campaign account Dana Williamson indictment McCluskie statement",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Dana Williamson trial 2026 Becerra campaign account plea sentencing",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Dana Williamson sentenced prison months Becerra (no sentencing report found)",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "FPPC complaint Becerra dormant campaign account (only a press summary of an anonymous complaint and a rival campaign's press release found; not recorded)",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Xavier Becerra criticized HHS migrant children sponsors vetting report inspector general",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Gaps in Sponsor Screening and Followup Raise Safety Concerns for Unaccompanied Children",
+        "where": "oig.hhs.gov report OEI-07-21-00250 (HTTP 502 / TLS error from this environment; could not be opened)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Why the migrant child crisis is roiling the California governor race",
+        "where": "gvwire.com (HTTP 403, blocked)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Becerra migrant children sponsors Villaraigosa Mahan Hilton; Williamson plea",
+        "where": "Re-check of the cached CalMatters (2026-05-14), Fox News (2026-04-27), San Joaquin Valley Sun (2026-08-05) and AP/WTOP (2026-05-14) texts to attribute each claim to the outlet that reported it"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-03",
     "items": [
