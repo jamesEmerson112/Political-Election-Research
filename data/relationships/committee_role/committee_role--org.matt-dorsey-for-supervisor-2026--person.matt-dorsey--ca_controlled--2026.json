@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.matt-dorsey-for-supervisor-2026--person.matt-dorsey--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-6",
+  "subject": "person:matt-dorsey",
+  "committee": "org:matt-dorsey-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-e64f952271",
+      "quote": "\"fppc_id\":\"1487329\",\"filer_name\":\"Matt Dorsey for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\",\"is_terminated\":false,\"city\":\"San Francisco\",\"state\":\"CA\",\"zip\":\"94118\",\"candidate_name\":\"Dorsey, Matt\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1487329"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "This is the candidate's active committee for the 2026 Supervisor race; it filed Form 460 reports for the periods 2026-01-01 to 2026-06-30, 2026-07-01 to 2026-09-19, 2026-09-20 to 2026-10-17 (amended) and 2026-10-18 to 2026-10-28 (DataSF pitq-e56w, fppc_id 1487329). The filer list also shows his terminated 'Matt Dorsey for Supervisor 2022' committee (FPPC 1448851), not linked to this contest, and his active 'Matt Dorsey for DCCC Member 2024 Officeholder Committee' (FPPC 1463832), recorded separately as an officeholder committee."
+}
