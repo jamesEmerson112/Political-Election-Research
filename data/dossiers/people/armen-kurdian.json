@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:armen-kurdian",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "nothing matched",
+        "where": "House Committee on Ethics site search (ethics.house.gov/?s=Kurdian, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no ethics, legal or conduct matter reported",
+        "where": "The Coast News search (thecoastnews.com/?s=kurdian, 2022-2026 results, opened) and its 2026-10-28 congressional preview"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "nothing found",
+        "where": "Times of San Diego search (?s=Kurdian, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not searched",
+        "where": "CalMatters search (calmatters.org/?s=kurdian): HTTP 429 in the profile research"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "thank-you page only",
+        "where": "kurdianforcongress.com (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not reached; web search was unavailable in this session",
+        "where": "congress.gov, ballotpedia.org (HTTP 403), web.archive.org (timeout)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
