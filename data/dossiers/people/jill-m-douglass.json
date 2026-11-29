@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jill-m-douglass",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Jill Douglass\"",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=), first results page; no matter documented by two independent publishers or an official record"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jill Douglass",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search), first results page; no matter documented by two independent publishers or an official record"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate coverage",
+        "where": "The Nevada Independent AD37 preview (2026-08-28) and 2026 Clark State Assembly voter guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate entry",
+        "where": "Las Vegas Review-Journal 2026 voter guide and RJ endorsement editorial (www.reviewjournal.com answers 403; cached pages only)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "opinions index",
+        "where": "Nevada Commission on Ethics opinions page (ethics.nv.gov/Opinions/Opinions/): no matching name on the index page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "site search",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search) answered HTTP 410; KNPR not searched (no site search reachable); nvcourts.gov blocked (403)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
