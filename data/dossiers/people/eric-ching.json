@@ -1,6 +1,121 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:eric-ching",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "term-limits-for-federal-state-and-local-officials",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign site says he will support term limits for federal, state and local officials.",
+        "title": "Term limits for federal, state and local officials",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I will support term limits for federal, state, and local officials.",
+            "locator": "Home page, Solutions: Ensuring Transparency, Integrity, and Honesty in our Government"
+          }
+        ]
+      },
+      {
+        "id": "reasonable-compensation-for-government-officials",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign site says he will support laws that keep government officials' compensation reasonable.",
+        "title": "Laws keeping government officials' compensation reasonable",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I will support laws that keep government officials’ compensations reasonable.",
+            "locator": "Home page, Solutions: Ensuring Transparency, Integrity, and Honesty in our Government"
+          }
+        ]
+      },
+      {
+        "id": "school-choice",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site says he supports school choice and will empower parents to decide which schools are best for their children.",
+        "title": "School choice",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I support school choice, and I will empower parents to use their ability to decide which schools are best for their kids.",
+            "locator": "Home page, Solutions: Maintain High Educational Standards, Restore Parental Rights, and Prevent Identity-Based Entrance Policies"
+          }
+        ]
+      },
+      {
+        "id": "oppose-identity-based-school-entrance-policies",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site says he will oppose identity-based entrance policies and racially divisive material in school curriculums.",
+        "title": "Oppose identity-based school entrance policies",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I will oppose any identity-based entrance policies or racially divisive material from being part of school curriculums.",
+            "locator": "Home page, Solutions: Maintain High Educational Standards, Restore Parental Rights, and Prevent Identity-Based Entrance Policies"
+          }
+        ]
+      },
+      {
+        "id": "restitution-and-financial-help-for-crime-victims",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "His campaign site says criminals should pay restitution to society and their victims, and that he will work on policies to help victims financially.",
+        "title": "Restitution and financial help for crime victims",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "Criminals should pay restitution to society and their victims for what they have committed. Additionally, I will work on setting up policies to help victims financially and to help them get their lives back.",
+            "locator": "Home page, Solutions: Keep our Community Safe by Being Tough on Crime"
+          }
+        ]
+      },
+      {
+        "id": "legislation-encouraging-substance-abuse-treatment-centers",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "His campaign site says he will support legislation encouraging treatment centers to help people with substance abuse, in connection with homelessness caused by mental illness.",
+        "title": "Legislation encouraging substance-abuse treatment centers",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I will support legislation to encourage various treatment centers to help victims with substance abuse and to make sure that they are cared for properly to return back to their lives.",
+            "locator": "Home page, Solutions: Keep our Community Safe by Being Tough on Crime"
+          }
+        ]
+      },
+      {
+        "id": "secure-the-border-while-promoting-legal-trade",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site says he will promote legal trade and tourism while supporting ways to secure the border from the illegal movement of weapons, drugs, contraband and people.",
+        "title": "Secure the border while promoting legal trade and tourism",
+        "citations": [
+          {
+            "source": "src:ericchingforcongress-com-8b134a7777",
+            "quote": "I will promote legal trade and tourism while supporting ways to best secure our border from the illegal movement of weapons, drugs, contraband, and people.",
+            "locator": "Home page, Solutions: Boost Border Security"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals (recorded as stated; general value statements left out)",
+        "where": "Campaign site ericchingforcongress.com, Solutions section (For Our Country / For Our Families)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "District 31 candidate questionnaire: district not covered",
+        "where": "CalMatters 2026 voter guide (us-house) and CalMatters posts search ('Eric Ching')"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
