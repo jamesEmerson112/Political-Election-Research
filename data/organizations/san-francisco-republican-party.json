@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "san-francisco-republican-party",
+  "name": "San Francisco Republican Party",
+  "aliases": [
+    "San Francisco Republican County Central Committee",
+    "SFGOP"
+  ],
+  "ids": [
+    {
+      "id": "890605",
+      "system": "fppc"
+    }
+  ],
+  "links": {},
+  "org_type": "political_party",
+  "last_verified": "2026-11-28"
+}
