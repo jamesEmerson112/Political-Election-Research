@@ -101,6 +101,64 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2016-11-08",
+          "jurisdiction": "California's 44th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 115th Congress on November 8, 2016; reelected to each succeeding Congress.",
+              "locator": "PDF page 48 (directory page 37), California, Forty-Fourth District, Nanette Diaz Barragán biography"
+            },
+            {
+              "source": "src:clerk-house-gov-553512efad",
+              "quote": "California (CA) – 44th, Democrat",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "Nanette Barragán was elected to the U.S. House of Representatives in November 2016, becoming the first Latina ever to represent California’s 44th Congressional district.",
+              "locator": "About Nanette, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, Hermosa Beach City Council",
+          "current": false,
+          "jurisdiction": "Hermosa Beach, California",
+          "citations": [
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "Nanette was the first woman in 10 years to be elected to the Hermosa Beach City Council, and was then elected by her peers as the first-ever Latina to serve as Mayor of the beach city.",
+              "locator": "About Nanette"
+            },
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "During her two-year term on the city council,",
+              "locator": "About Nanette"
+            }
+          ]
+        },
+        {
+          "office": "Mayor of Hermosa Beach",
+          "current": false,
+          "jurisdiction": "Hermosa Beach, California",
+          "citations": [
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "Nanette was the first woman in 10 years to be elected to the Hermosa Beach City Council, and was then elected by her peers as the first-ever Latina to serve as Mayor of the beach city.",
+              "locator": "About Nanette"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
