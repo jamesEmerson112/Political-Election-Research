@@ -32,6 +32,27 @@ The format is frozen at `format-v3` (2026-11-09; `format-v2` was 2026-11-05, `fo
   - **Script-loaded pages:** NELIS per-member bill and vote lists load by script, and `fetch-text` doesn't capture them (Secretary of State: Jim Marchant's 2017 floor votes were not researched).
   - **Nevada office records** (data, not format): `data/offices/` has no Nevada offices yet, so Nevada candidates' `offices_held` carry no `office_ref`.
 
+## Research pass, 2026-11-28/29 (fan-out, stopped at 9:30 PM PST)
+The maintainer asked to "fan out to fill in the missing data again" in both states (2026-11-28), in stages; at 7:35 PM PST they asked to get as much done as possible and stop by 10 PM PST, then moved the stop to 9:30 PM PST (the last workflow ended at 9:07 PM PST). Everything below is pushed to `main` (one commit per task, as the maintainer).
+- **Done:**
+  - **Results:** California's Nov 27 semi-official count for every recorded contest, all 52 House districts included (still "Leading" until the certified Statement of Vote); Clark County's canvassed results (certified 2026-11-13) for the 41 Nevada contests wholly inside the county.
+  - **California's other 50 House races:** contest records and candidate lists from the certified list; profiles for all 100 candidates (with a retry pass); endorsements, legislation, track record, promises and controversies for 49 of the 50 races.
+  - **Contests already started:** Nevada's 34 contested non-judicial races (profiles, endorsements, legislation, track record, promises, controversies; NV-1/3/4 committees, independent expenditures and cutoffs from the FEC), Nevada's 18 contested judicial seats (profiles), California money for San Francisco (DataSF) and CA-11/15 (FEC), then one retry pass per state with each task's earlier outcome in the brief.
+  - **Coverage** (the site's measure: researched cells of the comparison matrix), contested races, before → after:
+    - California statewide, CA-11/15, AD17/19 (16 contests): 92.5% → 97.8%
+    - San Francisco (7): 84.4% → 98.6%
+    - California's other 50 House races: 0% → 72.0%
+    - Nevada, other races (34): 47.9% → 79.7%
+    - Nevada courts (18; profiles only, by the 2026-11-09 decision): 42.7% → 49.8%
+  - **Numbers:** 2,101 research commits; 376 agents in 24 workflows; the judges dropped 301 task writes (fidelity 215, neutrality 105, inference 9), which stay open in the queue.
+- **Not done, and why:**
+  - **CA House endorsements, legislation and record:** CA-20 (Vince Fong, Sandra Van Scotter) was still being researched at the stop. That research lived only in this session's private run copies (git-ignored), so its tasks are open in the queue again, like every task a judge dropped.
+  - **CA House money** (FEC committees, independent expenditures, finance cutoffs, contributions): not started; there was no time left to research and judge it before the stop.
+  - **Blocked hosts** (not worked around): CAL-ACCESS and Power Search (California state candidates' money: AD17, AD19, BOE, statewide offices); the Nevada Secretary of State's sites (Nevada state and local money; the statewide, NV-4, Assembly 36, Regents and Supreme Court results); sfelections.org (San Francisco results); reviewjournal.com, congress.gov, bioguide, Ballotpedia; web.archive.org (no archive snapshots, so `validate --strict` still blocks a release).
+  - **Format gaps:** see "Found in the 2026-11-28 research pass" under "Format requests (after v3)".
+  - **Uncontested races:** contest records only (CLAUDE.md research scope).
+- **Waiting on the maintainer:** Nevada's statewide counts (the Ballot Questions page and every choice for Governor, Lieutenant Governor and Secretary of State), and San Francisco's results.
+
 ## Site sweep (2026-11-06)
 Every page was crawled: 215 in the real data and 16 in the demo, at 1440 and 390 px, light and dark. Each visit opened every folded section and ran axe-core. Then each page type got a keyboard and click pass, and screenshots were reviewed by eye. The maintainer chose "Bugs now, UI after you pick": the bugs are fixed, and browser checks 8a–8h in `tests/e2e/beta.mjs` keep them fixed. The UI improvements below wait for the maintainer to pick.
 - [x] **Fixed:**
