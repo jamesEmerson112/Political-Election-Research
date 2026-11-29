@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-party--person.armen-kurdian--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:armen-kurdian",
+  "endorser": "org:california-republican-party",
+  "citations": [
+    {
+      "source": "src:cagop-org-2ab566d531",
+      "quote": "CD 49: ARMEN URDIAN",
+      "locator": "2026 CRP Endorsements, Congress"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The party's page prints the name as \"ARMEN URDIAN\" for CD 49; the Republican candidate on the certified list for District 49 is Armen Kurdian."
+}
