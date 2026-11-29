@@ -1,6 +1,137 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:george-whitesides",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ban-congressional-stock-trading",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign's policies page says he is leading an effort to ban members of Congress from trading individual stocks.",
+        "title": "Ban congressional stock trading",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "George thinks that it is unacceptable that members of Congress can still trade individual stocks while in office – that’s why he is leading the charge to ban congressional stock trading.",
+            "locator": "End Congressional Stock Trading & Corruption in Congress"
+          }
+        ]
+      },
+      {
+        "id": "ban-officials-betting-on-world-events",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign's policies page says he is working to ban government officials from betting on world events they may have insider knowledge of.",
+        "title": "Ban government officials from betting on world events",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "He is also working to ban government officials from betting on world events that they may have insider knowledge of, to make sure that elected officials are focused on representing their communities, not padding their own pockets.",
+            "locator": "End Congressional Stock Trading & Corruption in Congress"
+          }
+        ]
+      },
+      {
+        "id": "expand-the-salt-deduction",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign's policies page lists cutting taxes for the middle class by expanding the state and local tax (SALT) deduction among the cost-of-living measures he has worked on.",
+        "title": "Expand the SALT deduction",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "cut taxes for the middle class by expanding the SALT deduction, and protect Social Security and Medicare.",
+            "locator": "Lower Inflation & Cost of Living"
+          }
+        ]
+      },
+      {
+        "id": "womens-health-protection-act",
+        "as_of": "2026-11-29",
+        "issue": "reproductive-rights",
+        "summary": "His campaign's policies page says he is a cosponsor of the Women's Health Protection Act, which it says would codify Roe v. Wade.",
+        "title": "Women's Health Protection Act",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "George is a cosponsor of the Women’s Health Protection Act, which would codify Roe v. Wade, and supports access to comprehensive reproductive healthcare services.",
+            "locator": "Defend Reproductive Freedom & Women’s Health"
+          }
+        ]
+      },
+      {
+        "id": "border-technology-agents-judges-and-ports-of-entry",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign's policies page calls for investments in advanced border technology, hiring more Border Patrol agents and immigration judges, upgrading ports of entry, and building physical infrastructure where it makes sense.",
+        "title": "Border technology, more agents and immigration judges, port upgrades",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "That means finally securing our border with investments in advanced technology, hiring more border patrol agents and immigration judges, upgrading ports of entry, and building physical infrastructure where it makes sense.",
+            "locator": "Secure Our Border & Fix Our Broken Immigration System"
+          }
+        ]
+      },
+      {
+        "id": "apollo-like-housing-program",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "His campaign's policies page calls for a national \"Apollo-like\" housing program, tax cuts for homeowners and a crackdown on predatory landlords.",
+        "title": "An \"Apollo-like\" national housing program",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "We need a transformational ‘Apollo-like’ housing program in America and in our district. We have to cut taxes for homeowners and crack down on predatory landlords, while ensuring that there’s enough housing in our district.",
+            "locator": "Create an Apollo Program for Housing in America to Address Affordability & Homelessness"
+          }
+        ]
+      },
+      {
+        "id": "tax-incentives-and-grants-for-small-businesses",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign's policies page says he is advocating tax incentives and grants for small businesses and startups.",
+        "title": "Tax incentives and grants for small businesses and startups",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "George is advocating to provide tax incentives and grants to small businesses and startups, fostering an environment that encourages entrepreneurship and creativity.",
+            "locator": "Promote Private Sector Innovation"
+          }
+        ]
+      },
+      {
+        "id": "cryptocurrency-regulatory-framework",
+        "as_of": "2026-11-29",
+        "issue": "technology",
+        "summary": "His campaign's policies page says he supports cryptocurrency regulations that protect consumers and a framework for the digital asset sector.",
+        "title": "Cryptocurrency regulatory framework",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "George supports responsible cryptocurrency regulations that protect consumers while fostering innovation and competition in the digital asset space, and establish a framework to support American leadership in this growing sector.",
+            "locator": "Promote Private Sector Innovation"
+          }
+        ]
+      },
+      {
+        "id": "teen-social-media-research-and-digital-literacy",
+        "as_of": "2026-11-29",
+        "issue": "technology",
+        "summary": "His campaign's policies page describes investing in research on social media's effect on adolescent mental health, working with technology companies on online safety measures, and digital literacy programs in schools.",
+        "title": "Research on social media and teen mental health; digital literacy in schools",
+        "citations": [
+          {
+            "source": "src:georgewhitesides-com-c3ea2e9383",
+            "quote": "This includes investing in research to better understand the impact of social media on adolescent mental health, partnering with technology companies to develop and implement robust online safety measures, and promoting digital literacy programs in schools to empower students to navigate the online world safely and responsibly.",
+            "locator": "Protect Our Kids Online & Address the Crisis in Teen Mental Health"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
