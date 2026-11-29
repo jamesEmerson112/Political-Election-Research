@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.joe-males--hemet-file-2025-053--voted_yes--2025-04-22",
+  "type": "legislative_action",
+  "person": "person:joe-males",
+  "action": "voted_yes",
+  "bill": "hemet-file-2025-053",
+  "cycle": 2026,
+  "date": "2025-04-22",
+  "citations": [
+    {
+      "source": "src:hemetca-civicweb-net-52ed320f01",
+      "quote": "foregoing resolution was adopted by the Hemet City Council on the 22nd day of April, 2025, and was passed by the following vote: AYES: Council Members: Krupa, Lodge, Males, Mayor Pro Tem Kendrick, Mayor Peterson.",
+      "locator": "PDF page 706, City Clerk's certification of Resolution 2025-053"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Adopted 5-0 by the Hemet City Council. A staff report in the same packet says the Council then asked a Business Ad-Hoc Committee of Mayor Peterson and Council Member Males to review grant proposals."
+}
