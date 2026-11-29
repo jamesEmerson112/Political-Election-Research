@@ -3,6 +3,22 @@
   "id": "ritesh-tandon",
   "name": "Ritesh Tandon",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ritesh Tandon Republican",
+          "locator": "PDF page 7, United States Representative District 17"
+        },
+        {
+          "source": "src:fec-gov-7c2a14b91b",
+          "quote": "CANDIDATE FOR HOUSE CALIFORNIA - 17 ID: H0CA17193 REPUBLICAN PARTY"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H0CA17193",
@@ -13,5 +29,5 @@
     "campaign_site": "https://www.tandonforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
