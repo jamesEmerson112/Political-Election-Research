@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.brittney-m-miller--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brittney-m-miller",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "BRITTNEY MILLER ASSEMBLY DISTRICT 5",
+      "locator": "PDF page 1, 2026 NSEA general election endorsements"
+    },
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "Brittney Miller Assembly District 5",
+      "locator": "Educator Votes 2026, Meet the Candidates, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
