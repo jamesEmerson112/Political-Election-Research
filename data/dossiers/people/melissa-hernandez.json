@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:melissa-hernandez",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Melissa Hernandez",
+        "where": "CalMatters WordPress posts API (search by name, 2 pages)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Melissa Hernandez; Melissa Hernandez recall; Taliban",
+        "where": "Local News Matters (Bay City News) WordPress posts API"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Melissa Hernandez",
+        "where": "East Bay Times / Mercury News (Bay Area News Group) post listings by name; article bodies are not shown on the open pages, so headlines were leads only"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Melissa Hernandez",
+        "where": "Alameda County Democratic Party site (acdems.org) posts and resolutions page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Melissa Hernandez",
+        "where": "PBS/AP special-election report (2026-08-20)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Hernandez debate remark, Taliban, reprimand",
+        "where": "East Bay Times headlines of 2026-10-07, 2026-10-09 and 2026-11-20 report a debate remark about the Taliban and Democratic officials' reprimand; the article bodies could not be read and no second independent publisher or official record was found (Local News Matters search, acdems.org posts and resolutions, pleasantonweekly.com search 404), so not recorded"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
