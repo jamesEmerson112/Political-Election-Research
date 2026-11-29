@@ -26,6 +26,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-2b97967473",
+          "quote": "J. Luis Correa California (CA) – 46th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "election history: elected to the 115th Congress on November 8, 2016; reelected to each suc- ceeding Congress.",
+          "locator": "California, Representatives, Forty-sixth District, page 37 (PDF page 48); the printed line breaks \"suc-ceeding\""
+        },
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 46 Lou Correa Democratic United States Congressmember",
+          "locator": "PDF page 13 (list page 12 of 41): ballot designation (the candidate's self-description) \"United States Congressmember\""
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
