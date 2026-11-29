@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.american-majority-action-pac--person.cody-k-whipple--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 22509233,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:american-majority-action-pac",
+  "target": "person:cody-k-whipple",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-03630fe965",
+      "quote": "2401.03 09 09 WHIPPLE, CODY, , , 2401.03 2022",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2022465), Schedule E (line 24), image 202610149908828720, transaction 1902BE2AC76A02CB640D: $2,401.03 to MDI Imaging & Mail LLC, printing literature"
+    },
+    {
+      "source": "src:docquery-fec-gov-03630fe965",
+      "quote": "Voter data-phone bank 004 09 29 WHIPPLE, CODY, , , 96.72 2026",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2022465), Schedule E (line 24), image 202610149908828730, transaction 37099F06AC172397676B: $96.72 to Voter Gravity Inc."
+    },
+    {
+      "source": "src:docquery-fec-gov-03630fe965",
+      "quote": "Voter data-text message 004 09 29 WHIPPLE, CODY, , , 958.37 2026",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2022465), Schedule E (line 24), image 202610149908828735, transaction 10CE8B6F620F7A28A097: $861.65 to Voter Gravity Inc."
+    },
+    {
+      "source": "src:docquery-fec-gov-03630fe965",
+      "quote": "Voter data-phone bank 004 09 29 WHIPPLE, CODY, , , 1049.96 2026",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2022465), Schedule E (line 24), image 202610149908828740, transaction 26FEBC50CA8C90E2F56B: $91.59 to Voter Gravity Inc."
+    },
+    {
+      "source": "src:docquery-fec-gov-03630fe965",
+      "quote": "6198.10 09 29 WHIPPLE, CODY, , , 7248.06 2026",
+      "locator": "Form 3X October Quarterly 2026 (FEC-2022465), Schedule E (line 24), image 202610149908828744, transaction 8728A545FEAEBA84B445: $6,198.10 to Voter Gravity Inc."
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "11.96 10 01 WHIPPLE, CODY, , , 7260.02 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486958, transaction C20281DE77B91C926C8D: $11.96"
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "6138.67 Transaction ID : 3C8287FDF47B2543301B Printing literature 10 07 WHIPPLE, CODY, , , 13398.69 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486959, transaction 3C8287FDF47B2543301B: $6,138.67"
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "77450.98 10 09 WHIPPLE, CODY, , , 90849.67 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486959, transaction B422A819C45B618C2A51: $77,450.98"
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "6111.63 10 12 WHIPPLE, CODY, , , 96961.30 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486976, transaction B80D900001FB830C1495: $6,111.63"
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "48730.00 Transaction ID : B9A0B7D7D5D6F6902B39 Contractor canvassing, phone bank, and text messaging 004 10 14 WHIPPLE, CODY, , , 145691.30 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486977, transaction B9A0B7D7D5D6F6902B39: $48,730.00"
+    },
+    {
+      "source": "src:docquery-fec-gov-94e79428aa",
+      "quote": "77000.00 10 14 WHIPPLE, CODY, , , 222691.30 2026",
+      "locator": "Form 3X Pre-General 2026 (FEC-2034944), Schedule E (line 24), image 202610219928486977, transaction 6991A0630E82BD499AEA: $77,000.00"
+    },
+    {
+      "source": "src:fec-gov-e7b4b24234",
+      "quote": "AMERICAN MAJORITY ACTION PAC Support WHIPPLE, CODY CANVASSING ECHO CANYON CONSULTING LLC 10/14/2026 $77,000.00",
+      "locator": "FEC independent expenditures table, 24- and 48-hour reports (support/oppose column)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of eleven Schedule E items naming Whipple (09/09-10/14/2026). The filer's own calendar year-to-date per-election figure on the last item is $222,691.30: it leaves out the 09/09/2026 $2,401.03 printing item, which the October Quarterly report lists with \"2022\" in its election-year position. General election: spent after the June 9, 2026 primary."
+}
