@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.run-for-something--person.jon-penn-junejo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jon-penn-junejo",
+  "endorser": "org:run-for-something",
+  "citations": [
+    {
+      "source": "src:directory-runforsomething-net-669b2cf354",
+      "quote": "2026 Endorsement",
+      "locator": "candidate directory profile, Jon Penn Junejo, State Assembly, District 36, NV"
+    },
+    {
+      "source": "src:directory-runforsomething-net-669b2cf354",
+      "quote": "Dr. Jon Penn Junejo, DNP, is a board-certified psychiatric provider and Democratic candidate for the Nevada Assembly."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
