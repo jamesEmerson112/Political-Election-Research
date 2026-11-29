@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "jared-huffman",
+  "name": "Jared Huffman",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H2CA06259",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://huffman.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
