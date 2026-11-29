@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.elect-shawn-m-richard-for-district-10-supervisor-2026--person.shawn-m-richard--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-10",
+  "subject": "person:shawn-m-richard",
+  "committee": "org:elect-shawn-m-richard-for-district-10-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"fppc_id\":\"1491677\",\"filer_name\":\"Elect Shawn M. Richard for District 10 Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"candidate_name\":\"Richard, Shawn\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
