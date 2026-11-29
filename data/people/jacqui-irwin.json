@@ -86,6 +86,46 @@
         }
       ]
     },
+    "career": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "organization": "Teledyne Systems",
+          "role": "Engineer",
+          "citations": [
+            {
+              "source": "src:jacquiirwin-com-ee9a4d1716",
+              "quote": "Prior to her public service, Irwin worked as an engineer at Teledyne Systems and at Johns Hopkins University’s Applied Physics Lab."
+            },
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "Prior to her public service, Irwin was an employee of Teledyne Systems."
+            }
+          ]
+        },
+        {
+          "organization": "Johns Hopkins University Applied Physics Laboratory",
+          "role": "Engineer",
+          "citations": [
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "She also worked as an engineer at Johns Hopkins University Applied Physics Lab."
+            },
+            {
+              "source": "src:jacquiirwin-com-ee9a4d1716",
+              "quote": "Prior to her public service, Irwin worked as an engineer at Teledyne Systems and at Johns Hopkins University’s Applied Physics Lab."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "dates of engineering employment (not stated)",
+          "where": "irwin.asmdc.org/biography and jacquiirwin.com/about-jacqui"
+        }
+      ]
+    },
     "education": {
       "as_of": "2026-11-29",
       "items": [
