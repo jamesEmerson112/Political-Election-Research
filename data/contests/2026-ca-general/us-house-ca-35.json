@@ -46,5 +46,39 @@
   "district": 35,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:norma-j-torres",
+        "votes": 142174
+      },
+      {
+        "person": "person:mike-cargile",
+        "votes": 70313
+      }
+    ],
+    "winners": [
+      "person:norma-j-torres"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-ad6c83cbed",
+        "quote": "\"Reporting\": \"100% (272 of 272) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-ad6c83cbed",
+        "quote": "\"Name\": \"Norma J. Torres\", \"Party\": \"Dem\", \"Votes\": \"142,174\", \"Percent\": \"66.9\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-ad6c83cbed",
+        "quote": "\"Name\": \"Mike Cargile\", \"Party\": \"Rep\", \"Votes\": \"70,313\", \"Percent\": \"33.1\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
