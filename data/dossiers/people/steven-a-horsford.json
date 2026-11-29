@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:steven-a-horsford",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "payments-to-former-partner-and-ethics-complaint-2020",
+        "date": "2020-05",
+        "response": {
+          "summary": "Horsford apologized in a statement; his office said neither his House office nor his campaign had paid Linder, and his chief of staff told the Nevada Current that the money was gifts from personal income and that any compensation he received was below the permitted cap.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-0c9a2923e7",
+              "quote": "\"I'm deeply sorry to all of those who have been impacted by this very poor decision, most importantly my wife and family."
+            },
+            {
+              "source": "src:thenevadaindependent-com-0c9a2923e7",
+              "quote": "although Horsford's office says that neither his House office nor the campaign had provided Linder compensation."
+            },
+            {
+              "source": "src:nevadacurrent-com-6bcc5dfd3c",
+              "quote": "“As he has said before, any money provided to Ms. Linder were gifts sourced from personal income,” said Horsford’s Chief of Staff Asha Jones."
+            },
+            {
+              "source": "src:nevadacurrent-com-6bcc5dfd3c",
+              "quote": "She later added that “any compensation he received was below the permitted cap.”"
+            }
+          ]
+        },
+        "summary": "In May 2020 Horsford acknowledged, in a statement to The Nevada Independent, a consensual relationship outside his marriage over several years with Gabriela Linder, who had described it in a podcast. The Nevada Independent reported that the group Americans for Public Trust planned to file a complaint with the Office of Congressional Ethics over whether any funds were improperly used. In July 2020 the Nevada Current reported that Horsford acknowledged transferring money in 2019 from his company, Resources + Partners, to Linder, raising questions about House limits on outside income.",
+        "title": "Acknowledged relationship outside his marriage; payments from his company and an ethics complaint (2020)",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-0c9a2923e7",
+            "quote": "\"It is true that I had a previous consensual relationship with another adult outside of my marriage, over the course of several years,\" Horsford said in a statement provided to The Nevada Independent."
+          },
+          {
+            "source": "src:thenevadaindependent-com-0c9a2923e7",
+            "quote": "The admission comes as the woman, first identified by the Las Vegas Review-Journal as Gabriela Linder, is releasing a series of six-minute podcasts called \"Mistress for Congress\" detailing the circumstances of an affair."
+          },
+          {
+            "source": "src:thenevadaindependent-com-6cbf2fff8c",
+            "quote": "The Washington-based ethics watchdog Americans for Public Trust plans to file a complaint Wednesday against Rep. Steven Horsford over whether he violated any laws or regulations regarding his extramarital affair with Gabriela Linder."
+          },
+          {
+            "source": "src:thenevadaindependent-com-6cbf2fff8c",
+            "quote": "Americans for Public Trust will file a complaint with the Office of Congressional Ethics,"
+          },
+          {
+            "source": "src:nevadacurrent-com-6bcc5dfd3c",
+            "quote": "Congressman Steven Horsford acknowledges he transferred money in 2019 from his company, Resources + Partners, to his then-mistress, Gabriela Linder, raising questions about the amount of outside income he is permitted to receive under House rules."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Horsford affair / Horsford ethics / Horsford complaint / Horsford Linder (relevance-sorted)",
+        "where": "The Nevada Independent article search (wp-json API)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Horsford affair",
+        "where": "Nevada Current site search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Horsford affair",
+        "where": "KNPR site search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Horsford (May 2020 articles)",
+        "where": "Las Vegas Sun article sitemap, May 2020"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "apex-area-technical-corrections-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-618",
+        "date": "2025-07-15",
+        "summary": "Sponsored H.R. 618, the Apex Area Technical Corrections Act, amending the 1989 Apex Project land transfer law to include the City of North Las Vegas and the Apex Industrial Park Owners Association; the House and Senate passed it by voice vote and it became Public Law 119-24 on 2025-07-15, with no measured outcome recorded as of 2026-11-29.",
+        "title": "Apex Area Technical Corrections Act (H.R. 618, Public Law 119-24)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-cf2713c495",
+            "quote": "<sponsors> <item> <bioguideId>H001066</bioguideId> <fullName>Rep. Horsford, Steven [D-NV-4]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-cf2713c495",
+            "quote": "<title>To amend the Apex Project, Nevada Land Transfer and Authorization Act of 1989 to include the City of North Las Vegas and the Apex Industrial Park Owners Association, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-cf2713c495",
+            "quote": "<actionDate>2025-05-13</actionDate> <actionTime>17:26:08</actionTime> <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1980-1981)</text>",
+            "locator": "actions (House floor, 2025-05-13)"
+          },
+          {
+            "source": "src:govinfo-gov-cf2713c495",
+            "quote": "<text>Passed Senate without amendment by Voice Vote. (consideration: CR S3459)</text>",
+            "locator": "actions (Senate, 2025-06-18)"
+          },
+          {
+            "source": "src:govinfo-gov-cf2713c495",
+            "quote": "<latestAction> <actionDate>2025-07-15</actionDate> <text>Became Public Law No: 119-24.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "sponsored legislation, member H001066",
+        "where": "Library of Congress API (api.congress.gov) sponsored-legislation list for Steven Horsford (113th-119th Congresses): one bill, H.R. 618 (119th), shows 'Became Public Law'"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "H.R. 618 bill status",
+        "where": "govinfo BILLSTATUS XML for H.R. 618, 119th Congress"
+      }
+    ]
+  }
+}
