@@ -140,6 +140,21 @@
           "locator": "PDF page 6 (list page 5 of 41), United States Representative District 10 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Moraga",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-3c1b07bdad",
+          "quote": "Frese, Jeffrey, , ,\nMoraga 94556",
+          "locator": "Page 1, line 1: candidate name and city/ZIP (street not shown in the text layer)"
+        },
+        {
+          "source": "src:freseforcongress-com-62dc3cc934",
+          "quote": "Husband. Father. Coach. Small business owner. 49ers fan. Moraga.",
+          "locator": "A DIFFERENT FOCUS section"
+        }
+      ]
     }
   },
   "ids": [

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-3c1b07bdad",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA10187",
+    "filing_id": "202512029793359220",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2025-12-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy, Jeffrey Frese (H6CA10187), image 202512029793359220",
+  "url": "https://docquery.fec.gov/pdf/220/202512029793359220/202512029793359220.pdf",
+  "notes": "FEC file number 1927293 (receipt date 2025-12-02, per the OpenFEC filings API). Not archived: web.archive.org was unreachable."
+}
