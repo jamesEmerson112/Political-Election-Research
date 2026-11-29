@@ -39,6 +39,80 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 33rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 33d District for the\n118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Third District, Pete Aguilar biography"
+            },
+            {
+              "source": "src:clerk-house-gov-7c0180526b",
+              "quote": "California (CA) – 33rd, Democrat",
+              "locator": "Member profile header for Pete Aguilar"
+            },
+            {
+              "source": "src:aguilar-house-gov-9502261c2e",
+              "quote": "Pete Aguilar represents the 33rd Congressional District of California.",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2014-11-04",
+          "jurisdiction": "California's 31st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 31st District for the 114th Congress on\nNovember 4, 2014; reelected to each succeeding Congress",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Third District, Pete Aguilar biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor",
+          "end": "2014",
+          "jurisdiction": "City of Redlands",
+          "start": "2010",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, City\nof Redlands, 2010–14",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Third District, Pete Aguilar biography"
+            },
+            {
+              "source": "src:aguilar-house-gov-9502261c2e",
+              "quote": "Representative Aguilar previously served as the Mayor of Redlands",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Redlands City Council",
+          "end": "2014",
+          "jurisdiction": "City of Redlands",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Redlands City Council, 2006–14",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Third District, Pete Aguilar biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
