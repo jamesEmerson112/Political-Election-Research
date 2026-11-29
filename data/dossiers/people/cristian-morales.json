@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:cristian-morales",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, programs, results (biography describes a 20+ year manufacturing career and a nonprofit's Northern Triangle and Triark Project; no public office or documented public outcome)",
+        "where": "campaign site forallvoices.com (home, Meet Cristian and Platform pages; English campaign flyer PDF), opened"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "offices held (shows 'Candidate did not provide')",
+        "where": "iVoterGuide candidate profile 66532"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Who is Cristian Morales? (past run in the 2021 gubernatorial recall; no office held)",
+        "where": "NBC Los Angeles, 'Maxine Waters poised to become oldest member of Congress despite GOP challenge in CA-43' (2026-10-12)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Morales record (403 / bot check, not searched)",
+        "where": "Ballotpedia, congress.gov"
+      }
+    ]
+  }
+}
