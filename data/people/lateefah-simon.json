@@ -18,6 +18,98 @@
           "locator": "About page, member biography"
         }
       ]
+    },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 12th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 36 (directory page 25), California, Twelfth District, Lateefah Simon biography"
+            },
+            {
+              "source": "src:clerk-house-gov-8a149cb4bb",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Lateefah Simon"
+            },
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "proudly represents California’s 12th Congressional District in the U.S. House of Representatives.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Bay Area Rapid Transit (BART) Board of Directors",
+          "current": false,
+          "end": "2024",
+          "jurisdiction": "Bay Area Rapid Transit District",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Bay Area Rapid Transit (BART) board of directors, 2016–24 (president, 2020–24);",
+              "locator": "PDF page 36 (directory page 25), California, Twelfth District, Lateefah Simon biography"
+            },
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "From 2016 to 2024, Congresswoman Simon was also elected to serve on the Bay Area Rapid Transportation (BART) Board.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "President, Bay Area Rapid Transit (BART) Board of Directors",
+          "current": false,
+          "end": "2024",
+          "jurisdiction": "Bay Area Rapid Transit District",
+          "start": "2020",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Bay Area Rapid Transit (BART) board of directors, 2016–24 (president, 2020–24);",
+              "locator": "PDF page 36 (directory page 25), California, Twelfth District, Lateefah Simon biography"
+            },
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "she helped steer BART through the enormous challenges of the COVID-19 crisis as Board President from 2020 to 2024",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Trustee, California State University Board of Trustees",
+          "current": false,
+          "end": "2024",
+          "jurisdiction": "California State University",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:simon-house-gov-212f7a19aa",
+              "quote": "In 2016, Congresswoman Simon was appointed by then-Governor Jerry Brown to serve on the Board of Trustees for the California State University",
+              "locator": "About page, member biography"
+            },
+            {
+              "source": "src:calstate-edu-361d38138d",
+              "quote": "Member, Board of Trustees (2016-2024",
+              "locator": "Trustee biography header"
+            },
+            {
+              "source": "src:calstate-edu-71e2c6deb6",
+              "quote": "fills the vacancy left by Lateefah Simon, who stepped down earlier this year",
+              "locator": "News release dated 7/15/2024 on the appointment of Sam Nejabat"
+            }
+          ]
+        }
+      ]
     }
   },
   "ids": [],
