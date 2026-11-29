@@ -39,6 +39,152 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 23rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 23d District for the 118th Congress on November 8, 2022; reelected to the 119th\nCongress on November 5, 2024.",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:clerk-house-gov-ff5f3e1fc3",
+              "quote": "California (CA) – 23rd, Republican",
+              "locator": "Member profile header for Jay Obernolte"
+            },
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "U.S. Congressman Jay Obernolte proudly represents California’s 23rd District in the U.S. House of Representatives.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2020-11-03",
+          "jurisdiction": "California's 8th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2021-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 8th District for the 117th Congress on November 3, 2020;",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:obernolte-house-gov-34a6a19c0b",
+              "quote": "Representative Jay Obernolte (R - Big Bear Lake) was sworn in today as congressman for California’s 8th Congressional District",
+              "locator": "Press release dated January 3, 2021, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Assembly",
+          "end": "2020",
+          "jurisdiction": "33rd Assembly District",
+          "office_ref": "office:california-assembly-member",
+          "start": "2014",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2014–\n20;",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "Previously, Rep. Obernolte served as a member of the California State Legislature representing the state’s 33rd Assembly District and as Mayor of the City of Big Bear Lake.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor",
+          "end": "2014",
+          "jurisdiction": "City of Big Bear Lake",
+          "start": "2010",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, City of Big Bear Lake, 2010–14",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:electjay-com-49af036038",
+              "quote": "He was first elected to a local airport board in 2005, followed by 4 years of service on a city council and two terms as Mayor of the City of Big Bear Lake.",
+              "locator": "Campaign home page, \"About Our Congressman, Jay Obernolte\" section"
+            }
+          ]
+        },
+        {
+          "office": "Member, Board of Directors",
+          "end": "2010",
+          "first_elected": "2005",
+          "jurisdiction": "Big Bear City Airport District",
+          "start": "2005",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Big Bear Airport Board of Directors,\n2005–10",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "and the Big Bear City Airport District",
+              "locator": "About page, member biography"
+            },
+            {
+              "source": "src:electjay-com-49af036038",
+              "quote": "He was first elected to a local airport board in 2005",
+              "locator": "Campaign home page, \"About Our Congressman, Jay Obernolte\" section"
+            }
+          ]
+        },
+        {
+          "office": "Board member",
+          "current": false,
+          "jurisdiction": "Big Bear Lake Fire Protection District",
+          "citations": [
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "He has also served on the boards of the Big Bear Lake Fire Protection District",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Board member",
+          "current": false,
+          "jurisdiction": "Mojave Desert and Mountain Integrated Waste Authority",
+          "citations": [
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "the Mojave Desert and Mountain Integrated Waste Authority",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Board member",
+          "current": false,
+          "jurisdiction": "Mountain Regional Transit Authority",
+          "citations": [
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "the Mountain Regional Transit Authority",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
