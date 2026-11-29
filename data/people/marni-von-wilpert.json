@@ -3,6 +3,37 @@
   "id": "marni-von-wilpert",
   "name": "Marni von Wilpert",
   "aliases": [],
+  "candidate_profile": {
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., Peace and Conflict Studies",
+          "institution": "University of California, Berkeley",
+          "citations": [
+            {
+              "source": "src:san-org-65be21b173",
+              "quote": "She received a B.A. in Peace and Conflict Studies from UC Berkeley and served in the Peace Corps in Botswana, Africa where she helped improve access to healthcare and worked on treatment, prevention, and care for children and adults living with HIV/AIDS."
+            }
+          ]
+        },
+        {
+          "degree": "Law degree (magna cum laude)",
+          "institution": "Fordham University School of Law",
+          "citations": [
+            {
+              "source": "src:san-org-65be21b173",
+              "quote": "After returning from Botswana, she obtained her law degree from Fordham University School of Law in New York and graduated Magna Cum Laude."
+            },
+            {
+              "source": "src:kpbs-org-046922810d",
+              "quote": "Her law degree is from Fordham University."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA48310",
@@ -11,5 +42,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
