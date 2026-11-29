@@ -3,6 +3,23 @@
   "id": "sara-jacobs",
   "name": "Sara Jacobs",
   "aliases": [],
+  "candidate_profile": {
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Sara Jacobs Democratic\nU.S. Representative",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 51; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:sarajacobs-house-gov-9812a15d92",
+          "quote": "Congresswoman Sara Jacobs is in her third term in Congress and proudly serves California’s 51st Congressional District",
+          "locator": "Biography page (Meet Sara), first paragraph"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H8CA49074",
@@ -13,5 +30,5 @@
     "official_site": "https://sarajacobs.house.gov"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
