@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-38",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 38",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:hilda-solis",
+      "ballot_designation": "County Supervisor",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 38\nHilda Solis Democratic\nCounty Supervisor",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 38"
+        },
+        {
+          "source": "src:clerk-house-gov-e7920da882",
+          "quote": "California (CA) – 38th, Democrat",
+          "locator": "Member profile header for Linda T. Sánchez: the current holder of California's 38th district seat is another person"
+        }
+      ]
+    },
+    {
+      "person": "person:pedro-antonio-casas",
+      "ballot_designation": "",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Pedro Antonio Casas Republican\nNo Ballot Designation",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 38; the list prints \"No Ballot Designation\", recorded as an empty designation"
+        },
+        {
+          "source": "src:clerk-house-gov-e7920da882",
+          "quote": "California (CA) – 38th, Democrat",
+          "locator": "Member profile header for Linda T. Sánchez: the current holder of California's 38th district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 38,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
