@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sam-gallucci",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Sam Gallucci\" pastor Oxnard lawsuit OR complaint OR fine OR controversy",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Gallucci\" FPPC OR FEC complaint OR \"warning letter\" candidate recall 2021 OR congress 2026 (no FPPC or FEC enforcement record naming him)",
+        "where": "web search (FPPC enforcement letters and stipulations)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gallucci",
+        "where": "The Signal (signalscv.com) 2026 CA-26 primary preview; NBC News, KCLU, KOGO and Patch 2021 recall candidate coverage"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gallucci FEC enforcement matter under review (FEC enforcement search not run: docquery.fec.gov /cgi-bin returns 403)",
+        "where": "fec.gov"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
