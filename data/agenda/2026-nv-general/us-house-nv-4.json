@@ -218,6 +218,27 @@
           "where": "FEC election page, Nevada House District 04, 2026: independent expenditures table"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-4|independent_expenditures|person:william-johnson",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "no spending listed for William Johnson (only Horsford and Whipple appear)",
+          "where": "FEC election page, Nevada House District 04, 2026: independent expenditures and communication costs tables"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "no FEC candidate record for William Johnson, so the FEC's per-candidate independent expenditure tables have no entry for him",
+          "where": "FEC candidate browse, House, NV-04, 2026, and name search 'johnson' in Nevada"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "no item naming Johnson",
+          "where": "FEC independent expenditures, 24- and 48-hour reports for Horsford (H2NV04011) and Whipple (H6NV04111) through 10/14/2026"
+        }
+      ]
     }
   ],
   "measures": [],
