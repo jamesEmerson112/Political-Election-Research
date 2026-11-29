@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:drew-johnson",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "fec-complaint-alleging-false-campaign-finance-reports",
+        "date": "2026-04",
+        "response": {
+          "summary": "Johnson called the complaint \"a desperate political stunt\" and said the discrepancy came from a transaction that took a few days to liquidate, The Nevada Independent reported.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-c8a33aabdc",
+              "quote": "Johnson called the complaint \"a desperate political stunt\" and said that the discrepancy was the result of a transaction taking \"a few days to liquidate.\"",
+              "locator": "article body"
+            }
+          ]
+        },
+        "summary": "The Nevada Independent reported that in April 2026 attorneys for Johnson's Republican primary opponent, Jeff Carter, filed a Federal Election Commission complaint alleging that Johnson filed false campaign finance reports by failing to disclose stock purchases and a mortgage liability; Nevada Current also reported the complaint. Both reports describe these as allegations and report no outcome.",
+        "title": "FEC complaint alleging false campaign finance reports",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-c8a33aabdc",
+            "quote": "In April, Carter's attorneys filed an FEC complaint against Johnson, alleging he filed false campaign finance reports by failing to disclose stock purchases as well as a mortgage liability.",
+            "locator": "article body"
+          },
+          {
+            "source": "src:nevadacurrent-com-04a2e79edb",
+            "quote": "The DOGE issue is but a part of the mud slinging that Johnson and Carter have levied at each other throughout the race, which also includes attorneys representing Carter filing a FEC complaint against Johnson for filing false campaign finance reports.",
+            "locator": "Drew Johnson section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Drew Johnson; Drew Johnson DOGE",
+        "where": "Nevada Current site search (?s=Drew+Johnson, ?s=Drew+Johnson+DOGE)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Drew Johnson treasurer race coverage",
+        "where": "The Nevada Independent site search (search?q=Drew Johnson, Drew Johnson DOGE, Jeff Carter treasurer)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Drew Johnson",
+        "where": "KNPR site search (search?q=Drew Johnson)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "treasurer, Johnson",
+        "where": "Las Vegas Sun article sitemaps for April, May, September, October and November 2026 (site search returned HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "also reports Johnson's statements that he was asked to advise the federal DOGE program and that there is no record of him doing so; not recorded: only one publisher found",
+        "where": "Nevada Current, Apr. 29, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "outcome of the complaint: not checked (api.open.fec.gov rate-limited here; FEC complaints are not public until the matter closes)",
+        "where": "fec.gov enforcement records"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: host blocked (HTTP 403)",
+        "where": "www.reviewjournal.com"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "public offices held and official outcomes: reports describe unsuccessful runs for Clark County Commission (2022) and U.S. House District 3 (2024); no government office held",
+        "where": "Nevada Current, Apr. 29 and Sept. 30, 2026; The Nevada Independent, May 8 and Aug. 10, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "outcomes of government programs, budgets or legislation he carried out",
+        "where": "drewfornevada.com pages and posts (WordPress API: Meet Drew Johnson, Priorities, press releases)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "career: tax and budget analyst, think tank founder; no elected or appointed government post",
+        "where": "KOLO 8, May 22, 2025 announcement article"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Johnson",
+        "where": "www.leg.state.nv.us current legislator lists"
+      }
+    ]
+  }
+}
