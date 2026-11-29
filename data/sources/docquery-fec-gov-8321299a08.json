@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-8321299a08",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H8CA29100",
+    "filing_id": "202602049825916515",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2026-02-04",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Angelica Maria Duenas (H8CA29100), 2026, CA-29",
+  "url": "https://docquery.fec.gov/pdf/515/202602049825916515/202602049825916515.pdf",
+  "notes": "Statement of candidacy filed 02/04/2026 (image 202602049825916515), designating Angelica Duenas for US as principal campaign committee for the 2026 election, CA 29, House, Democratic Party. Opened via tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}
