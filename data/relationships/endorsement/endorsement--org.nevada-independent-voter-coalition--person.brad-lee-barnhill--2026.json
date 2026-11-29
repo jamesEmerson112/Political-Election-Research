@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-independent-voter-coalition--person.brad-lee-barnhill--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brad-lee-barnhill",
+  "endorser": "org:nevada-independent-voter-coalition",
+  "citations": [
+    {
+      "source": "src:electbarnhill-net-1af3502058",
+      "quote": "I’m very proud to be recommended by the Nevada Independent Voter Coalition.",
+      "locator": "Endorsements page, Nevada Independent Voter Coalition"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Recommendation as listed on the candidate's endorsements page; no announcement by the coalition itself was found."
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.chuck-muth--person.brad-lee-barnhill--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-22",
+  "endorsee": "person:brad-lee-barnhill",
+  "endorser": "person:chuck-muth",
+  "citations": [
+    {
+      "source": "src:electbarnhill-net-1af3502058",
+      "quote": "On October 22, 2026, Chuck Muth endorsed me on Vegas at Eight with Alan Stock: “I’m endorsing Brad Barnhill in the Secretary of State’s race.”",
+      "locator": "Endorsements page, Chuck Muth on Vegas at Eight"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Spoken on a radio segment; the candidate's page quotes it. The segment's page on nevadanewsandviews.com (opened) is audio and its text does not name Barnhill."
+}
