@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-democratic-party--person.irene-bustamante-adams--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:irene-bustamante-adams",
+  "endorser": "org:clark-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "Trustee - District F Irene Bustamante Adams",
+      "locator": "page 2, Clark County School District"
+    },
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "DEMOCRATIC PARTY\n2026 BALLOT GUIDE",
+      "locator": "page 2"
+    },
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "Paid for by the Clark County Democratic Party.",
+      "locator": "page 2"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "General-election slate card (Election Day November 3)."
+}

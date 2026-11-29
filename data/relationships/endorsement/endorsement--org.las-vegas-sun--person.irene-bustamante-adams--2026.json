@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-sun--person.irene-bustamante-adams--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-29",
+  "endorsee": "person:irene-bustamante-adams",
+  "endorser": "org:las-vegas-sun",
+  "citations": [
+    {
+      "source": "src:lasvegassun-com-58bfc00ef6",
+      "quote": "KEY: Candidates in bold are our endorsed candidates. Candidates with an asterisk (*) are incumbents."
+    },
+    {
+      "source": "src:lasvegassun-com-58bfc00ef6",
+      "quote": "Bustamante Adams, Irene* & Hutchinson, Robert E. (dual endorsement)",
+      "locator": "Board of Trustees Clark County School District (nonpartisan), District F"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Primary-election editorial endorsement (June 9, 2026 primary), a dual endorsement. The Sun's October 14, 2026 general-election page for this race marks its choices in italics, which the page text read here does not show, so no general-election endorsement is recorded."
+}
