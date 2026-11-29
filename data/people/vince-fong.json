@@ -34,6 +34,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "University of California, Los Angeles",
+          "year": 2001,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., political science, University of California, Los Angeles, CA, 2001;",
+              "locator": "PDF page 39 (directory page 28), California, Twentieth District"
+            },
+            {
+              "source": "src:fong-house-gov-52986d7c2e",
+              "quote": "He earned a bachelor’s degree from UCLA and a master’s degree from Princeton University.",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "M.P.A.",
+          "institution": "Princeton University",
+          "year": 2003,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Princeton University, Princeton, NJ, 2003;",
+              "locator": "PDF page 39 (directory page 28), California, Twentieth District (follows 'M.P.A.,' at the end of the previous line)"
+            },
+            {
+              "source": "src:fong-house-gov-52986d7c2e",
+              "quote": "He earned a bachelor’s degree from UCLA and a master’s degree from Princeton University.",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "United States Representative",
       "citations": [
