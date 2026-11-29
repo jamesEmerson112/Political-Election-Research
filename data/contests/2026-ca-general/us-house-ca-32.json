@@ -46,5 +46,39 @@
   "district": 32,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:brad-sherman",
+        "votes": 185497
+      },
+      {
+        "person": "person:larry-thompson",
+        "votes": 90851
+      }
+    ],
+    "winners": [
+      "person:brad-sherman"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-578ec6935e",
+        "quote": "\"Reporting\": \"100% (268 of 268) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-578ec6935e",
+        "quote": "\"Name\": \"Brad Sherman\", \"Party\": \"Dem\", \"Votes\": \"185,497\", \"Percent\": \"67.1\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-578ec6935e",
+        "quote": "\"Name\": \"Larry Thompson\", \"Party\": \"Rep\", \"Votes\": \"90,851\", \"Percent\": \"32.9\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
