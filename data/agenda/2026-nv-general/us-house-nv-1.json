@@ -123,6 +123,37 @@
           "where": "blocked hosts"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|endorsements|person:steven-chap-st-john",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "none found; FEC candidate search page rendered no result rows",
+          "where": "campaign site"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no article on him",
+          "where": "Nevada Current site search (nevadacurrent.com/?s=Chap+St+John and St+John)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "St John not covered",
+          "where": "The Nevada Independent, 2026-09-10 CD1 issues survey and 2026-09-27 Buck profile (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no 2026 endorsement",
+          "where": "Las Vegas Review-Journal, 2014-02-05 article (2014 campaign only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "www.reviewjournal.com 403; lasvegassun.com search returns 410; nvsos.gov blocked; web search was unavailable in this session (search budget used up)",
+          "where": "blocked hosts"
+        }
+      ]
     }
   ],
   "measures": [],
