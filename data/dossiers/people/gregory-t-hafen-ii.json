@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:gregory-t-hafen-ii",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Economy, Healthcare, Education, Government and Taxes sections state general goals (e.g. 'A top priority for me is to strengthen our economy', 'Reforms should focus on lowering the cost of educating our children and creating school choice opportunities'); no specific proposal for the 2027 session named",
+        "where": "hafen4nevada.com/issues (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "past bills and record only; no new proposal named",
+        "where": "hafen4nevada.com home page, /about and /deliveringfornv (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "District 36 entry gives a biography and endorsements, no policy proposals; no AD36 policy comparison story linked",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "questionnaire: 'Candidate did not provide' / 'Did not answer'",
+        "where": "iVoterGuide 2026 candidate profile for Hafen (ivoterguide.com/candidate/50622/race/32652/election/1472, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no 2026 article listing Hafen proposals for the next session",
+        "where": "The Nevada Independent site search (search?q=Hafen) and Nevada Current site search (?s=Hafen, first results page) (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not run: this session's web search budget was used up",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
