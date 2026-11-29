@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.veterans-in-politics-international--person.mitchell-t-tracy--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mitchell-t-tracy",
+  "endorser": "org:veterans-in-politics-international",
+  "citations": [
+    {
+      "source": "src:veteransinpolitics-org-0c23eb8acc",
+      "quote": "Endorsed by Veterans In Politics International, Inc. and the Nevada Veterans Association 2026",
+      "locator": "Endorsements 2026 General Election, heading"
+    },
+    {
+      "source": "src:veteransinpolitics-org-0c23eb8acc",
+      "quote": "Mitchell T. Tracy Non-Judicial Clark County Treasurer",
+      "locator": "Non-judicial candidates table"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

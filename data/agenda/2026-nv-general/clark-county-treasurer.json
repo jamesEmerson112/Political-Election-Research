@@ -114,6 +114,42 @@
           "where": "nvsos.gov, silverstateelection.nv.gov (bot check) and web.archive.org (timeout) not reachable from this session"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/clark-county-treasurer|endorsements|person:mitchell-t-tracy",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "endorsements",
+          "where": "mitchelltracy.com campaign site (opened): no endorsements listed"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "2026 general election endorsements",
+          "where": "veteransinpolitics.org/endorsements (opened; Veterans In Politics International and Nevada Veterans Association recorded)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Tracy, endorse",
+          "where": "ccrpnv.com: candidates-office page lists him as a Republican candidate (a candidate list, not an endorsement); WordPress post searches for 'Tracy' (no results) and 'endorse' (only the May 2026 statewide incumbents endorsement)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "County Treasurer",
+          "where": "Las Vegas Review-Journal 2026 endorsements (cached copy: endorses Diaz); Las Vegas Weekly 2026-10-15 endorsements (endorses Diaz); Vegas Chamber 2026 general endorsements (no County Treasurer entry); Nevada State AFL-CIO 2026 primary endorsements PDF (no County Treasurer entry)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Mitchell Tracy",
+          "where": "Nevada Independent 2026 voter guide and 2026-09-19 Clark County offices article (opened): no endorsements listed"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "blocked hosts",
+          "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403) and web.archive.org (timeout) not reachable; web search budget for this run was used up, so no further endorser pages could be discovered"
+        }
+      ]
     }
   ],
   "measures": [],
