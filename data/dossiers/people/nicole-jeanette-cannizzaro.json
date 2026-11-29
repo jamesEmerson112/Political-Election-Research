@@ -1,6 +1,61 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:nicole-jeanette-cannizzaro",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "continue-lawsuits-against-tech-companies-over-child-safety",
+        "as_of": "2026-11-28",
+        "issue": "technology",
+        "summary": "The Nevada Independent's election guide reports that Cannizzaro supports Nevada's lawsuits against big tech companies such as Kik and Snap for endangering children, and that she called continuing them \"something that I would absolutely continue.\"",
+        "title": "Continue the state's lawsuits against tech companies over children's safety",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-dce0a079f3",
+            "quote": "Yes. She said Ford has been \"proactive\" in this space, which is \"something that I would absolutely continue.\"",
+            "locator": "Attorney General issue table, row: Do you support Nevada's lawsuits against big tech companies, such as Kik and Snap, for endangering children?"
+          }
+        ]
+      },
+      {
+        "id": "immigration-guidance-to-local-law-enforcement",
+        "as_of": "2026-11-28",
+        "issue": "immigration",
+        "summary": "Asked about Attorney General Aaron Ford's model immigration policies, Cannizzaro said, according to The Nevada Independent, that she would focus on meeting with local law enforcement and providing guidance on what the U.S. Constitution and state law require.",
+        "title": "Meet with local law enforcement and give guidance on immigration enforcement law",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-dce0a079f3",
+            "quote": "Cannizzaro did not give a direct yes or no answer but said she would focus on meeting with local law enforcement and providing guidance on what is required under the U.S. Constitution and state law.",
+            "locator": "Attorney General issue table, row: Do you support Attorney General Aaron Ford's model immigration policies?"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "issue positions for attorney general",
+        "where": "nicolecannizzaro.com/issues (only the section headings are readable: Public Safety, Protecting Reproductive Rights, Taking On Big Corporations and Protecting Customers, Fighting Federal Overreach, Clean Energy + Environment, Civil + Voting Rights; the text under them is not in the page text)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals for the office",
+        "where": "nicolecannizzaro.com home, about-nicole and endorsements pages (legislative record only, no proposals for the office)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "what she would do as attorney general",
+        "where": "Nevada Current, 'Cannizzaro, Conine clash in Democratic AG primary' (2026-05-12) and 'Trump effect hovers over race for Nevada attorney general' (2026-10-06): general statements, no specific proposal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate answers",
+        "where": "The Nevada Independent 2026 election guide, Attorney General table (lawsuits against the Trump administration and price-fixing answers are stances, the fake-electors answer gave no direct answer; not recorded as promises)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
