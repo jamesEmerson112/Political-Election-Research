@@ -1,6 +1,268 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:fiona-ma",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "2021-sexual-harassment-lawsuit-by-former-state-employee",
+        "date": "2021-07",
+        "resolution": {
+          "date": "2024-08-30",
+          "summary": "The Associated Press and The Bond Buyer reported that the state agreed to pay Blackwell $350,000 to settle her claims; the AP reported that the agreement was filed in Sacramento County Superior Court in August 2024 and that a trial had been scheduled to start in September.",
+          "citations": [
+            {
+              "source": "src:cbsnews-com-7501e22a1e",
+              "quote": "The state of California has agreed to pay a former employee $350,000 to settle her claims that Democratic state Treasurer Fiona Ma sexually harassed her."
+            },
+            {
+              "source": "src:cbsnews-com-7501e22a1e",
+              "quote": "The agreement filed Friday in Sacramento County Superior Court stems from a 2021 lawsuit filed by a former state tax official — Judith Blackwell — who alleged Ma exposed herself and crawled into bed with her when they shared rooms at a hotel and a rental unit."
+            },
+            {
+              "source": "src:cbsnews-com-7501e22a1e",
+              "quote": "A trial had been delayed several times but was scheduled to start in September."
+            },
+            {
+              "source": "src:bondbuyer-com-10f5493d0a",
+              "quote": "California reached a $350,000 settlement agreement with a former employee who accused State Treasurer Fiona Ma of sexual harassment."
+            }
+          ]
+        },
+        "response": {
+          "summary": "Ma denied the allegations. In 2021 her spokesperson told ABC7 News the claims were baseless; after the 2024 settlement, the Associated Press reported, she called it a frivolous lawsuit by a disgruntled employee and called the agreement a vindication.",
+          "citations": [
+            {
+              "source": "src:abc7news-com-8fbf2e9084",
+              "quote": "Ma's spokesperson Bill Ainsworth released a statement to ABC7 News saying, \"I am saddened and disappointed by these baseless claims. We look forward to bringing the truth to light in court.\""
+            },
+            {
+              "source": "src:cbsnews-com-7501e22a1e",
+              "quote": "Ma had denied the allegations and in a statement called the agreement a vindication."
+            },
+            {
+              "source": "src:cbsnews-com-7501e22a1e",
+              "quote": "\"From day one, I said this was a frivolous lawsuit filed by a disgruntled employee who fabricated claims in an attempt to embarrass me in hopes of receiving millions of dollars in a settlement,\" Ma said."
+            }
+          ]
+        },
+        "summary": "ABC7 News reported in July 2021 that Judith Blackwell, former executive director of the California Tax Credit Allocation Committee, sued Ma for sexual harassment; her attorney said she was fired after resisting unwanted sexual advances from Ma. The Associated Press reported that the suit alleged Ma exposed herself and climbed into bed with her when they shared lodging, and that a judge dismissed the racial discrimination and wrongful termination claims but let the sexual harassment claims go to trial. CalMatters reported the allegations in its 2026 coverage of the race.",
+        "title": "2021 sexual harassment lawsuit by a former state employee, settled by the state in 2024",
+        "citations": [
+          {
+            "source": "src:abc7news-com-8fbf2e9084",
+            "quote": "A former state official is suing California State Treasurer Fiona Ma for sexual harassment."
+          },
+          {
+            "source": "src:abc7news-com-8fbf2e9084",
+            "quote": "Blackwell's attorney claims she was fired in January after resisting unwanted sexual advances from Ma."
+          },
+          {
+            "source": "src:cbsnews-com-7501e22a1e",
+            "quote": "The agreement filed Friday in Sacramento County Superior Court stems from a 2021 lawsuit filed by a former state tax official — Judith Blackwell — who alleged Ma exposed herself and crawled into bed with her when they shared rooms at a hotel and a rental unit."
+          },
+          {
+            "source": "src:cbsnews-com-7501e22a1e",
+            "quote": "In a ruling last year in Sacramento County Superior Court, Judge Christopher Krueger dismissed Blackwell's allegations of racial discrimination and wrongful termination but cleared the way for the sexual harassment allegations to go to trial."
+          },
+          {
+            "source": "src:calmatters-org-bed2c20de2",
+            "quote": "But her run for the second-highest statewide office is shadowed by 2021 sexual harassment allegations that Tubbs supporters have latched onto."
+          }
+        ]
+      },
+      {
+        "id": "fppc-fine-for-2018-treasurer-campaign-committee-recordkeeping",
+        "date": "2024-01-18",
+        "resolution": {
+          "date": "2024-01-18",
+          "summary": "The commission approved the enforcement decision at its January 18, 2024 meeting, with a fine of $11,500.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-5c0f0125f1",
+              "quote": "The following are enforcement decisions approved by the Fair Political Practices Commission at its regular monthly meeting held on Thursday, January 18, 2024.",
+              "locator": "Section I"
+            },
+            {
+              "source": "src:fppc-ca-gov-5c0f0125f1",
+              "quote": "failed to timely disclose individual credit card charges, in violation of Government Code Section 84211 and Regulation 18421.9 (1 count). Fine: $11,500.",
+              "locator": "Recordkeeping"
+            }
+          ]
+        },
+        "response": {
+          "date": "2024-10-14",
+          "summary": "Ma told CalMatters in October 2024 that the yearslong investigation meant extra costs to retain her treasurer and attorney, and said she would have to pay a fine at some point.",
+          "citations": [
+            {
+              "source": "src:calmatters-org-2563201f91",
+              "quote": "said the yearslong investigation meant extra costs to retain her treasurer and attorney."
+            },
+            {
+              "source": "src:calmatters-org-2563201f91",
+              "quote": "“I’m just going to have to pay a fine at some point, so just send me the bill,” Ma, a 2026 candidate for lieutenant governor, told CalMatters."
+            }
+          ]
+        },
+        "summary": "The Fair Political Practices Commission's January 2024 enforcement release states that, in a matter arising from a Franchise Tax Board audit (FPPC No. 22/195), Fiona Ma for State Treasurer 2018, Ma and the committee treasurer James Santos failed to timely disclose and itemize subvendor payments, failed to keep campaign records for those payments, and failed to timely disclose individual credit card charges.",
+        "title": "FPPC fine for recordkeeping and disclosure by her 2018 treasurer campaign committee",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-5c0f0125f1",
+            "quote": "In the Matter of Fiona Ma for State Treasurer 2018, Fiona Ma, and James Santos; FPPC No. 22/195.",
+            "locator": "Recordkeeping"
+          },
+          {
+            "source": "src:fppc-ca-gov-5c0f0125f1",
+            "quote": "This matter arose from an audit performed by the Franchise Tax Board’s Political Reform Audit Program. The respondents are represented by James Sutton of The Sutton Law Firm.",
+            "locator": "Recordkeeping"
+          },
+          {
+            "source": "src:fppc-ca-gov-5c0f0125f1",
+            "quote": "Fiona Ma for State Treasurer 2018 was Fiona Ma’s candidate-controlled committee. James Santos served as the Committee’s treasurer.",
+            "locator": "Recordkeeping"
+          },
+          {
+            "source": "src:fppc-ca-gov-5c0f0125f1",
+            "quote": "The Committee, Ma, and Santos failed to timely disclose and itemize subvendor payments, in violation of Government Code Sections 84303 and 84211 (1 count). Additionally, the Committee, Ma, and Santos failed to maintain campaign records for subvendor payments, in violation of Government Code Section 84104 (1 count); and failed to timely disclose individual credit card charges, in violation of Government Code Section 84211 and Regulation 18421.9 (1 count).",
+            "locator": "Recordkeeping"
+          }
+        ]
+      },
+      {
+        "id": "2023-visit-to-pegasus-california-school-in-qingdao",
+        "date": "2026-04",
+        "response": {
+          "summary": "SFist reported that Ma said she visited the school during a personally funded trip with her late father to his hometown. Fox News reported that she did not respond to its requests for comment.",
+          "citations": [
+            {
+              "source": "src:sfist-com-6aa4116c85",
+              "quote": "While the school's website suggests that Ma traveled to Qingdao \"specifically\" to inspect the school, Ma insists that she simply paid them a visit while on a personally funded trip with her late father, who had wanted to pay a last visit to his hometown."
+            },
+            {
+              "source": "src:foxnews-com-c823492857",
+              "quote": "Fox News Digital reached out to Ma multiple times for comment on her visit to the China-based school, and to the Val Verde school district itself to inquire whether it was aware of Ma's visit, but did not receive a response."
+            }
+          ]
+        },
+        "summary": "Fox News reported in April 2026 that a post on the website of Pegasus California School in Qingdao, China, showed Ma visiting in 2023 and telling students, parents and teachers she would be able to help its students get jobs and internships in the U.S.; Fox reported that the school was the subject of a probe by education officials in Riverside County, completed in February, over diplomas the Val Verde Unified School District issued to its China-based students. SFist reported the matter in May 2026, citing Politico.",
+        "title": "2023 visit to a China-based school later audited over California diplomas",
+        "citations": [
+          {
+            "source": "src:foxnews-com-c823492857",
+            "quote": "Meanwhile, a post on the school's website shows Ma visiting in 2023, telling students, parents and teachers there that she would be able to help the enrollees at the school get jobs and internships back in the U.S."
+          },
+          {
+            "source": "src:foxnews-com-c823492857",
+            "quote": "Pegasus California School, based in Qingdao, China, was the subject of a probe completed in February by California education officials in Riverside County, following concerns that the Val Verde Unified School District was illegally issuing diplomas to Pegasus' China-based students."
+          },
+          {
+            "source": "src:sfist-com-6aa4116c85",
+            "quote": "As Politico reported last month, Ma was an invited guest at a Chinese boarding school that is the subject of a county audit, after a Riverside County school district improperly issued California diplomas to students at the school."
+          }
+        ]
+      },
+      {
+        "id": "fppc-fine-for-an-unreported-gift-on-her-2008-statement-of-economic-interests",
+        "resolution": {
+          "summary": "The stipulation sets a monetary penalty of $200 for one count.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-1e40c23ec4",
+              "quote": "MONETARY PENALTY: $200.00 NUMBER OF COUNTS: 1",
+              "locator": "page 1"
+            }
+          ]
+        },
+        "response": {
+          "summary": "The stipulation's exhibit states that an amendment to her 2008 annual statement was filed in connection with the violation.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-1e40c23ec4",
+              "quote": "An amendment to the 2008 Annual Statement of Economic Interests has now been filed in\nconnection with this violation.",
+              "locator": "page 3, Exhibit 1"
+            }
+          ]
+        },
+        "summary": "A Fair Political Practices Commission stipulation (FPPC No. 09/849) states that Ma, then an Assembly member, failed to disclose a reportable gift on her 2008 annual Statement of Economic Interests: a $110.95 gift from Bank of America for the Women's Legislative Caucus dinner.",
+        "title": "FPPC fine for an unreported gift on her 2008 Statement of Economic Interests",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-1e40c23ec4",
+            "quote": "RESPONDENT: ASSEMBLY MEMBER FIONA MA",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-1e40c23ec4",
+            "quote": "DESCRIPTION OF VIOLATION: FAILURE TO DISCLOSE A REPORTABLE GIFT ON A\nSTATEMENT OF ECONOMIC INTERESTS (Form 700)",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-1e40c23ec4",
+            "quote": "Gift Not Reported: gift from Bank of America in the amount of $110.95 for the Women’s\nLegislative Caucus dinner",
+            "locator": "page 3, Exhibit 1"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "Fiona Ma lawsuit former chief of staff settlement sexual harassment",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Fiona Ma Judith Blackwell lawsuit Sacramento Bee OR Los Angeles Times OR KCRA OR CalMatters",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Fiona Ma treasurer FPPC fine OR audit OR investigation OR criticized",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Fiona Ma",
+        "where": "FPPC enforcement decisions (fppc.ca.gov news releases; the case page for FPPC No. 22/195 returned 404)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Politico Fiona Ma Pegasus California School Qingdao visit audit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Fiona Ma lawsuit, fine, audit",
+        "where": "CalMatters, CBS News Sacramento, ABC7, SFist, Fox News, The Bond Buyer (articles opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Fiona Ma FPPC; Fiona Ma fine (found her October 2024 comment to CalMatters on the FPPC fine)",
+        "where": "CalMatters archive (calmatters.org WordPress search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "FPPC fine, lawsuit, Pegasus school statement",
+        "where": "fionama.com home and news pages (news page lists no statements)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Fiona Ma FPPC",
+        "where": "SFist site search (sfist.com/?s=Fiona+Ma+FPPC) and x.com/FionaMa (HTTP 403, not readable)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Fiona Ma: stipulations FPPC No. 22/195 (2024, recorded) and FPPC No. 09/849 (recorded); other results name her only as a contribution recipient or a precedent",
+        "where": "FPPC search, Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Fiona Ma\", 18 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Fiona Ma: a 2021 no-action closure letter (FPPC No. 2020-00090, no violation found, not recorded) and an August 2017 warning letter (FPPC No. 2017-00288; the posted PDF is a scan with no readable text here, so it is not recorded)",
+        "where": "FPPC search, Case Resolutions without fine (searchTerm \"Fiona Ma\", 63 results)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
