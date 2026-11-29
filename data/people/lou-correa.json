@@ -46,6 +46,74 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 46th Congressional District",
+          "current": true,
+          "first_elected": "2016-11-08",
+          "jurisdiction": "California's 46th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 115th Congress on November 8, 2016; reelected to each suc- ceeding Congress.",
+              "locator": "California, Representatives, Forty-sixth District, page 37 (PDF page 48), under FORTY-SIXTH DISTRICT; the printed line breaks \"suc-ceeding\""
+            },
+            {
+              "source": "src:clerk-house-gov-2b97967473",
+              "quote": "J. Luis Correa California (CA) – 46th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "current": false,
+          "end": "2014",
+          "jurisdiction": "California",
+          "office_ref": "office:california-state-senator",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Senate, 2006–14;",
+              "locator": "California, Representatives, Forty-sixth District, page 37 (PDF page 48)"
+            }
+          ]
+        },
+        {
+          "office": "Member, Orange County Board of Supervisors",
+          "current": false,
+          "end": "2006",
+          "jurisdiction": "Orange County, California",
+          "start": "2005",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Orange County Board of Supervisors, 2005–06;",
+              "locator": "California, Representatives, Forty-sixth District, page 37 (PDF page 48)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "end": "2004",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "1998",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1998–2004;",
+              "locator": "California, Representatives, Forty-sixth District, page 37 (PDF page 48)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
