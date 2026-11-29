@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.phil-kim--sfusd-file-266-23sp4--voted_yes--2026-06-23",
+  "type": "legislative_action",
+  "person": "person:phil-kim",
+  "action": "voted_yes",
+  "bill": "sfusd-file-266-23sp4",
+  "cycle": 2026,
+  "date": "2026-06-23",
+  "citations": [
+    {
+      "source": "src:growsf-org-a44fcba40f",
+      "quote": "On the other side, Supriya Ray and Phil Kim joined Alida Fisher and Lisa Weissman-Ward voting in favor.",
+      "locator": "The Context"
+    },
+    {
+      "source": "src:growsf-org-a44fcba40f",
+      "quote": "Kim said he would “like to vote no,” but voted yes despite being “very frustrated” that clearer alignment documents showed up only once passage of the budget was at risk.",
+      "locator": "The Context"
+    },
+    {
+      "source": "src:drive-google-com-2eb33eb2fd",
+      "quote": "266-23Sp4 - Superintendent's Proposal - Fiscal Year 2026-2027 Recommended Budget\nAdoption was moved by Commissioner Fisher, seconded and adopted by 4 aye and 3 nay\n(Alexander, Gupta, and Hulig).",
+      "locator": "page 3, F. Action Items, 3"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The official minutes record the 4-3 adoption and name only the three nay votes; the yes vote is as reported by GrowSF."
+}

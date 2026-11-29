@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.phil-kim--sfusd-file-266-23sp4--publicly_supported--2026-06-25",
+  "type": "legislative_action",
+  "person": "person:phil-kim",
+  "action": "publicly_supported",
+  "bill": "sfusd-file-266-23sp4",
+  "cycle": 2026,
+  "date": "2026-06-25",
+  "citations": [
+    {
+      "source": "src:sfusd-edu-ba732317be",
+      "quote": "“This budget demonstrates that we can make the tough decisions that put us back on track,” said SF Board of Education President Phil Kim. “We have put SFUSD on a stronger financial footing to reach this balanced budget. The Board remains committed to transparency and accountability, ensuring that every dollar is aligned with improving outcomes for students.”",
+      "locator": "Press release, June 25, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
