@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:manny-kess",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "record, results, office held",
+        "where": "votekess.com home, /about and /issues (campaign biography and platform; no public office, enacted legislation or government program described)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess office held, record",
+        "where": "Las Vegas Review-Journal, 'Fiore versus Kess for Republican nod for treasurer' (2022-05-15; describes him as running for office for the first time)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess",
+        "where": "Clark County Legistar web API (webapi.legistar.com/v1/clark), matter titles (files 22-1706 and 23-509 list an applicant 'Emanuel Kess' for the Business Development Advisory Council; not confirmed to be the candidate, and the histories show that applicant was not appointed)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess",
+        "where": "Nevada Legislative Manual 2015, 2017 and 2019, Chapter 1 (leg.state.nv.us member biographies)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kess public service record",
+        "where": "Deluxe Version Magazine, 'A Proven Leader for Clark County: Manny Kess' (2026-01-15; business career profile, no government outcomes)"
+      }
+    ]
+  }
+}
