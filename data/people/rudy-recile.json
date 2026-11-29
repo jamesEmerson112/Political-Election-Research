@@ -3,6 +3,23 @@
   "id": "rudy-recile",
   "name": "Rudy Recile",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Rudy Recile Republican",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 8"
+        },
+        {
+          "source": "src:docquery-fec-gov-6bff63766c",
+          "quote": "REPUBLICAN PARTY",
+          "locator": "Line 4, party affiliation"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H2CA00153",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }

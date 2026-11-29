@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-6bff63766c",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H2CA00153",
+    "filing_id": "202412029720095039",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2024-12-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Recile, Rudy (H2CA00153), 2026 election",
+  "url": "https://docquery.fec.gov/pdf/039/202412029720095039/202412029720095039.pdf",
+  "notes": "Image 202412029720095039, filed 12/02/2024; designates RUDY FOR CONGRESS as principal campaign committee for the 2026 election. Opened with tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}
