@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-25",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 25",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:raul-ruiz",
+      "ballot_designation": "Emergency Physician/Congressman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 25\nRaul Ruiz Democratic\nEmergency Physician/Congressman",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 25"
+        },
+        {
+          "source": "src:clerk-house-gov-863cc01249",
+          "quote": "Raul Ruiz\n\nCalifornia (CA) – 25th, Democrat",
+          "locator": "Member profile header for Raul Ruiz"
+        }
+      ]
+    },
+    {
+      "person": "person:joe-males",
+      "ballot_designation": "Mayor Pro Tem",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Joe Males Republican\nMayor Pro Tem",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 25"
+        },
+        {
+          "source": "src:clerk-house-gov-863cc01249",
+          "quote": "Raul Ruiz\n\nCalifornia (CA) – 25th, Democrat",
+          "locator": "Member profile header: the current holder of California's 25th district seat is Raul Ruiz, another person"
+        }
+      ]
+    }
+  ],
+  "district": 25,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
