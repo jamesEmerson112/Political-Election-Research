@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.alex-behrend--org.alex-behrend-for-all-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:alex-behrend",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 60000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:alex-behrend-for-all-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-e240207231",
+      "locator": "Form 460 Schedule A, transaction lESZgbaAvt4t (2026-06-09, $500.00)"
+    },
+    {
+      "source": "src:data-sf-gov-e240207231",
+      "locator": "Form 460 Schedule A, transaction xn1tCxzC6r6y (2026-07-22, $100.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"Alex Behrend\" (no occupation or employer given) on the candidate's own committee's filing."
+}
