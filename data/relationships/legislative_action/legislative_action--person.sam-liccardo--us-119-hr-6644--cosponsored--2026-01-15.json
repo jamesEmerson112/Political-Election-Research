@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-6644--cosponsored--2026-01-15",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "cosponsored",
+  "bill": "us-119-hr-6644",
+  "cycle": 2026,
+  "date": "2026-01-15",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f6e5448c29",
+      "quote": "<fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f6e5448c29",
+      "quote": "<sponsorshipDate>2026-01-15</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors, Liccardo entry"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

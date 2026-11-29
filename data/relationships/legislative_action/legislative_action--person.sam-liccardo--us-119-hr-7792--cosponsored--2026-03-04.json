@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-7792--cosponsored--2026-03-04",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "cosponsored",
+  "bill": "us-119-hr-7792",
+  "cycle": 2026,
+  "date": "2026-03-04",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-9b4e5a1e0e",
+      "quote": "<fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-9b4e5a1e0e",
+      "quote": "<sponsorshipDate>2026-03-04</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors, Liccardo entry"
+    },
+    {
+      "source": "src:liccardo-house-gov-67fe4bc0ea",
+      "quote": "H.R. 7792 – Property Improvement and Manufactured Housing Loan Modernization Act: Modernizes FHA loan limits and expands financing options for manufactured homes and accessory dwelling units (ADUs), to empower more homeowners to become home providers.",
+      "locator": "list of Liccardo's bills"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor is Rep. James A. Himes (D-CT-4). Liccardo's office lists it among four bills he \"led or co-led\"."
+}

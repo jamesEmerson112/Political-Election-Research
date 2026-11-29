@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5591",
+  "status": {
+    "value": "other",
+    "as_of": "2026-07-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, H.R. 6644 relationship details"
+      },
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+        "locator": "relatedBills"
+      }
+    ]
+  },
+  "area": "housing",
+  "summary": {
+    "value": "To establish a pilot program to convert blighted buildings into housing. Referred to the House Committee on Financial Services on September 26, 2025; the Library of Congress bill status lists it as contained in Public Law 119-101 (H.R. 6644, the 21st Century ROAD to Housing Act, which became law on July 11, 2026).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To establish a pilot program to convert blighted buildings into housing.</title>",
+        "locator": "titles"
+      },
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<actionDate>2025-09-26</actionDate> <text>Referred to the House Committee on Financial Services.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction>",
+        "locator": "relatedBills"
+      },
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, H.R. 6644 relationship details"
+      }
+    ]
+  },
+  "title": {
+    "value": "RESIDE Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b2375a1c58",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>RESIDE Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

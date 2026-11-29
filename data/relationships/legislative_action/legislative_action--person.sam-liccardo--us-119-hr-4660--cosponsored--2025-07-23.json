@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-4660--cosponsored--2025-07-23",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "cosponsored",
+  "bill": "us-119-hr-4660",
+  "cycle": 2026,
+  "date": "2025-07-23",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-b815a18651",
+      "quote": "<fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-b815a18651",
+      "quote": "<sponsorshipDate>2025-07-23</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors, Liccardo entry"
+    },
+    {
+      "source": "src:liccardo-house-gov-67fe4bc0ea",
+      "quote": "H.R. 4660 – Unlocking Housing Supply Through Streamlined and Modernized Reviews Act: Streamlines environmental review processes for HUD-funded housing projects.",
+      "locator": "list of Liccardo's bills"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor is Rep. Mike Flood (R-NE-1). Liccardo's office lists it among four bills he \"led or co-led\"."
+}

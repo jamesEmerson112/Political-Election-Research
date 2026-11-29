@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-4810--sponsored--2025-07-29",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "sponsored",
+  "bill": "us-119-hr-4810",
+  "cycle": 2026,
+  "date": "2025-07-29",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-897276d88e",
+      "quote": "<sponsors> <item> <bioguideId>L000607</bioguideId> <fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-897276d88e",
+      "quote": "<introducedDate>2025-07-29</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:liccardo-house-gov-67fe4bc0ea",
+      "quote": "H.R. 4810 – Better Use of Intergovernmental and Local Development (BUILD) Housing Act: Eliminates procedural hurdles so communities can build affordable housing faster.",
+      "locator": "list of Liccardo's bills"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

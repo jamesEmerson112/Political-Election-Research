@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-5591--sponsored--2025-09-26",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "sponsored",
+  "bill": "us-119-hr-5591",
+  "cycle": 2026,
+  "date": "2025-09-26",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-b2375a1c58",
+      "quote": "<sponsors> <item> <bioguideId>L000607</bioguideId> <fullName>Rep. Liccardo, Sam T. [D-CA-16]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-b2375a1c58",
+      "quote": "<introducedDate>2025-09-26</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:liccardo-house-gov-67fe4bc0ea",
+      "quote": "H.R. 5591– Revitalizing Empty Structures Into Desirable Environments (RESIDE) Act: Creates a pilot program to help communities convert vacant and underutilized commercial and office buildings into affordable housing.",
+      "locator": "list of Liccardo's bills"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

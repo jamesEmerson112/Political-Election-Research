@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.sam-liccardo--us-119-hr-6644--voted_yes--2026-02-09",
+  "type": "legislative_action",
+  "person": "person:sam-liccardo",
+  "action": "voted_yes",
+  "bill": "us-119-hr-6644",
+  "cycle": 2026,
+  "date": "2026-02-09",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-404f6c73e0",
+      "quote": "<rollcall-num>57</rollcall-num> <legis-num>H R 6644</legis-num> <vote-question>On Motion to Suspend the Rules and Pass, as Amended</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-404f6c73e0",
+      "quote": "<legislator name-id=\"L000607\" sort-field=\"Liccardo\" unaccented-name=\"Liccardo\" party=\"D\" state=\"CA\" role=\"legislator\">Liccardo</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage of the bill as amended (Roll Call 57, February 9, 2026)."
+}
