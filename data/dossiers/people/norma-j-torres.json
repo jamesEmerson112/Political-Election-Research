@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:norma-j-torres",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "retracts, apologizes, ethics, complaint, lawsuit (one release, 2020-09-23, \"Torres retracts statement about law enforcement\"; no independent news report of it was found to meet the sourcing rule)",
+        "where": "torres.house.gov press release titles, January 2015 to November 2026"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Norma Torres\"; Cargile",
+        "where": "dailybulletin.com site search (Inland Valley Daily Bulletin, SCNG)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Norma Torres\"; Cargile (no results returned / HTTP 429)",
+        "where": "calmatters.org site search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Norma Torres\" (no MUR with Torres or her committee as respondent in the results); Cargile (HTTP 429, not read)",
+        "where": "FEC legal search API, Matters Under Review"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Torres (no match)",
+        "where": "Office of Congressional Ethics reports page (oce.house.gov/reports) and House Ethics Committee home page (ethics.house.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not reachable (HTTP 403); web search unavailable in this session (search budget used up)",
+        "where": "ballotpedia.org, congress.gov, bioguide.congress.gov"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
