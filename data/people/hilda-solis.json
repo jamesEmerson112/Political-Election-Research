@@ -24,6 +24,47 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "California State Polytechnic University, Pomona",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-a5b124620a",
+              "quote": "education: B.A., California Polytechnic University, Pomona",
+              "locator": "Congressional Directory, 110th Congress, page 32"
+            },
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "Solis graduated from California State Polytechnic University, Pomona, and earned a Master of Public Administration from the University of Southern California."
+            }
+          ]
+        },
+        {
+          "degree": "Master of Public Administration",
+          "institution": "University of Southern California",
+          "citations": [
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "Solis graduated from California State Polytechnic University, Pomona, and earned a Master of Public Administration from the University of Southern California."
+            },
+            {
+              "source": "src:boardagendas-metro-net-8075cf670f",
+              "quote": "Supervisor Solis graduated from California State Polytechnic University, Pomona, and earned a Master of Public Administration from the University of Southern California."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "graduation years (not stated in any of these sources)",
+          "where": "hildalsolis.org/meet-hilda/, dol.gov Hall of Secretaries, govinfo.gov Congressional Directory (Aug 2008), boardagendas.metro.net bio"
+        }
+      ]
+    },
     "occupation": {
       "value": "Los Angeles County Supervisor, First District",
       "citations": [
