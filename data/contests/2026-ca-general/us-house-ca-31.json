@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-31",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 31",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:gil-cisneros",
+      "ballot_designation": "U.S. Congressman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 31\nGil Cisneros Democratic\nU.S. Congressman",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 31"
+        },
+        {
+          "source": "src:clerk-house-gov-5371e889f1",
+          "quote": "California (CA) – 31st, Democrat",
+          "locator": "Member profile header for Gilbert Ray Cisneros, Jr."
+        },
+        {
+          "source": "src:cisneros-house-gov-ea168d7c62",
+          "quote": "In November of 2024, Gil Cisneros was once again elected to the House of Representatives in California’s 31st Congressional District.",
+          "locator": "Home page, member biography"
+        }
+      ]
+    },
+    {
+      "person": "person:eric-ching",
+      "ballot_designation": "Entrepreneur",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Eric Ching Republican\nEntrepreneur",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 31"
+        },
+        {
+          "source": "src:clerk-house-gov-5371e889f1",
+          "quote": "California (CA) – 31st, Democrat",
+          "locator": "Member profile header: the current holder of California's 31st district seat is Gilbert Ray Cisneros, Jr., another person"
+        }
+      ]
+    }
+  ],
+  "district": 31,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
