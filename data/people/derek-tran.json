@@ -54,6 +54,48 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 45th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Forty-fifth District, page 37 (PDF page 48)"
+            },
+            {
+              "source": "src:clerk-house-gov-df1c97a16b",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:tran-house-gov-e20646a479",
+              "quote": "Serving his first term in Congress, Congressman Tran is a member of the House Armed Services Committee and House Small Business Committee",
+              "locator": "About page, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Traffic Commissioner",
+          "current": false,
+          "jurisdiction": "City of Orange",
+          "citations": [
+            {
+              "source": "src:tran-house-gov-e20646a479",
+              "quote": "Congressman Tran’s civic experience includes his time working on public safety policy for the Mayor of Los Angeles and was a traffic commissioner for the City of Orange.",
+              "locator": "About page, fourth paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
