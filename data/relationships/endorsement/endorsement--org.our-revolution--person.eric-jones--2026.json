@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.our-revolution--person.eric-jones--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:eric-jones",
+  "endorser": "org:our-revolution",
+  "citations": [
+    {
+      "source": "src:kqed-org-a94094bf17",
+      "quote": "said Jones, who has the endorsement of Our Revolution, a progressive organization founded by Sen. Bernie Sanders.",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Our Revolution's own announcement was not found on ourrevolution.com (the California endorsements archive did not list it; guessed post URLs returned 404), so the KQED report is cited."
+}

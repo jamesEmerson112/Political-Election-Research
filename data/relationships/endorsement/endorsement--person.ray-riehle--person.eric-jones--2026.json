@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ray-riehle--person.eric-jones--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-17",
+  "endorsee": "person:eric-jones",
+  "endorser": "person:ray-riehle",
+  "citations": [
+    {
+      "source": "src:ericjones-us-f23c4f5464",
+      "quote": "NAPA, CA – Ray Riehle, the top Republican vote-getter in the CA-04 primary, is crossing party lines to endorse Democrat Eric Jones for Congress and launching a new project to bring disenfranchised voters with him.",
+      "locator": "Press release, first paragraph"
+    },
+    {
+      "source": "src:ericjones-us-f23c4f5464",
+      "quote": "I choose to support Eric Jones. I choose to fight the establishment machine that is hurting our state.",
+      "locator": "Press release, quote from Riehle"
+    },
+    {
+      "source": "src:calmatters-org-0ea687534d",
+      "quote": "Riehle recently endorsed Jones and said he’ll help him build support among Republicans.",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The press release describes Riehle as the top Republican vote-getter in the CA-04 primary of June 2026."
+}
