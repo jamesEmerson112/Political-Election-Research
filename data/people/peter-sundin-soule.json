@@ -45,6 +45,47 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birthplace, born, native, grew up",
+          "where": "Campaign site souleforcongress.com: home, About, Issues, Endorsements and Contact pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Sundin Soulé, United States Representative District 16",
+          "where": "California Secretary of State certified list of candidates, 2026 general (elections.cdn.sos.ca.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "SOULE, PETER SUNDIN",
+          "where": "FEC candidate page www.fec.gov/data/candidate/H6CA16176 and committee page C00936435 (no biography or address shown; api.open.fec.gov returned HTTP 429)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Soule",
+          "where": "CalMatters site search (calmatters.org/?s=)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Soule",
+          "where": "San José Spotlight site search (sanjosespotlight.com/?s=)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Soule",
+          "where": "Palo Alto Online site search (paloaltoonline.com/?s=)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Peter Soule",
+          "where": "Not reachable: ballotpedia.org (HTTP 403), www.sos.ca.gov and cal-access.sos.ca.gov (bot check); web search unavailable (search budget used up)"
+        }
+      ]
+    },
     "education": {
       "as_of": "2026-11-29",
       "items": [
