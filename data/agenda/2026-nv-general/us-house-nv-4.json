@@ -171,6 +171,32 @@
           "where": "docquery.fec.gov image index for H0NV02167"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-4|committee|person:william-johnson",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Candidate financial totals: no William Johnson listed",
+          "where": "FEC election page, Nevada House District 04, 2026 (www.fec.gov/data/elections/house/NV/04/2026/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "5 candidates (Horsford, Whipple, Kennedy, Hill, Best); no William Johnson",
+          "where": "FEC candidate browse, House, NV-04, 2026 (www.fec.gov/data/candidates/house/?election_year=2026&state=NV&district=04)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "3 results: Drew Johnson (House NV-03, 2024), John Johnson (House NV-04, 2021), J J Johnson (Senate, 2000); no William Johnson",
+          "where": "FEC candidate browse, name 'johnson', state Nevada (www.fec.gov/data/candidates/?q=johnson&state=NV)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "6 candidates named Johnson in other states and earlier cycles (AZ, KY, NH, LA, President); none in Nevada; 0 committees",
+          "where": "FEC site search 'william johnson'"
+        }
+      ]
     }
   ],
   "measures": [],
