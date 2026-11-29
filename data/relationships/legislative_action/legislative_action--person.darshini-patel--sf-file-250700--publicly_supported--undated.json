@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.darshini-patel--sf-file-250700--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:darshini-patel",
+  "action": "publicly_supported",
+  "bill": "sf-file-250700",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:votedarshini-com-4a3a35b113",
+      "quote": "I support the Family Zoning Plan and more homes of all types, including market-rate, affordable, and social housing.",
+      "locator": "Platform page, Housing section"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Her campaign site names the Family Zoning Plan, not a file number. Ordinance No. 244-25 (File 250700, the Zoning Map ordinance) states it implements the Family Zoning Plan, which also includes General Plan and Planning Code amendments in separate files. Patel has held no Board of Supervisors or state legislative office."
+}
