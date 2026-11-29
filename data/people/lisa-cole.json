@@ -134,6 +134,45 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "office": "Member, Nevada Assembly, District 4",
+          "current": false,
+          "end": "2026-11",
+          "first_elected": "2024",
+          "jurisdiction": "Nevada",
+          "start": "2024-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-5f25eddfe6",
+              "quote": "Years in Assembly: November 2024 to Current",
+              "locator": "PDF page 47, Legislative Biography—2025 Session, Lisa K. Cole, LEGISLATIVE SERVICE"
+            },
+            {
+              "source": "src:leg-state-nv-us-5f25eddfe6",
+              "quote": "Republican Assembly District 4 Clark County (part)",
+              "locator": "PDF page 47, Legislative Biography—2025 Session, Lisa K. Cole"
+            },
+            {
+              "source": "src:leg-state-nv-us-405ebdef21",
+              "quote": "The members of the Assembly shall be chosen biennially by the qualified electors of their respective districts, on the Tuesday next after the first Monday in November and their term of Office shall be two years from the day next after their election.",
+              "locator": "Article 4, Section 3, subsection 1"
+            },
+            {
+              "source": "src:leg-state-nv-us-d4fdc298e9",
+              "quote": "Eady, Eileen Democratic No. 4 Clark (Part)",
+              "locator": "Assembly member list (current): District 4 is now listed for Eileen Eady"
+            },
+            {
+              "source": "src:thenevadaindependent-com-5db439f420",
+              "quote": "For outgoing Assm. Lisa Cole (R-Las Vegas), the losses across the board came down to one thing: messaging."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
@@ -170,5 +209,5 @@
     "official_site": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/4"
   },
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
