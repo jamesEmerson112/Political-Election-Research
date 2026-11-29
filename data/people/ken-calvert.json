@@ -44,6 +44,87 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 41st Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 41st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 41st District for the 118th Congress on November 8, 2022;\nreelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            },
+            {
+              "source": "src:clerk-house-gov-1b17d228a0",
+              "quote": "California (CA) – 41st, Republican",
+              "locator": "Member profile header for Ken Calvert"
+            },
+            {
+              "source": "src:calvert-house-gov-9c63ef81ca",
+              "quote": "represents the 41st Congressional District of southern California",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 42nd Congressional District",
+          "current": false,
+          "first_elected": "2020-11-03",
+          "jurisdiction": "California's 42nd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 42nd District for the 117th Congress on\nNovember 3, 2020",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            },
+            {
+              "source": "src:clerk-house-gov-1b17d228a0",
+              "quote": "California (CA) – 41st, Republican",
+              "locator": "Member profile header for Ken Calvert: he now represents the 41st District"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 44th Congressional District",
+          "current": false,
+          "first_elected": "2002-11-05",
+          "jurisdiction": "California's 44th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 44th District for the 108th Congress on November 5, 2002;\nreelected to each succeeding Congress",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 43rd Congressional District",
+          "current": false,
+          "first_elected": "1992-11-03",
+          "jurisdiction": "California's 43rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 43d District for the 103d Congress on November 3, 1992; reelected to each\nsucceeding Congress",
+              "locator": "PDF page 47 (directory page 36), California, Forty-first District, Ken Calvert biography"
+            },
+            {
+              "source": "src:calvert-house-gov-9c63ef81ca",
+              "quote": "Rep. Calvert was first elected to the House of Representatives in 1992",
+              "locator": "Biography page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
