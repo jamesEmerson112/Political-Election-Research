@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tim-tung",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Tim Tung",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=Tim Tung): Nothing Found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Tim Tung\"",
+        "where": "Mission Local WordPress post search (missionlocal.org/wp-json/wp/v2/posts?search=\"Tim Tung\"), 20 most recent posts, including the 2026 school board candidate series, slate, forum and results articles: no complaint, investigation, lawsuit, enforcement action or court case involving him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tim Tung",
+        "where": "The Frisc site search (thefrisc.com/?s=Tim+Tung): nothing found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Tim Tung school board",
+        "where": "The San Francisco Standard school board coverage opened: 2026-08-16 Power Play, 2026-10-15 student assignment vote, 2026-11-04 results article: no complaint, investigation, lawsuit, enforcement action or court case involving him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Tim Tung\"",
+        "where": "San Francisco Examiner site search (sfexaminer.com/search): HTTP 429, not readable"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "complaint, investigation, lawsuit, response",
+        "where": "Candidate materials already in the dataset: timtung.com (home, About, Issues), GrowSF November 2026 questionnaire, SF Voter Information Pamphlet candidate statement"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
