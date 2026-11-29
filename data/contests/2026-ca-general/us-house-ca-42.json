@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-42",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 42",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:robert-garcia",
+      "ballot_designation": "United States Congressman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 42\nRobert Garcia Democratic\nUnited States Congressman",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 42"
+        },
+        {
+          "source": "src:clerk-house-gov-a277ad7a96",
+          "quote": "California (CA) – 42nd, Democrat",
+          "locator": "Member profile header for Robert Garcia"
+        }
+      ]
+    },
+    {
+      "person": "person:brian-burley",
+      "ballot_designation": "Trustee, Huntington Beach City School District",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Brian Burley Republican\nTrustee, Huntington Beach City School District",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 42"
+        },
+        {
+          "source": "src:clerk-house-gov-a277ad7a96",
+          "quote": "California (CA) – 42nd, Democrat",
+          "locator": "Member profile header for Robert Garcia: the current holder of California's 42nd district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 42,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
