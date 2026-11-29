@@ -1,6 +1,116 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:nanette-diaz-barragan",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "raise-the-federal-minimum-wage",
+        "as_of": "2026-11-29",
+        "summary": "Her campaign site's issues page (undated; its text refers to 2015) says the $7.25 federal minimum wage should be fixed with a higher minimum wage.",
+        "title": "Raise the federal minimum wage",
+        "citations": [
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "Right now the federal minimum wage is $7.25 per hour.",
+            "locator": "Economy & Jobs"
+          },
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "We need to fix that with a higher minimum wage.",
+            "locator": "Economy & Jobs"
+          }
+        ]
+      },
+      {
+        "id": "path-to-citizenship-and-comprehensive-immigration-reform",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Her campaign site's issues page (undated; its text refers to 2015) says Congress should pursue a comprehensive immigration reform bill like the one the Senate passed, provide a path to citizenship for working immigrants, and support the DREAM Act.",
+        "title": "Path to citizenship and comprehensive immigration reform",
+        "citations": [
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "We need to focus on solutions like the comprehensive Immigration Reform bill that already passed the U.S. Senate with bipartisan support.",
+            "locator": "Immigration"
+          },
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "In addition, we must provide a path to citizenship for immigrants who are working day in and day out to contribute to our nation’s economy.",
+            "locator": "Immigration"
+          },
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "By supporting the DREAM Act, we are giving the sons and daughters of immigrants who were born outside of the U.",
+            "locator": "Immigration"
+          }
+        ]
+      },
+      {
+        "id": "free-to-low-cost-college",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Her campaign site's issues page (undated; its text refers to 2015) lists making college more affordable among her education priorities and says that in the future students should be offered free-to-low-cost education.",
+        "title": "Free-to-low-cost college education",
+        "citations": [
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "in the future, we should provide free-to-low-cost education to students who want an education.",
+            "locator": "Education, educational priorities list"
+          }
+        ]
+      },
+      {
+        "id": "end-tax-subsidies-for-polluters",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "Her campaign site's issues page (undated; its text refers to 2015) proposes closing tax loopholes and ending subsidies for polluters, alongside incentives for clean businesses to locate in the 44th District.",
+        "title": "Close tax loopholes and end subsidies for polluters",
+        "citations": [
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "Besides closing tax loopholes and ending subsidies for toxic polluters, Nanette knows we have to employ creative strategies to attract and incentivize clean green businesses to locate in the 44th District.",
+            "locator": "Environment"
+          }
+        ]
+      },
+      {
+        "id": "paid-leave-for-parents",
+        "as_of": "2026-11-29",
+        "summary": "Her campaign site's issues page (undated; its text refers to 2015) calls for increased workplace protections and paid leave for parents.",
+        "title": "Workplace protections and paid leave for parents",
+        "citations": [
+          {
+            "source": "src:barraganforcongress-com-03930fec8f",
+            "quote": "And we must make sure that women aren’t forced to choose between having a family and having a job – with increased protections in the workplace and paid leave for parents.",
+            "locator": "Women"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals; the issues page is undated and refers to 2015",
+        "where": "barraganforcongress.com home and Issues pages (campaign site, opened; nanettebarragan.com redirects there)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "official site describes work in office, not campaign proposals",
+        "where": "barragan.house.gov home and Issues navigation (official site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Barragán 2026 proposals: no questionnaire answers or debate found",
+        "where": "web search for 2026 CA-44 voter guides and candidate questionnaires"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (403) from the research environment",
+        "where": "ballotpedia.org"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
