@@ -31,6 +31,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "George Washington University",
+          "year": 1994,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., political science, George Washington University, Washington,\nDC, 1994",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "Gilbert received a B.A. in Political Science from George Washington University",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.B.A.",
+          "institution": "Regis University",
+          "year": 2002,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.B.A., Regis University, Denver, CO, 2002",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "an M.B.A. from Regis University",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.A., urban education policy",
+          "institution": "Brown University",
+          "year": 2015,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.A., urban education policy, Brown\nUniversity, Providence, RI, 2015",
+              "locator": "PDF page 43 (directory page 32), California, Thirty-first District, Gilbert Ray Cisneros, Jr. biography"
+            },
+            {
+              "source": "src:cisneros-house-gov-9706148ab6",
+              "quote": "a M.A. in Urban Education Policy from Brown University",
+              "locator": "About page, Gilbert R. Cisneros Jr. Biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Congressman",
       "citations": [
