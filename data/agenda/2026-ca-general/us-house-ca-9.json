@@ -12,6 +12,54 @@
       "name": "John McBride"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-9|legislation|person:john-mcbride",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "John McBride: not listed (the only McBride is Sarah McBride, Delaware at large)",
+          "where": "U.S. House member directory (www.house.gov/representatives, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "McBride: not listed",
+          "where": "California State Assembly member list (www.assembly.ca.gov/assemblymembers, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "McBride: not listed",
+          "where": "California State Senate member list (www.senate.ca.gov/senators, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Political Offices Held lists only a party post (San Joaquin County Republican Central Committee, District 4 Chairman, 2025-2026); no legislative office, bills or votes",
+          "where": "iVoterGuide candidate profile (ivoterguide.com/candidate/78260, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "professional experience and candidacies only; no office held",
+          "where": "BallotReady candidate profile (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "profile quotes him: \"I'm a coach and not a politician\"; no office held",
+          "where": "Stocktonia via Local News Matters, 2026-10-25 (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "inactive hosting placeholder page; no content",
+          "where": "Campaign website johnmcbrideforcongress.com (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "blocked from the research environment (HTTP 403); not retried",
+          "where": "Ballotpedia (ballotpedia.org)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
