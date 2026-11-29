@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:david-gomez",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "trade-programs-in-more-ccsd-schools",
+        "as_of": "2026-09-23",
+        "issue": "education",
+        "summary": "Nevada Current reported that, in an interview with Veterans in Politics, Gomez suggested incorporating trade programs into more CCSD schools to attract enrollment.",
+        "title": "Trade programs in more CCSD schools",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-bc20fd52bf",
+            "quote": "In an interview with Veterans in Politics, Gomez attributed the budget shortfall to mismanagement, and low enrollment to insufficiently attractive programs in public schools. Gomez suggested incorporating trade programs into more CCDS schools to attract enrollment."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "specific proposals for the trustee office: the site states values and a goal ('change our poor rating in CCSD') but no specific proposal",
+        "where": "Campaign website https://www.d-gomezfortrustee.com/ (home, My Story, Key Accomplishment & Roles)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "questionnaire answers: one item answered (right to life, 'Strongly Agree'), all education items 'Did not answer'",
+        "where": "iVoterGuide candidate profile https://ivoterguide.com/candidate/66593/race/32980/election/1472"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Gomez proposals: Nevada Current says he did not respond to its interview request and reports his Veterans in Politics interview; the 2026-05-23 Veterans in Politics video is linked from iVoterGuide but a video has no text to quote here",
+        "where": "Nevada Current 2026-09-23; iVoterGuide 'Other information'"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Gomez platform or proposals: none beyond endorsements and a biography",
+        "where": "The Nevada Independent 2026 Clark County voter guide (School Board Trustee, District D) and 2026-11-06 results article"
+      }
+    ]
+  }
+}
