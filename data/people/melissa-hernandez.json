@@ -131,6 +131,142 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member, BART Board of Directors (District 5)",
+          "current": true,
+          "first_elected": "2024-11",
+          "jurisdiction": "BART District 5",
+          "start": "2024-05-23",
+          "citations": [
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "Melissa Hernandez was elected to the BART Board of Directors in November 2024, representing District 5."
+            },
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "Prior to the 2024 election, she was appointed by the BART Board on Thursday, May 23, 2024, to the seat representing District 5 to fill a vacancy for the remaining term."
+            },
+            {
+              "source": "src:bart-gov-26019285ef",
+              "quote": "First appointed to the Board on May 23, 2024, to fill the vacancy for District 5, Hernandez was elected in November 2024."
+            }
+          ]
+        },
+        {
+          "office": "President, BART Board of Directors",
+          "current": true,
+          "start": "2026",
+          "citations": [
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "Hernandez was elected to serve as President of the Board for 2026."
+            },
+            {
+              "source": "src:bart-gov-26019285ef",
+              "quote": "The BART Board of Directors during its meeting today unanimously elected Melissa Hernandez to serve as its president for the 2026 term."
+            }
+          ]
+        },
+        {
+          "office": "Vice President, BART Board of Directors",
+          "current": false,
+          "end": "2025",
+          "start": "2025",
+          "citations": [
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "She served as Vice President in 2025."
+            },
+            {
+              "source": "src:bart-gov-26019285ef",
+              "quote": "Hernandez served as Board Vice President for the 2025 term."
+            }
+          ]
+        },
+        {
+          "office": "Mayor",
+          "current": false,
+          "end": "2024-06",
+          "jurisdiction": "City of Dublin",
+          "citations": [
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "Previously Hernandez served as a city of Dublin councilmember for eight years and also served as the city’s mayor for four years until June 2024."
+            },
+            {
+              "source": "src:bart-gov-26019285ef",
+              "quote": "Previously, Hernandez served as a City of Dublin councilmember for eight years and also served as the city’s mayor for four years until June 2024."
+            },
+            {
+              "source": "src:bart-gov-da550be598",
+              "quote": "Mayor, City of Dublin, Current",
+              "locator": "PDF page 9, resume, Civic Service (packet dated 4/24/2024)"
+            }
+          ]
+        },
+        {
+          "office": "Vice Mayor",
+          "current": false,
+          "end": "2019",
+          "jurisdiction": "City of Dublin",
+          "start": "2018",
+          "citations": [
+            {
+              "source": "src:bart-gov-da550be598",
+              "quote": "• Vice Mayor, City of Dublin, 2018 & 2019",
+              "locator": "PDF page 4, list of current and past board roles"
+            }
+          ]
+        },
+        {
+          "office": "Councilmember",
+          "current": false,
+          "end": "2020",
+          "jurisdiction": "City of Dublin",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:bart-gov-da550be598",
+              "quote": "Councilmember, City of Dublin, 2016-2020",
+              "locator": "PDF page 9, resume, Civic Service"
+            },
+            {
+              "source": "src:bart-gov-06c15cf4fb",
+              "quote": "Previously Hernandez served as a city of Dublin councilmember for eight years"
+            }
+          ]
+        },
+        {
+          "office": "Chair, Human Service Commission",
+          "current": false,
+          "end": "2016",
+          "jurisdiction": "Dublin, CA",
+          "start": "2014",
+          "citations": [
+            {
+              "source": "src:bart-gov-da550be598",
+              "quote": "Chair of Human Service Commission, Dublin, CA 2014-2016",
+              "locator": "PDF page 9, resume, Civic Service"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "start date of the Dublin mayoralty (not stated as a date: \"for four years until June 2024\")",
+          "where": "BART District 5 member page; BART news release 2025-12-18; BART application packet (2024-04-24)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "regional board chairs (LAVTA; Tri Valley/San Joaquin Valley Regional Transportation Authority (Valley Link); Finance Committee of the Alameda County Transportation Commission) and San Joaquin Regional Rail Commission seat: listed as \"current and past\" roles without dates, so not recorded as separate offices",
+          "where": "BART District 5 member page and application packet"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
