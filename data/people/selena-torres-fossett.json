@@ -102,6 +102,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "Executive director of a charter school in Las Vegas (The Nevada Independent's 2026 voter guide); high school teacher in the 2025 Legislative Manual and on her campaign site",
+      "citations": [
+        {
+          "source": "src:thenevadaindependent-com-241dc78c98",
+          "quote": "She currently is the executive director of a charter school in Las Vegas.",
+          "locator": "State Assembly, District 3, Selena Torres-Fossett"
+        },
+        {
+          "source": "src:leg-state-nv-us-5f25eddfe6",
+          "quote": "Democrat Assembly District 3 Clark County (part) High School Teacher",
+          "locator": "PDF page 86, Legislative Biography—2025 Session (occupation line)"
+        },
+        {
+          "source": "src:selenatorresnv-com-e104ddee6f",
+          "quote": "Torres is the proud product of Nevada’s public education system, and she brings her passion for education to the classroom every single day as a high school English teacher.",
+          "locator": "Home page, MEET SELENA"
+        }
+      ]
+    },
     "offices_held": {
       "as_of": "2026-11-09",
       "items": [
@@ -177,5 +197,5 @@
     "official_site": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/3"
   },
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
