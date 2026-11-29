@@ -51,5 +51,39 @@
   "district": 29,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:luz-maria-rivas",
+        "votes": 100276
+      },
+      {
+        "person": "person:angelica-maria-duenas",
+        "votes": 74848
+      }
+    ],
+    "winners": [
+      "person:luz-maria-rivas"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-4908b2d5b2",
+        "quote": "\"Reporting\": \"100% (115 of 115) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-4908b2d5b2",
+        "quote": "\"Name\": \"Angélica María Dueñas\", \"Party\": \"Dem\", \"Votes\": \"74,848\", \"Percent\": \"42.7\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-4908b2d5b2",
+        "quote": "\"Name\": \"Luz Maria Rivas\", \"Party\": \"Dem\", \"Votes\": \"100,276\", \"Percent\": \"57.3\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
