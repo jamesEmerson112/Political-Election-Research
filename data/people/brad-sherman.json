@@ -92,6 +92,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., summa cum laude",
+          "institution": "UCLA",
+          "year": 1974,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., summa cum laude, UCLA, Los Angeles, CA, 1974;",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43)"
+            },
+            {
+              "source": "src:sherman-house-gov-c6eca4b7c4",
+              "quote": "Harvard Law School, J.D., Magna Cum Laude; UCLA, B.A., Summa Cum Laude"
+            }
+          ]
+        },
+        {
+          "degree": "J.D., magna cum laude",
+          "institution": "Harvard Law School",
+          "year": 1979,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., magna cum laude, Harvard Law School, Cambridge, MA, 1979;",
+              "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43)"
+            },
+            {
+              "source": "src:sherman-house-gov-c6eca4b7c4",
+              "quote": "Harvard Law School, J.D., Magna Cum Laude; UCLA, B.A., Summa Cum Laude"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative for California's 32nd District (ballot designation: United States Congressman/Dad)",
       "citations": [
