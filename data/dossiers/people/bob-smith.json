@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:bob-smith",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Bob Smith\" Carpinteria congress candidate criticism, controversy",
+        "where": "web search (results: KEYT, Noozhawk, bobsmithforcongress.com, FEC filings, iVoterGuide; no controversy reported)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Bob Smith\" 24th District Republican Navy commander",
+        "where": "web search restricted to Noozhawk, Santa Barbara Independent, edhat, Santa Maria Sun (no controversy reported)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Bob Smith",
+        "where": "KEYT 2025-04-14 announcement, KEYT 2026-05-05 candidate profile, KEYT 2026-06-02 race article, Noozhawk 2026-05-03 \"Meet the 4 Candidates\" (no controversy reported)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "court, ethics or agency records",
+        "where": "web search (no court filing, ethics finding or agency decision found)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
