@@ -211,6 +211,43 @@
           "where": "FEC election page, Nevada House District 01, 2026 (https://www.fec.gov/data/elections/house/NV/01/2026/)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|contributions|person:afzal-bobby-khan",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "7 regularly filed reports through the Pre-General 2026 report (10/01/2026-10/14/2026, FEC-2034086); all current versions read",
+          "where": "FEC committee profile C00906206 (Bobby Khan for Congress), filings tab, 2025-2026 (https://www.fec.gov/data/committee/C00906206/?tab=filings&cycle=2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "itemized receipts from anyone other than individuals: 1 (Nexus Sports LLC, $1,000.00, general, recorded); 202 itemized contributions from private individuals (none reaches the $10,000 privacy threshold, so not recorded); WinRed conduit memo entries; 3 memo entries on line 11d for the candidate's advances (memo only, not receipts); 1 loan from a private individual on line 13b ($3,466.00, below the threshold, not recorded)",
+          "where": "Schedule A of FEC-1902710, FEC-1921330, FEC-1941244, FEC-1966721, FEC-1995656, FEC-2019508 and FEC-2034086 (docquery.fec.gov/dcdev/posted/<filing>.fec)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "used to match donor committee ids and registered names; no other committee donor to C00906206 found",
+          "where": "FEC bulk file committee_summary_2026.csv (www.fec.gov/files/bulk-downloads/2026/)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|contributions|person:steven-chap-st-john",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Regularly filed reports: \"No data available in table\"; 24- and 48-hour reports: none; only three Statements of Organization (2025-09-12, 2026-01-29, 2026-04-27)",
+          "where": "FEC committee profile C00919613 (Steven St John for Congress), filings tab, 2025-2026 (https://www.fec.gov/data/committee/C00919613/?tab=filings&cycle=2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "financial summary: \"We don't have STJOHN, STEVE for 2025–2026.\"; no receipts reported, so no contributors to record",
+          "where": "FEC candidate profile H4NV03134 (https://www.fec.gov/data/candidate/H4NV03134/?cycle=2026&election_full=true)"
+        }
+      ]
     }
   ],
   "measures": [],
