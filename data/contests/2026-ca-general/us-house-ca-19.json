@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-19",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 19",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:jimmy-panetta",
+      "ballot_designation": "United States Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 19\nJimmy Panetta Democratic\nUnited States Representative",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 19"
+        },
+        {
+          "source": "src:clerk-house-gov-ef7b93ee12",
+          "quote": "California (CA) – 19th, Democrat",
+          "locator": "Member profile header for Jimmy Panetta"
+        }
+      ]
+    },
+    {
+      "person": "person:peter-coe-verbica",
+      "ballot_designation": "Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 19\nJimmy Panetta Democratic\nUnited States Representative\nPeter Coe Verbica Republican\nBusiness Owner",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 19"
+        },
+        {
+          "source": "src:clerk-house-gov-ef7b93ee12",
+          "quote": "California (CA) – 19th, Democrat",
+          "locator": "Member profile header: the current holder of California's 19th district seat is Jimmy Panetta, another person"
+        }
+      ]
+    }
+  ],
+  "district": 19,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
