@@ -36,5 +36,100 @@
         "where": "no official record found; nvsos.gov (blocked) not searched"
       }
     ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ab-123-threats-against-candidates",
+        "kind": "legislation",
+        "date": "2025-06-10",
+        "summary": "Sponsored A.B. 123 with eight Assembly co-sponsors and Senator Nguyen, prohibiting certain statements that threaten or intimidate a candidate for public office and authorizing candidates to notify the Secretary of State of a violation; passed 27–15 (Assembly) and 14–7 (Senate) and approved by the Governor on June 10, 2025 (Chapter 517); no measured outcome recorded as of 2026-11-29.",
+        "title": "A.B. 123 (2025): threats or intimidation against candidates for public office",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-2b1c2510e5",
+            "quote": "Assembly Bill No. 123–Assemblymembers Nadeem, Nguyen,\nD’Silva, Miller, Torres-Fossett; González, Jackson,\nMonroe-Moreno and Mosca\nJoint Sponsor: Senator Nguyen",
+            "locator": "Page 1, sponsor line"
+          },
+          {
+            "source": "src:leg-state-nv-us-2b1c2510e5",
+            "quote": "AN ACT relating to elections communications; prohibiting a person\nfrom making certain statements which threaten or intimidate\na candidate for public office; authorizing a candidate to\nnotify the Secretary of State of a violation of such a\nprohibition;",
+            "locator": "Page 1, title"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "May 29—From printer. To reengrossment. Reengrossed. Second reprint. Read third\ntime. Passed, as amended. Title approved, as amended. (Yeas: 27, Nays: 15.)",
+            "locator": "PDF page 68, A.B. 123, May 29 (Assembly third reading)"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "Read third time. Passed. Title approved. (Yeas: 14,\nNays: 7.) To Assembly.",
+            "locator": "PDF page 68, A.B. 123, May 31 (Senate, after reconsideration)"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "Jun. 10—Approved by the Governor.\nJun. 11—Chapter 517.",
+            "locator": "PDF page 68, A.B. 123"
+          }
+        ]
+      },
+      {
+        "id": "ab-454-smart-heart-law-for-schools",
+        "kind": "legislation",
+        "date": "2025-06-05",
+        "summary": "Sponsored A.B. 454 with six Assembly co-sponsors, a Smart Heart Law requiring school emergency operations plans to cover certain medical emergencies relating to the heart and requiring coaches, managers and athletic trainers who are not pupils to obtain CPR training and certification; passed 42–0 (Assembly) and 21–0 (Senate) and approved by the Governor on June 5, 2025 (Chapter 313); no measured outcome recorded as of 2026-11-29.",
+        "title": "A.B. 454 (2025): Smart Heart Law for public and private schools",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "A.B. 454—Nadeem, Dalia, D’Silva, Jackson, Karris, Nguyen and Orentlicher\nSummary—Enacts a Smart Heart Law for public and private schools. (BDR 34-1029)",
+            "locator": "PDF page 197, A.B. 454"
+          },
+          {
+            "source": "src:leg-state-nv-us-8cd9fac698",
+            "quote": "requiring an emergency operations\nplan development committee for public and private schools to\ncreate a plan for responding to certain medical emergencies\nrelating to the heart;",
+            "locator": "Page 1, title"
+          },
+          {
+            "source": "src:leg-state-nv-us-8cd9fac698",
+            "quote": "Section 1.5 requires each\ncoach, manager or athletic trainer in a school district or at a charter school who is\nnot a pupil to obtain training and certification in the administration of\ncardiopulmonary resuscitation. Section 5 of this bill applies this requirement to\neach coach, manager or athletic trainer at a private school who is not a pupil.",
+            "locator": "Page 1, Legislative Counsel’s Digest"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "Apr. 22—Read third time. Passed, as amended. Title approved, as amended.\n(Yeas: 42, Nays: None.)",
+            "locator": "PDF page 197, A.B. 454, Apr. 22 (Assembly)"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "May 21—Read third time. Passed, as amended. Title approved, as amended.\n(Yeas: 21, Nays: None.) To Assembly.",
+            "locator": "PDF page 198, A.B. 454 (Senate)"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "Jun. 5—Approved by the Governor.\nJun. 6—Chapter 313.",
+            "locator": "PDF page 198, A.B. 454"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Nadeem (bills with Nadeem as first-named sponsor and their outcomes)",
+        "where": "leg.state.nv.us Assembly History, 83rd (2025) Session, Final Volume: A.B. 123 and A.B. 454 enacted; A.B. 170, A.B. 374 and A.B. 393 ended under Joint Standing Rule 14.3.1; A.B. 297 had no further action after rereferral to Ways and Means"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Nadeem",
+        "where": "leg.state.nv.us member page, Assembly District 34 (83rd session)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "A.B. 123 and A.B. 454 enrolled texts (title and Legislative Counsel's Digest)",
+        "where": "leg.state.nv.us, AB123_EN.pdf and AB454_EN.pdf"
+      }
+    ]
   }
 }
