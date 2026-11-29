@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:luke-mccarthy",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "offices held, programs, outcomes",
+        "where": "luke4vegas.com About page (cached 2026-11-09: firefighting career, union and nonprofit roles, no government programs, budgets or legislation credited to him); luke4vegas.com now returns a Wix 404 page, so Real Plans and Home could not be read"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "McCarthy",
+        "where": "Nevada Legislature current Assembly and Senate rosters (www.leg.state.nv.us): not a member"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "current Ward 2 representative",
+        "where": "City of Las Vegas Ward 2 page (lasvegasnevada.gov): McCarthy has held no council seat"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate record",
+        "where": "Nevada Current (2026-04-15, 2026-09-29), The Nevada Independent (2026-09-29), Las Vegas Review-Journal (2025-03-08, cached): describe his firefighting career only; no documented government outcomes"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov, www.reviewjournal.com (403) and web.archive.org were not reachable"
+      }
+    ]
+  }
+}
