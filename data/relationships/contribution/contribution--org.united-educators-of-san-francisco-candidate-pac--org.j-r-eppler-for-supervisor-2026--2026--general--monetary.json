@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.united-educators-of-san-francisco-candidate-pac--org.j-r-eppler-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:united-educators-of-san-francisco-candidate-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "recipient": "org:j-r-eppler-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-c2eb6f2925",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC261\",\"transaction_last_name\":\"United Educators of San Francisco PAC\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction INC261 (2026-10-05, $500.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-e5f27faf34",
+      "quote": "\"form_type\":\"D\",\"transaction_id\":\"tqvIkgvMDzr1\",\"transaction_last_name\":\"EPPLER FOR SUPERVISOR 2026; J.R.\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule D, transaction tqvIkgvMDzr1 (2026-10-01, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The recipient's filing names the donor \"United Educators of San Francisco PAC\"; the donor's own Form 460 (United Educators of San Francisco Candidate PAC, FPPC 1311218) reports the same $500 contribution to Eppler for Supervisor 2026 on 2026-10-01 (Schedule D)."
+}
