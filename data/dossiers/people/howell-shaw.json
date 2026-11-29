@@ -1,6 +1,137 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:howell-shaw",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "vegas-vows-forever",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes an opt-in anniversary program, Vegas Vows Forever, with perks and keepsakes meant to bring married couples back to Las Vegas.",
+        "title": "Vegas Vows Forever anniversary program",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "An opt-in anniversary program with perks and keepsakes that brings couples back to Las Vegas, and strengthens a $2.2B economy.",
+            "locator": "Initiative 01"
+          }
+        ]
+      },
+      {
+        "id": "24-7-digital-marriage-licenses",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes a secure online marriage license application plus free hotel kiosks issuing identity-verified licenses at any hour.",
+        "title": "24/7 digital marriage licenses",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "A secure online application plus free hotel kiosks, instant, identity-verified marriage licenses any hour of any day.",
+            "locator": "Initiative 02"
+          }
+        ]
+      },
+      {
+        "id": "instant-business-filings",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes an online filing tool with e-signature that issues an immediate digital certificate for fictitious firm names (DBAs).",
+        "title": "Instant business name filings",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "A smart online filing tool with e-signature and an immediate digital certificate for fictitious firm names (DBAs).",
+            "locator": "Initiative 03"
+          }
+        ]
+      },
+      {
+        "id": "online-records-and-performance-dashboards",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes open online record search, published fee schedules, live wait times and public performance dashboards.",
+        "title": "Online records search, wait times and dashboards",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Open online record search, published fee schedules, live wait times, and public performance dashboards.",
+            "locator": "Initiative 04"
+          }
+        ]
+      },
+      {
+        "id": "streamlined-notary-services",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes digitizing notaries' $10,000 bonds and oaths and coordinating with the Secretary of State to cut notary wait times.",
+        "title": "Digitized notary bonds and oaths",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Digitized $10,000 bonds and oaths and closer coordination with the Secretary of State to cut notary wait times.",
+            "locator": "Initiative 06"
+          }
+        ]
+      },
+      {
+        "id": "smart-officiant-matching",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Proposes a vetted, searchable directory matching couples with licensed officiants, integrated with the license process.",
+        "title": "Officiant directory and matching",
+        "citations": [
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "Seven ways Dr. Shaw will modernize the Clark County Clerk's office",
+            "locator": "Seven Signature Initiatives"
+          },
+          {
+            "source": "src:howellshaw-pages-dev-a9c217f594",
+            "quote": "A vetted, searchable directory that matches couples to compatible licensed celebrants, integrated with the license process.",
+            "locator": "Initiative 07"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "plan, initiatives",
+        "where": "campaign site howellshaw.pages.dev: home page (focus areas), priorities page (The Plan, seven initiatives), biography and news pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "excluded as general",
+        "where": "Initiative 05 'Taxpayer Savings & Efficiency' ('Disciplined operations and responsible automation that cut waste without cutting service') and 'protection for religious freedoms' (biography) are general aims, not recorded as promises; the per-initiative pages were not reached (their URLs could not be found from the page text)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
