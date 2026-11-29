@@ -135,6 +135,42 @@
           "where": "Las Vegas Review-Journal 2026 voter guide (cached copy of 2026-11-09): endorsed Whipple in this race, not Johnson"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-4|committee|person:russell-best",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Candidate financial totals: Horsford, Whipple, Kennedy and Hill listed; Best not listed ('This table only shows candidates who have registered and filed a financial report.')",
+          "where": "FEC election page, Nevada House District 04, 2026 (www.fec.gov/data/elections/house/NV/04/2026/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "BEST, RUSSELL, INDEPENDENT AMERICAN PARTY, NV 04, receipts $0.00, disbursements $0.00",
+          "where": "FEC candidate browse, House, NV-04, 2026 (www.fec.gov/data/candidates/house/?election_year=2026&state=NV&district=04)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "2025-2026 financial summary: 'We don't have BEST, RUSSELL for 2025–2026.'",
+          "where": "FEC candidate profile H0NV02167 (www.fec.gov/data/candidate/H0NV02167/)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "only Statements of Candidacy for 2012 (received 11/06/2012) and 2010 (received 03/01/2010); no 2025-2026 Form 2",
+          "where": "FEC filings browse, candidate H0NV02167, processed and raw"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "principal committee BEST 4 CONGRESS (C00536276), active 2012-2012; committee profile shows it TERMINATED, registered November 06, 2012, last coverage 03/05/2012 to 11/09/2012",
+          "where": "FEC site search 'russell best' and 'best 4 congress'"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "blocked (HTTP 403)",
+          "where": "docquery.fec.gov image index for H0NV02167"
+        }
+      ]
     }
   ],
   "measures": [],
