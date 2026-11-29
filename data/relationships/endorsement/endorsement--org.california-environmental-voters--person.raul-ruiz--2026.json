@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-environmental-voters--person.raul-ruiz--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:raul-ruiz",
+  "endorser": "org:california-environmental-voters",
+  "citations": [
+    {
+      "source": "src:envirovoters-org-f96f133dfd",
+      "quote": "This page tracks results for every candidate and ballot measure California Environmental Voters endorsed, from Governor to local school board."
+    },
+    {
+      "source": "src:envirovoters-org-f96f133dfd",
+      "quote": "CA 25\n\n                 Raul Ruiz",
+      "locator": "Congressional section of the endorsed-candidates list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
