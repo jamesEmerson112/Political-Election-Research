@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:george-e-harris",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "George Harris",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search) and its 2026-09-24 SD8 race preview"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris",
+        "where": "KNPR / Nevada Public Radio site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris",
+        "where": "Las Vegas Sun site search: refused the request (HTTP 410)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris",
+        "where": "Las Vegas Review-Journal: host blocked today (403); its WordPress search results saved 2026-11-09 were read"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris court, ethics or audit record",
+        "where": "No official record opened: nvcourts.gov is blocked (403); Nevada Commission on Ethics opinions not checked"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "George Harris bankruptcy, 2016 fundraising letter",
+        "where": "The Nevada Independent (2026-09-24) reported a 2010 Chapter 7 bankruptcy filing and a 2016 Republican fundraiser; KNPR's search lists a headline 'NV GOP Operative Apologizes For Fundraising Letter Snafu' but the article URL could not be found or opened; no second opened publisher and no official record, so not recorded"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
