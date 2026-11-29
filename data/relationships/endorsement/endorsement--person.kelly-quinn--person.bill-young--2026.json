@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.kelly-quinn--person.bill-young--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:bill-young",
+  "endorser": "person:kelly-quinn",
+  "citations": [
+    {
+      "source": "src:billyoung4clarkcountynvrecorder-com-709010e56c",
+      "quote": "Kelly Quinn, Candidate for AD 5",
+      "locator": "home page, Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's site; no announcement by the endorser itself was found."
+}

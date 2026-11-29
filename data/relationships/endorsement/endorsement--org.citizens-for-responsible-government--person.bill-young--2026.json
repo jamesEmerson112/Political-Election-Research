@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.citizens-for-responsible-government--person.bill-young--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:bill-young",
+  "endorser": "org:citizens-for-responsible-government",
+  "citations": [
+    {
+      "source": "src:billyoung4clarkcountynvrecorder-com-709010e56c",
+      "quote": "Chairman Jon Sanford Citizens for Responsible Government",
+      "locator": "home page, Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's site with its chairman, Jon Sanford; no announcement by the organization itself was found."
+}
