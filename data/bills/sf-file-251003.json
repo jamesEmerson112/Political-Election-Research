@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sf-file-251003",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-07-29",
+    "citations": [
+      {
+        "source": "src:media-api-sf-gov-26a6b8d4ae",
+        "quote": "July 21, 2026 Board of Supervisors - FlNALLY PASSED Ayes: 7 - Dorsey, Mahmood, Mandelman, Melgar, Sauter, Sherrill and Wong Noes: 4 - Chan, Chen, Fielder and Walton",
+        "locator": "p. 11, legislative history"
+      },
+      {
+        "source": "src:sf-gov-e58aac7460",
+        "quote": "Mayor Daniel Lurie today signed into law transformative legislation, authored by District 6 Supervisor Matt Dorsey and recently approved by the Board of Supervisors, that will create more drug-free permanent supportive housing options in San Francisco.",
+        "locator": "paragraph 1"
+      }
+    ]
+  },
+  "area": "housing",
+  "summary": {
+    "value": "Ordinance requiring that City funding for new site-based permanent supportive housing for people experiencing homelessness be used for housing that prohibits on-site illicit drug use, with exceptions, and requiring the Department of Homelessness and Supportive Housing to survey residents and adopt eviction standards for City-funded drug-free housing.",
+    "citations": [
+      {
+        "source": "src:media-api-sf-gov-26a6b8d4ae",
+        "quote": "require that City funding for new Site-Based PSH for people experiencing homelessness be used for Drug-Free PSH except where operation of the housing as Drug-Free PSH would conflict with standards imposed by law or by a condition of other funding, where the funding is for new construction, or the Board of Supervisors has waived the funding requirement based on specific findings;",
+        "locator": "p. 10, legislative history, File Number 251003"
+      },
+      {
+        "source": "src:media-api-sf-gov-26a6b8d4ae",
+        "quote": "require the Department of Homelessness and Supportive Housing (\"HSH\") to survey residents of Site-Based PSH to assess their interest in living in either Drug-Tolerant PSH or Drug-Free PSH",
+        "locator": "p. 10, legislative history"
+      },
+      {
+        "source": "src:media-api-sf-gov-26a6b8d4ae",
+        "quote": "require HSH to adopt rules and regulations establishing standards and protocols for evictions from City-funded Drug-Free Housing.",
+        "locator": "p. 10, legislative history"
+      }
+    ]
+  },
+  "title": {
+    "value": "Administrative Code - Expanding Drug-Free Permanent Supportive Housing",
+    "citations": [
+      {
+        "source": "src:media-api-sf-gov-26a6b8d4ae",
+        "quote": "[Administrative Code - Expanding Drug-Free Permanent Supportive Housing]",
+        "locator": "p. 1, ordinance heading"
+      }
+    ]
+  },
+  "last_verified": "2026-11-28"
+}
