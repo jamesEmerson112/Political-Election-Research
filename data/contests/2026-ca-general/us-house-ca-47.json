@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-47",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 47",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:dave-min",
+      "ballot_designation": "United States Representative/Father",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 47 Dave Min Democratic United States Representative/Father",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 47"
+        },
+        {
+          "source": "src:clerk-house-gov-e0efad87e0",
+          "quote": "Dave Min California (CA) – 47th, Democrat",
+          "locator": "Member profile header: the holder of California's 47th district seat"
+        }
+      ]
+    },
+    {
+      "person": "person:jenny-rae-le-roux",
+      "ballot_designation": "Entrepreneur/Investor",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 47 Dave Min Democratic United States Representative/Father Jenny Rae Le Roux Republican Entrepreneur/Investor",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 47"
+        },
+        {
+          "source": "src:clerk-house-gov-e0efad87e0",
+          "quote": "Dave Min California (CA) – 47th, Democrat",
+          "locator": "Member profile header: the current holder of California's 47th district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 47,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
