@@ -24,6 +24,61 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.S., Engineering and Applied Science",
+          "institution": "California Institute of Technology",
+          "year": 1992,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.S., engineering and applied science, California Institute of Technology,\nPasadena, CA, 1992;",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "He holds a B.S. in Engineering and Applied Science from the California Institute of Technology (Caltech)",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.S., Artificial Intelligence",
+          "institution": "University of California, Los Angeles",
+          "year": 1997,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.S., artificial intelligence, University of California, Los Angeles, CA,\n1997;",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Third District, Jay Obernolte biography"
+            },
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "an M.S. in Artificial Intelligence from the University of California, Los Angeles (UCLA)",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "Doctorate in Public Administration",
+          "institution": "California Baptist University",
+          "citations": [
+            {
+              "source": "src:obernolte-house-gov-50a5188f9d",
+              "quote": "a Doctorate in Public Administration from California Baptist University (CBU)",
+              "locator": "About page, member biography"
+            },
+            {
+              "source": "src:electjay-com-49af036038",
+              "quote": "a doctorate in Public Administration from CalBaptist University",
+              "locator": "Campaign home page, \"About Our Congressman, Jay Obernolte\" section"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative and business owner",
       "citations": [
