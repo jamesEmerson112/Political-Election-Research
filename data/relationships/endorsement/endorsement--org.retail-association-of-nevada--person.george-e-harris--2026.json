@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.retail-association-of-nevada--person.george-e-harris--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:george-e-harris",
+  "endorser": "org:retail-association-of-nevada",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-9921436b2e",
+      "quote": "Other business groups have split on the race, with the Nevada chapter of the National Federation of Independent Business and the Retail Association of Nevada backing Harris",
+      "locator": "Section \"Dondero's focus on education\""
+    },
+    {
+      "source": "src:thenevadaindependent-com-9921436b2e",
+      "quote": "Bryan Wachter, the association's president, told The Indy the group is supporting Harris because he \"is a member of the association, and the more retailers that we put in the Legislature can only make the Legislature better.\"",
+      "locator": "Section \"Dondero's focus on education\""
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

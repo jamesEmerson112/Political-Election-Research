@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.joseph-lombardo--person.george-e-harris--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:george-e-harris",
+  "endorser": "person:joseph-lombardo",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-1cb110fa72",
+      "quote": "George Harris REPUBLICAN PARTY Harris is the former chair of the Clark County Republican Party and is the publisher of the conservative magazine Liberty Watch. He is also a U.S. Army veteran. ENDORSEMENTS Gov. Joe Lombardo",
+      "locator": "State Senate, District 8: George Harris"
+    },
+    {
+      "source": "src:thenevadaindependent-com-9921436b2e",
+      "quote": "But Harris has also raked in a good chunk of money and is backed by Republican Gov. Joe Lombardo",
+      "locator": "Introduction"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
