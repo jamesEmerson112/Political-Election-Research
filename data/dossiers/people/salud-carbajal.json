@@ -1,6 +1,142 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:salud-carbajal",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "home-for-the-brave-act-veterans-homelessness",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "Carbajal's campaign site says that through funding and bills like his Home for the Brave Act he is working to help veterans experiencing homelessness obtain resources, and that he is advocating to expand job training and housing assistance programs that reintegrate veterans into the workforce.",
+        "title": "Home for the Brave Act (veterans experiencing homelessness)",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-012a8a9e11",
+            "quote": "through funding and bills like my Home for the Brave Act, I am working to ensure we help veterans experiencing homelessness obtain resources and get back on their feet."
+          },
+          {
+            "source": "src:saludcarbajal-com-012a8a9e11",
+            "quote": "I am advocating to expand services for crucial programs to reintegrate veterans into the workforce with resources like job training and housing assistance."
+          }
+        ]
+      },
+      {
+        "id": "degrees-not-debt-act-pell-grants",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Carbajal's campaign site says he introduced the Degrees Not Debt Act to restore the power of Pell Grants, ensure more families receive the full Pell Grant amount and give states incentives to invest in higher education.",
+        "title": "Degrees Not Debt Act (Pell Grants)",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-9c5e72fc4d",
+            "quote": "I introduced my Degrees Not Debt Act to restore the power of Pell Grants, ensure more families receive the full Pell Grant amount and incentivize states to invest in higher education."
+          }
+        ]
+      },
+      {
+        "id": "student-loan-rates-refinancing-and-tuition-free-community-college",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Carbajal's campaign site calls for lowering interest rates on government-backed student loans, expanding the Pell Grant program, allowing students to refinance their loans, pressing universities to keep costs down as a condition of federal research dollars and other aid, and two years of tuition-free community college.",
+        "title": "Lower student loan rates, loan refinancing and two years of tuition-free community college",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-9c5e72fc4d",
+            "quote": "We must do everything in our power to make college more affordable including lowering interest rates for government backed loans, expanding the Pell Grant program, allowing students to refinance their loans, just like mortgages and car loans, and pushing universities to keep costs down if they want to continue to receive federal research dollars and other aid."
+          },
+          {
+            "source": "src:saludcarbajal-com-9c5e72fc4d",
+            "quote": "I also believe we should push for two years of tuition-free community college"
+          }
+        ]
+      },
+      {
+        "id": "national-assault-weapons-and-high-capacity-magazine-restrictions",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "Carbajal's campaign site says he supports reinstituting national restrictions on assault weapons and high-capacity magazines.",
+        "title": "National restrictions on assault weapons and high-capacity magazines",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-af3213818b",
+            "quote": "I support reinstituting national restrictions on assault weapons and high-capacity magazines."
+          }
+        ]
+      },
+      {
+        "id": "increase-social-security-benefits-and-medicare-drug-price-bargaining",
+        "as_of": "2026-11-29",
+        "summary": "Carbajal's campaign site says he opposes privatizing Social Security and turning Medicare into a voucher system, calls for increasing Social Security benefits with revenues from closing loopholes used by billionaires and multinational corporations, and calls for using the government's bargaining power to reduce prescription drug costs.",
+        "title": "Increase Social Security benefits; use federal bargaining power on prescription drug prices",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-7ef68ad41e",
+            "quote": "I strongly oppose privatizing Social Security and oppose turning Medicare into a voucher system. Instead, we must find ways to increase Social Security benefits"
+          },
+          {
+            "source": "src:saludcarbajal-com-7ef68ad41e",
+            "quote": "We need a balanced approach to identify revenues and close the loopholes that allow billionaires and multinational corporations to avoid paying their fair share."
+          },
+          {
+            "source": "src:saludcarbajal-com-7ef68ad41e",
+            "quote": "It’s time we start using the government’s bargaining power to reduce the costs of prescriptions."
+          }
+        ]
+      },
+      {
+        "id": "no-new-offshore-drilling",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "Carbajal's campaign site says he will continue saying no to new offshore drilling and lists his work to introduce and pass a bill to ban future offshore oil drilling off California's coast.",
+        "title": "No new offshore oil drilling off California's coast",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-313f6edddd",
+            "quote": "I will continue saying no to new offshore drilling"
+          },
+          {
+            "source": "src:saludcarbajal-com-313f6edddd",
+            "quote": "introducing and passing a bill to ban future offshore oil drilling off of California's coast"
+          }
+        ]
+      },
+      {
+        "id": "womens-health-protection-act",
+        "as_of": "2026-11-29",
+        "issue": "reproductive-rights",
+        "summary": "Carbajal's campaign site says he is a co-sponsor of the Women's Health Protection Act, which would explicitly protect the right to an abortion nationwide, and that more must be done to codify that right into law.",
+        "title": "Women's Health Protection Act (abortion rights nationwide)",
+        "citations": [
+          {
+            "source": "src:saludcarbajal-com-e07a20fb29",
+            "quote": "That’s why I am a co-sponsor and leading advocate for the Women’s Health Protection Act, which would explicitly protect the right to an abortion nationwide."
+          },
+          {
+            "source": "src:saludcarbajal-com-e07a20fb29",
+            "quote": "more must be done to codify a woman’s Constitutional right to choose into law."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues / platform",
+        "where": "saludcarbajal.com/issues/ (index of nine issue pages) and each page: caring-for-our-veterans, creating-good-paying-jobs, fighting-for-the-middle-class, helping-our-students-achieve-a-higher-education, making-health-care-more-affordable, preserving-our-natural-environment, pushing-for-sensible-gun-laws, strengthening-security-in-retirement, reproductive-justice"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "running to, priorities",
+        "where": "saludcarbajal.com home page and /meet-salud/ (general priorities, no specific proposals beyond the issue pages)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals stated as past work only (not recorded as promises)",
+        "where": "saludcarbajal.com issue pages on jobs, middle class and health care (describe past votes and bills, not new proposals)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
