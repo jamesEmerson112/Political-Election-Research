@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.american-independent-party--person.peter-sundin-soule--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:peter-sundin-soule",
+  "endorser": "org:american-independent-party",
+  "citations": [
+    {
+      "source": "src:souleforcongress-com-b1a0c6ccd3",
+      "quote": "\"The American Independent Party proudly endorses Peter Sundin Soule for Congress. A vote for Peter brings independent leadership back to Washington DC.\"",
+      "locator": "Endorsements page, quoted endorsements"
+    },
+    {
+      "source": "src:souleforcongress-com-b1a0c6ccd3",
+      "quote": "State Political Parties\n\nAmerican Independent Party",
+      "locator": "Endorsements page, \"Proudly Endorsed by\" list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "No announcement on the party's own site was read (its site was not among the hosts probed), so the campaign's page is cited."
+}

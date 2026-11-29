@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-college-republicans--person.peter-sundin-soule--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:peter-sundin-soule",
+  "endorser": "org:california-college-republicans",
+  "citations": [
+    {
+      "source": "src:cacollegegop-org-86a1f96868",
+      "quote": "We have researched, vetted, and issued an endorsement on a large amount of statewide races to help make voting easy!",
+      "locator": "CA Statewide Voter Guide, introduction"
+    },
+    {
+      "source": "src:cacollegegop-org-86a1f96868",
+      "quote": "District 16: Peter Sundin Soulé",
+      "locator": "CA Statewide Voter Guide, Congressional districts"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

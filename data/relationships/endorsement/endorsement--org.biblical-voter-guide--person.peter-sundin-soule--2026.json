@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.biblical-voter-guide--person.peter-sundin-soule--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:peter-sundin-soule",
+  "endorser": "org:biblical-voter-guide",
+  "citations": [
+    {
+      "source": "src:souleforcongress-com-b1a0c6ccd3",
+      "quote": "Organizations\n\nReform California\n\nBiblical Voter Guide",
+      "locator": "Endorsements page, \"Proudly Endorsed by\" list, Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed only on the campaign's endorsements page; no announcement by the endorser was found."
+}
