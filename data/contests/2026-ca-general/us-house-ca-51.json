@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-51",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 51",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:sara-jacobs",
+      "ballot_designation": "U.S. Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 51\nSara Jacobs Democratic\nU.S. Representative",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 51"
+        },
+        {
+          "source": "src:clerk-house-gov-ff32051fc9",
+          "quote": "California (CA) – 51st, Democrat",
+          "locator": "Member profile header for Sara Jacobs"
+        }
+      ]
+    },
+    {
+      "person": "person:ricardo-cabrera",
+      "ballot_designation": "Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ricardo Cabrera Republican\nBusiness Owner",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 51"
+        },
+        {
+          "source": "src:clerk-house-gov-ff32051fc9",
+          "quote": "California (CA) – 51st, Democrat",
+          "locator": "Member profile header: the current holder of California's 51st district seat is Sara Jacobs, another person"
+        }
+      ]
+    }
+  ],
+  "district": 51,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
