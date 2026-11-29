@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.andy-kim--person.michael-masuda--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:michael-masuda",
+  "endorser": "person:andy-kim",
+  "citations": [
+    {
+      "source": "src:votemasuda-com-c1c18d493d",
+      "quote": "ANDY KIM, US SENATOR",
+      "locator": "Endorsements page, ELECTED OFFICIALS"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

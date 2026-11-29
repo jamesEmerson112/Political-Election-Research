@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.michael-masuda--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:michael-masuda",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:votemasuda-com-c1c18d493d",
+      "quote": "CALIFORNIA FEDERATION OF LABOR UNIONS",
+      "locator": "Endorsements page, ORGANIZATIONS, ELECTEDS, & NEIGHBORS"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
