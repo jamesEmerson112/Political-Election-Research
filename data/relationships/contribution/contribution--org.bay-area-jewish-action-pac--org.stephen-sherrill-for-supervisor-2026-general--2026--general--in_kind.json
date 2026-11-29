@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.bay-area-jewish-action-pac--org.stephen-sherrill-for-supervisor-2026-general--2026--general--in_kind",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:bay-area-jewish-action-pac",
+  "election_designation": "general",
+  "form": "in_kind",
+  "money": {
+    "amount_cents": 44691,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "recipient": "org:stephen-sherrill-for-supervisor-2026-general",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-0830312c5a",
+      "locator": "Form 460 Schedule C, transaction NON1009 (2026-10-01, $446.91, non-monetary contribution of food and beverage)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Filed as \"BAY AREA JEWISH ACTION PAC (BAJAPAC)\" (committee ID 1484825)."
+}

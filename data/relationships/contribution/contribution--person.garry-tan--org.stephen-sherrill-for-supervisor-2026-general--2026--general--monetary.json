@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.garry-tan--org.stephen-sherrill-for-supervisor-2026-general--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:garry-tan",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:stephen-sherrill-for-supervisor-2026-general",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-1ec08a431f",
+      "locator": "Form 460 Schedule A, transaction INC283 (2025-12-09, $500.00; contributor Garry Tan, Chief Executive Officer, Y Combinator, San Francisco)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Contributor identified as person:garry-tan by name and by the occupation and employer the filing gives (Chief Executive Officer, Y Combinator), which match this dataset's affiliation record for him."
+}

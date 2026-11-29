@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.sara-barz--org.stephen-sherrill-for-supervisor-2026-general--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:sara-barz",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-05-17"
+    }
+  },
+  "recipient": "org:stephen-sherrill-for-supervisor-2026-general",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-047ae0bae0",
+      "locator": "Form 460 Schedule A, transaction INC856 (2026-05-20, $500.00; contributor Sara Barz, Product Manager, Apple, San Francisco)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Contributor identified as person:sara-barz (candidate for BART Director, District 8, Nov. 3, 2026) by name, city and the filing's occupation (Product Manager), which matches the occupation in her candidate statement in the November 2026 San Francisco voter information pamphlet (\"Transportation Planner and Product Manager\")."
+}

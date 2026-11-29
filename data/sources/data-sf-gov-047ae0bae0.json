@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-047ae0bae0",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1482285",
+    "filing_id": "216840259",
+    "form": "460",
+    "period": {
+      "end": "2026-05-27",
+      "start": "2026-05-17"
+    },
+    "system": "other"
+  },
+  "published": "2026-05-29",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Stephen Sherrill for Supervisor 2026 General, 2026-05-17 to 2026-05-27 (FiledOriginal, filing 216840259)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=216840259&$limit=1000",
+  "notes": "Itemized transactions of this filing as published by the San Francisco Ethics Commission on DataSF; filer_nid 214620516."
+}
