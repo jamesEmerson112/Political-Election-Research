@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-francisco-republican-party--person.charles-hoelter--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:charles-hoelter",
+  "endorser": "org:san-francisco-republican-party",
+  "citations": [
+    {
+      "source": "src:sfgop-org-5560137f4e",
+      "quote": "Congress (CA-15) — Endorsed: Charles Hoelter",
+      "locator": "Candidates"
+    },
+    {
+      "source": "src:sfgop-org-5560137f4e",
+      "quote": "We endorse Charles Hoelter.",
+      "locator": "Candidates, Congress (CA-15)"
+    },
+    {
+      "source": "src:sfgop-org-5560137f4e",
+      "quote": "Paid for by the San Francisco Republican County Central Committee, FPPC#890605",
+      "locator": "page footer"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
