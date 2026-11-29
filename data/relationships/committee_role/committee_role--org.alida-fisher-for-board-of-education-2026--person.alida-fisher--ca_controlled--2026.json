@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.alida-fisher-for-board-of-education-2026--person.alida-fisher--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-board-of-education",
+  "subject": "person:alida-fisher",
+  "committee": "org:alida-fisher-for-board-of-education-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"fppc_id\":\"1492843\",\"filer_name\":\"Alida Fisher for Board of Education 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1492843"
+    },
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"candidate_name\":\"Fisher, Alida\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1492843"
+    },
+    {
+      "source": "src:data-sf-gov-922cf95b6b",
+      "quote": "\"fppc_id\":\"1492843\",\"filer_name\":\"Alida Fisher for Board of Education 2026\",\"filing_id_number\":\"217861417\",\"filing_type\":\"FiledOriginal\",\"start_date\":\"2026-10-18T00:00:00.000\",\"end_date\":\"2026-10-28T00:00:00.000\"",
+      "locator": "Campaign Finance - Transactions (pitq-e56w), filing 217861417 (Form 460, 2026-10-18 to 2026-10-28)"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
