@@ -48,6 +48,21 @@
           "locator": "PDF page 5 (list page 4 of 41), United States Representative District 8"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Walnut Grove",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "JOHN GARAMENDI, Democrat, of Walnut Grove, CA;",
+          "locator": "California, Representatives, Eighth District, page 24 (PDF page 35)"
+        },
+        {
+          "source": "src:clerk-house-gov-7be0f192b8",
+          "quote": "Hometown: Walnut Grove",
+          "locator": "Member profile header"
+        }
+      ]
     }
   },
   "ids": [],
