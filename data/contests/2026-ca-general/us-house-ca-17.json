@@ -46,5 +46,39 @@
   "district": 17,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:ro-khanna",
+        "votes": 154671
+      },
+      {
+        "person": "person:ritesh-tandon",
+        "votes": 57881
+      }
+    ],
+    "winners": [
+      "person:ro-khanna"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-be6216e57c",
+        "quote": "\"Reporting\": \"100% (241 of 241) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-be6216e57c",
+        "quote": "\"Name\": \"Ro Khanna\", \"Party\": \"Dem\", \"Votes\": \"154,671\", \"Percent\": \"72.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-be6216e57c",
+        "quote": "\"Name\": \"Ritesh Tandon\", \"Party\": \"Rep\", \"Votes\": \"57,881\", \"Percent\": \"27.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
