@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-39",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 39",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:mark-takano",
+      "ballot_designation": "U.S. Congressman",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 39\nMark Takano Democratic\nU.S. Congressman",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 39"
+        },
+        {
+          "source": "src:clerk-house-gov-686a855c4c",
+          "quote": "California (CA) – 39th, Democrat",
+          "locator": "Member profile header for Mark Takano"
+        }
+      ]
+    },
+    {
+      "person": "person:steve-manos",
+      "ballot_designation": "Mayor/Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Steve Manos Republican\nMayor/Business Owner",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 39"
+        },
+        {
+          "source": "src:clerk-house-gov-686a855c4c",
+          "quote": "California (CA) – 39th, Democrat",
+          "locator": "Member profile header for Mark Takano: the current holder of California's 39th district seat is another person"
+        }
+      ]
+    }
+  ],
+  "district": 39,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
