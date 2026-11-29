@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.catherine-cortez-masto--person.sandra-jauregui--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sandra-jauregui",
+  "endorser": "person:catherine-cortez-masto",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-73eaa76913",
+      "quote": "So far, Jauregui has secured the endorsements of Ford and Nevada Democratic Sens. Catherine Cortez Masto and Jacky Rosen."
+    },
+    {
+      "source": "src:thenevadaindependent-com-73eaa76913",
+      "quote": "\"Sandra Jauregui has spent her career fighting for Nevadans, from working to lower prescription drug costs and helping Nevadans afford their homes to supporting law enforcement that keeps our communities safe,\" Cortez Masto said in a statement."
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Candidate's endorsements page (sandrafornevada.com) returned HTTP 522; cited to news coverage."
+}

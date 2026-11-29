@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.aaron-d-ford--person.sandra-jauregui--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sandra-jauregui",
+  "endorser": "person:aaron-d-ford",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-73eaa76913",
+      "quote": "So far, Jauregui has secured the endorsements of Ford and Nevada Democratic Sens. Catherine Cortez Masto and Jacky Rosen."
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Candidate's endorsements page (sandrafornevada.com) returned HTTP 522; cited to news coverage."
+}

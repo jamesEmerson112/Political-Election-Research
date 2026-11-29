@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.mark-kelly--person.sandra-jauregui--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-06-02",
+  "endorsee": "person:sandra-jauregui",
+  "endorser": "person:mark-kelly",
+  "citations": [
+    {
+      "source": "src:kold-com-43985ab1a2",
+      "quote": "RENO, Nev. (KOLO) - Arizona Senator Mark Kelly has endorsed Sandra Jauregui in her bid to become Nevada’s next Lieutenant Governor."
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
