@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-thompson",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Mike Thompson: criticism reported is campaign argument (PG&E employee PAC contributions; self-funding and residency), not a documented matter with an official record or a second independent publisher",
+        "where": "CalMatters, 2026-09-29, 'Will California Republicans help a Democrat oust an incumbent?' (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Thompson: no controversy reported",
+        "where": "KQED, 2026-06-12, 'Democrat Eric Jones Advances to Runoff Battle Against Longtime Napa Valley Congressman' (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Thompson: Patch, citing The Press Democrat, reported that U.S. Capitol Police questioned a Jones campaign volunteer parked outside Thompson's home; the only other source found is Thompson's own campaign statement (mikethompsonforcongress.com, 2025-12-04, opened); The Press Democrat original was not found (pressdemocrat.com site search, opened, no result), so the matter is not recorded: one independent publisher and no official record",
+        "where": "Patch Napa Valley, 2025-12-04, 'Opponent's Campaign Suspected Of Surveilling District 4 Mike Thompson's Napa Valley Home: Report' (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Thompson: profile; no documented matter with an official record",
+        "where": "Fox News, 'Inside the lavish lifestyle of ultra-wealthy Dem endorsed by top Bernie Sanders group' (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Thompson: results render with JavaScript and could not be read in the research environment",
+        "where": "FEC enforcement search (www.fec.gov/data/legal/search/enforcement)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Mike Thompson\" controversy, ethics complaint, investigation, lawsuit, fine; \"Eric Jones\" volunteer Thompson home Capitol Police; Press Democrat and Napa Valley Register coverage",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: the host refuses requests from the research environment (HTTP 403)",
+        "where": "ballotpedia.org"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
