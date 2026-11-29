@@ -1,6 +1,27 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:heidi-kasama",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Heidi Kasama: result list read; no article on an ethics, legal, audit or conduct matter involving the candidate",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Kasama, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Heidi Kasama: no controversy, complaint, lawsuit, ethics finding or fine reported",
+        "where": "The Nevada Independent District F articles (2026-07-29 and 2026-09-25), KTNV (2026-09-11) and Nevada Current (2025-11-04 and 2026-10-09) District F articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Heidi Kasama: the Independent and KNPR search pages return no result list as text; the Sun search returned HTTP 410; www.reviewjournal.com is blocked (403) from this session",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=), KNPR site search (knpr.org/search) and Las Vegas Sun search (lasvegassun.com/search)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
