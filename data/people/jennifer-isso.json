@@ -126,6 +126,37 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Juris doctor",
+          "institution": "Boyd School of Law, University of Nevada Las Vegas",
+          "citations": [
+            {
+              "source": "src:cake-me-31b8ffa98d",
+              "quote": "Ms. Isso studied law at the University of Las Vegas Boyd School of Law, earning her juris doctor.",
+              "locator": "Profile summary, third paragraph"
+            },
+            {
+              "source": "src:cake-me-31b8ffa98d",
+              "quote": "Boyd School of Law - University of Las Vegas",
+              "locator": "Education section (listed with 'Law' and '2011 - 2013')"
+            },
+            {
+              "source": "src:nvbar-org-423138eeaf",
+              "quote": "Law school : University of Nevada Las Vegas",
+              "locator": "Member directory entry 'Isso, Jennifer', Bar # 13157"
+            },
+            {
+              "source": "src:nevadacurrent-com-4a006f961c",
+              "quote": "Like his opponents, Smith earned his law degree at UNLV’s Boyd School of Law.",
+              "locator": "Article body, third paragraph (Smith's opponents in the Dept. P primary were Mary Perry and Jennifer Isso)"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Family law attorney; owner and founder of Lowest Price Lawyers",
       "citations": [
@@ -271,5 +302,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
