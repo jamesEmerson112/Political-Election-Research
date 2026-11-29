@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.brad-sherman--us-119-s-146--voted_yes--2025-04-28",
+  "type": "legislative_action",
+  "person": "person:brad-sherman",
+  "action": "voted_yes",
+  "bill": "us-119-s-146",
+  "cycle": 2026,
+  "date": "2025-04-28",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-4da1828bd7",
+      "quote": "<rollcall-num>104</rollcall-num> <legis-num>S 146</legis-num> <vote-question>On Motion to Suspend the Rules and Pass</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-4da1828bd7",
+      "quote": "<legislator name-id=\"S000344\" sort-field=\"Sherman\" unaccented-name=\"Sherman\" party=\"D\" state=\"CA\" role=\"legislator\">Sherman</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage (Roll Call 104); the bill became Public Law 119-12 on 2025-05-19. Named in his own questionnaire answers (Los Angeles Daily News, 2026-10-05)."
+}

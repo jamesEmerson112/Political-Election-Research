@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.brad-sherman--us-119-hr-6644--voted_yes--2026-06-23",
+  "type": "legislative_action",
+  "person": "person:brad-sherman",
+  "action": "voted_yes",
+  "bill": "us-119-hr-6644",
+  "cycle": 2026,
+  "date": "2026-06-23",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-a127bcba4b",
+      "quote": "<rollcall-num>224</rollcall-num> <legis-num>H R 6644</legis-num> <vote-question>On Motion to Suspend the Rules and Concur in Senate Adt to House Adt to Senate Adt</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-a127bcba4b",
+      "quote": "<legislator name-id=\"S000344\" sort-field=\"Sherman\" unaccented-name=\"Sherman\" party=\"D\" state=\"CA\" role=\"legislator\">Sherman</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 224, motion to concur in the Senate amendment), after which the bill became Public Law 119-101; it contains the text of his H.R. 965."
+}

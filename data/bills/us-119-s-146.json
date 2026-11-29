@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-s-146",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-05-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca876c85b8",
+        "quote": "<actionDate>2025-05-19</actionDate> <text>Became Public Law No: 119-12.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "A bill to require covered platforms to remove nonconsensual intimate visual depictions, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca876c85b8",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>A bill to require covered platforms to remove nonconsensual intimate visual depictions, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "TAKE IT DOWN Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ca876c85b8",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>TAKE IT DOWN Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

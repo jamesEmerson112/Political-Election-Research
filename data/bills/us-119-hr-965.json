@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-965",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H603)</text>",
+        "locator": "actions, 2025-02-10"
+      },
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<latestAction> <actionDate>2025-02-11</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.</text> </latestAction>",
+        "locator": "latestAction (bill); CRS lists its text as contained in Public Law 119-101, H.R. 6644"
+      },
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+        "locator": "relatedBills"
+      },
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, H.R. 6644 relationshipDetails"
+      }
+    ]
+  },
+  "area": "housing",
+  "summary": {
+    "value": "To amend section 3(b)(4) of the United States Housing Act of 1937 to exclude certain disability benefits from income for the purposes of determining eligibility for the supported housing program under section 8(o)(19), and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<title>To amend section 3(b)(4) of the United States Housing Act of 1937 to exclude certain disability benefits from income for the purposes of determining eligibility for the supported housing program under section 8(o)(19), and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Housing Unhoused Disabled Veterans Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d832db0460",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Housing Unhoused Disabled Veterans Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
