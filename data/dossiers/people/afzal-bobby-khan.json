@@ -1,6 +1,81 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:afzal-bobby-khan",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "zero-taxes-for-veterans",
+        "as_of": "2025-08-09",
+        "issue": "taxes",
+        "summary": "The Las Vegas Review-Journal reported that his platform includes zero taxes for veterans.",
+        "title": "Zero taxes for veterans",
+        "citations": [
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "His platform includes zero taxes for veterans, no taxes for gambling winnings and prison reform."
+          }
+        ]
+      },
+      {
+        "id": "no-taxes-on-gambling-winnings",
+        "as_of": "2025-08-09",
+        "issue": "taxes",
+        "summary": "The Las Vegas Review-Journal reported that his platform includes no taxes on gambling winnings.",
+        "title": "No taxes on gambling winnings",
+        "citations": [
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "His platform includes zero taxes for veterans, no taxes for gambling winnings and prison reform."
+          }
+        ]
+      },
+      {
+        "id": "tax-free-minimum-wage-factory-jobs-for-non-violent-offenders",
+        "as_of": "2025-08-09",
+        "issue": "public-safety",
+        "summary": "Told the Las Vegas Review-Journal, as part of prison reform, that he would like corporations to hire non-violent offenders to work in their factories at minimum wage, tax-free.",
+        "title": "Tax-free minimum-wage factory jobs for non-violent offenders",
+        "citations": [
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "His platform includes zero taxes for veterans, no taxes for gambling winnings and prison reform."
+          },
+          {
+            "source": "src:reviewjournal-com-8afa426c9f",
+            "quote": "He’d like to see corporations hire non-violent offenders to work in their factories at minimum wage, tax-free."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "platform page: did not load (HTTP 502)",
+        "where": "bobbykhanforcongress.com and www.bobbykhanforcongress.com (campaign site)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "platform",
+        "where": "Las Vegas Review-Journal, 2025-08-09 article (shared cache)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no article on him",
+        "where": "Nevada Current site search (Bobby Khan; Khan); KNPR site search (Bobby Khan)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Khan not included",
+        "where": "The Nevada Independent, 2026-09-10 CD1 issues survey (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "www.reviewjournal.com now 403 (its 2025-08-09 article was read from the shared cache); lasvegassun.com search 410; justice.gov 403; courtlistener.com 401; fbi.gov 503; nvsos.gov bot check; web search unavailable in this session (search budget used up)",
+        "where": "blocked hosts"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
