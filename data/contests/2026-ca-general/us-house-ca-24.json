@@ -46,5 +46,39 @@
   "district": 24,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:salud-carbajal",
+        "votes": 197176
+      },
+      {
+        "person": "person:bob-smith",
+        "votes": 99639
+      }
+    ],
+    "winners": [
+      "person:salud-carbajal"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-0b7fcfa600",
+        "quote": "\"Reporting\": \"100% (627 of 627) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-0b7fcfa600",
+        "quote": "\"Name\": \"Salud Carbajal\", \"Party\": \"Dem\", \"Votes\": \"197,176\", \"Percent\": \"66.4\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-0b7fcfa600",
+        "quote": "\"Name\": \"Bob Smith\", \"Party\": \"Rep\", \"Votes\": \"99,639\", \"Percent\": \"33.6\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
