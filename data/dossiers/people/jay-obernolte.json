@@ -1,6 +1,66 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jay-obernolte",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "finish-the-border-wall-and-add-border-patrol-agents",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site says he wants to finish the border wall and increase the number of Border Patrol agents to stop drug trafficking.",
+        "title": "Finish the border wall and add Border Patrol agents",
+        "citations": [
+          {
+            "source": "src:electjay-com-49af036038",
+            "quote": "He wants to finish the border wall and increase the number of border patrol agents to stop drug trafficking.",
+            "locator": "On The Issues, \"Secure The Border\""
+          }
+        ]
+      },
+      {
+        "id": "balance-the-federal-budget",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign site says he is working to balance the federal budget and stop spending it links to inflation, and that he authored legislation to require the federal government to balance its budget.",
+        "title": "Balance the federal budget",
+        "citations": [
+          {
+            "source": "src:electjay-com-49af036038",
+            "quote": "Jay Obernolte is fighting to balance the federal budget and stop the reckless spending that is driving inflation and increasing prices",
+            "locator": "On The Issues, \"Fighting Washington’s Spending\""
+          },
+          {
+            "source": "src:electjay-com-49af036038",
+            "quote": "Jay authored legislation to force the federal government to balance its budget and cut wasteful spending.",
+            "locator": "\"About Our Congressman, Jay Obernolte\" section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "campaign platform, proposals",
+        "where": "https://electjay.com/ (campaign home page: \"On The Issues\" and \"About\" sections)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate statement proposals",
+        "where": "https://uploads.rov.sbcounty.gov/ROV/Elections/2026/1103/VIG.pdf (San Bernardino County Voter Information Guide, November 3, 2026, candidate statement, PDF page 26: describes past actions, no further proposals)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate statement proposals",
+        "where": "https://uploads.rov.sbcounty.gov/ROV/Elections/2026/0602/VIG.pdf (San Bernardino County Voter Information Guide, June 2, 2026, candidate statement, PDF page 15: describes past actions, no further proposals)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "platform",
+        "where": "https://obernolte.house.gov/ (official House site; issue pages describe official work, not campaign proposals)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
