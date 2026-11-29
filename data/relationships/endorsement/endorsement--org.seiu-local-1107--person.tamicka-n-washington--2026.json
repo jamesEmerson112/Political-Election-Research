@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.tamicka-n-washington--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tamicka-n-washington",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Tamicka Washington for Clark County Assessor",
+      "locator": "SEIU 1107 Endorsements, featured candidates"
+    },
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Assessor: Tamicka Washington",
+      "locator": "SEIU 1107 Endorsements, Southern Nevada list, Clark County"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

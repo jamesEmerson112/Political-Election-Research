@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-veterans-association--person.tamicka-n-washington--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tamicka-n-washington",
+  "endorser": "org:nevada-veterans-association",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-8102f7e6b3",
+      "quote": "She's been endorsed by County Commissioner William McCurdy II and the Culinary Workers Union Local 226, the Nevada Veterans Association and SEIU 1107.",
+      "locator": "Assessor section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to news reporting (reported before the June 9, 2026 primary)."
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-democratic-party--person.tamicka-n-washington--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tamicka-n-washington",
+  "endorser": "org:clark-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "Washington, an appraisal technician for the assessor's office and a member of SEIU Local 1107, has been endorsed by SEIU, the Clark County Democratic Party, the Culinary Union, Nevada State AFL-CIO as well as the Progressive Leadership Alliance of Nevada Action Fund.",
+      "locator": "Assessor section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to news reporting: the party's own site (clarkdems.org) showed a bot check and could not be read."
+}

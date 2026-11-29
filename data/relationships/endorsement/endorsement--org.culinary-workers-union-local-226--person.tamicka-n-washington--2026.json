@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.culinary-workers-union-local-226--person.tamicka-n-washington--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-18",
+  "endorsee": "person:tamicka-n-washington",
+  "endorser": "org:culinary-workers-union-local-226",
+  "citations": [
+    {
+      "source": "src:m-culinaryunion226-org-333376e68b",
+      "quote": "Culinary Union has released statewide endorsements ahead of the 2026 Nevada Primary.",
+      "locator": "statement, first paragraph"
+    },
+    {
+      "source": "src:m-culinaryunion226-org-333376e68b",
+      "quote": "County Assessor: Tamicka Washington.",
+      "locator": "endorsement list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "Washington, an appraisal technician for the assessor's office and a member of SEIU Local 1107, has been endorsed by SEIU, the Clark County Democratic Party, the Culinary Union, Nevada State AFL-CIO as well as the Progressive Leadership Alliance of Nevada Action Fund.",
+      "locator": "Assessor section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Primary election endorsement (May 18, 2026)."
+}
