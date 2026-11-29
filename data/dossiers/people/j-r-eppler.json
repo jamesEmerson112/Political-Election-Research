@@ -1,6 +1,99 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:j-r-eppler",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "criticism-of-his-housing-record-including-a-2016-potrero-boosters-appeal",
+        "resolution": {
+          "summary": "SocketSite reported that, with one member absent, the Board of Appeals voted 4 to 0 to uphold Planning's approval for the 88 Arkansas project.",
+          "citations": [
+            {
+              "source": "src:socketsite-com-7e0c850597",
+              "quote": "With one member absent, the Board of Appeals voted 4 to 0 to uphold Planning’s approval for the project."
+            }
+          ]
+        },
+        "response": {
+          "summary": "Asked by Mission Local what criticism he considered unfair, Eppler said GrowSF portrays his housing work as opposition, which he called unfair and untrue; he said that when developers proposed predominately studios or one-bedroom units he pushed for homes more families could live in, and that at Pier 70 he fought to increase the number of affordable homes.",
+          "citations": [
+            {
+              "source": "src:missionlocal-org-407e3a52b1",
+              "quote": "GrowSF portrays my work on housing as opposition. That’s unfair and untrue. When developers proposed to build predominately studios or 1-bedroom units, I pushed for homes that more families could live in. At Pier 70, I fought to increase the number of affordable homes."
+            }
+          ]
+        },
+        "summary": "GrowSF's November 2026 District 10 voter guide wrote that as president of the Potrero Boosters, Eppler appealed a 127-home building at 88 Arkansas on what it called a unit-mix technicality, and that he opposed 450 homes at 300 De Haro. SocketSite reported in May 2016 that the Potrero Boosters Neighborhood Association had argued the 88 Arkansas project's \"nested\" bedroom layouts did not meet the Eastern Neighborhoods Plan standard requiring at least 40% of units to have two or more bedrooms. The San Francisco Chronicle editorial board wrote that his views lean toward housing skepticism.",
+        "title": "Criticism of his housing record, including a 2016 Potrero Boosters appeal",
+        "citations": [
+          {
+            "source": "src:growsf-org-1360a1f3b6",
+            "quote": "As president of the Potrero Boosters he appealed a 127-home building at 88 Arkansas on a unit-mix technicality the Board of Appeals rejected 4-0. He opposed 450 homes at 300 De Haro, objecting that the project used state pro-housing law."
+          },
+          {
+            "source": "src:socketsite-com-7e0c850597",
+            "quote": "The Potrero Boosters Neighborhood Association has lost its appeal of Martin Building Company’s approved development of 127 apartments and a Del Popolo pizzeria at 88 Arkansas and 17th Street, across from Jackson Park in Lower Potrero Hill."
+          },
+          {
+            "source": "src:socketsite-com-7e0c850597",
+            "quote": "the Boosters had argued that the development’s “nested” bedroom layouts, which don’t have exterior windows in the second or third bedrooms, do not meet the current standards of San Francisco’s Eastern Neighborhoods Plan, which requires at least 40% of the units in a new development to have two or more bedrooms."
+          },
+          {
+            "source": "src:sfchronicle-com-951d96853c",
+            "quote": "Yet his views lean toward housing skepticism in the way supervisors can no longer afford to."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"J.R. Eppler\" controversy OR lawsuit OR ethics OR criticism",
+        "where": "Web search (general)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Eppler",
+        "where": "Mission Local article search (missionlocal.org/wp-json/wp/v2/posts?search=...), all years, up to 100 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Eppler",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=...)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "J.R. Eppler",
+        "where": "GrowSF November 2026 District 10 Supervisor voter guide (growsf.org)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "J.R. Eppler",
+        "where": "Gazetteer SF, 'D10 supervisor debate gets personal' (Sept. 2, 2026); Mission Local District 10 forum report (Sept. 2, 2026), criticism Q&A (Sept. 24, 2026) and race report (Oct. 27, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "J.R. Eppler",
+        "where": "San Francisco Chronicle editorial board District 10 endorsement (Oct. 22, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "J.R. Eppler",
+        "where": "SF Ethics Commission site search: 'Nothing Found'"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "J.R. Eppler",
+        "where": "Mission Local, 'See how they run: There’s a high chance J.R. Eppler is coming to a doorstep near you' (Oct. 28, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "88 Arkansas, Potrero Boosters appeal",
+        "where": "SocketSite, 'Boosters’ Appeal of Potrero Development Denied' (May 19, 2016)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
