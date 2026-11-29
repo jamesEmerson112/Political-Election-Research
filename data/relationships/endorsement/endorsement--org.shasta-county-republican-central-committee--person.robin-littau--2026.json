@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.shasta-county-republican-central-committee--person.robin-littau--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:robin-littau",
+  "endorser": "org:shasta-county-republican-central-committee",
+  "citations": [
+    {
+      "source": "src:shastagop-com-3c10390391",
+      "quote": "2026 November Election\nCandidate Endorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:shastagop-com-3c10390391",
+      "quote": "Robin Littau\n\nHeather Hadwick\n\nSteve Hilton",
+      "locator": "Candidate Endorsements list (first entries)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

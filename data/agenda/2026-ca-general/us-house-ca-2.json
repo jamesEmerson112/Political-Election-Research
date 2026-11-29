@@ -12,6 +12,44 @@
       "name": "Robin Littau"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-2|endorsements|person:robin-littau",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "names no endorsers in its text",
+          "where": "littauforcongress.com Endorsements page (/team-3, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "recorded: California Republican Party, Shasta County Republican Central Committee, Reform California",
+          "where": "cagop.org/endorsements, shastagop.com/2026-endorsements.html, reformcalifornia.org voter guide (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Sonoma County Republican Party: reported by Bay City News and listed by iVoterGuide, but no endorser announcement or candidate page found to cite",
+          "where": "sonomacountygop.org home (opened); /endorsements returns 404"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "California Rifle and Pistol Association PAC: listed by iVoterGuide only; no endorser announcement found",
+          "where": "crpa.org/crpa-pac/ (404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "web search \"Robin Littau\" endorsement: none found",
+          "where": "statewide and federal elected officials, statewide labor and business associations, newspaper editorial boards"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not opened: host returns 403",
+          "where": "ballotpedia.org"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
