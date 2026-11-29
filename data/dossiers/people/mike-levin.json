@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mike-levin",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "jennifer-moreno-va-medical-center-designation",
+        "kind": "legislation",
+        "bill": "us-117-hr-3665",
+        "date": "2022-03-14",
+        "summary": "Sponsored H.R. 3665, introduced June 1, 2021, designating the VA medical center in San Diego as the Jennifer Moreno Department of Veterans Affairs Medical Center; it became Public Law 117-98 on March 14, 2022. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 3665 (117th Congress): Jennifer Moreno Department of Veterans Affairs Medical Center designation",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-641f7b937d",
+            "quote": "<sponsors> <item> <bioguideId>L000593</bioguideId> <fullName>Rep. Levin, Mike [D-CA-49]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-641f7b937d",
+            "quote": "<introducedDate>2021-06-01</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-641f7b937d",
+            "quote": "This bill designates the medical center of the Department of Veterans Affairs (VA) in San Diego, California, as the Jennifer Moreno Department of Veterans Affairs Medical Center.",
+            "locator": "summaries, Public Law version (2022-03-14)"
+          },
+          {
+            "source": "src:govinfo-gov-641f7b937d",
+            "quote": "<actionDate>2022-03-14</actionDate> <text>Became Public Law No: 117-98.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "vet-center-eligibility-expansion-act",
+        "kind": "legislation",
+        "bill": "us-116-hr-1812",
+        "date": "2020-10-20",
+        "summary": "Co-sponsored, as an original cosponsor from March 18, 2019, H.R. 1812, sponsored by Rep. David P. Roe, which expands Vet Center readjustment counseling eligibility to certain Coast Guard, National Guard and Reserve members (CRS summary); it became Public Law 116-176 on October 20, 2020. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 1812 (116th Congress): Vet Center Eligibility Expansion Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-640cc1bc20",
+            "quote": "<sponsors> <item> <bioguideId>R000582</bioguideId> <fullName>Rep. Roe, David P. [R-TN-1]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-640cc1bc20",
+            "quote": "<fullName>Rep. Levin, Mike [D-CA-49]</fullName> <firstName>Mike</firstName> <lastName>Levin</lastName> <party>D</party> <state>CA</state> <district>49</district> <sponsorshipDate>2019-03-18</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-640cc1bc20",
+            "quote": "This bill expands eligibility for readjustment counseling and related mental health services through Vet Centers to certain members of the Coast Guard, National Guard, and Reserves.",
+            "locator": "summaries, Public Law version"
+          },
+          {
+            "source": "src:govinfo-gov-640cc1bc20",
+            "quote": "<actionDate>2020-10-20</actionDate> <text>Became Public Law No: 116-176.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "specially-adaptive-housing-improvement-act",
+        "kind": "legislation",
+        "bill": "us-116-hr-3504",
+        "date": "2020-08-08",
+        "summary": "Co-sponsored, as an original cosponsor from June 26, 2019, H.R. 3504, sponsored by Rep. Gus M. Bilirakis, which raises the cap on VA specially adapted housing grants per veteran from three to six and the number of Specially Adapted Housing grant approvals from 30 to 120 (CRS summary); it became Public Law 116-154 on August 8, 2020. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 3504 (116th Congress): Ryan Kules and Paul Benne Specially Adaptive Housing Improvement Act of 2019",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-fbd392c679",
+            "quote": "<sponsors> <item> <bioguideId>B001257</bioguideId> <fullName>Rep. Bilirakis, Gus M. [R-FL-12]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-fbd392c679",
+            "quote": "<fullName>Rep. Levin, Mike [D-CA-49]</fullName> <firstName>Mike</firstName> <lastName>Levin</lastName> <party>D</party> <state>CA</state> <district>49</district> <sponsorshipDate>2019-06-26</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-fbd392c679",
+            "quote": "The bill raises the cap on grants that may be issued per veteran from three to six and raises the number of applications that may be approved for the Specially Adapted Housing grant from 30 to 120.",
+            "locator": "summaries, Public Law version"
+          },
+          {
+            "source": "src:govinfo-gov-fbd392c679",
+            "quote": "<actionDate>2020-08-08</actionDate> <text>Became Public Law No: 116-154.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "tier-act-in-fy2026-ndaa",
+        "kind": "legislation",
+        "date": "2025-12-18",
+        "summary": "Levin's House office announced that his Transition Improvement by Estimating Risk (TIER) Act of 2025, which adds screening factors such as child care requirements and spousal employment to the Transition Assistance Program, was enacted as part of the FY2026 NDAA (S. 1071, Public Law 119-60, December 18, 2025). No measured outcome recorded as of 2026-11-29.",
+        "title": "TIER Act of 2025, enacted as part of the FY2026 National Defense Authorization Act",
+        "citations": [
+          {
+            "source": "src:levin-house-gov-55bdf4b144",
+            "quote": "Rep. Mike Levin (CA-49) announced that his bipartisan bill, the Transition Improvement by Estimating Risk (TIER) Act of 2025, was signed into law by President Trump as part of the 2026 National Defense Authorization Act (NDAA).",
+            "locator": "Press release, December 18, 2025, first paragraph"
+          },
+          {
+            "source": "src:levin-house-gov-55bdf4b144",
+            "quote": "By focusing especially on child care requirements, spousal employment, and familial obligations of each service member",
+            "locator": "Press release, third paragraph"
+          },
+          {
+            "source": "src:govinfo-gov-a2b87ec3b1",
+            "quote": "Public Law 119-60\n119th Congress",
+            "locator": "Heading, 139 STAT. 718"
+          },
+          {
+            "source": "src:govinfo-gov-a2b87ec3b1",
+            "quote": "<<NOTE: Dec. 18, \n                          2025 -  [S. 1071]>>",
+            "locator": "Enacting note, 139 STAT. 718"
+          }
+        ]
+      }
+    ]
+  }
+}
