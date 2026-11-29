@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:ricardo-cabrera",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Ricardo Cabrera background, record",
+        "where": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-us-congressional-races-explainer-districts-48-49-50-51-52 (KPBS candidate overview: owns and operates Grace Guard Security, a cybersecurity company; no public office or program record listed)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ricardo Cabrera",
+        "where": "https://timesofsandiego.com/wp-json/wp/v2/posts?search=Ricardo%20Cabrera&per_page=50 (Times of San Diego article search: 2026 results and voter-guide items describing him as a newcomer; no record of office or program)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ricardo Cabrera",
+        "where": "https://calmatters.org/wp-json/wp/v2/posts?search=Ricardo%20Cabrera&per_page=50 (CalMatters article search: no results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Cabrera (sponsor and cosponsor names)",
+        "where": "govinfo.gov BILLSTATUS bulk data, 117th-119th Congress House bills: none"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Cabrera",
+        "where": "Assembly Final History volumes 2001-02 to 2017-18 cached from clerk.assembly.ca.gov: no author named Cabrera"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign website",
+        "where": "https://www.cabreraforcongress2026.com/ (HTTP 404, a Wix \"Reconnect Your Domain\" page)"
+      }
+    ]
+  }
+}
