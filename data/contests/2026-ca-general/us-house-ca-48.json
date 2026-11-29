@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-48",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 48",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:marni-von-wilpert",
+      "ballot_designation": "Councilwoman/Health Advocate",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 48\nMarni von Wilpert Democratic\nCouncilwoman/Health Advocate",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 48"
+        },
+        {
+          "source": "src:clerk-house-gov-114ebab257",
+          "quote": "California (CA) – 48th, Republican",
+          "locator": "Member profile header: the current holder of California's 48th district seat is Darrell Issa, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:jim-desmond",
+      "ballot_designation": "San Diego County Supervisor",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jim Desmond Republican\nSan Diego County Supervisor",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 48"
+        },
+        {
+          "source": "src:clerk-house-gov-114ebab257",
+          "quote": "California (CA) – 48th, Republican",
+          "locator": "Member profile header: the current holder of California's 48th district seat is Darrell Issa, another person"
+        }
+      ]
+    }
+  ],
+  "district": 48,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
