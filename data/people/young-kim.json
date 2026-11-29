@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "young-kim",
+  "name": "Young Kim",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA39240",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "Q19662859",
+      "system": "wikidata"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.youngkimforcongress.com",
+    "official_site": "https://youngkim.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
