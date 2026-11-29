@@ -186,6 +186,52 @@
           "locator": "PDF page 13 (list page 12 of 41), United States Representative District 48; party preference printed after the name"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "about / biography (blocked: Cloudflare bot check, HTTP 403)",
+          "where": "supervisorjimdesmond.com and desmond.nationbuilder.com (supervisor office site)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jim Desmond District 5 (no city of residence given)",
+          "where": "sandiegocounty.gov Board of Supervisors roster and Board of Supervisors History pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "home city (no address given)",
+          "where": "Clerk of the House candidate financial disclosure report, filing 10075861 (2026-07-30)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate address city",
+          "where": "www.fec.gov candidate page H6CA49128; api.open.fec.gov (HTTP 429); docquery.fec.gov Form 2 (HTTP 403)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"has resided in North County for more than 35 years\" (region only, no city)",
+          "where": "KPBS / City News Service, 2025-01-16"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence (says only that his home is in the 48th District; no city)",
+          "where": "La Prensa San Diego, 2018-04-27 and 2026-03-08"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Jim Desmond\" \"of San Marcos\" OR \"San Marcos resident\" OR \"Escondido resident\" 2026 congress",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jim Desmond home Oceanside OR Valley Center OR Bonsall lives supervisor 48th district residence (only Wikipedia, a lead citing a paywalled 2022 Union-Tribune article)",
+          "where": "web search"
+        }
+      ]
     }
   },
   "ids": [
