@@ -39,6 +39,111 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 50th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 50th District for the 118th Congress on November 8, 2022; reelected\nto the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:clerk-house-gov-f533a37dca",
+              "quote": "California (CA) – 50th, Democrat",
+              "locator": "Member profile header for Scott H. Peters"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 52nd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected\nto the 52nd District for the 113th Congress on November 6, 2012; reelected to each succeeding\nCongress;",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:scottpeters-house-gov-8d7e9dde7c",
+              "quote": "First elected in 2012",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "President, San Diego City Council",
+          "end": "2008",
+          "jurisdiction": "San Diego",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, San Diego City Council, 2000–08 (president, 2006–08);",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:scottpeters-house-gov-8d7e9dde7c",
+              "quote": "Scott was elected to the San Diego City Council, where he later became the City’s first City Council President.",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, San Diego City Council",
+          "end": "2008",
+          "jurisdiction": "San Diego",
+          "start": "2000",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, San Diego City Council, 2000–08",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            }
+          ]
+        },
+        {
+          "office": "Chair, San Diego Port Commission",
+          "end": "2011",
+          "jurisdiction": "San Diego Unified Port District",
+          "start": "2011",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "commissioner, San Diego Port Commission, 2008–12 (chair, 2011);",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:scottpeters-house-gov-8d7e9dde7c",
+              "quote": "Scott later served as chairman of the San Diego Unified Port District",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Commissioner, San Diego Port Commission",
+          "end": "2012",
+          "jurisdiction": "San Diego Unified Port District",
+          "start": "2008",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "commissioner, San Diego Port Commission, 2008–12",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
