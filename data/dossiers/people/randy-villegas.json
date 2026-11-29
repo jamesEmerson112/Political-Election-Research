@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:randy-villegas",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Villegas",
+        "where": "FEC enforcement search (fec.gov/data/legal/search/enforcement)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villegas",
+        "where": "FEC enforcement search results for \"Villegas\": three MURs (7624, 7080, 1704) that name other people, none about Randy Villegas or his committee"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villegas controversy OR ethics complaint OR lawsuit OR fine",
+        "where": "Web search (news)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villegas CA-22 2026",
+        "where": "Web search (news): CalMatters, GV Wire, 23ABC/KERO, Roll Call, Washington Free Beacon, California Globe coverage of the CA-22 race"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response; statement",
+        "where": "Candidate's campaign site news and press releases"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villegas doctoral paper",
+        "where": "Washington Free Beacon, June 22, 2026, report on a 2020 academic paper he co-wrote: one publisher only; no second independent publisher or official record found, so it does not meet the sourcing rule"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villegas trustee",
+        "where": "Visalia Unified School District board records on BoardDocs (go.boarddocs.com/ca/vusd): the page returned no readable text"
+      }
+    ]
+  }
+}
