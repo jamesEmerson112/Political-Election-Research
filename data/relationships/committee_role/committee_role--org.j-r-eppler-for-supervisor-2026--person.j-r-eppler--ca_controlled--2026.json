@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.j-r-eppler-for-supervisor-2026--person.j-r-eppler--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-10",
+  "subject": "person:j-r-eppler",
+  "committee": "org:j-r-eppler-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"fppc_id\":\"1482707\",\"filer_name\":\"J.R. Eppler for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    },
+    {
+      "source": "src:data-sfgov-org-5704127eeb",
+      "quote": "\"candidate_name\":\"Eppler, J.R.\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
