@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.calvin-coolidge-institute--person.jon-kamerath--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jon-kamerath",
+  "endorser": "org:calvin-coolidge-institute",
+  "citations": [
+    {
+      "source": "src:jonkamerath-org-5c31422bda",
+      "quote": "“After careful consideration, we believe that Jon Kamerath is the best candidate to fulfill the duties as a U.S. Congressman.”",
+      "locator": "Endorsements, Calvin Coolidge Institute"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's Endorsements page because no announcement by the endorser naming him was found (web searches for the endorser's name with Kamerath; the endorser's own site was searched where noted)."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.stand-for-health-freedom--person.jon-kamerath--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jon-kamerath",
+  "endorser": "org:stand-for-health-freedom",
+  "citations": [
+    {
+      "source": "src:jonkamerath-org-5c31422bda",
+      "quote": "Jon's \"commitment to protecting medical freedom, informed consent, parental rights, religious liberty, privacy, and free speech reflects the very principles that define our nationwide movement of more than one million advocates, and growing.",
+      "locator": "Endorsements, Stand for Health Freedom"
+    },
+    {
+      "source": "src:jonkamerath-org-5c31422bda",
+      "quote": "This endorsement comes at a pivotal moment as America’s New Majority continues to rise, a clear sign that voters are ready for leaders who stand for freedom, accountability, and common sense.",
+      "locator": "Endorsements, Stand for Health Freedom"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's Endorsements page because no announcement by the endorser naming him was found (web searches for the endorser's name with Kamerath; the endorser's own site was searched where noted). Stand for Health Freedom's Nevada endorsement and voter-guide pages (standforhealthfreedom.com/stand/nevada/, /guides/nvvotes/) were read on 2026-11-29; after the election the voter guide shows only a results message and no candidate list."
+}

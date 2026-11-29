@@ -109,6 +109,42 @@
           "where": "FEC docquery candidate image index (https://docquery.fec.gov/cgi-bin/fecimg/?H4NV03241)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-3|endorsements|person:jon-kamerath",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Endorsements page",
+          "where": "campaign site www.jonkamerath.org/endorse (found through the site's pages sitemap): lists Stand for Health Freedom and Calvin Coolidge Institute (both recorded) and Janine Hansen, an individual (IAP state chair, not an elected official), with no other organizations or officials"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "campaign pages",
+          "where": "www.jonkamerath.org home, Biography (/bio) and Taxpayer Promise pages: no other endorsements named"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kamerath endorsement",
+          "where": "Stand for Health Freedom Nevada pages (standforhealthfreedom.com/stand/nevada/ and /guides/nvvotes/): post-election results message only, no candidate list"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Kamerath\" \"Stand for Health Freedom\" OR \"Calvin Coolidge Institute\"; \"Calvin Coolidge Institute\" endorsements 2026",
+          "where": "web search: no endorser announcement naming him, no other endorsers"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Independent American Party of Nevada",
+          "where": "www.iapn.org October 5, 2026 release (read in the 2026-11-28 pass): lists him among the party's own nominees, not an endorsement; same reading as for Russell Best (NV-4)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "RJ endorsements",
+          "where": "Las Vegas Review-Journal 2026 endorsements (cited copy src:reviewjournal-com-c4460777e8): endorsed Marty O'Donnell in this race; www.reviewjournal.com itself is blocked here (403)"
+        }
+      ]
     }
   ],
   "measures": [],
