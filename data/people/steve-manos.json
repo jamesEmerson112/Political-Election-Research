@@ -3,6 +3,18 @@
   "id": "steve-manos",
   "name": "Steve Manos",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Steve Manos Republican",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 39 (party preference)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA39145",
@@ -13,5 +25,5 @@
     "campaign_site": "https://www.manosforcongress.com"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
