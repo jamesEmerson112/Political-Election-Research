@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:george-whitesides",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Whitesides (100 most recent posts, 2025-11 to 2026-11)",
+        "where": "The Signal (signalscv.com) WordPress posts API search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gibbs Whitesides",
+        "where": "The Signal (signalscv.com) WordPress posts API search; the only criticism found was the editorial board's opinion (\"Our View | Accountability\", 2026-10-10) on his declining joint forums, a single publisher's opinion, not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Whitesides",
+        "where": "CalMatters (calmatters.org) WordPress posts API search (election and redistricting coverage; no controversy found)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Whitesides Hartwell; Whitesides Gibbs",
+        "where": "SCV News (scvnews.com) WordPress posts API: HTTP 403, could not be searched"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "press releases and statements",
+        "where": "whitesides.house.gov press releases (WordPress posts API, 129 posts) and georgewhitesides.com home page"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
