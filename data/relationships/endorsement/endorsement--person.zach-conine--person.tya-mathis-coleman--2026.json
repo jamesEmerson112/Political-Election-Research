@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.zach-conine--person.tya-mathis-coleman--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-02-11",
+  "endorsee": "person:tya-mathis-coleman",
+  "endorser": "person:zach-conine",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+      "quote": "Tya Mathis-Coleman, a long-time staffer at the state treasurer's office, launched her Democratic bid for the 2026 treasurer's race Wednesday morning with the endorsement of her boss, State Treasurer Zach Conine.",
+      "locator": "first paragraph"
+    },
+    {
+      "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+      "quote": "In an interview with The Nevada Independent, Conine, who is termed out and vying for attorney general in the 2026 election, said Mathis-Coleman has his full endorsement.",
+      "locator": "paragraph quoting Treasurer Zach Conine"
+    },
+    {
+      "source": "src:nevadacurrent-com-9c79cc85dd",
+      "quote": "Conine has publicly endorsed her, as have state Sens. Angie Taylor and Shelly Cruz-Crawford and Teamsters Nevada.",
+      "locator": "Tya Mathis-Coleman section"
+    },
+    {
+      "source": "src:thenevadaindependent-com-42dac61fbc",
+      "quote": "Zach Conine (incumbent)",
+      "locator": "Treasurer section, Tya Mathis-Coleman entry, ENDORSEMENTS list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Endorser is the sitting State Treasurer (statewide elected official); endorsement announced at her campaign launch."
+}
