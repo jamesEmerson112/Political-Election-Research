@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "santa-clarita-valley-signal",
+  "name": "Santa Clarita Valley Signal",
+  "aliases": [
+    "The Signal"
+  ],
+  "ids": [],
+  "jurisdiction": "local",
+  "links": {
+    "official_site": "https://signalscv.com/"
+  },
+  "org_type": "other",
+  "last_verified": "2026-11-29"
+}

@@ -12,6 +12,39 @@
       "name": "Jason Gibbs"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-27|endorsements|person:jason-gibbs",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "jasongibbsforcongress.com (home page has no endorsement list; /endorsements, /about and /issues return 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 27",
+          "where": "California Republican Party 2026 endorsements page (cagop.org/endorsements/): recorded"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jason Gibbs endorse; Gibbs congress",
+          "where": "The Signal (signalscv.com) WordPress posts API search: editorial board endorsement and former Rep. Mike Garcia (campaign launch report) recorded; no other statewide or federal officials, statewide labor or business groups or other organizations named"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Jason Gibbs\"",
+          "where": "CalMatters (calmatters.org) WordPress posts API search (no results)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Gibbs endorsements",
+          "where": "SCV News (scvnews.com) WordPress posts API: HTTP 403, could not be searched"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],

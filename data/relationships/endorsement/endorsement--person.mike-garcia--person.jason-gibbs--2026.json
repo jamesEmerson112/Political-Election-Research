@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.mike-garcia--person.jason-gibbs--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jason-gibbs",
+  "endorser": "person:mike-garcia",
+  "citations": [
+    {
+      "source": "src:signalscv-com-e716b005f4",
+      "quote": "Gibbs launches his campaign with the backing of former Rep. Mike Garcia, R-Santa Clarita, who represented the district from 2020 to 2025 and is endorsing Gibbs as the candidate who can win the seat back for hardworking Californians, the release said.",
+      "locator": "Article body"
+    },
+    {
+      "source": "src:signalscv-com-e716b005f4",
+      "quote": "“Jason Gibbs is the right candidate to take back this seat,” Garcia said in the release. “He knows the district, he knows how to lead, and he’ll never stop fighting for the people of this community. He has my full support.”",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Former U.S. Representative; the endorsement was announced in the Gibbs campaign's launch release, as reported by The Signal."
+}
