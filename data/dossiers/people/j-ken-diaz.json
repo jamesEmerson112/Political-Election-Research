@@ -72,5 +72,46 @@
         "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403; its 2026 voter guide candidate profiles could not be opened) and web.archive.org (timeout) not reachable from this session"
       }
     ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "accomplishments, programs, outcomes",
+        "where": "Clark County Treasurer official biography, clarkcountynv.gov (opened): lists payment options (image cash letter, web and kiosk), a property tax bill redesign, contract renegotiations, text and email reminders and duplicate-bill options across his years as Manager of Treasury Services (from 2016), Assistant Treasurer (from 2018) and Treasurer, with no date, official outcome or measure for any of them; not recorded. It also says he drafted 2025 legislation revising NRS 361 without naming the bill"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "county treasurer, NRS 361, 2025",
+        "where": "leg.state.nv.us 2025 Statutes of Nevada contents; NELIS S.B. 15 and A.B. 133 (83rd) overviews and hearing minutes (opened in the earlier pass): Diaz not listed as sponsor or witness"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "A.B. 133 (2025) enrolled bill",
+        "where": "leg.state.nv.us AB133_EN.pdf (opened): sponsors are Assemblymembers Gurr, DeLong, Gallant and Torres-Fossett; no county officer named"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Board of County Commissioners matters naming the County Treasurer, 2023-2026",
+        "where": "Clark County Legistar (webapi.legistar.com/v1/clark matters and event items, opened): routine special-assessment apportionments, trustee-property transfers, a WaFd Bank depository memorandum and a $16,500 FY2027 Treasurer technology expenditure report (File 26-1708, petitioner J. Ken Diaz, June 2, 2026 agenda); Legistar records no Board action on 26-1707 or 26-1708, so no outcome recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Clark County Treasurer text and email reminders launch",
+        "where": "web search: Treasurer's reminders sign-up page only, no dated announcement found"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record, results",
+        "where": "jkendiaz4office.com campaign home page (opened): restates the biography's list; Nevada Independent 2026-09-19 Clark County offices article (opened): reports he introduced online payments and continued a software upgrade, without dates or outcomes"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403) and web.archive.org (timeout) not reachable from this session"
+      }
+    ]
   }
 }
