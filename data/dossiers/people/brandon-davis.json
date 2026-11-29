@@ -37,6 +37,52 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "forensic-audits-of-government-spending",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "In the iVoterGuide questionnaire for the 2026 Assembly District 34 race, Davis named implementing forensic audits on spending among his priorities to eliminate government waste.",
+        "title": "Forensic audits of government spending",
+        "citations": [
+          {
+            "source": "src:ivoterguide-com-319c1c1078",
+            "quote": "Implement meaningful forensic audits on spending.",
+            "locator": "Questionnaire, Economy: answer to \"List your top 3-5 priorities to eliminate government waste.\" (candidate's answer, 2026 general election)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "priorities, proposals (recorded only items naming a specific program, instrument or mechanism; directional aims without one, \"Reduce bureaucracy\" and \"Streamline licensing\", left out; agree/disagree ratings are stances, not proposals)",
+        "where": "ivoterguide.com candidate 71807 questionnaire, 2026 general (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "issues, platform",
+        "where": "electbrandondavis.com (home, /about/, /meet-brandon/, /endorsements/ and news posts all serve only the post-election letter)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Brandon Davis",
+        "where": "reviewjournal.com 2026 voter guide, Assembly District 34 (Experience answer only; no proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Brandon Davis",
+        "where": "thenevadaindependent.com 2026 general and primary legislative guides (one-line biography)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brandon Davis\"; \"DOGE Nevada\"",
+        "where": "nevadacurrent.com and thenevadaindependent.com site searches (no 2026 platform coverage)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
