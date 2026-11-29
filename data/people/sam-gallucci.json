@@ -86,6 +86,67 @@
         }
       ]
     },
+    "career": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "organization": "Embrace! Church (Oxnard)",
+          "role": "Senior pastor",
+          "citations": [
+            {
+              "source": "src:nbcnews-com-d81a14dd09",
+              "quote": "Sam Gallucci, senior pastor at Embrace! Church in Oxnard, a coastal city northwest of Los Angeles, is also founder and CEO of The Kingdom Center, which provides emergency shelter and transitional living assistance for at-risk women and children, according to his campaign."
+            },
+            {
+              "source": "src:samgallucci-com-b480c24c4b",
+              "quote": "Led Embrace! Church. Provided help, hope, and spiritual guidance for people from all walks of life.",
+              "locator": "Meet Sam section, The Pastor"
+            }
+          ]
+        },
+        {
+          "organization": "The Kingdom Center",
+          "role": "Founder and CEO",
+          "citations": [
+            {
+              "source": "src:nbcnews-com-d81a14dd09",
+              "quote": "Sam Gallucci, senior pastor at Embrace! Church in Oxnard, a coastal city northwest of Los Angeles, is also founder and CEO of The Kingdom Center, which provides emergency shelter and transitional living assistance for at-risk women and children, according to his campaign."
+            },
+            {
+              "source": "src:patch-com-dabdb855f8",
+              "quote": "Founder of the Kingdom Centers- emergency shelters and transitional living center, created a new model for addressing Homelessness in local cities",
+              "locator": "2021 recall candidate questionnaire answers"
+            }
+          ]
+        },
+        {
+          "organization": "PeopleSoft",
+          "role": "Vice President and General Manager, CRM division",
+          "citations": [
+            {
+              "source": "src:kogo-iheart-com-59858f0841",
+              "quote": "He was the Vice President and General Manager of PeopleSoft’s CRM division and was part of its sale to Oracle for an outstanding 10.3 billion dollars."
+            },
+            {
+              "source": "src:kclu-org-649f6c11f3",
+              "quote": "He was a tech executive for software maker PeopleSoft."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "IBM role (states only 'Gallucci started in the tech space in 1981 with IBM'; no role given)",
+          "where": "nbcnews.com 2021 recall article"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "dates and employers of business career and ministry",
+          "where": "samgallucci.com, signalscv.com 2026 candidate bio, patch.com 2021 questionnaire"
+        }
+      ]
+    },
     "education": {
       "as_of": "2026-11-29",
       "items": [],
