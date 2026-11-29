@@ -1,6 +1,183 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kevin-kiley",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fec-complaint-about-solicitation-for-a-state-ballot-measure-committee-dismissed",
+        "date": "2024-04-02",
+        "resolution": {
+          "date": "2025-03-24",
+          "summary": "On March 24, 2025 the Commission voted 4-0 to dismiss the allegation against Kiley and his campaign committee and to close the file.",
+          "citations": [
+            {
+              "source": "src:fec-gov-0b6364509d",
+              "quote": "I, Vicktoria J. Allen, Deputy Secretary of the Federal Election Commission, do hereby certify that on March 24, 2025, the Commission decided by a vote of 4-0 to take the following actions in MUR 8236:",
+              "locator": "PDF page 1, certification"
+            },
+            {
+              "source": "src:fec-gov-0b6364509d",
+              "quote": "2. Dismiss the allegation that Kevin Kiley and Kevin Kiley for Congress and David Bauer in his official capacity as treasurer violated 52 U.S.C. § 30125(e)(1)(B) and 11 C.F.R. § 300.62 by soliciting federally impermissible funds in connection with a state election.",
+              "locator": "PDF page 1, item 2"
+            }
+          ]
+        },
+        "response": {
+          "date": "2024-04-26",
+          "summary": "The respondents, Kiley among them, filed separate responses denying the allegations, according to the FEC's Factual and Legal Analysis.",
+          "citations": [
+            {
+              "source": "src:fec-gov-c6c4ef22da",
+              "quote": "Respondents filed separate responses in this matter, all denying the allegations.",
+              "locator": "PDF page 3 (Factual and Legal Analysis page 2 of 10)"
+            },
+            {
+              "source": "src:fec-gov-1a308c5282",
+              "quote": "04/26/2024 Response from Representative Kevin Kiley",
+              "locator": "Documents list"
+            }
+          ]
+        },
+        "summary": "A complaint by Ann M. Ravel to the Federal Election Commission (MUR 8236), filed April 2, 2024 according to the FEC General Counsel's report, alleged that Kiley and his campaign committee solicited federally impermissible funds in connection with a state election for the ballot measure committee later named Yes on Prop 36. The FEC's analysis found no basis to conclude that Kiley financed that committee.",
+        "title": "FEC complaint about solicitation for a state ballot measure committee, dismissed",
+        "citations": [
+          {
+            "source": "src:fec-gov-1a308c5282",
+            "quote": "COMPLAINANT: Ravel, Ann M.",
+            "locator": "Case summary"
+          },
+          {
+            "source": "src:fec-gov-e38ff665ac",
+            "quote": "DATE COMPLAINT FILED: Apr. 2, 2024",
+            "locator": "PDF page 1, report header"
+          },
+          {
+            "source": "src:fec-gov-1a308c5282",
+            "quote": "2. Dismiss the allegation that Kevin Kiley and Kevin Kiley for Congress and David Bauer in his official capacity as treasurer violated 52 U.S.C. § 30125(e)(1)(B) and 11 C.F.R. § 300.62 by soliciting federally impermissible funds in connection with a state election.",
+            "locator": "Disposition"
+          },
+          {
+            "source": "src:fec-gov-c6c4ef22da",
+            "quote": "Finally, there is also no basis to conclude that Kiley financed CRHDAT.",
+            "locator": "PDF page 4 (Factual and Legal Analysis page 3 of 10)"
+          }
+        ]
+      },
+      {
+        "id": "fppc-campaign-finance-complaints-about-2021-and-2022-state-committees-closed-wit",
+        "date": "2024-09-03",
+        "resolution": {
+          "date": "2024-09-03",
+          "summary": "On September 3, 2024 the Enforcement Division wrote that it found insufficient evidence of violations and closed the matter without further action.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-c54a8b0625",
+              "quote": "After our investigation and review of the case, the Enforcement Division has found insufficient evidence of violations of the Act. Therefore, we are closing this matter without further action.",
+              "locator": "PDF page 1, closure letter"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "FPPC complaint response, statement",
+              "where": "Campaign site electkevinkiley.com (home, /news/, /media-resources/) and House office site kiley.house.gov (home page)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "The FPPC closure letter itself (it records no response from the respondents)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Kevin Kiley ethics complaint OR controversy OR criticized CalMatters",
+              "where": "Web search"
+            }
+          ]
+        },
+        "summary": "The California Fair Political Practices Commission's Enforcement Division reported receiving two sworn complaints alleging campaign finance violations by Kiley, his treasurer and the committees Kiley for Assembly 2022 and Kevin Kiley for Governor 2021 (FPPC No. 2022-00612).",
+        "title": "FPPC campaign finance complaints about 2021 and 2022 state committees, closed without action",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-c54a8b0625",
+            "quote": "This letter is in response to two sworn complaints alleging violations of the campaign finance provisions of the Act.",
+            "locator": "PDF page 1, closure letter"
+          },
+          {
+            "source": "src:fppc-ca-gov-c54a8b0625",
+            "quote": "No Action Closure Letter re: FPPC No. 2022-00612; Kevin Kiley, David Bauer, Kiley for Assembly 2022, Kevin Kiley for Governor 2021",
+            "locator": "PDF page 1, subject line"
+          }
+        ]
+      },
+      {
+        "id": "fppc-complaint-about-income-reporting-and-a-2022-assembly-committee-closed-witho",
+        "date": "2026-04-02",
+        "resolution": {
+          "date": "2026-04-02",
+          "summary": "On April 2, 2026 the Enforcement Division closed the matter with no further action, writing that there was insufficient evidence to support a finding of a violation.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-1786f39242",
+              "quote": "After concluding our investigation and review of the case, we are closing this matter with no further action as there is insufficient evidence to support a finding that there was a violation of the Act.",
+              "locator": "PDF page 1, closure letter"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "FPPC complaint response, statement",
+              "where": "Campaign site electkevinkiley.com (home, /news/, /media-resources/) and House office site kiley.house.gov (home page)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "The FPPC closure letter itself (it records no response from the respondents)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Kevin Kiley ethics complaint OR controversy OR criticized CalMatters",
+              "where": "Web search"
+            }
+          ]
+        },
+        "summary": "A sworn complaint to the California Fair Political Practices Commission (FPPC No. 2024-00383) alleged, according to the Enforcement Division, that Kiley did not accurately report income on Statements of Economic Interests and that the Kevin Kiley for Assembly 2022 committee did not accurately report financial activity.",
+        "title": "FPPC complaint about income reporting and a 2022 Assembly committee, closed without action",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-1786f39242",
+            "quote": "Specifically, it was alleged that Kevin Kiley failed to accurately report income on Statements of Economic Interests and that the committee failed to accurately report financial activity on campaign finance reports.",
+            "locator": "PDF page 1, closure letter"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Kiley",
+        "where": "FEC enforcement search (fec.gov/data/legal/search/enforcement, query \"Kevin Kiley\"): MUR 8236 is the matter naming him on the first results page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Kiley FPPC",
+        "where": "FPPC enforcement letters found by web search (fppc.ca.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kevin Kiley ethics complaint OR controversy OR criticized CalMatters",
+        "where": "Web search"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
