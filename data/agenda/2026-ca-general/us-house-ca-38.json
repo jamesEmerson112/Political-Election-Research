@@ -12,6 +12,34 @@
       "name": "Pedro Antonio Casas"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-38|legislation|person:pedro-antonio-casas",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "legislative office held, bills authored or votes cast (none stated; the biography lists military and psychology positions only)",
+          "where": "casasforcongress.com home, Meet Antonio, Priorities and District 38 pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "elected or appointed public office (none found)",
+          "where": "person record offices_held search (casasforcongress.com, fec.gov candidate H4CA31212 listed as Challenger)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Casas (no matches)",
+          "where": "clerk.assembly.ca.gov Assembly Final History volumes 2001-02 through 2021-22 (cached PDFs; they list Assembly and Senate bills and authors)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not searched: hosts blocked (403) from the research environment",
+          "where": "congress.gov, bioguide.congress.gov, leginfo.legislature.ca.gov"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
