@@ -120,6 +120,21 @@
           "locator": "Member profile header"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Sherman Oaks",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-3b272cb848",
+          "quote": "Hometown: Sherman Oaks",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "BRAD SHERMAN, Democrat, of Sherman Oaks, CA;",
+          "locator": "California, Representatives, Thirty-second District, page 32 (PDF page 43)"
+        }
+      ]
     }
   },
   "ids": [],
