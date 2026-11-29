@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:gage-c-beck",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "bio: \"I'm running for Nevada State Assembly District 13 for privacy accountability and lower spending.\" General aims, no specific proposal",
+        "where": "Instagram @gage4nv (campaign profile, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Beck listed by name and party only",
+        "where": "Las Vegas Sun, 2026-10-14 endorsements for the Nevada Legislature (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Gage C. Beck: name and party only, no questionnaire answers",
+        "where": "Las Vegas Review-Journal 2026 voter guide (cached copy read 2026-11-09; host now blocked)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no article reporting his proposals found among the results",
+        "where": "Nevada Current site search and The Nevada Independent article search (\"Gage Beck\")"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
