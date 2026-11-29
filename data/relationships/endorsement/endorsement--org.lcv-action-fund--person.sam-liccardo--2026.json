@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.lcv-action-fund--person.sam-liccardo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sam-liccardo",
+  "endorser": "org:lcv-action-fund",
+  "citations": [
+    {
+      "source": "src:lcv-org-b8f5b5462b",
+      "quote": "Endorsed by\nLCV Action Fund\nSam Liccardo\nCA-16\nU.S. House\nDemocrat\nIncumbent\n2026: General",
+      "locator": "2025-2026 Endorsements list, U.S. House"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
