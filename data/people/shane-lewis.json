@@ -65,6 +65,67 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "born, birthplace, hometown, grew up, age",
+          "where": "Campaign site Meet Shane Lewis page (shanelewisforcongress.com/meet-shane-lewis)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, biography",
+          "where": "Campaign site home page (shanelewisforcongress.com)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate details",
+          "where": "FEC candidate page H6CA18172 (fec.gov) and Statement of Candidacy data (api.open.fec.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Shane Lewis",
+          "where": "California SOS certified list of candidates, 2026 general (elections.cdn.sos.ca.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, age, background",
+          "where": "BenitoLink 2026 primary Q&A, 18th District (benitolink.com): gives age 54 and 30 years in Santa Clara County, no birth date or place"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography",
+          "where": "iVoterGuide profile, CA-18 2026 general (ivoterguide.com/candidate/90412)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Shane Lewis background",
+          "where": "ABC30 (KFSN) CA-18 race story (abc30.com)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Shane Lewis background",
+          "where": "WTOP / AP primary result story (wtop.com)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Shane Lewis Republican Congress CA-18 2026 Marine engineer",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Shane Lewis\" Lofgren challenger Republican born raised Liberty University",
+          "where": "Web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Shane Lewis",
+          "where": "ballotpedia.org (Ballotpedia profile and Candidate Connection survey): blocked, HTTP 403 from this environment"
+        }
+      ]
+    },
     "career": {
       "as_of": "2026-11-29",
       "items": [
