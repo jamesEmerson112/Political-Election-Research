@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.americas-credit-unions-pac--org.susie-lee-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:americas-credit-unions-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:susie-lee-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-79b9705d29",
+      "locator": "FEC-2048304 Schedule A, line 11c, transaction 6710301 (2026-03-31, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

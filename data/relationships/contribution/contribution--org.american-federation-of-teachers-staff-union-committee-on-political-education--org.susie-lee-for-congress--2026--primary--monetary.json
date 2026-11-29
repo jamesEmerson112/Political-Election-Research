@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-federation-of-teachers-staff-union-committee-on-political-education--org.susie-lee-for-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-federation-of-teachers-staff-union-committee-on-political-education",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:susie-lee-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-054f489a60",
+      "locator": "FEC-1932909 Schedule A, line 11c, transaction 5388323 (2025-03-27, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

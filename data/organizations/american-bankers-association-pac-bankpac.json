@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-bankers-association-pac-bankpac",
+  "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+  "aliases": [
+    "AMERICAN BANKERS ASSOCIATION"
+  ],
+  "ids": [
+    {
+      "id": "C00004275",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

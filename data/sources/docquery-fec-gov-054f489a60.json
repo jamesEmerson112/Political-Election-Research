@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-054f489a60",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00655613",
+    "filing_id": "FEC-1932909",
+    "form": "F3A",
+    "period": {
+      "end": "2025-03-31",
+      "start": "2025-01-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-01-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, April Quarterly 2025 report, amendment 1, Susie Lee for Congress (FEC-1932909), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1932909.fec"
+}

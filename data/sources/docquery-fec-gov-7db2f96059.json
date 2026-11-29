@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-7db2f96059",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00655613",
+    "filing_id": "FEC-1996284",
+    "form": "F3N",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-05-21"
+    },
+    "system": "fec"
+  },
+  "published": "2026-07-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, July Quarterly 2026 report, original, Susie Lee for Congress (FEC-1996284), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1996284.fec"
+}

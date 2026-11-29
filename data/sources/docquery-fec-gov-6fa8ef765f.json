@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-6fa8ef765f",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00655613",
+    "filing_id": "FEC-2048299",
+    "form": "F3A",
+    "period": {
+      "end": "2025-12-31",
+      "start": "2025-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-11-17",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Year-End 2025 report, amendment 2, Susie Lee for Congress (FEC-2048299), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2048299.fec"
+}

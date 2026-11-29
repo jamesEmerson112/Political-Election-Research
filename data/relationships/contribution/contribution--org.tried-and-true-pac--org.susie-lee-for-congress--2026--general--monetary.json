@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.tried-and-true-pac--org.susie-lee-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:tried-and-true-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 750000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:susie-lee-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-a88ea83824",
+      "locator": "FEC-2048322 Schedule A, line 11c, transaction 8498725 (2026-09-17, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-a88ea83824",
+      "locator": "FEC-2048322 Schedule A, line 11c, transaction 8614148 (2026-09-22, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-548a37d534",
+      "locator": "FEC-2039038 Schedule A, line 11c, transaction 9149758 (2026-10-13, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

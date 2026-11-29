@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-institute-of-certified-public-accountants-political-action-committee",
+  "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00077321",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

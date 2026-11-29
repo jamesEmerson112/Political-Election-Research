@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.across-the-aisle-pac--org.susie-lee-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "conduit": "org:actblue",
+  "cycle": 2026,
+  "donor": "org:across-the-aisle-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:susie-lee-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-054f489a60",
+      "locator": "FEC-1932909 Schedule A, line 11c, transaction 5389152 (2025-03-30, $500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-47b5d41ea8",
+      "locator": "FEC-1978699 Schedule A, line 11c, transaction 5455647 (2025-06-25, $1,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-55b5fbac07",
+      "locator": "FEC-1932924 Schedule A, line 11c, transaction 5648715 (2025-09-23, $1,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-6fa8ef765f",
+      "locator": "FEC-2048299 Schedule A, line 11c, transaction 5925170 (2025-12-18, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
