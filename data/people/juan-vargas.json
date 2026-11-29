@@ -53,6 +53,26 @@
           "locator": "PDF page 14 (list page 13 of 41), United States Representative District 52 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "San Diego",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "JUAN VARGAS, Democrat, of San Diego, CA;",
+          "locator": "PDF page 50 (directory page 39), California, Fifty-second District, Juan Vargas biography"
+        },
+        {
+          "source": "src:vargas-house-gov-9eca05d58a",
+          "quote": "Juan lives in San Diego with his wife Adrienne",
+          "locator": "About Juan page, last paragraph"
+        },
+        {
+          "source": "src:clerk-house-gov-7db7bc9811",
+          "quote": "Hometown: San Diego",
+          "locator": "Member profile header for Juan Vargas"
+        }
+      ]
     }
   },
   "ids": [
