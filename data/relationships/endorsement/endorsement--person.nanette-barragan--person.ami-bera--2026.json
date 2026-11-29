@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.nanette-barragan--person.ami-bera--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ami-bera",
+  "endorser": "person:nanette-barragan",
+  "citations": [
+    {
+      "source": "src:beraforcongress-com-050c8cd595",
+      "quote": "Rep. Nanette Barragán, California's 44th Congressional District",
+      "locator": "Leaders & Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
