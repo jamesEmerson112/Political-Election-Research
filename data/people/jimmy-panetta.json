@@ -24,6 +24,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "United States Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jimmy Panetta Democratic United States Representative",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 19 (ballot designation: the candidate's self-description)"
+        },
+        {
+          "source": "src:clerk-house-gov-ef7b93ee12",
+          "quote": "California (CA) – 19th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:panetta-house-gov-45c478bfdb",
+          "quote": "United States Representative Jimmy Panetta proudly serves California’s 19th Congressional District in the U.S. House of Representatives.",
+          "locator": "About page, first paragraph"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
