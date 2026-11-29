@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.irene-bustamante-adams--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-01",
+  "endorsee": "person:irene-bustamante-adams",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "The following recommendations were approved by the delegates at the 2026 Committee on Political Education (COPE) Conference on Friday, May 1, 2026.",
+      "locator": "page 1"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "Regarding local and municipal endorsements, all Central Labor Council endorsements are automatically recognized by the Nevada State AFL-CIO; no further action is required by the state federation.",
+      "locator": "page 1"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "District F: Irene Bustamante Adams",
+      "locator": "page 2, Southern Nevada Central Labor Council, 2026 Primary Endorsement Recommendations to State COPE, CCSD Board Trustee"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Primary endorsement: recommended by the Southern Nevada Central Labor Council and, per the document, automatically recognized by the Nevada State AFL-CIO."
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.vegas-chamber--person.irene-bustamante-adams--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-21",
+  "endorsee": "person:irene-bustamante-adams",
+  "endorser": "org:vegas-chamber",
+  "citations": [
+    {
+      "source": "src:vegaschamber-com-be1c274fea",
+      "quote": "Today, the Vegas Chamber announced its endorsements for the General Election taking place on November 3, 2026."
+    },
+    {
+      "source": "src:vegaschamber-com-be1c274fea",
+      "quote": "District F: Irene Bustamante Adams",
+      "locator": "Clark County Board of School Trustees (non-partisan)"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
