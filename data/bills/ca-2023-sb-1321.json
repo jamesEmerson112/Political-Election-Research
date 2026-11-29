@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1321",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-22",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-ac705f3ac0",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-ac705f3ac0",
+        "quote": "SB 1321 by Senator Aisha Wahab (D-Silicon Valley) – Employment Training Panel: employment training program: projects and proposals."
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Employment Training Panel: employment training program: projects and proposals",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-ac705f3ac0",
+        "quote": "SB 1321 by Senator Aisha Wahab (D-Silicon Valley) – Employment Training Panel: employment training program: projects and proposals."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

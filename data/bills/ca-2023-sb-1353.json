@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1353",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-07-18",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-a3ebd78ae9",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-a3ebd78ae9",
+        "quote": "SB 1353 by Senator Aisha Wahab (D-Silicon Valley) – Youth Bill of Rights."
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Youth Bill of Rights",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-a3ebd78ae9",
+        "quote": "SB 1353 by Senator Aisha Wahab (D-Silicon Valley) – Youth Bill of Rights."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

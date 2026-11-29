@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-463",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-10",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-69e084e157",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-69e084e157",
+        "quote": "SB 463 by Senator Aisha Wahab (D-Hayward) – Dependent children."
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Dependent children",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-69e084e157",
+        "quote": "SB 463 by Senator Aisha Wahab (D-Hayward) – Dependent children."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

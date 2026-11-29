@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2025-sb-1302",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-09-20",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-850256ac91",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-850256ac91",
+        "quote": "SB 1302 by Senator Dr. Aisha Wahab (D-Silicon Valley) — Nursing."
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Nursing",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-850256ac91",
+        "quote": "SB 1302 by Senator Dr. Aisha Wahab (D-Silicon Valley) — Nursing."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

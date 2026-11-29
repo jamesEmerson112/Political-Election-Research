@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.aisha-wahab--ca-2023-sb-1357--authored--undated",
+  "type": "legislative_action",
+  "person": "person:aisha-wahab",
+  "action": "authored",
+  "bill": "ca-2023-sb-1357",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-0915119b5b",
+      "quote": "SB 1357 by Senator Aisha Wahab (D-Silicon Valley) – Housing Authority of the County of Alameda.",
+      "locator": "list of bills signed"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Governor's office lists SB 1357 \"by Senator Aisha Wahab\" among the bills signed on 2024-09-27."
+}

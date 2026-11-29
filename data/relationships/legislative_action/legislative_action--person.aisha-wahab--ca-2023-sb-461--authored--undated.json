@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.aisha-wahab--ca-2023-sb-461--authored--undated",
+  "type": "legislative_action",
+  "person": "person:aisha-wahab",
+  "action": "authored",
+  "bill": "ca-2023-sb-461",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-928c6511b6",
+      "quote": "SB 461 by Senator Aisha Wahab (D-Hayward) – Days and hours of work: religious or cultural observance.",
+      "locator": "list of bills signed"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Governor's office lists SB 461 \"by Senator Aisha Wahab\" among the bills signed on 2023-10-07."
+}

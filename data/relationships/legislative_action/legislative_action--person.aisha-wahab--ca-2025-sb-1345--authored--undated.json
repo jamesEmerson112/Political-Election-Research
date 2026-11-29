@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.aisha-wahab--ca-2025-sb-1345--authored--undated",
+  "type": "legislative_action",
+  "person": "person:aisha-wahab",
+  "action": "authored",
+  "bill": "ca-2025-sb-1345",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-850256ac91",
+      "quote": "SB 1345 by Senator Dr. Aisha Wahab (D-Silicon Valley) — Foster children: rights of foster youth.",
+      "locator": "list of bills signed"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Governor's office lists SB 1345 \"by Senator Aisha Wahab\" among the bills signed on 2026-09-20."
+}

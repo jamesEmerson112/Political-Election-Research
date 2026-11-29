@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1357",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-27",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "SB 1357 by Senator Aisha Wahab (D-Silicon Valley) – Housing Authority of the County of Alameda."
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Housing Authority of the County of Alameda",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "SB 1357 by Senator Aisha Wahab (D-Silicon Valley) – Housing Authority of the County of Alameda."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1320",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-07-15",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "SB 1320 by Senator Aisha Wahab (D-Silicon Valley) – Mental health and substance use disorder treatment."
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Mental health and substance use disorder treatment",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-7a1fcbe6ee",
+        "quote": "SB 1320 by Senator Aisha Wahab (D-Silicon Valley) – Mental health and substance use disorder treatment."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.aisha-wahab--ca-2023-sb-464--authored--undated",
+  "type": "legislative_action",
+  "person": "person:aisha-wahab",
+  "action": "authored",
+  "bill": "ca-2023-sb-464",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-69e084e157",
+      "quote": "SB 464 by Senator Aisha Wahab (D-Hayward) – Criminal law: rights of victims and witnesses of crimes.",
+      "locator": "list of bills signed"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Governor's office lists SB 464 \"by Senator Aisha Wahab\" among the bills signed on 2023-10-10."
+}

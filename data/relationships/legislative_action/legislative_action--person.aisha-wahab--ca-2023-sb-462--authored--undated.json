@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.aisha-wahab--ca-2023-sb-462--authored--undated",
+  "type": "legislative_action",
+  "person": "person:aisha-wahab",
+  "action": "authored",
+  "bill": "ca-2023-sb-462",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-69dc0ae3b1",
+      "quote": "SB 462 by Senator Aisha Wahab (D-Hayward) – General assistance.",
+      "locator": "list of bills signed"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The Governor's office lists SB 462 \"by Senator Aisha Wahab\" among the bills signed on 2023-07-21."
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-461",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-07",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 461 by Senator Aisha Wahab (D-Hayward) – Days and hours of work: religious or cultural observance."
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "title": {
+    "value": "Days and hours of work: religious or cultural observance",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 461 by Senator Aisha Wahab (D-Hayward) – Days and hours of work: religious or cultural observance."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

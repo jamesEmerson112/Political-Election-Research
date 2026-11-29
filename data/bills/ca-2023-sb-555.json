@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-555",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-07",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 555 by Senator Aisha Wahab (D-Hayward) – Stable Affordable Housing Act of 2023."
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Stable Affordable Housing Act of 2023",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 555 by Senator Aisha Wahab (D-Hayward) – Stable Affordable Housing Act of 2023."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

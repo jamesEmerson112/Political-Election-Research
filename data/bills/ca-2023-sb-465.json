@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-465",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-07",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 465 by Senator Aisha Wahab (D-Hayward) – Refugees."
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Refugees",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 465 by Senator Aisha Wahab (D-Hayward) – Refugees."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

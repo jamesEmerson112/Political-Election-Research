@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2025-sb-1311",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-09-14",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-b700e3e739",
+        "quote": "Governor Gavin Newsom today announced that he has signed the following bills:"
+      },
+      {
+        "source": "src:gov-ca-gov-b700e3e739",
+        "quote": "SB 1311 by Senator Aisha Wahab (D-Hayward) — Licensed professions."
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Licensed professions",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-b700e3e739",
+        "quote": "SB 1311 by Senator Aisha Wahab (D-Hayward) — Licensed professions."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
