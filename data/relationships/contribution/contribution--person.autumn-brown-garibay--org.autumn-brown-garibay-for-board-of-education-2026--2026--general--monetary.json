@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.autumn-brown-garibay--org.autumn-brown-garibay-for-board-of-education-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:autumn-brown-garibay",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 15000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:autumn-brown-garibay-for-board-of-education-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-9efc237056",
+      "locator": "Form 460 Schedule A: transaction INC62 (2026-06-30, $150.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Contribution by the candidate to the candidate's own committee; the filing's row names AUTUMN BROWN GARIBAY (SENIOR CUSTOMER SUCCESS MANAGER, SPROUT SOCIAL, INC.)."
+}

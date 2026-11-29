@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-f8a0a4e35a",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1491849",
+    "filing_id": "217861523",
+    "form": "460",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-10-18"
+    },
+    "system": "other"
+  },
+  "published": "2026-10-30",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Autumn Brown Garibay for Board of Education 2026, 2026-10-18 to 2026-10-28 (FiledOriginal, filing 217861523)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217861523&$limit=1000",
+  "notes": "Itemized transactions of this campaign statement as published by the San Francisco Ethics Commission on DataSF; filer_nid 216837806."
+}
