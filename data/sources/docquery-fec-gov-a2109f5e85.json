@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-a2109f5e85",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00913087",
+    "filing_id": "FEC-2035120",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-21",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, PRE-GENERAL 2026 report, original, BATTLEGROUND ALLIANCE PAC (FEC-2035120), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2035120.fec"
+}

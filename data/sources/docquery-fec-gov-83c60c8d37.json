@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-83c60c8d37",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00489799",
+    "filing_id": "FEC-2016197",
+    "form": "F3XA",
+    "period": {
+      "end": "2026-07-31",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, AUGUST MONTHLY 2026 report, amendment 1, PLANNED PARENTHOOD VOTES (FEC-2016197), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2016197.fec"
+}

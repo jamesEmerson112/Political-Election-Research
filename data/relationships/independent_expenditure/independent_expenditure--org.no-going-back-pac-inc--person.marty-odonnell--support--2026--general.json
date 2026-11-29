@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.no-going-back-pac-inc--person.marty-odonnell--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 8155699,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-09-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:no-going-back-pac-inc",
+  "target": "person:marty-odonnell",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-e1c715697c",
+      "locator": "FEC-2033797 Schedule E (line 24), transaction SE.1181515.2 (disseminated 2026-09-17, $30,719.07)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e1c715697c",
+      "locator": "FEC-2033797 Schedule E (line 24), transaction SE.1184856.1 (disseminated 2026-09-28, $50,837.92)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

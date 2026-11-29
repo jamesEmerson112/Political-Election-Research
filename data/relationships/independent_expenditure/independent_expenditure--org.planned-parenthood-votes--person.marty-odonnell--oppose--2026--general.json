@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.planned-parenthood-votes--person.marty-odonnell--oppose--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 1350922,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "oppose",
+  "spender": "org:planned-parenthood-votes",
+  "target": "person:marty-odonnell",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-83c60c8d37",
+      "locator": "FEC-2016197 Schedule E (line 24), transaction 500761466 (disseminated 2026-07-05, $103.35)"
+    },
+    {
+      "source": "src:docquery-fec-gov-83c60c8d37",
+      "locator": "FEC-2016197 Schedule E (line 24), transaction 500761467 (disseminated 2026-07-19, $174.23)"
+    },
+    {
+      "source": "src:docquery-fec-gov-58199fde73",
+      "locator": "FEC-2031425 Schedule E (line 24), transaction 500761468 (disseminated 2026-08-02, $103.35)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500772293 (disseminated 2026-08-12, $12,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-58199fde73",
+      "locator": "FEC-2031425 Schedule E (line 24), transaction 500761910 (disseminated 2026-08-16, $103.35)"
+    },
+    {
+      "source": "src:docquery-fec-gov-58199fde73",
+      "locator": "FEC-2031425 Schedule E (line 24), transaction 500763703 (disseminated 2026-08-30, $166.50)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500766653 (disseminated 2026-09-06, $56.72)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500766654 (disseminated 2026-09-13, $11.99)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ec076a9934",
+      "locator": "FEC-2033567 Schedule E (line 24), transaction 500772314 (disseminated 2026-09-30, $75.99)"
+    },
+    {
+      "source": "src:docquery-fec-gov-69580b12e1",
+      "locator": "FEC-2039976 Schedule E (line 24), transaction 500773719 (disseminated 2026-10-11, $213.74)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line. The spender's lines give no candidate id; they name the candidate, House, NV district 03."
+}

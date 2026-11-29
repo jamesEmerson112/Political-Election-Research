@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.american-majority-action-pac--person.marty-odonnell--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 26531579,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:american-majority-action-pac",
+  "target": "person:marty-odonnell",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "FEC-2022465 Schedule E (line 24), transaction 0DA78383BC71EFF706B6 (disseminated 2026-09-15, $174.66)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "FEC-2022465 Schedule E (line 24), transaction 8AD785A3FA7CCAA09B98 (disseminated 2026-09-15, $2,821.03)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "FEC-2022465 Schedule E (line 24), transaction DAAFA20996A87B9A0E81 (disseminated 2026-09-15, $489.25)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "FEC-2022465 Schedule E (line 24), transaction AD2FBD644699E7D09F63 (disseminated 2026-09-17, $221.49)"
+    },
+    {
+      "source": "src:docquery-fec-gov-c24e776625",
+      "locator": "FEC-2022465 Schedule E (line 24), transaction E77387D9450AD013A48D (disseminated 2026-09-17, $1,807.49)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction 0D248BA59DC7A9C63A5E (disseminated 2026-10-12, $17.94)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction 1DE498509A9EB9A18555 (disseminated 2026-10-12, $77,450.98)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction B84FB06B981CDED60123 (disseminated 2026-10-12, $6,138.67)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction 2DE695EA79ACD735E2DB (disseminated 2026-10-13, $134,750.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction E9B08FF9EC6801D9B35D (disseminated 2026-10-13, $40,219.50)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0996f9f53d",
+      "locator": "FEC-2034944 Schedule E (line 24), transaction FD06B317B245FA86060A (disseminated 2026-10-13, $1,224.78)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}

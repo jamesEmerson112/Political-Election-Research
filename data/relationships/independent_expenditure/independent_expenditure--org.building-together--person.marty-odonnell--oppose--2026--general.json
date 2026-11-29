@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.building-together--person.marty-odonnell--oppose--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 48538,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-07-01"
+    }
+  },
+  "side": "oppose",
+  "spender": "org:building-together",
+  "target": "person:marty-odonnell",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-bfccee32fc",
+      "locator": "FEC-2027606 Schedule E (line 24), transaction 500034232 (disseminated 2026-09-08, $392.98)"
+    },
+    {
+      "source": "src:docquery-fec-gov-672ca9d944",
+      "locator": "FEC-2039406 Schedule E (line 24), transaction 500038220 (disseminated 2026-10-08, $92.40)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14. Memo entries (disseminated, not yet paid) are left out; the payment is reported later as a non-memo line."
+}
