@@ -26,6 +26,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:lieu-house-gov-654afa063e",
+          "quote": "Ted W. Lieu represents California's 36th Congressional District in the United States House of Representatives.",
+          "locator": "Meet Ted, first paragraph"
+        },
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ted W. Lieu Democratic\nUnited States Representative, 36th District",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 36: the candidate's ballot designation (self-description)"
+        },
+        {
+          "source": "src:clerk-house-gov-275c1a799f",
+          "quote": "California (CA) – 36th, Democrat",
+          "locator": "Member profile header for Ted Lieu"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
