@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:tessa-lynn-hodge",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "track record, offices held",
+        "where": "https://www.tessaforca.com/about (campaign biography: social work and county policy work; no enacted legislation, program or budget she is credited with by an official record)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record, accomplishments",
+        "where": "https://uploads.rov.sbcounty.gov/ROV/Elections/2026/1103/VIG.pdf (San Bernardino County Voter Information Guide, November 3, 2026, candidate statement, PDF page 26)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record, accomplishments",
+        "where": "https://uploads.rov.sbcounty.gov/ROV/Elections/2026/0602/VIG.pdf (San Bernardino County Voter Information Guide, June 2, 2026, candidate statement, PDF page 14)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record, accomplishments",
+        "where": "https://www.avdailynews.com/single-post/tessa-lynn-hodge-congressional-candidate-in-ca-23 (news profile)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Hodge",
+        "where": "https://clerk.house.gov/xml/lists/MemberData.xml and Assembly Weekly History final editions 2007-08 to 2019-20 (clerk.assembly.ca.gov): no legislative service"
+      }
+    ]
+  }
+}
