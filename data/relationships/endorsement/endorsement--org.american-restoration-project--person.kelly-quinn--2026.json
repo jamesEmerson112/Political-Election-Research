@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.american-restoration-project--person.kelly-quinn--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kelly-quinn",
+  "endorser": "org:american-restoration-project",
+  "citations": [
+    {
+      "source": "src:quinnfornv-com-5d02643640",
+      "quote": "American Restoration Project Endorses",
+      "locator": "Endorsements page"
+    },
+    {
+      "source": "src:quinnfornv-com-5d02643640",
+      "quote": "The American Restoration Project is proud to stand behind him.",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Listed on the candidate's campaign endorsements page as read on 2026-11-28 (cached 2026-11-09); the page gives no date for this endorsement."
+}

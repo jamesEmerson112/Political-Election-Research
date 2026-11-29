@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-right-to-life--person.kelly-quinn--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kelly-quinn",
+  "endorser": "org:nevada-right-to-life",
+  "citations": [
+    {
+      "source": "src:quinnfornv-com-5d02643640",
+      "quote": "On behalf of Nevada Right to Life",
+      "locator": "Endorsements page"
+    },
+    {
+      "source": "src:quinnfornv-com-5d02643640",
+      "quote": "Nevada Right to Life is proud to support your campaign",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Listed on the candidate's campaign endorsements page as read on 2026-11-28 (cached 2026-11-09); the page gives no date for this endorsement."
+}
