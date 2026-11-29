@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-8880",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-06-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36b8b2aec1",
+        "quote": "<actionDate>2026-06-23</actionDate> <actionTime>15:37:44</actionTime> <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4146-4147)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-36b8b2aec1",
+        "quote": "<latestAction> <actionDate>2026-06-24</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "tech",
+  "summary": {
+    "value": "To require the Comptroller General to evaluate Federal cybersecurity assistance to small business concerns, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36b8b2aec1",
+        "quote": "<title>To require the Comptroller General to evaluate Federal cybersecurity assistance to small business concerns, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Small Business Cybersecurity Assistance Evaluation Act of 2026",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-36b8b2aec1",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Small Business Cybersecurity Assistance Evaluation Act of 2026</title>",
+        "locator": "titles (Display Title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

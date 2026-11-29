@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.lateefah-simon--us-119-hr-825--cosponsored--2025-01-28",
+  "type": "legislative_action",
+  "person": "person:lateefah-simon",
+  "action": "cosponsored",
+  "bill": "us-119-hr-825",
+  "cycle": 2026,
+  "date": "2025-01-28",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f3a50dc80b",
+      "quote": "<fullName>Rep. Simon, Lateefah [D-CA-12]</fullName> <firstName>Lateefah</firstName> <lastName>Simon</lastName> <party>D</party> <state>CA</state> <district>12</district> <sponsorshipDate>2025-01-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f3a50dc80b",
+      "quote": "<sponsors> <item> <bioguideId>W000816</bioguideId> <fullName>Rep. Williams, Roger [R-TX-25]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:simon-house-gov-f27961d5c6",
+      "quote": "Congresswoman Lateefah Simon’s (D-CA-12) first bill, “The Assisting Small Businesses Not Fraudsters Act,” passed the House of Representatives by a unanimous vote.",
+      "locator": "first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The official bill status lists Rep. Williams, Roger [R-TX-25] as sponsor and Simon as an original cosponsor (from 2025-01-28); Simon's office press release calls it her bill."
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1634",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-06-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fee1fa4f1d",
+        "quote": "<actionDate>2025-06-03</actionDate> <actionTime>16:14:15</actionTime> <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2399)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-fee1fa4f1d",
+        "quote": "<latestAction> <actionDate>2025-06-04</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To provide for a memorandum of understanding between the Small Business Administration and the National Council on Disability to increase employment opportunities for individuals with disabilities, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fee1fa4f1d",
+        "quote": "<title>To provide for a memorandum of understanding between the Small Business Administration and the National Council on Disability to increase employment opportunities for individuals with disabilities, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "ThinkDIFFERENTLY About Disability Employment Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-fee1fa4f1d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>ThinkDIFFERENTLY About Disability Employment Act</title>",
+        "locator": "titles (Display Title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

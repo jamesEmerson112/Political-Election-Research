@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5763",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-01-26",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-51698d2a94",
+        "quote": "<actionDate>2026-01-20</actionDate> <actionTime>18:54:48</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 383 - 8 (Roll no. 32). (text: CR H930)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-51698d2a94",
+        "quote": "<latestAction> <actionDate>2026-01-26</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Small Business Investment Act of 1958 to modify the criteria for loans for plant acquisition, construction, conversion or expansion, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-51698d2a94",
+        "quote": "<title>To amend the Small Business Investment Act of 1958 to modify the criteria for loans for plant acquisition, construction, conversion or expansion, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Main Street Parity Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-51698d2a94",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Main Street Parity Act</title>",
+        "locator": "titles (Display Title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

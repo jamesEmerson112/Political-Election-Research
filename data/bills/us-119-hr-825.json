@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-825",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-02-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f3a50dc80b",
+        "quote": "<actionDate>2025-02-24</actionDate> <actionTime>18:56:00</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 405 - 0 (Roll no. 43). (text: CR H737)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-f3a50dc80b",
+        "quote": "<latestAction> <actionDate>2025-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To prohibit individuals convicted of defrauding the Government from receiving any assistance from the Small Business Administration, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f3a50dc80b",
+        "quote": "<title>To prohibit individuals convicted of defrauding the Government from receiving any assistance from the Small Business Administration, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Assisting Small Businesses Not Fraudsters Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f3a50dc80b",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Assisting Small Businesses Not Fraudsters Act</title>",
+        "locator": "titles (Display Title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

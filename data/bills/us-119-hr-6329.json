@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6329",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-02-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-91a36c371a",
+        "quote": "<actionDate>2026-02-24</actionDate> <actionTime>13:57:49</actionTime> <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 362 - 1 (Roll no. 71).</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-91a36c371a",
+        "quote": "<latestAction> <actionDate>2026-02-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To ensure that Federal agencies rely on the best reasonably available scientific, technical, demographic, economic, and statistical information and evidence to develop, issue or inform the public of the nature and bases of Federal agency rules and guidance, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-91a36c371a",
+        "quote": "<title>To ensure that Federal agencies rely on the best reasonably available scientific, technical, demographic, economic, and statistical information and evidence to develop, issue or inform the public of the nature and bases of Federal agency rules and guidance, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Information Quality Assurance Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-91a36c371a",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Information Quality Assurance Act of 2025</title>",
+        "locator": "titles (Display Title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
