@@ -110,6 +110,111 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "California State Senator (2nd Senate District)",
+          "current": true,
+          "first_elected": "2014",
+          "jurisdiction": "California",
+          "office_ref": "office:california-state-senator",
+          "citations": [
+            {
+              "source": "src:sd02-senate-ca-gov-6fc81f4704",
+              "quote": "Mike McGuire was elected to the California State Senate in 2014, and re-elected in 2018 and again in 2022. He became the Majority Leader in 2022, and served as President pro Tempore of the Senate."
+            },
+            {
+              "source": "src:stratcomm-sonoma-edu-6be5cb4434",
+              "quote": "He was elected to the Sonoma County Board of Supervisors in 2010, and then to the state Senate in 2014, representing the Second Senate District. He took office as Senate President Pro Tempore in February 2024."
+            }
+          ]
+        },
+        {
+          "office": "Majority Leader, California State Senate",
+          "current": false,
+          "jurisdiction": "California",
+          "start": "2022",
+          "citations": [
+            {
+              "source": "src:sd02-senate-ca-gov-6fc81f4704",
+              "quote": "Mike McGuire was elected to the California State Senate in 2014, and re-elected in 2018 and again in 2022. He became the Majority Leader in 2022, and served as President pro Tempore of the Senate."
+            },
+            {
+              "source": "src:sonomamag-com-a18b20edef",
+              "quote": "Toni Atkins, is an ally and public champion of his who appointed him Senate majority leader in early 2022."
+            }
+          ]
+        },
+        {
+          "office": "President pro Tempore, California State Senate",
+          "current": false,
+          "jurisdiction": "California",
+          "start": "2024-02-05",
+          "citations": [
+            {
+              "source": "src:calmatters-org-f263c9328d",
+              "quote": "Assembly Speaker Robert Rivas, left, and Gov. Gavin Newsom, right, applaud newly sworn-in Senate President Pro Tem Mike McGuire, a Democrat from Healdsburg, at the state Capitol in Sacramento on Feb. 5, 2024."
+            },
+            {
+              "source": "src:stratcomm-sonoma-edu-6be5cb4434",
+              "quote": "He was elected to the Sonoma County Board of Supervisors in 2010, and then to the state Senate in 2014, representing the Second Senate District. He took office as Senate President Pro Tempore in February 2024."
+            },
+            {
+              "source": "src:sd02-senate-ca-gov-a197a2b633",
+              "quote": "Mike McGuire is pro Tem Emeritus of the California State Senate."
+            }
+          ]
+        },
+        {
+          "office": "Member of the Sonoma County Board of Supervisors",
+          "current": false,
+          "first_elected": "2010",
+          "jurisdiction": "Sonoma County, California",
+          "citations": [
+            {
+              "source": "src:stratcomm-sonoma-edu-6be5cb4434",
+              "quote": "He was elected to the Sonoma County Board of Supervisors in 2010, and then to the state Senate in 2014, representing the Second Senate District. He took office as Senate President Pro Tempore in February 2024."
+            },
+            {
+              "source": "src:sonomamag-com-a18b20edef",
+              "quote": "After Sabo’s retirement, and after McGuire’s six years on the school board, six years on the Healdsburg City Council, and four years on the Sonoma County Board of Supervisors, she worked with him on his first Senate campaign, in 2014."
+            }
+          ]
+        },
+        {
+          "office": "Member of the Healdsburg City Council (served as mayor)",
+          "current": false,
+          "jurisdiction": "Healdsburg, California",
+          "citations": [
+            {
+              "source": "src:stratcomm-sonoma-edu-6be5cb4434",
+              "quote": "He was elected to the Healdsburg School Board at 19 – while a college student – and served on the Healdsburg City Council as the youngest mayor in city history."
+            },
+            {
+              "source": "src:sonomamag-com-a18b20edef",
+              "quote": "After Sabo’s retirement, and after McGuire’s six years on the school board, six years on the Healdsburg City Council, and four years on the Sonoma County Board of Supervisors, she worked with him on his first Senate campaign, in 2014."
+            }
+          ]
+        },
+        {
+          "office": "Member of the Healdsburg school board",
+          "current": false,
+          "first_elected": "1998",
+          "jurisdiction": "Healdsburg, California",
+          "citations": [
+            {
+              "source": "src:sonomamag-com-a18b20edef",
+              "quote": "As the youngest person to run and win a seat on the Healdsburg school board in 1998, McGuire may have met every voter in town, Sabo says."
+            },
+            {
+              "source": "src:stratcomm-sonoma-edu-6be5cb4434",
+              "quote": "He was elected to the Healdsburg School Board at 19 – while a college student – and served on the Healdsburg City Council as the youngest mayor in city history."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
