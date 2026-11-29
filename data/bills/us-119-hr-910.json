@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-910",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-06-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2863)</text>",
+        "locator": "actions, 2025-06-23"
+      },
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<latestAction> <actionDate>2025-06-24</actionDate> <text>Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 103.</text> </latestAction> </bill>",
+        "locator": "latestAction (bill); CRS lists its text as contained in Public Law 119-60, S. 1071, the National Defense Authorization Act for Fiscal Year 2026"
+      },
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<title>National Defense Authorization Act for Fiscal Year 2026</title> <congress>119</congress> <number>1071</number> <type>S</type> <latestAction> <actionDate>2025-12-18</actionDate> <text>Became Public Law No: 119-60.</text>",
+        "locator": "relatedBills"
+      },
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, S. 1071 relationshipDetails"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To require the Secretary of the Treasury to pursue more equitable treatment of Taiwan at the international financial institutions, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<title>To require the Secretary of the Treasury to pursue more equitable treatment of Taiwan at the international financial institutions, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Taiwan Non-Discrimination Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-857910066c",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Taiwan Non-Discrimination Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

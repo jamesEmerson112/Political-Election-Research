@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-1145",
+  "status": {
+    "value": "stalled",
+    "as_of": "2021-03-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4fa6edc0be",
+        "quote": "<latestAction> <actionDate>2021-03-25</actionDate> <text>Ordered to be Reported in the Nature of a Substitute by Voice Vote.</text> </latestAction> </bill>",
+        "locator": "latestAction (bill; no later action in the 117th Congress; the identical Senate bill S. 812 became Public Law 117-124)"
+      },
+      {
+        "source": "src:govinfo-gov-4fa6edc0be",
+        "quote": "<number>812</number> <type>S</type> <latestAction> <actionDate>2022-05-13</actionDate> <text>Became Public Law No: 117-124.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+        "locator": "relatedBills"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "To direct the Secretary of State to develop a strategy to regain observer status for Taiwan in the World Health Organization, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4fa6edc0be",
+        "quote": "<titleType>Display Title</titleType> <title>To direct the Secretary of State to develop a strategy to regain observer status for Taiwan in the World Health Organization, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

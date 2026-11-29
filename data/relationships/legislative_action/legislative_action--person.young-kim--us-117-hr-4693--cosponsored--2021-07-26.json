@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.young-kim--us-117-hr-4693--cosponsored--2021-07-26",
+  "type": "legislative_action",
+  "person": "person:young-kim",
+  "action": "cosponsored",
+  "bill": "us-117-hr-4693",
+  "cycle": 2026,
+  "date": "2021-07-26",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f8d175f9b8",
+      "quote": "<bioguideId>K000397</bioguideId> <fullName>Rep. Kim, Young [R-CA-39]</fullName> <firstName>Young</firstName> <lastName>Kim</lastName> <party>R</party> <state>CA</state> <district>39</district> <sponsorshipDate>2021-07-26</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the bill was sponsored by Rep. Michael McCaul."
+}

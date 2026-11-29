@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-4693",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-10-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f8d175f9b8",
+        "quote": "<actions> <item> <actionDate>2022-10-19</actionDate> <text>Became Public Law No: 117-214.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To advance targeted and evidence-based interventions for the prevention and treatment of global malnutrition and to improve the coordination of such programs, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f8d175f9b8",
+        "quote": "<title>To advance targeted and evidence-based interventions for the prevention and treatment of global malnutrition and to improve the coordination of such programs, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Global Malnutrition Prevention and Treatment Act of 2021",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f8d175f9b8",
+        "quote": "<titleType>Display Title</titleType> <title>Global Malnutrition Prevention and Treatment Act of 2021</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

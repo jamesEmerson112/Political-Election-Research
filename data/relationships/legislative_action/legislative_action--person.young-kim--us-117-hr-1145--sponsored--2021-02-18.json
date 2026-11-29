@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.young-kim--us-117-hr-1145--sponsored--2021-02-18",
+  "type": "legislative_action",
+  "person": "person:young-kim",
+  "action": "sponsored",
+  "bill": "us-117-hr-1145",
+  "cycle": 2026,
+  "date": "2021-02-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-4fa6edc0be",
+      "quote": "<sponsors> <item> <bioguideId>K000397</bioguideId> <fullName>Rep. Kim, Young [R-CA-39]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-4fa6edc0be",
+      "quote": "<actionDate>2021-02-18</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

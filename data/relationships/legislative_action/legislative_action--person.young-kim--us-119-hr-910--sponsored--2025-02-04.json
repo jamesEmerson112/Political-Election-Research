@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.young-kim--us-119-hr-910--sponsored--2025-02-04",
+  "type": "legislative_action",
+  "person": "person:young-kim",
+  "action": "sponsored",
+  "bill": "us-119-hr-910",
+  "cycle": 2026,
+  "date": "2025-02-04",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-857910066c",
+      "quote": "<sponsors> <item> <bioguideId>K000397</bioguideId> <fullName>Rep. Kim, Young [R-CA-40]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-857910066c",
+      "quote": "<actionDate>2025-02-04</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
