@@ -1,6 +1,94 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:genevieve-angel",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "medicaid-work-requirements",
+        "as_of": "2026-10-30",
+        "issue": "healthcare",
+        "summary": "The Asian Journal reported that she supports retaining Medicare and Medicaid while proposing work requirements for able-bodied Medicaid recipients, and that she says tighter audits and lower administrative costs could help preserve federal benefits.",
+        "title": "Work requirements for able-bodied Medicaid recipients",
+        "citations": [
+          {
+            "source": "src:asianjournal-com-2331b7c108",
+            "quote": "She supports retaining Medicare and Medicaid while proposing work requirements for able-bodied Medicaid recipients."
+          },
+          {
+            "source": "src:asianjournal-com-2331b7c108",
+            "quote": "She maintains that tighter audits and reduced administrative costs could help preserve federal benefits."
+          }
+        ]
+      },
+      {
+        "id": "housing-construction-tax-incentives",
+        "as_of": "2026-10-30",
+        "issue": "housing",
+        "summary": "The Asian Journal reported that she supports tax incentives for construction, lower federal spending and fewer regulatory conditions attached to federal housing grants.",
+        "title": "Tax incentives for construction and fewer conditions on federal housing grants",
+        "citations": [
+          {
+            "source": "src:asianjournal-com-2331b7c108",
+            "quote": "On housing and taxes, Angel supports tax incentives for construction, lower federal spending and fewer regulatory conditions attached to federal housing grants."
+          }
+        ]
+      },
+      {
+        "id": "skills-weighted-legal-immigration",
+        "as_of": "2026-10-30",
+        "issue": "immigration",
+        "summary": "The Asian Journal reported that she favors stronger border enforcement and legal immigration pathways that give greater weight to occupational skills; her campaign site lists secure borders and fair legal pathways as her immigration focus.",
+        "title": "Stronger border enforcement and skills-weighted legal immigration pathways",
+        "citations": [
+          {
+            "source": "src:asianjournal-com-2331b7c108",
+            "quote": "Angel favors stronger border enforcement and legal immigration pathways giving greater weight to occupational skills."
+          },
+          {
+            "source": "src:angelforcongress-com-bebe24a415",
+            "quote": "Secure borders\nFair legal pathways",
+            "locator": "Immigration Reform, Genevieve's focus"
+          }
+        ]
+      },
+      {
+        "id": "data-centers-generate-own-power",
+        "as_of": "2026-10-30",
+        "issue": "energy",
+        "summary": "The Asian Journal reported that, on electricity demand from artificial intelligence data centers, she favors allowing operators to generate their own power, saying this could limit pressure on local utility bills.",
+        "title": "Let data center operators generate their own power",
+        "citations": [
+          {
+            "source": "src:asianjournal-com-2331b7c108",
+            "quote": "On growing electricity demand from artificial intelligence data centers, she favors allowing operators to generate their own power, saying this could limit pressure on local utility bills."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals: the Priorities page lists focus areas (lower the cost of living, strengthen community safety, lower out-of-pocket costs, secure borders, fair legal pathways) without specific measures",
+        "where": "angelforcongress.com home, Meet Genevieve and Priorities pages (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals reported",
+        "where": "Asian Journal, 2026-10-30 profile of the candidate (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Angel 2026 proposals: no debate found",
+        "where": "web search for 2026 CA-44 voter guides and candidate questionnaires"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (403) from the research environment",
+        "where": "ballotpedia.org"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
