@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:dina-titus",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Dina Titus: no article reporting an ethics, legal or conduct matter; the 2026-04-29 primary article reports challengers' criticism of her vote for the Laken Riley Act (one publisher, a policy disagreement)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Dina+Titus and Titus+2026), 2025-2026 articles"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Titus: no controversy reported",
+        "where": "The Nevada Independent, 2026-09-10 issues survey, 2026-09-27 Buck profile, 2025-08-05 Buck launch article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Titus: no controversy reported",
+        "where": "Las Vegas Review-Journal, 2025-08-09 article (shared cache)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no ethics or court record found; congress.gov (403), www.reviewjournal.com (403) and lasvegassun.com search (410) could not be searched; web search was unavailable in this session",
+        "where": "official records"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
