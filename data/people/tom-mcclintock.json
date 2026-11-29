@@ -49,6 +49,85 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2008-11-04",
+          "jurisdiction": "California's 5th Congressional District (4th District from the 111th through the 117th Congress)",
+          "office_ref": "office:us-representative-california",
+          "start": "2009-01-03",
+          "citations": [
+            {
+              "source": "src:history-house-gov-2f97040b41",
+              "quote": "elected as a Republican to the One Hundred Eleventh and to the eight succeeding Congresses (January 3, 2009-present)",
+              "locator": "Concise Biography (Biographical Directory of the U.S. Congress text)"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 4th district for the 111th Congress on November 4,\n2008; reelected to each succeeding Congress; elected to the 5th District for the 118th Congress\non November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 34 (directory page 23), California, Fifth District, Tom McClintock biography (continued)"
+            },
+            {
+              "source": "src:clerk-house-gov-173bd129a1",
+              "quote": "California (CA) – 5th, Republican",
+              "locator": "Member profile header for Tom McClintock"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2008",
+          "office_ref": "office:california-state-senator",
+          "start": "2000",
+          "citations": [
+            {
+              "source": "src:history-house-gov-2f97040b41",
+              "quote": "member of the California state senate, 2000-2008",
+              "locator": "Concise Biography (Biographical Directory of the U.S. Congress text)"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2000",
+          "office_ref": "office:california-assembly-member",
+          "start": "1996",
+          "citations": [
+            {
+              "source": "src:history-house-gov-2f97040b41",
+              "quote": "member of the California state assembly, 1982-1992, 1996-2000",
+              "locator": "Concise Biography (Biographical Directory of the U.S. Congress text)"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1982–92 and 1996–2000",
+              "locator": "PDF page 33 (directory page 22), California, Fifth District, Tom McClintock biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "1992",
+          "office_ref": "office:california-assembly-member",
+          "start": "1982",
+          "citations": [
+            {
+              "source": "src:history-house-gov-2f97040b41",
+              "quote": "member of the California state assembly, 1982-1992, 1996-2000",
+              "locator": "Concise Biography (Biographical Directory of the U.S. Congress text)"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 1982–92 and 1996–2000",
+              "locator": "PDF page 33 (directory page 22), California, Fifth District, Tom McClintock biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
