@@ -44,6 +44,101 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 30th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history:\nelected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            },
+            {
+              "source": "src:clerk-house-gov-9f6152f6ee",
+              "quote": "California (CA) – 30th, Democrat\nHometown: Glendale\nOath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Laura Friedman"
+            },
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "Friedman proudly represents California’s 30th District",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2024",
+          "office_ref": "office:california-assembly-member",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2016–24",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            },
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "Before joining Congress, Friedman represented the 44th district in the California State Assembly",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "office": "Assistant Speaker pro Tempore, California State Assembly",
+          "current": false,
+          "citations": [
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "Laura was tapped for several leadership roles during her time in the state legislature, including the Chair of the Assembly Transportation Committee, Chair of the Assembly Natural Resources Committee, Assistant Speaker pro Tempore for the Assembly",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor",
+          "end": "2012",
+          "jurisdiction": "Glendale",
+          "start": "2011",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, Glendale, 2011–12",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            },
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "Laura also served on the Glendale City Council and as the Mayor of Glendale.",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, Glendale City Council",
+          "end": "2016",
+          "jurisdiction": "Glendale",
+          "start": "2009",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Glendale City Council, 2009–16",
+              "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+            },
+            {
+              "source": "src:friedman-house-gov-b707ef763d",
+              "quote": "Laura also served on the Glendale City Council and as the Mayor of Glendale.",
+              "locator": "About page, Biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
