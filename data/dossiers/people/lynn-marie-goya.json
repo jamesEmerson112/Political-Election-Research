@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:lynn-marie-goya",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "online-public-records-search",
+        "as_of": "2026-08-11",
+        "issue": "government",
+        "summary": "Proposes making the Clerk's records available online, including a public search tool for county commission records back to 2000 that her campaign said it hoped to launch by the end of 2026.",
+        "title": "Online search of county records",
+        "citations": [
+          {
+            "source": "src:lynnmariegoya-com-d2f186af35",
+            "quote": "We’re in the middle of finalizing some of our long-term projects including:",
+            "locator": "Why Another Term?"
+          },
+          {
+            "source": "src:lynnmariegoya-com-d2f186af35",
+            "quote": "Making our records available online for our constituents and the media.",
+            "locator": "Why Another Term?"
+          },
+          {
+            "source": "src:lynnmariegoya-com-f38180cf9a",
+            "quote": "by the end of the year we hope to launch the coveted “google-like” search engine of our county commission records back to 2000.",
+            "locator": "Search for “Google-like” search engine"
+          }
+        ]
+      },
+      {
+        "id": "international-wedding-tourism-partnerships",
+        "as_of": "2026-07-18",
+        "issue": "government",
+        "summary": "Proposes expanding international wedding tourism partnerships.",
+        "title": "International wedding tourism partnerships",
+        "citations": [
+          {
+            "source": "src:lynnmariegoya-com-d2f186af35",
+            "quote": "We’re in the middle of finalizing some of our long-term projects including:",
+            "locator": "Why Another Term?"
+          },
+          {
+            "source": "src:lynnmariegoya-com-d2f186af35",
+            "quote": "Expanding international wedding tourism partnerships.",
+            "locator": "Why Another Term?"
+          }
+        ]
+      },
+      {
+        "id": "digital-marriage-certificates",
+        "as_of": "2026-09-19",
+        "issue": "government",
+        "summary": "Told The Nevada Independent the office would offer digital marriage certificates by the end of 2026, and that full digitization would need legislative changes because state law requires original signatures.",
+        "title": "Digital marriage certificates",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "In a text message, Goya said that the office will be offering digital marriage certificates by the end of the year and that the process can't be fully digitized without legislative changes as state law outlines that they need original signatures on marriage certificates.",
+            "locator": "Clerk section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "plans for another term",
+        "where": "campaign site lynnmariegoya.com: home page, Why We Need Lynn page (In-Process Initiatives, 2021-era list) and 20 posts 2026-04 to 2026-11 (WordPress post list)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Goya plans",
+        "where": "The Nevada Independent 2026-09-19 Clark County offices preview; Nevada Independent 2026 general election guide (Clark County)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "excluded as general",
+        "where": "'Saving taxpayer money by streamlining services to make every service this office provides faster, more accessible, and more transparent' (Why Another Term?) is a general aim, not recorded as a promise"
+      }
+    ]
+  }
+}
