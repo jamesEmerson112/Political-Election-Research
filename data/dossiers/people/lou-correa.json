@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lou-correa",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues, platform, plan (home page has a district description and a volunteer form; no issues page in the site menu)",
+        "where": "Campaign site loucorrea.com (home page)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals (biography and a general list of areas he supports: public education, public safety, mental health care, college affordability, taxpayer equity; no specific proposal)",
+        "where": "Campaign site loucorrea.com/meetlou"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign news and press releases (latest items dated 2016)",
+        "where": "Campaign site loucorrea.com/news and loucorrea.com/press"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "endorsements page (organizations list, no proposals)",
+        "where": "Campaign site loucorrea.com/endorsements"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign platform for 2026 (the official House office site carries press releases on bills he introduced, not a campaign platform)",
+        "where": "correa.house.gov press releases, listing pages 1-28"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lou Correa 2026 campaign proposals",
+        "where": "Voice of OC article search (wp-json posts?search=Lou Correa), 20 most recent results"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
