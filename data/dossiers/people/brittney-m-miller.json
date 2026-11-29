@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:brittney-m-miller",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Brittney Miller\" (all results)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brittney Miller\"",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brittney Miller\" (search page returned no readable results)",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brittney Miller\" (search page returned HTTP 410)",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Assembly District 5 candidate entry",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "www.reviewjournal.com (403), nvsos.gov and silverstateelection.nv.gov (bot check) and nvcourts.gov (403) could not be read from this session"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "redistricting committee chair, 2021 special session",
+        "where": "Nevada Current, 'Thoughts turn to lawsuits, redistricting reform after Democrats’ unpopular maps approved' (Nov. 17, 2021): criticism is of the Democratic caucus's maps; it names Miller only as the committee chair who spoke during the Assembly vote; not recorded as a controversy about her"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "miller4thepeople.com (home, Meet Brittney, Issues, blog: no posts)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
