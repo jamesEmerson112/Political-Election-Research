@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.maxine-waters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-04",
+  "endorsee": "person:maxine-waters",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "Oakland, August 4, 2026",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "43 Maxine Waters (D)",
+      "locator": "p. 2, United States Representatives in Congress (District, Candidate)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
