@@ -1202,6 +1202,22 @@
           "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403); not retried"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-supervisor-district-10|contributions|person:jessica-pessecow",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "filer_name like '%Pessecow%'",
+          "where": "DataSF Campaign Finance - Transactions (data.sfgov.org/resource/pitq-e56w), every form: no filings from Jessica Pessecow for Supervisor 2026 (the Ethics Commission filer list, 4c8t-ngau, shows its FPPC id as pending). 0 recordable donors."
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Form 460 Schedule A and C",
+          "where": "sfelections.org and public.netfile.com: not reachable from this environment (HTTP 403); not retried"
+        }
+      ]
     }
   ],
   "measures": [],
