@@ -47,6 +47,37 @@
           "where": "this project's person record for the candidate (candidate_profile.offices_held, researched 2026-11-09): no offices found"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/clark-county-assessor|legislation|person:lynette-warren",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Lynette Warren",
+          "where": "Nevada Legislature, current Assembly members list (www.leg.state.nv.us/App/Legislator/A/Assembly/Current): not listed (current members only)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Lynette Warren",
+          "where": "Nevada Legislature, current Senate members list (www.leg.state.nv.us/App/Legislator/A/Senate/Current): not listed (current members only)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Lynette Warren",
+          "where": "Clark County Legistar Web API, matters whose title contains the name (webapi.legistar.com/v1/clark/matters): no matters returned"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "offices held",
+          "where": "The Nevada Independent, 2026-05-16 'Assessor, recorder, public administrator: Who's running in Clark County down-ballot races?' and 2026-09-19 'These small Clark County offices do important things', plus its 2026 Clark County voter guide: reports Warren did not respond to an interview request; no legislative or elected office mentioned"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "offices held",
+          "where": "this project's person record for the candidate (candidate_profile.offices_held, researched 2026-11-09): no offices found"
+        }
+      ]
     }
   ],
   "measures": [],
