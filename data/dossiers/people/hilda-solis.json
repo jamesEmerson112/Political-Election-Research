@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:hilda-solis",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sb-115-environmental-justice",
+        "kind": "legislation",
+        "bill": "ca-1999-sb-115",
+        "date": "1999-10-06",
+        "summary": "Authored SB 115 (Environmental justice), with Assembly Member Romero as principal coauthor, making the Office of Planning and Research the state's coordinating agency for environmental justice programs; approved by the Governor October 6, 1999 (Chapter 690, Statutes of 1999), with no measured outcome recorded as of 2026-11-29.",
+        "title": "SB 115 (1999): environmental justice coordination in state government",
+        "citations": [
+          {
+            "source": "src:leginfo-ca-gov-95299c6164",
+            "quote": "INTRODUCED BY   Senator Solis\n   (Principal coauthor:  Assembly Member Romero)",
+            "locator": "Chaptered bill header"
+          },
+          {
+            "source": "src:leginfo-ca-gov-95299c6164",
+            "quote": "This bill would provide that the office is the coordinating agency\nin state government for environmental justice programs.",
+            "locator": "Legislative Counsel's Digest"
+          },
+          {
+            "source": "src:leginfo-ca-gov-95299c6164",
+            "quote": "CHAPTER   690",
+            "locator": "Chaptered bill header"
+          },
+          {
+            "source": "src:leginfo-ca-gov-95299c6164",
+            "quote": "APPROVED BY GOVERNOR   OCTOBER 6, 1999",
+            "locator": "Chaptered bill header"
+          }
+        ]
+      },
+      {
+        "id": "hr-519-san-gabriel-river-watershed-study-act",
+        "kind": "legislation",
+        "bill": "us-108-hr-519",
+        "date": "2003-07-01",
+        "summary": "Sponsored H.R. 519 (San Gabriel River Watershed Study Act), with 20 cosponsors, authorizing the Secretary of the Interior to study the San Gabriel River Watershed; passed the House by voice vote and the Senate by unanimous consent, and became Public Law 108-42 on July 1, 2003, with no measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 519 (2003): San Gabriel River Watershed Study Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-9f08a26d0c",
+            "quote": "<fullName>Rep. Solis, Hilda L. [D-CA-32]</fullName>",
+            "locator": "sponsors (20 entries under cosponsors)"
+          },
+          {
+            "source": "src:govinfo-gov-9f08a26d0c",
+            "quote": "<title>To authorize the Secretary of the Interior to conduct a study of the San Gabriel River Watershed, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-9f08a26d0c",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.(text: CR H1963)</text>",
+            "locator": "actions, 2003-03-19"
+          },
+          {
+            "source": "src:govinfo-gov-9f08a26d0c",
+            "quote": "<text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.(consideration: CR S7934, S7938)</text>",
+            "locator": "actions, 2003-06-16"
+          },
+          {
+            "source": "src:govinfo-gov-9f08a26d0c",
+            "quote": "<actionDate>2003-07-01</actionDate> <text>Became Public Law No: 108-42.</text>",
+            "locator": "latestAction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "enacted legislation, programs or budgets named by the candidate (the county biography names Measure A, homelessness funding, Project Roomkey/Homekey sites and a canceled jail contract, without official records linked)",
+        "where": "hildasolis.com (home, Supporters) and hildalsolis.org/meet-hilda/"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "named legislation (the 1999 environmental justice law; the Green Jobs Act)",
+        "where": "boardagendas.metro.net biography and dol.gov Hall of Secretaries"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "outcome of each named bill (H.R. 2847 was not enacted; recorded under legislation, not here)",
+        "where": "www.leginfo.ca.gov/pub/99-00 chaptered bill text; govinfo.gov BILLSTATUS XML for H.R. 519 (108th) and H.R. 2847 (110th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not found among reachable official records in this session; congress.gov, bioguide.congress.gov and leginfo.legislature.ca.gov were blocked (403), and web search was unavailable",
+        "where": "Los Angeles County Board of Supervisors records for Measure A (2016) and the Men's Central Jail contract"
+      }
+    ]
+  }
+}
