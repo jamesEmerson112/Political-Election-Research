@@ -81,6 +81,21 @@
           ]
         }
       ]
+    },
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Brad Sherman Democratic",
+          "locator": "PDF page 10 (list page 9 of 41), United States Representative District 32 (party preference)"
+        },
+        {
+          "source": "src:clerk-house-gov-3b272cb848",
+          "quote": "California (CA) – 32nd, Democrat",
+          "locator": "Member profile header"
+        }
+      ]
     }
   },
   "ids": [],
