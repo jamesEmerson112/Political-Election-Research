@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-e3f7a51f7e",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-28",
+  "filing": {
+    "filer_id": "1311218",
+    "filing_id": "217448658",
+    "form": "496",
+    "system": "other"
+  },
+  "published": "2026-09-17",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 496, United Educators of San Francisco Candidate PAC, filed 2026-09-17 (FiledOriginal, filing 217448658)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217448658&$limit=1000",
+  "notes": "Itemized transactions of this 24-hour independent expenditure report as published by the San Francisco Ethics Commission on DataSF; filer_nid 6685673."
+}
