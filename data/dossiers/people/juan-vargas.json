@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:juan-vargas",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "credit-union-board-modernization-act-in-public-law-119-101",
+        "kind": "legislation",
+        "bill": "us-119-hr-975",
+        "date": "2026-07-11",
+        "summary": "Sponsored H.R. 975, the Credit Union Board Modernization Act, with 22 co-sponsors, letting federal credit union boards in good standing meet every other month instead of monthly; the House passed it by voice vote on Feb. 10, 2025, and the Library of Congress lists it as contained in Public Law 119-101 (the 21st Century ROAD to Housing Act, July 11, 2026); no measured outcome recorded as of 2026-11-29.",
+        "title": "Credit Union Board Modernization Act (H.R. 975), contained in Public Law 119-101",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-00e6157947",
+            "quote": "<sponsors> <item> <bioguideId>V000130</bioguideId> <fullName>Rep. Vargas, Juan [D-CA-52]</fullName>",
+            "locator": "sponsors (the cosponsors element lists 22 members, first Rep. Huizenga, Bill [R-MI-4])"
+          },
+          {
+            "source": "src:govinfo-gov-00e6157947",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H601-602)</text>",
+            "locator": "actions, 2025-02-10"
+          },
+          {
+            "source": "src:govinfo-gov-00e6157947",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction> <relationshipDetails> <item> <type>Related bill</type> <identifiedBy>CRS</identifiedBy> </item> <item> <type>Contained in public law</type>",
+            "locator": "relatedBills"
+          },
+          {
+            "source": "src:govinfo-gov-f6e5448c29",
+            "quote": "<actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:vargas-house-gov-54fbba6b97",
+            "quote": "This bill will allow federal credit union boards in good standing to meet every other month instead of monthly, allowing them to focus their resources on serving consumers, small businesses, and supporting economic activity at the local level.",
+            "locator": "press release, paragraph describing the Credit Union Board Modernization Act"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "sponsored bills that became public law: none as standalone bills; H.R. 975 is the one listed as contained in a public law",
+        "where": "Library of Congress sponsored-legislation list for V000130 (api.congress.gov member endpoint, 94 bills and amendments, 113th-119th Congresses), checked against govinfo bill status XML"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "signed into law, passed, enacted",
+        "where": "vargas.house.gov press releases, pages 1-4"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Vargas bills chaptered",
+        "where": "California State Assembly and Senate service (2000-06, 2010-12): Assembly Clerk final history volumes for 2001-02 and 2005-06 returned \"Page not found\" at clerk.assembly.ca.gov; leginfo.legislature.ca.gov answers 403"
+      }
+    ]
+  }
+}
