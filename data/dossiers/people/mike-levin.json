@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-levin",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Mike Levin: no report or statement; the only Levin result is a 2022 report on Representative Andy Levin, another member",
+        "where": "House Committee on Ethics site search (ethics.house.gov/?s=Levin, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no ethics, legal or conduct matter reported",
+        "where": "The Coast News, Mike Levin tag page (thecoastnews.com/tag/mike-levin/, page 1, 2019-2026 articles, opened) and its 2026-10-28 congressional preview"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no results rendered",
+        "where": "Times of San Diego search (?s=Mike+Levin, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no results rendered",
+        "where": "CalMatters search (calmatters.org/?s=Mike+Levin, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no statement responding to a controversy",
+        "where": "levin.house.gov press releases, listing pages 1-40 (2019-2026, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not reached; web search was unavailable in this session",
+        "where": "congress.gov, ballotpedia.org (HTTP 403), web.archive.org (timeout)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
