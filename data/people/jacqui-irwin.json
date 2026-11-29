@@ -100,6 +100,87 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member of the California State Assembly, 42nd District",
+          "current": true,
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "citations": [
+            {
+              "source": "src:assembly-ca-gov-8c8eb56a4a",
+              "quote": "Jacqui Irwin\n\nDistrict: 42"
+            },
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "Assemblymember Jacqui Irwin represents California's 42nd Assembly District"
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Assembly, 44th District",
+          "current": false,
+          "first_elected": "2014",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "citations": [
+            {
+              "source": "src:jacquiirwin-com-ee9a4d1716",
+              "quote": "Jacqui Irwin was first elected in 2014 to represent California’s 44th Assembly District"
+            },
+            {
+              "source": "src:womenscaucus-legislature-ca-gov-48066e99c4",
+              "quote": "First Year Elected\n2014"
+            }
+          ]
+        },
+        {
+          "office": "Member of the Thousand Oaks City Council",
+          "current": false,
+          "first_elected": "2004",
+          "jurisdiction": "Thousand Oaks",
+          "citations": [
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "Her career in public service began on the Thousand Oaks City Council, where she was first elected  in 2004."
+            },
+            {
+              "source": "src:jacquiirwin-com-ee9a4d1716",
+              "quote": "Her career in public service began on the Thousand Oaks City Council, where she was first elected in 2004."
+            }
+          ]
+        },
+        {
+          "office": "Mayor of Thousand Oaks",
+          "current": false,
+          "jurisdiction": "Thousand Oaks",
+          "citations": [
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "Irwin served two terms as mayor of Thousand Oaks."
+            },
+            {
+              "source": "src:irwin-asmdc-org-b7a75a3acc",
+              "quote": "As the former Mayor of Thousand Oaks"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "year she began representing the 42nd Assembly District and years as Thousand Oaks mayor and council member (not stated)",
+          "where": "irwin.asmdc.org/biography, jacquiirwin.com/about-jacqui, assembly.ca.gov/assemblymembers/42"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Thousand Oaks past mayors council members list Irwin 2004",
+          "where": "web search (toaks.gov)"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
