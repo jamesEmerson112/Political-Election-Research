@@ -1,6 +1,121 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-trouble-lin",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "trademark-applications-opposed-by-beyonce-disney-and-kobe-bryant",
+        "date": "2016",
+        "resolution": {
+          "summary": "World Trademark Review reported in 2021 that, according to Lin, the 2018 dispute with Kobe Bryant was eventually settled out of court, and the Potrero View reported that the case was settled out of court. World Trademark Review reported that Lin said most of his trademarks were rejected by the USPTO and that 20 have been registered.",
+          "citations": [
+            {
+              "source": "src:worldtrademarkreview-com-5103edc773",
+              "quote": "one notable legal dispute was against basketball legend Kobe Bryant in 2018. The dispute was eventually settled out of court, Lin reveals."
+            },
+            {
+              "source": "src:potreroview-net-6cd55cd863",
+              "quote": "The case was settled out of court."
+            },
+            {
+              "source": "src:worldtrademarkreview-com-5103edc773",
+              "quote": "Lin tells WTR that most of the trademarks he filed were rejected by the USPTO. In all, 20 have been registered"
+            }
+          ]
+        },
+        "response": {
+          "summary": "In 2016 Lin told World Trademark Review that having Beyoncé and Kobe Bryant come after him was \"great marketing\" for a fledgling T-shirt business. In 2021 he told the same publication that he had not been trolling and had been manic, and that he had \"retired\" from filing new trademark applications.",
+          "citations": [
+            {
+              "source": "src:worldtrademarkreview-com-253f8de642",
+              "quote": "I know that spending $375 for a trademark is worth it because I have people like Beyoncé and Kobe Bryant coming after me. That's great marketing for a fledgling T-shirt business."
+            },
+            {
+              "source": "src:worldtrademarkreview-com-5103edc773",
+              "quote": "“Beyoncé, Disney and Kobe Bryant probably thought I was trolling – but I wasn’t. I was manic [and] signs of mania can include notions of grandeur, lots of spending and creativity."
+            },
+            {
+              "source": "src:worldtrademarkreview-com-5103edc773",
+              "quote": "Lin confirms that he has now “retired” from filing new trademark applications"
+            }
+          ]
+        },
+        "summary": "World Trademark Review reported in 2016 that Lin had so far spent around $35,000 on trademark filings that year (on 71 marks) and had received cease-and-desists over some of the marks from Beyoncé Knowles and Kobe Bryant; in 2021 it reported that oppositions at the USPTO included from Beyoncé, Disney and Kobe Bryant. The Potrero View reported in 2026 that some of his trademark filings, which included \"Nasty Woman,\" led to legal battles, such as one with Kobe Bryant over \"The Black Mamba.\"",
+        "title": "Trademark applications opposed by Beyoncé, Disney and Kobe Bryant",
+        "citations": [
+          {
+            "source": "src:worldtrademarkreview-com-253f8de642",
+            "quote": "he confirmed that he has received cease-and-desists due to some of the marks – including from Beyoncé Knowles (for POISON IVY PARK) and Kobe Bryant (for THE BLACK MAMBA)."
+          },
+          {
+            "source": "src:worldtrademarkreview-com-253f8de642",
+            "quote": "he has so far spent around $35,000 on trademark filings this year (on 71 marks)"
+          },
+          {
+            "source": "src:worldtrademarkreview-com-5103edc773",
+            "quote": "Oppositions at the USPTO included from Beyoncé, Disney and Kobe Bryant"
+          },
+          {
+            "source": "src:potreroview-net-6cd55cd863",
+            "quote": "filing for trademarks on popular cultural catchphrases like “Nasty Woman.” Some of them led to legal battles, such as one with Kobe Bryant when Lin trademarked “The Black Mamba” three weeks before Number 24 did."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Mike Trouble Lin\" controversy OR lawsuit OR ethics OR criticism",
+        "where": "Web search (general)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Trouble Lin",
+        "where": "Mission Local article search (missionlocal.org/wp-json/wp/v2/posts?search=...), all years, up to 100 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Lin; Trouble",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=...)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Trouble Lin",
+        "where": "GrowSF November 2026 District 10 Supervisor voter guide (growsf.org)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Trouble Lin",
+        "where": "Gazetteer SF, 'D10 supervisor debate gets personal' (Sept. 2, 2026); Mission Local District 10 forum report (Sept. 2, 2026), criticism Q&A (Sept. 24, 2026) and race report (Oct. 27, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Trouble Lin",
+        "where": "San Francisco Chronicle editorial board District 10 endorsement (Oct. 22, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Lin; Trouble",
+        "where": "SF Ethics Commission site search: 'Nothing Found' for both"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Mike Trouble Lin\" OR \"Mike Lin\" trademark District 10",
+        "where": "Web search (general)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Lin",
+        "where": "Potrero View, 'Here Comes Trouble' (Aug. 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike Lin trademarks",
+        "where": "World Trademark Review, Nov. 3, 2016 and Nov. 17, 2021 articles"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
