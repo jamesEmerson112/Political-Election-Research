@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.kamilah-bywaters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kamilah-bywaters",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "AD 2: Kamilah Bywaters",
+      "locator": "PDF page 1, '2026 Primary Election Endorsements', Nevada State Assembly list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS\nAFL-CIO\nNevada State Education Association",
+      "locator": "State Assembly, District 2, Kamilah Bywaters"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

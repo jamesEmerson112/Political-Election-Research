@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.uaw-region-6--person.kamilah-bywaters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kamilah-bywaters",
+  "endorser": "org:uaw-region-6",
+  "citations": [
+    {
+      "source": "src:uawregion6-org-1591a1427b",
+      "quote": "Nevada State Assembly\n\nAD 1 - Alexis Esparza\n\nAD 2 - Kamilah Bywaters",
+      "locator": "Nevada Endorsements, Nevada State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

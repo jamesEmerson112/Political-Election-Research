@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.kamilah-bywaters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:kamilah-bywaters",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nsea-nv-org-c1ea3b1301",
+      "quote": "KAMILAH BYWATERS\nASSEMBLY DISTRICT 2",
+      "locator": "page 1"
+    },
+    {
+      "source": "src:nsea-nv-org-fde8d9e38f",
+      "quote": "State Assembly\nKamilah Bywaters\nAssembly District 2",
+      "locator": "Meet the Candidates, State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
