@@ -12,6 +12,49 @@
       "name": "Ricardo Cabrera"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-51|legislation|person:ricardo-cabrera",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Ricardo Cabrera background, prior office",
+          "where": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-us-congressional-races-explainer-districts-48-49-50-51-52 (KPBS candidate overview: owns and operates Grace Guard Security, a cybersecurity company, and previously worked for other small tech companies; no elected office listed)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Ricardo Cabrera background",
+          "where": "https://timesofsandiego.com/politics/2026/09/27/voter-guide-november-3-general-election-san-diego-county/ (Times of San Diego voter guide: \"Republican newcomer Ricardo Cabrera, the owner of a cybersecurity company\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cabrera (sponsor and cosponsor names)",
+          "where": "govinfo.gov BILLSTATUS bulk data, 117th, 118th and 119th Congress House bills (BILLSTATUS-117-hr.zip, -118-hr.zip, -119-hr.zip): no sponsor or cosponsor named Cabrera"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cabrera",
+          "where": "https://clerk.house.gov/xml/lists/MemberData.xml (House Clerk member list): no member named Cabrera"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Cabrera",
+          "where": "Assembly Final History volumes for 2001-02, 2003-04, 2005-06, 2007-08, 2013-14 and 2017-18 (clerk.assembly.ca.gov): no author named Cabrera"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "campaign website",
+          "where": "https://www.cabreraforcongress2026.com/ (campaign site linked from KPBS): HTTP 404, a Wix \"Reconnect Your Domain\" page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "H6CA51140",
+          "where": "https://www.fec.gov/data/candidate/H6CA51140/ (FEC candidate overview: House candidate, California 51, Republican Party; no 2025-2026 financial data)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
