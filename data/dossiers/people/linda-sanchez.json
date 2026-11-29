@@ -1,6 +1,56 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:linda-sanchez",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "immigration-enforcement-accountability-requirements",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Her campaign site says she has fought for changes to U.S. Immigration and Customs Enforcement: body cameras, hiring standards including background checks, a bar on officers wearing masks to hide their identities, and reinstating the sensitive locations policy for churches and hospitals.",
+        "title": "Accountability requirements for ICE officers",
+        "citations": [
+          {
+            "source": "src:voteforlinda-com-72d308a1f4",
+            "quote": "Linda has refused to fund ICE’s reign of terror over our communities and fought for serious reform: body cameras to keep them accountable, rigorous hiring standards including background checks, preventing them from wearing masks to hide their identities, reinstating the sensitive locations policy to stop ICE from raiding churches and hospitals, and more.",
+            "locator": "Meet Linda, section \"holding trump accountable\""
+          }
+        ]
+      },
+      {
+        "id": "congressional-stock-trading-ban",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Her campaign site says she supports a congressional stock ban.",
+        "title": "Ban on stock trading by members of Congress",
+        "citations": [
+          {
+            "source": "src:voteforlinda-com-72d308a1f4",
+            "quote": "She supports a congressional stock ban because no member of Congress should be getting rich off of insider trading while Americans struggle to afford groceries.",
+            "locator": "Meet Linda, section \"holding trump accountable\""
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the office",
+        "where": "voteforlinda.com home page and Meet Linda page (campaign site; it has no separate issues page)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign press releases",
+        "where": "voteforlinda.com News & Updates (page 1: endorsement and statement releases, no new proposals) and the 2025-11-10 campaign launch release"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "general statements not recorded as promises",
+        "where": "voteforlinda.com Meet Linda (\"fighting to pass legislation to make child care more affordable\" names no specific proposal)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
