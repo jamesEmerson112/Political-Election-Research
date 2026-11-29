@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:adriana-guzman-fralick",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Fralick; Guzmán Fralick Cannabis Compliance Board (site search, all results pages read for 2026 race coverage)",
+        "where": "nevadacurrent.com site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Fralick; Guzmán Fralick Cannabis Compliance Board",
+        "where": "knpr.org site search (Google-powered results list)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Fact Briefs and Attorney General sections",
+        "where": "thenevadaindependent.com home page Fact Briefs list, 2026 election guide and general election key-race page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "editorial assessments of the candidates (opinion, not documented matters)",
+        "where": "lasvegassun.com Sun endorsement for attorney general (2026-10-14); Las Vegas Weekly endorsements (2026-10-15)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "court and agency records",
+        "where": "nvcourts.gov (403 here) and www.reviewjournal.com (403 here): not searchable from this session"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Cannabis Compliance Board record: appointment and chair announcements only; no disciplinary or ethics matter",
+        "where": "ccb.nv.gov WordPress posts search 'Fralick' and 'Guzmán'"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "found, not recorded: Nevada Current reported that her campaign website removed a banner on her Trump endorsement and reordered its issues section after the primary (one publisher; campaign messaging, not a documented matter)",
+        "where": "Nevada Current, 'Trump effect hovers over race for Nevada attorney general' (2026-10-06)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign statements",
+        "where": "adrianafornevada.com (TLS certificate error / name not resolved on 2026-11-28; not readable)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
