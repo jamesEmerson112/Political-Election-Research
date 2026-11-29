@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "brian-burley",
+  "name": "Brian Burley",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H0CA48172",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.brianburley.com"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
