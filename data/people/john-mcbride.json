@@ -3,6 +3,18 @@
   "id": "john-mcbride",
   "name": "John McBride",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "John McBride Republican",
+          "locator": "PDF page 6 (list page 5 of 41), United States Representative District 9 (party preference)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA09101",
@@ -11,5 +23,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
