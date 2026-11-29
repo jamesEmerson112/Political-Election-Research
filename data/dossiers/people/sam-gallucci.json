@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:sam-gallucci",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "public office, enacted legislation, government programs or budgets (campaign site: 'Not a Politician.')",
+        "where": "samgallucci.com home page, Meet Sam section"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "previous or current elected or appointed office (answer: 'None.')",
+        "where": "patch.com 2021 recall candidate questionnaire"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "biography (pastor, nonprofit leader, former business executive; no government office)",
+        "where": "signalscv.com 2026 CA-26 primary preview, self-submitted bio"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Sam Gallucci\" pastor Oxnard (government records of programs or offices)",
+        "where": "web search"
+      }
+    ]
+  }
+}
