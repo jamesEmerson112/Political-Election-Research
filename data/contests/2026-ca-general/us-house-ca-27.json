@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-27",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 27",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:george-whitesides",
+      "ballot_designation": "U.S. Representative/Father",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 27\nGeorge Whitesides Democratic\nU.S. Representative/Father",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 27"
+        },
+        {
+          "source": "src:clerk-house-gov-2a02c148c1",
+          "quote": "George Whitesides\n\nCalifornia (CA) – 27th, Democrat",
+          "locator": "Member profile header for George Whitesides"
+        }
+      ]
+    },
+    {
+      "person": "person:jason-gibbs",
+      "ballot_designation": "City Councilmember/Engineer",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jason Gibbs Republican\nCity Councilmember/Engineer",
+          "locator": "PDF page 9 (list page 8 of 41), United States Representative District 27"
+        },
+        {
+          "source": "src:clerk-house-gov-2a02c148c1",
+          "quote": "George Whitesides\n\nCalifornia (CA) – 27th, Democrat",
+          "locator": "Member profile header: the current holder of California's 27th district seat is George Whitesides, another person"
+        }
+      ]
+    }
+  ],
+  "district": 27,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
