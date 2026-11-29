@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.james-ohrenschall--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:james-ohrenschall",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "The following recommendations were approved by the delegates at the 2026 Committee on Political Education (COPE) Conference on Friday, May 1, 2026.",
+      "locator": "PDF page 1, 2026 Primary Election Endorsements"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "SD 21: James Ohrenschall",
+      "locator": "PDF page 1, Nevada State Senate"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Primary-election endorsement approved at the Nevada State AFL-CIO COPE conference on 2026-05-01."
+}

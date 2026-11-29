@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.afscme-local-4041--person.james-ohrenschall--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:james-ohrenschall",
+  "endorser": "org:afscme-local-4041",
+  "citations": [
+    {
+      "source": "src:nvafscme-org-482aad4cd6",
+      "quote": "Candidates endorsed by AFSCME Local 4041:",
+      "locator": "2026 Primary Endorsements (2026-05-15)"
+    },
+    {
+      "source": "src:nvafscme-org-482aad4cd6",
+      "quote": "Senate District 21, James Ohrenschall",
+      "locator": "2026 Primary Endorsements (2026-05-15), endorsed candidates list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Primary-election endorsement announced by the union on 2026-05-15."
+}

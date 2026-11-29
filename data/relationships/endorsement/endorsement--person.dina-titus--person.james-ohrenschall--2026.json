@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.dina-titus--person.james-ohrenschall--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:james-ohrenschall",
+  "endorser": "person:dina-titus",
+  "citations": [
+    {
+      "source": "src:jamesohrenschall-com-dfc7cf8c9c",
+      "quote": "I am proud to endorse James Ohrenschall for re-election to the State Senate because we need his experience, his compassion, and his track record of delivering results for District 21.",
+      "locator": "Home page, endorsement quotes"
+    },
+    {
+      "source": "src:jamesohrenschall-com-dfc7cf8c9c",
+      "quote": "Dina Titus Congresswoman, State of Nevada",
+      "locator": "Home page, endorsement quotes"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign home page as read 2026-11-09 (the site now fails with an expired SSL certificate); the page gives no date for this endorsement."
+}

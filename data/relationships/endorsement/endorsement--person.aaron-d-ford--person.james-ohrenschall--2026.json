@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.aaron-d-ford--person.james-ohrenschall--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:james-ohrenschall",
+  "endorser": "person:aaron-d-ford",
+  "citations": [
+    {
+      "source": "src:jamesohrenschall-com-dfc7cf8c9c",
+      "quote": "I am proud to endorse James Ohrenschall for State Senate District 21, and we look forward to adding his knowledge, experience and dedication to our state.",
+      "locator": "Home page, endorsement quotes"
+    },
+    {
+      "source": "src:jamesohrenschall-com-dfc7cf8c9c",
+      "quote": "Aaron Ford Nevada Attorney General",
+      "locator": "Home page, endorsement quotes"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed on the candidate's campaign home page as read 2026-11-09 (the site now fails with an expired SSL certificate); the page gives no date for this endorsement."
+}
