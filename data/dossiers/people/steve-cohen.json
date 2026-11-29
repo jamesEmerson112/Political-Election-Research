@@ -1,6 +1,128 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:steve-cohen",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "cut-federal-red-tape-and-incentivize-adus",
+        "as_of": "2026-03-12",
+        "issue": "housing",
+        "summary": "His campaign announcement lists, under housing in his San Diego Affordability Agenda, cutting federal red tape that blocks new home construction, incentivizing accessory dwelling unit development and removing regulatory barriers that keep housing supply low; his home page adds expanding housing supply and cracking down on corporate price manipulation.",
+        "title": "Cut federal red tape on home construction and incentivize accessory dwelling units",
+        "citations": [
+          {
+            "source": "src:cohenforcongressca50-com-d904e17c54",
+            "quote": "Housing: Cutting federal red tape that blocks new home construction, incentivizing accessory dwelling unit development, and removing regulatory barriers that keep housing supply artificially low and prices artificially high.",
+            "locator": "The San Diego Affordability Agenda"
+          },
+          {
+            "source": "src:cohenforcongressca50-com-587b99ed2e",
+            "quote": "Steve Cohen will fight for real solutions: expanding housing supply, cracking down on corporate price manipulation, and ensuring that economic policy works for the people who actually live here.",
+            "locator": "My Pledge to You, Making San Diego Affordable"
+          }
+        ]
+      },
+      {
+        "id": "drug-pricing-transparency-and-pre-existing-condition-coverage",
+        "as_of": "2026-03-12",
+        "issue": "healthcare",
+        "summary": "His campaign announcement lists, under health care, drug pricing transparency, protecting coverage for pre-existing conditions and working across the aisle to lower premiums and out-of-pocket costs; his home page says he will work to lower prescription drug costs and hold insurers accountable.",
+        "title": "Drug pricing transparency, coverage for pre-existing conditions and lower premiums",
+        "citations": [
+          {
+            "source": "src:cohenforcongressca50-com-d904e17c54",
+            "quote": "Healthcare: Fighting for real drug pricing transparency, protecting coverage for pre-existing conditions, and working across the aisle to lower premiums and out-of-pocket costs for families and small businesses.",
+            "locator": "The San Diego Affordability Agenda"
+          },
+          {
+            "source": "src:cohenforcongressca50-com-587b99ed2e",
+            "quote": "Steve Cohen will work to lower prescription drug costs, protect coverage for pre-existing conditions, and hold insurance companies accountable for putting profits over patients.",
+            "locator": "My Pledge to You, Healthcare That Works for Patients"
+          }
+        ]
+      },
+      {
+        "id": "federal-department-of-senior-affairs",
+        "as_of": "2026-03-12",
+        "issue": "government",
+        "summary": "His campaign announcement proposes establishing a new federal Department of Senior Affairs to protect Social Security, Medicare and veterans' benefits; his home page says he will defend Social Security and Medicare from cuts.",
+        "title": "Create a federal Department of Senior Affairs",
+        "citations": [
+          {
+            "source": "src:cohenforcongressca50-com-d904e17c54",
+            "quote": "Seniors: Establishing a new federal Department of Senior Affairs to protect Social Security, Medicare, and veterans’ benefits",
+            "locator": "The San Diego Affordability Agenda"
+          },
+          {
+            "source": "src:cohenforcongressca50-com-587b99ed2e",
+            "quote": "Steve Cohen will defend Social Security and Medicare from cuts",
+            "locator": "My Pledge to You, Protecting Our Seniors"
+          }
+        ]
+      },
+      {
+        "id": "balanced-federal-budget-and-no-wasteful-earmarks",
+        "as_of": "2026-03-12",
+        "issue": "government",
+        "summary": "His campaign announcement lists, under fiscal responsibility, demanding a balanced federal budget and opposing reckless spending; his home page says he will demand transparency in government spending and oppose wasteful earmarks.",
+        "title": "A balanced federal budget and opposition to wasteful earmarks",
+        "citations": [
+          {
+            "source": "src:cohenforcongressca50-com-d904e17c54",
+            "quote": "Fiscal Responsibility: Demanding a balanced federal budget and opposing reckless spending",
+            "locator": "The San Diego Affordability Agenda"
+          },
+          {
+            "source": "src:cohenforcongressca50-com-587b99ed2e",
+            "quote": "demanding transparency in government spending, opposing wasteful earmarks, and ensuring your tax dollars reach San Diego families.",
+            "locator": "My Pledge to You, Fiscal Accountability"
+          }
+        ]
+      },
+      {
+        "id": "border-enforcement-and-orderly-lawful-immigration",
+        "as_of": "2026-03-12",
+        "issue": "immigration",
+        "summary": "His campaign announcement lists, under border security, supporting strong border enforcement while working toward an immigration system that is orderly and lawful.",
+        "title": "Border enforcement and an orderly, lawful immigration system",
+        "citations": [
+          {
+            "source": "src:cohenforcongressca50-com-d904e17c54",
+            "quote": "Border Security: Supporting strong, effective border enforcement — because San Diego is a border community and public safety starts with knowing who is entering our country — while treating people with dignity and working toward an immigration system that is orderly and lawful.",
+            "locator": "The San Diego Affordability Agenda"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "Cohen for Congress home page, My Pledge to You (cohenforcongressca50.com, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "San Diego Affordability Agenda",
+        "where": "Cohen for Congress releases of March 12, May 11 and June 8, 2026 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals; only general values stated",
+        "where": "Cohen for Congress About page (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Cohen's platform as reported; covered by the campaign's own pages",
+        "where": "FOX 5/KUSI 2026-03-13 and The Coast News 2026-10-28 articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "site unreachable (TLS error); not the campaign's domain as named in its release",
+        "where": "stevecohenforcongress.com"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
