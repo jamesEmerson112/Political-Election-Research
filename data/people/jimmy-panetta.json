@@ -24,6 +24,57 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "A.A.",
+          "institution": "Monterey Peninsula College",
+          "year": 1989,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: A.A., Monterey Peninsula College, Monterey, CA, 1989;",
+              "locator": "California, Representatives, Nineteenth District, page 28 (PDF page 39)"
+            }
+          ]
+        },
+        {
+          "degree": "B.A., international relations",
+          "institution": "University of California at Davis",
+          "year": 1991,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., international relations, University of California at Davis, Davis, CA, 1991;",
+              "locator": "California, Representatives, Nineteenth District, page 28 (PDF page 39)"
+            },
+            {
+              "source": "src:panetta-house-gov-45c478bfdb",
+              "quote": "He graduated from the University of California, Davis with an undergraduate degree in International Relations",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Santa Clara University",
+          "year": 1996,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Santa Clara University, Santa Clara, CA, 1996;",
+              "locator": "California, Representatives, Nineteenth District, page 28 (PDF page 39)"
+            },
+            {
+              "source": "src:panetta-house-gov-45c478bfdb",
+              "quote": "earned his law degree from Santa Clara University.",
+              "locator": "About page, last paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "United States Representative",
       "citations": [
