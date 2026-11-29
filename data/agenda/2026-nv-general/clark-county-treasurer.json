@@ -57,6 +57,37 @@
           "where": "nvsos.gov, silverstateelection.nv.gov (bot check) and web.archive.org (timeout) not reachable from this session"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/clark-county-treasurer|legislation|person:tim-j-tj-ferreira",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "legislative office held; bills",
+          "where": "Nevada Independent 2026-09-19 Clark County offices article and 2026 voter guide (opened): power trader for NV Energy; no office held"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "experience",
+          "where": "Las Vegas Review-Journal 2026 voter guide, County Treasurer entry (cached copy): career in electricity markets and credit union committee service; no elected or legislative office"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Ferreira",
+          "where": "FEC candidate page H4NV04157 (opened): 2024 Libertarian candidate for U.S. House, Nevada District 4; no office held"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "campaign site",
+          "where": "tim4nv.com (Cloudflare challenge, not reached)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "blocked hosts",
+          "where": "nvsos.gov, silverstateelection.nv.gov (bot check) and web.archive.org (timeout) not reachable from this session"
+        }
+      ]
     }
   ],
   "measures": [],
