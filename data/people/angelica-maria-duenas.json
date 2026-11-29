@@ -65,6 +65,61 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Human Resources Certification",
+          "institution": "Los Angeles Valley College",
+          "citations": [
+            {
+              "source": "src:angelica4congress-com-ab9be3d87a",
+              "quote": "I went on to earn a Human Resources Certification from Los Angeles Valley College, a Bachelor’s Degree in Political Science from CSULA, and a Master’s Degree in Organizational Leadership from Woodbury University.",
+              "locator": "About page, \"Who Am I?\""
+            }
+          ]
+        },
+        {
+          "degree": "Bachelor of Arts in Political Science",
+          "institution": "California State University, Los Angeles",
+          "citations": [
+            {
+              "source": "src:angelica4congress-com-ab9be3d87a",
+              "quote": "I went on to earn a Human Resources Certification from Los Angeles Valley College, a Bachelor’s Degree in Political Science from CSULA, and a Master’s Degree in Organizational Leadership from Woodbury University.",
+              "locator": "About page, \"Who Am I?\""
+            },
+            {
+              "source": "src:thevalleystarnews-com-01b306f054",
+              "quote": "After attending Valley, Dueñas graduated from California State University, Los Angeles with a Bachelor of Arts in political science and Woodbury University with a Master's Degree in organizational leadership.",
+              "locator": "Article body"
+            }
+          ]
+        },
+        {
+          "degree": "Master's Degree in Organizational Leadership",
+          "institution": "Woodbury University",
+          "citations": [
+            {
+              "source": "src:angelica4congress-com-ab9be3d87a",
+              "quote": "I went on to earn a Human Resources Certification from Los Angeles Valley College, a Bachelor’s Degree in Political Science from CSULA, and a Master’s Degree in Organizational Leadership from Woodbury University.",
+              "locator": "About page, \"Who Am I?\""
+            },
+            {
+              "source": "src:thevalleystarnews-com-01b306f054",
+              "quote": "After attending Valley, Dueñas graduated from California State University, Los Angeles with a Bachelor of Arts in political science and Woodbury University with a Master's Degree in organizational leadership.",
+              "locator": "Article body"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "graduation years (not stated)",
+          "where": "angelica4congress.com/about/, The Valley Star (2021-03-12), La Opinión (2023-12-06)"
+        }
+      ]
+    },
     "occupation": {
       "value": "Community organizer and activist (ballot designation: Mother/Community Organizer)",
       "citations": [
