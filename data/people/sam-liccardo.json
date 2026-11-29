@@ -39,6 +39,67 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 16th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:clerk-house-gov-c585c229e6",
+              "quote": "California (CA) – 16th, Democrat",
+              "locator": "Member profile header for Sam T. Liccardo"
+            },
+            {
+              "source": "src:clerk-house-gov-c585c229e6",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Sam T. Liccardo"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th\nCongress on November 5, 2024.",
+              "locator": "PDF page 38 (directory page 27), California, Sixteenth District, Sam T. Liccardo biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor",
+          "end": "2023",
+          "jurisdiction": "San Jose",
+          "start": "2015",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, San Jose, California, 2015–23",
+              "locator": "PDF page 38 (directory page 27), California, Sixteenth District, Sam T. Liccardo biography"
+            },
+            {
+              "source": "src:liccardo-house-gov-5853b5d3f0",
+              "quote": "Before joining Congress, Liccardo served two terms as Mayor of San José",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, San Jose City Council",
+          "end": "2015",
+          "jurisdiction": "San Jose",
+          "start": "2007",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, San Jose City\nCouncil, 2007–15",
+              "locator": "PDF page 38 (directory page 27), California, Sixteenth District, Sam T. Liccardo biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
