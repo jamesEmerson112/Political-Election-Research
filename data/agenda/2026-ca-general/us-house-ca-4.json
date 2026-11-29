@@ -12,6 +12,39 @@
       "name": "Eric Jones"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-4|legislation|person:eric-jones",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "office held, bills, votes: the page lists the question 'Eric Jones has never held elected office. Why should voters trust him?'; no bills or votes named",
+          "where": "Campaign site ericjones.us: Answers page (www.ericjones.us/answers, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "elected or appointed office, legislation: business and nonprofit roles only",
+          "where": "Campaign site ericjones.us: Meet Eric pages (/meet-eric, /meet-eric/story, /meet-eric/business, /meet-eric/nonprofit, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills authored or voted on: none named (accomplishments listed are business and nonprofit work)",
+          "where": "Campaign site ericjones.us: home page 'Eric's Accomplishments' and Priorities pages (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "offices held: none found",
+          "where": "This dataset's person record for Eric Jones (offices_held, researched 2026-11-29 from the campaign site, CalMatters, KQED and The Davisite)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not opened: both hosts refuse requests from the research environment (HTTP 403)",
+          "where": "congress.gov and bioguide.congress.gov"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
