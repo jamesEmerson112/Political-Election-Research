@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.sf-for-all--person.connie-chan--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 46567243,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:sf-for-all",
+  "target": "person:connie-chan",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE30 (disseminated 2026-09-01, $50,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE31 (disseminated 2026-09-01, $50,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction XEALC12 (disseminated 2026-09-09, $200,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction BE33 (disseminated 2026-09-14, $2,715.63)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction XEALC13 (disseminated 2026-09-14, $6,600.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction XEALC14 (disseminated 2026-09-16, $2,607.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction BE34 (disseminated 2026-09-19, $8,712.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction BE35 (disseminated 2026-09-22, $10,209.19)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction BE36 (disseminated 2026-09-22, $3,451.59)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE37 (disseminated 2026-09-28, $2,226.81)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE40 (disseminated 2026-09-30, $112.57)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE41 (disseminated 2026-10-02, $12,143.20)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction XEALC15 (disseminated 2026-10-02, $7,386.50)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction BE42 (disseminated 2026-10-06, $100,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-865953132d",
+      "locator": "FEC-2032842 Schedule E (line 24), transaction BE44 (disseminated 2026-10-08, $2,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction XEALC18 (disseminated 2026-10-09, $4,507.94)"
+    },
+    {
+      "source": "src:docquery-fec-gov-f9e845ae1e",
+      "locator": "FEC-2039407 Schedule E (line 24), transaction XEALC20 (disseminated 2026-10-13, $3,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

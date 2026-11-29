@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-08788f4fb4",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00933085",
+    "filing_id": "FEC-1998009",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-07-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JULY QUARTERLY 2026 report, original, A FIGHT WORTH HAVING (FEC-1998009), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1998009.fec"
+}

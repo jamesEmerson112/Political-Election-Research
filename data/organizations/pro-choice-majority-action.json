@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "pro-choice-majority-action",
+  "name": "PRO-CHOICE MAJORITY ACTION",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00949248",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

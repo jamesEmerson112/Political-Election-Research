@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.pro-choice-majority-action--person.connie-chan--support--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 47500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-05-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:pro-choice-majority-action",
+  "target": "person:connie-chan",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-e16570586a",
+      "locator": "FEC-1985830 Schedule E (line 24), transaction 500333512 (disseminated 2026-05-23, $325,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e16570586a",
+      "locator": "FEC-1985830 Schedule E (line 24), transaction 500333511 (disseminated 2026-05-29, $150,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code P2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

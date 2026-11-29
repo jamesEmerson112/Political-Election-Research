@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-909ab0686f",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00937888",
+    "filing_id": "FEC-2024302",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, OCTOBER QUARTERLY 2026 report, original, PEACE, ACCOUNTABILITY, AND LEADERSHIP PAC (FEC-2024302), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2024302.fec"
+}

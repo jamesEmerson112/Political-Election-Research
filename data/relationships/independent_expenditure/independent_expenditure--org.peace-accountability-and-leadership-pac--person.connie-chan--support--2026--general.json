@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.peace-accountability-and-leadership-pac--person.connie-chan--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 5000000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:peace-accountability-and-leadership-pac",
+  "target": "person:connie-chan",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-909ab0686f",
+      "locator": "FEC-2024302 Schedule E (line 24), transaction SE.5407 (disseminated 2026-09-24, $50,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

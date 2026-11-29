@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "sf-for-all",
+  "name": "SF FOR ALL",
+  "aliases": [
+    "WORKING FAMILIES FOR SAN FRANCISCO PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00945303",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "ie_committee",
+  "last_verified": "2026-11-29"
+}

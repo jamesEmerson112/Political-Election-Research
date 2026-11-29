@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-b782c3b899",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00945303",
+    "filing_id": "FEC-1977377",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-04-30",
+      "start": "2026-04-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-05-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, MAY MONTHLY 2026 report, original, SF FOR ALL (FEC-1977377), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1977377.fec"
+}

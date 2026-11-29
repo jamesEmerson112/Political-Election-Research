@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-e16570586a",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00949248",
+    "filing_id": "FEC-1985830",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-05-31",
+      "start": "2026-05-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-06-20",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, JUNE MONTHLY 2026 report, original, PRO-CHOICE MAJORITY ACTION (FEC-1985830), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1985830.fec"
+}

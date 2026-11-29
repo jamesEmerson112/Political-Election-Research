@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-f9e845ae1e",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00945303",
+    "filing_id": "FEC-2039407",
+    "form": "F3XN",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-10-22",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3X, PRE-GENERAL 2026 report, original, SF FOR ALL (FEC-2039407), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2039407.fec"
+}

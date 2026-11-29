@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.a-fight-worth-having--person.connie-chan--oppose--2026--primary",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "primary",
+  "money": {
+    "amount_cents": 1094452,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-01-01"
+    }
+  },
+  "side": "oppose",
+  "spender": "org:a-fight-worth-having",
+  "target": "person:connie-chan",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-08788f4fb4",
+      "locator": "FEC-1998009 Schedule E (line 24), transaction E194C9E77037946E88B4 (disseminated 2026-05-26, $683.33)"
+    },
+    {
+      "source": "src:docquery-fec-gov-08788f4fb4",
+      "locator": "FEC-1998009 Schedule E (line 24), transaction EB56A3D43907E44FA9DD (disseminated 2026-05-26, $10,261.19)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code P2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}

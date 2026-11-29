@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.sf-solidarity-pac--person.connie-chan--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 46031501,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-10-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:sf-solidarity-pac",
+  "target": "person:connie-chan",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-a83ea282f5",
+      "locator": "FEC-2011368 Schedule E (line 24), transaction 500193024 (disseminated 2026-06-17, $61,278.55)"
+    },
+    {
+      "source": "src:docquery-fec-gov-a83ea282f5",
+      "locator": "FEC-2011368 Schedule E (line 24), transaction 500193025 (disseminated 2026-06-17, $117,031.80)"
+    },
+    {
+      "source": "src:docquery-fec-gov-62ae8729cd",
+      "locator": "FEC-2024251 Schedule E (line 24), transaction 500220607 (disseminated 2026-07-08, $246,922.68)"
+    },
+    {
+      "source": "src:docquery-fec-gov-10cb327e22",
+      "locator": "FEC-2039542 Schedule E (line 24), transaction 500233598 (disseminated 2026-10-01, $35,081.98)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the non-memo Schedule E lines naming this candidate with election code G2026 and a dissemination date on or before 2026-10-14, in the spender's reports covering through 2026-10-14."
+}
