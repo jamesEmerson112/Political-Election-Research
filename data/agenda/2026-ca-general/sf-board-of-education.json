@@ -254,6 +254,22 @@
           "where": "DataSF filings grouped by filing_id_number for FPPC 1491734 (pitq-e56w): one filing per reporting period through 2026-10-28; Form 497 late reports were not added. sfelections.org and public.netfile.com refuse automated requests (HTTP 403) and were not used."
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-board-of-education|contributions|person:laurance-lee",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1487911, Form 460 Schedules A, B1 and C, filings 217105478, 217507283, 217699413, 217859399",
+          "where": "San Francisco Ethics Commission Form 460 itemized transactions on DataSF (data.sf.gov/resource/pitq-e56w, queried by filing_id_number), committee FPPC 1487911, every filing with a period ending on or before the 2026-10-28 cutoff: 2 recordable donor record(s), fewer than the target of 10. Every other itemized contributor is a private individual below the $10,000 privacy threshold in config.json (San Francisco limits individual contributions to candidates, and no individual's total exceeds $1,000); individual donors were screened only against this contest's candidates."
+        },
+        {
+          "date": "2026-11-29",
+          "query": "filer record and amendments",
+          "where": "DataSF filings grouped by filing_id_number for FPPC 1487911 (pitq-e56w): one filing per reporting period through 2026-10-28; Form 497 late reports were not added. sfelections.org and public.netfile.com refuse automated requests (HTTP 403) and were not used."
+        }
+      ]
     }
   ],
   "measures": [],
