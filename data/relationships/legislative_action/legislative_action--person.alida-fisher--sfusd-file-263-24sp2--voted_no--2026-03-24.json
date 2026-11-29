@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.alida-fisher--sfusd-file-263-24sp2--voted_no--2026-03-24",
+  "type": "legislative_action",
+  "person": "person:alida-fisher",
+  "action": "voted_no",
+  "bill": "sfusd-file-263-24sp2",
+  "cycle": 2026,
+  "date": "2026-03-24",
+  "citations": [
+    {
+      "source": "src:drive-google-com-5db0a56435",
+      "quote": "PARTICIPATING IN PERSON: Commissioners Mr. Matt Alexander, Ms. Alida Fisher, Mr. Parag Gupta, Ms. Jaime Huling, Mr. Phil Kim, Ms. Supryia Ray, and Ms. Lisa Weissman-Ward",
+      "locator": "p. 1, attendance"
+    },
+    {
+      "source": "src:drive-google-com-5db0a56435",
+      "quote": "263-24Sp2 - 2026 Math Placement Policy was moved by Commissioner Fisher, seconded and adopted by 4 aye, 3 nay (Alexander, Weissmen-Ward and Fisher).",
+      "locator": "p. 2, F. Action Items"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The official minutes list Commissioner Fisher among the three nay votes (with Alexander and Weissman-Ward, spelled 'Weissmen-Ward'); the same minutes also record her as the mover of the item. Adopted 4-3."
+}
