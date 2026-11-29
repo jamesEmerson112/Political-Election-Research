@@ -43,5 +43,93 @@
         "where": "FOX5 'Got a Minute?' interview (2026-10-22)"
       }
     ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "las-vegas-bill-2020-39-alcohol-delivery-license-category",
+        "kind": "legislation",
+        "date": "2021-01-20",
+        "summary": "As a Las Vegas City Councilman, sponsored Bill No. 2020-39, an ordinance amending LVMC Chapter 6.50 to establish an alcohol delivery support service alcoholic beverage license category and expand the categories under which a business can exercise an ancillary alcoholic beverage license; the City of Las Vegas reports that the City Council approved the new license category on January 20, 2021 (agenda item 44).",
+        "title": "Las Vegas Bill No. 2020-39 (2021): alcohol delivery support service license category",
+        "citations": [
+          {
+            "source": "src:files-lasvegasnevada-gov-391230c0d3",
+            "quote": "Sponsored by: Councilman Stavros S. Anthony",
+            "locator": "page 1, bill heading (Bill No. 2020-39, proposed first amendment v4)"
+          },
+          {
+            "source": "src:files-lasvegasnevada-gov-391230c0d3",
+            "quote": "Amends LVMC Chapter 6.50 to establish a new alcohol delivery support service alcoholic beverage license category, together with associated requirements and limitations, and expand the categories under which a business can exercise an ancillary alcoholic beverage license.",
+            "locator": "page 1, Summary"
+          },
+          {
+            "source": "src:lasvegasnevada-gov-6534f53668",
+            "quote": "On January 20, 2021, Las Vegas City Council approved a new alcohol delivery license category."
+          },
+          {
+            "source": "src:lasvegasnevada-gov-b0f584af38",
+            "quote": "Agenda Item 44 – Alcohol Delivery License: City Council established a new alcohol delivery support service alcoholic beverage license category, together with associated requirements and limitations, and expand the categories under which a business can exercise an ancillary alcoholic beverage license."
+          }
+        ]
+      },
+      {
+        "id": "sb-5-2025-office-of-small-business-advocacy",
+        "kind": "legislation",
+        "date": "2025-04-12",
+        "summary": "Senate Bill 5 (2025), prefiled by the Senate Committee on Government Affairs on behalf of the Lieutenant Governor on October 8, 2024, would have removed the prospective expiration of the Office of Small Business Advocacy within the Office of the Lieutenant Governor; no final passage vote was recorded, and on April 12, 2025 no further action was allowed under Joint Standing Rule No. 14.3.1, per the Legislature's bill history.",
+        "title": "SB 5 (2025): Office of Small Business Advocacy expiration, requested on behalf of the Lieutenant Governor",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-296582071f",
+            "quote": "SENATE BILL NO. 5–COMMITTEE ON GOVERNMENT AFFAIRS (ON BEHALF OF THE LIEUTENANT GOVERNOR) PREFILED OCTOBER 8, 2024",
+            "locator": "page 1, bill heading"
+          },
+          {
+            "source": "src:leg-state-nv-us-296582071f",
+            "quote": "removing the prospective expiration of the Office of Small Business Advocacy within the Office of the Lieutenant Governor",
+            "locator": "page 1, title"
+          },
+          {
+            "source": "src:leg-state-nv-us-cc8987e49d",
+            "quote": "None recorded",
+            "locator": "Final Passage Votes"
+          },
+          {
+            "source": "src:leg-state-nv-us-cc8987e49d",
+            "quote": "(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "Bill History, Apr 12, 2025"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills requested on behalf of the Lieutenant Governor, 2025 session",
+        "where": "Nevada Legislature: Senate daily history (2025-02-03, 2025-02-05), introduced texts of SB 2 to SB 8 (2025) and NELIS overview of SB5; SB 24 (2023) was also requested on behalf of the Lieutenant Governor but was prefiled on November 16, 2022, before Anthony took office, so it is not listed"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lieutenant Governor accomplishments, programs, press releases",
+        "where": "ltgov.nv.gov home and biography pages (biography only; the site has no news page: /news/ returns 404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Councilman Stavros Anthony ordinances sponsored and approved",
+        "where": "web search and files.lasvegasnevada.gov / lasvegasnevada.gov news posts; massage-establishment ordinances were reported only by www.reviewjournal.com (403); lasvegas.legistar.com returns 'Invalid parameters!' so council votes and adopted ordinance numbers could not be checked"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "HOV lane hours change (2023) and HOV elimination study",
+        "where": "The Nevada Independent issues story (2026-08-21) mentions both; no government record reached (dot.nv.gov returned 403 to an earlier pass), so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Nevada System of Higher Education Board of Regents record",
+        "where": "not searched: no NSHE minutes index was reached in this session"
+      }
+    ]
   }
 }
