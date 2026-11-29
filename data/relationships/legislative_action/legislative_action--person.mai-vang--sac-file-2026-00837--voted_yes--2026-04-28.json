@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mai-vang--sac-file-2026-00837--voted_yes--2026-04-28",
+  "type": "legislative_action",
+  "person": "person:mai-vang",
+  "action": "voted_yes",
+  "bill": "sac-file-2026-00837",
+  "cycle": 2026,
+  "date": "2026-04-28",
+  "citations": [
+    {
+      "source": "src:sacramento-legistar1-com-e76e7071f7",
+      "quote": "Adopted by the City of Sacramento City Council on April 28, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Talamantes, Vang, and Mayor McCarty Noes: None Abstain: None Absent: Member Pluckebaum",
+      "locator": "p. 6, Resolution 2026-0101"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

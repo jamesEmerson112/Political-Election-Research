@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mai-vang--sac-file-2025-02007--voted_yes--2026-01-27",
+  "type": "legislative_action",
+  "person": "person:mai-vang",
+  "action": "voted_yes",
+  "bill": "sac-file-2025-02007",
+  "cycle": 2026,
+  "date": "2026-01-27",
+  "citations": [
+    {
+      "source": "src:sacramento-legistar1-com-aeb7549dc6",
+      "quote": "Adopted by the City of Sacramento City Council on January 27, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Pluckebaum, Talamantes, and Vang Noes: None Abstain: None Absent: Mayor McCarty",
+      "locator": "p. 8, attached Resolution 2026-0018"
+    },
+    {
+      "source": "src:sacramento-legistar1-com-44d58a57ca",
+      "quote": "Presenter: Vice Mayor Karina Talamantes, (916) 808-7003, ktalamantes@cityofsacramento.org, District 3; Mayor Pro Tem Eric Guerra, (916) 808-7006, eguerra@cityofsacramento.org, District 6; Councilmember Mai Vang, (916) 808-7008, mvang@cityofsacramento.org, District 8",
+      "locator": "p. 1"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Vang was one of three listed presenters of the item (File ID 2025-02007), which the Council adopted as Resolution 2026-0018."
+}

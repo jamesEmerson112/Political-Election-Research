@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sac-file-2026-00837",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-04-28",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-e76e7071f7",
+        "quote": "On April 28, 2026, Council adopted Resolution No. 2026-0101 directing the City Manager to prohibit the use of City facilities and City property for immigration enforcement activities.",
+        "locator": "p. 1, Issue Detail"
+      },
+      {
+        "source": "src:sacramento-legistar1-com-e76e7071f7",
+        "quote": "Adopted by the City of Sacramento City Council on April 28, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Talamantes, Vang, and Mayor McCarty Noes: None Abstain: None Absent: Member Pluckebaum",
+        "locator": "p. 6, Resolution 2026-0101"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "summary": {
+    "value": "Resolution 2026-0101 directs the City Manager to develop a citywide policy prohibiting the use of City property for civil immigration-related enforcement activity.",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-e76e7071f7",
+        "quote": "The City Manager shall develop a citywide policy prohibiting the use of City Property for civil immigration-related enforcement activity.",
+        "locator": "p. 5, Resolution 2026-0101, Section 3"
+      }
+    ]
+  },
+  "title": {
+    "value": "Resolution Prohibiting the Use of City Facilities and City Property Related to Immigration-Related Enforcement Activities and Directing the City Manager to Develop Citywide Policies in Support of this Resolution",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-aeb7549dc6",
+        "quote": "Resolution Prohibiting the Use of City Facilities and City Property Related to Immigration- Related Enforcement Activities and Directing the City Manager to Develop Citywide Policies in Support of this Resolution",
+        "locator": "p. 1"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

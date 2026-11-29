@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mai-vang--sac-file-2026-00521--sponsored--undated",
+  "type": "legislative_action",
+  "person": "person:mai-vang",
+  "action": "sponsored",
+  "bill": "sac-file-2026-00521",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:sacramento-legistar1-com-d324d04450",
+      "quote": "Councilmember Sponsor: Councilmember Mai Vang, Vice Mayor Karina Talamantes, Mayor Pro Tem Eric Guerra",
+      "locator": "p. 3, Councilmember Proposal Request Submission"
+    },
+    {
+      "source": "src:sacramento-legistar1-com-d324d04450",
+      "quote": "The attached proposal number 2026-002 was submitted by Councilmember Vang, Vice Mayor Talamantes, and Mayor Pro Tem Guerra, was reviewed by the mayor and is being referred to this city council standing committee for consideration.",
+      "locator": "p. 2"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Co-sponsored with Vice Mayor Karina Talamantes and Mayor Pro Tem Eric Guerra (councilmember proposal 2026-002). The submission date on the form is blank; the committee heard it on February 10, 2026."
+}

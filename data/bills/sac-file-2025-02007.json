@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sac-file-2025-02007",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-01-27",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-aeb7549dc6",
+        "quote": "RESOLUTION 2026-0018 Adopted by the Sacramento City Council January 27, 2026 An Update to the City of Sacramento’s Legislative and Programmatic Support for Immigrants and Refugees",
+        "locator": "p. 7, attached Resolution 2026-0018"
+      },
+      {
+        "source": "src:sacramento-legistar1-com-aeb7549dc6",
+        "quote": "Adopted by the City of Sacramento City Council on January 27, 2026, by the following vote: Ayes: Members Dickinson, Guerra, Jennings, Kaplan, Maple, Pluckebaum, Talamantes, and Vang Noes: None Abstain: None Absent: Mayor McCarty",
+        "locator": "p. 8, attached Resolution 2026-0018"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "summary": {
+    "value": "Adopt a Resolution approving an Immigration Platform that establishes the policy and legislative agenda for the City on immigration matters.",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-44d58a57ca",
+        "quote": "Recommendation: Adopt a Resolution approving an Immigration Platform that establishes the policy and legislative agenda for the City on immigration matters.",
+        "locator": "p. 1"
+      }
+    ]
+  },
+  "title": {
+    "value": "An Update to the City of Sacramento's Legislative and Programmatic Support for Immigrants and Refugees (Immigration Platform)",
+    "citations": [
+      {
+        "source": "src:sacramento-legistar1-com-44d58a57ca",
+        "quote": "An Update to the City of Sacramento’s Legislative and Programmatic Support for Immigrants and Refugees (Immigration Platform)",
+        "locator": "p. 1"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
