@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:angelica-maria-duenas",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes (enacted legislation, programs, budgets): none named; service on the Sun Valley Neighborhood Council board is described without dated actions or results",
+        "where": "angelica4congress.com/about (campaign biography, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes: none named",
+        "where": "angelica4congress.com/statement/ (candidate statement, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Dueñas / Duenas: no legislative record",
+        "where": "Assembly Weekly Histories 2019-20 and 2023-24 (clerk.assembly.ca.gov, opened) and House Clerk roll call 190 of 2025 (clerk.house.gov, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no results",
+        "where": "calmatters.org posts search \"Angelica Duenas\" (WordPress API, opened)"
+      }
+    ]
+  }
+}
