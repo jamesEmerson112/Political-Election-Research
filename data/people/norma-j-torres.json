@@ -49,6 +49,104 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member, Pomona City Council",
+          "current": false,
+          "end": "2006",
+          "jurisdiction": "Pomona, California",
+          "start": "2000",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Pomona City Council, 2000–06;",
+              "locator": "California, Representatives, Thirty-fifth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:history-house-gov-9df30878bc",
+              "quote": "member of Pomona, Calif., city council, 2000-2006;",
+              "locator": "Concise Biography"
+            }
+          ]
+        },
+        {
+          "office": "Mayor of Pomona",
+          "current": false,
+          "end": "2008",
+          "jurisdiction": "Pomona, California",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, Pomona, 2006–08;",
+              "locator": "California, Representatives, Thirty-fifth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:history-house-gov-9df30878bc",
+              "quote": "Mayor of Pomona, Calif., 2006-2008;",
+              "locator": "Concise Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Assembly",
+          "current": false,
+          "end": "2013",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2008",
+          "citations": [
+            {
+              "source": "src:history-house-gov-9df30878bc",
+              "quote": "member of the California state assembly, 2008-2013;",
+              "locator": "Concise Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Senate",
+          "current": false,
+          "end": "2014",
+          "jurisdiction": "California",
+          "office_ref": "office:california-state-senator",
+          "start": "2013",
+          "citations": [
+            {
+              "source": "src:history-house-gov-9df30878bc",
+              "quote": "member of the California state senate, 2013-2014;",
+              "locator": "Concise Biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2014",
+          "jurisdiction": "California",
+          "office_ref": "office:us-representative-california",
+          "start": "2015-01-03",
+          "citations": [
+            {
+              "source": "src:history-house-gov-9df30878bc",
+              "quote": "elected as a Democrat to the One Hundred Fourteenth and to the five succeeding Congresses (January 3, 2015-present).",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 114th Congress on November 4, 2014;",
+              "locator": "California, Representatives, Thirty-fifth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:clerk-house-gov-24c59a2c45",
+              "quote": "California (CA) – 35th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
