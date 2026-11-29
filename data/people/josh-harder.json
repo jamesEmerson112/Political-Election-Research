@@ -24,6 +24,54 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science",
+          "institution": "Stanford University",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., political science, Stanford University, Stanford, CA",
+              "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.B.A.",
+          "institution": "Harvard University",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.B.A., Harvard University,\nCambridge, MA",
+              "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+            },
+            {
+              "source": "src:harder-house-gov-dbcd34b870",
+              "quote": "After receiving a public policy and business degree",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.P.P.",
+          "institution": "Harvard University",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.P.P., Harvard University, Cambridge, MA",
+              "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+            },
+            {
+              "source": "src:harder-house-gov-dbcd34b870",
+              "quote": "After receiving a public policy and business degree",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
