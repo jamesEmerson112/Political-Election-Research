@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:cody-k-whipple",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Cody Whipple\"; Whipple audio; Whipple recording (relevance-sorted)",
+        "where": "The Nevada Independent article search (wp-json API): the 2026-10-11 profile mentions recorded audio of Whipple criticizing state party leaders, which he says was doctored; no second independent publisher or official record found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Whipple",
+        "where": "Nevada Current site search: no article on a controversy involving him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Whipple",
+        "where": "KNPR site search: no article about him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Las Vegas Review-Journal",
+        "where": "www.reviewjournal.com: blocked (HTTP 403) from the research environment"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
