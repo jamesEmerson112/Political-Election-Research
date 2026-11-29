@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.nicholas-berg--org.nick-berg-for-supervisor-2026--2026--general--loan",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:nicholas-berg",
+  "election_designation": "general",
+  "form": "loan",
+  "money": {
+    "amount_cents": 20000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:nick-berg-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-b41a42f998",
+      "locator": "Form 460 Schedule B Part 1, loan transaction tgbLmSy7zRdk (received 2026-06-23, $200.00; lender Nicholas Berg)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Loan from the candidate, received 2026-06-23. The committee's later Form 460 reports through the 2026-10-28 cutoff list the same loan (transaction tgbLmSy7zRdk) with a calculated amount of $0.00, so it is counted once. A second loan of $375.00, dated 2026-11-18, falls after the cutoff and is left out."
+}

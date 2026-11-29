@@ -309,6 +309,17 @@
           "where": "San Francisco Ethics Commission Campaign Finance - Transactions on DataSF (data.sf.gov/resource/pitq-e56w): the GrowSF Voter Guide and San Francisco Electrical Contractors Association PAC rows without a candidate name concern ballot measures"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-supervisor-district-2|contributions|person:nicholas-berg",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1492180 form_type A, B1, C",
+          "where": "San Francisco Ethics Commission Form 460 itemized transactions on DataSF (data.sf.gov/resource/pitq-e56w), committee FPPC 1492180, Schedules A, B1 and C, all periods ending on or before 2026-10-28: 2 recordable records (the candidate's own $500 contribution and $200 loan). The other 35 itemized contributors are individuals, none above $500 in total, below the $10,000 privacy threshold, and none matches a ballot candidate or public figure in this dataset by name. Filings read: 217125042, 217497903, 217698487 and 217855151 (2026-10-18 to 2026-10-28; Schedule B1 only)."
+        }
+      ]
     }
   ],
   "measures": [],
