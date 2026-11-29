@@ -39,6 +39,55 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 47th Congressional District",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 47th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49)"
+            },
+            {
+              "source": "src:clerk-house-gov-e0efad87e0",
+              "quote": "California (CA) – 47th, Democrat",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:clerk-house-gov-e0efad87e0",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2024",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-state-senator",
+          "start": "2020",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Senate, 2020–24;",
+              "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49)"
+            },
+            {
+              "source": "src:min-house-gov-0ac9f5673d",
+              "quote": "He previously served as a California State Senator from 2020-2024",
+              "locator": "About page, paragraph 2"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
