@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-assembly-democratic-caucus--person.daniel-andrews--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:daniel-andrews",
+  "endorser": "org:nevada-assembly-democratic-caucus",
+  "citations": [
+    {
+      "source": "src:andrews4nevada-com-b79ad8f4db",
+      "quote": "2026 Proud to be endorsed by the Nevada Assembly Democratic Caucus",
+      "locator": "2026 ENDORSEMENTS & DISTINCTIONS"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The caucus site the campaign links (nvassemblydems.com) shows only a '2024 Assembly Democratic Caucus Endorsed Candidates' heading with no list in the fetched text on 2026-11-29, so the campaign's list is cited."
+}
