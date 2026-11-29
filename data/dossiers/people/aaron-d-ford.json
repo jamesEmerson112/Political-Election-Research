@@ -1,6 +1,130 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:aaron-d-ford",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "arrests-as-a-college-student-in-the-1990s",
+        "date": "2018-07",
+        "response": {
+          "date": "2018-07",
+          "summary": "Ford acknowledged the record and told journalist Steve Sebelius that the arrests were not indicative of who he is and that he hoped to be judged on his work over the following 25 years; the AP reported he said he had learned from his past.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-f4854a6712",
+              "quote": "Ford acknowledged his record but said it shouldn't disqualify him from holding the highest law enforcement post in the state."
+            },
+            {
+              "source": "src:thenevadaindependent-com-f4854a6712",
+              "quote": "These things are not at all indicative of who I am, and I would hope that people are able to look at the body of work over the last 25 years of my life and be able to judge me on that, and not on bad decisions I made as a college kid"
+            },
+            {
+              "source": "src:knpr-org-f169ec0bb9",
+              "quote": "The 46-year-old Ford said he'd learned from his past and that he doesn't want to be judged on the first 20 years of his life."
+            }
+          ]
+        },
+        "summary": "The Nevada Independent reported in July 2018, citing KLAS-TV, that Ford was arrested as a Texas A&M student in January 1991 on a public intoxication charge, in December 1992 on a failure-to-appear warrant after a speeding ticket, and in April 1994 on a theft charge over an unpaid replacement tire. An Associated Press report carried by KNPR, citing the Las Vegas Review-Journal, said he was arrested four times in Texas in the 1990s and that at least one case was dismissed.",
+        "title": "Arrests as a college student in the 1990s",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-f4854a6712",
+            "quote": "The station reported that Ford was arrested in January 1991 and charged with public intoxication after drinking on campus, arrested again in December 1992 on an outstanding warrant for failure to appear after receiving a speeding ticket, and again in April 1994 on a theft charge for failing to pay for a replacement tire on his car."
+          },
+          {
+            "source": "src:knpr-org-f169ec0bb9",
+            "quote": "The Las Vegas Review-Journal reports that state Senate Majority Leader Aaron Ford was arrested on suspicion of public intoxication, stealing tires and failing to appear in court and that at least one case was dismissed."
+          }
+        ]
+      },
+      {
+        "id": "irs-liens-for-2010-2014-taxes",
+        "date": "2018-07",
+        "response": {
+          "date": "2018-07",
+          "summary": "Ford told KLAS-TV, according to The Nevada Independent, that the debt came from college tuition and health-care payments and had been repaid.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-f4854a6712",
+              "quote": "He told the television station that the debt was incurred due to college tuition and health-care payments, and has been repaid."
+            }
+          ]
+        },
+        "summary": "The Nevada Independent and an Associated Press report carried by KNPR, both citing the Las Vegas Review-Journal, reported in July 2018 that Ford owed more than $185,000 in IRS liens for underpaying taxes between 2010 and 2014, including interest and penalties.",
+        "title": "IRS liens for underpaid taxes, 2010-2014",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-f4854a6712",
+            "quote": "The Las Vegas Review-Journal reported last week that Ford owed more than $185,000 in IRS liens made against him for underpaying taxes between 2010 and 2014."
+          },
+          {
+            "source": "src:knpr-org-f169ec0bb9",
+            "quote": "The Review-Journal recently reported that Ford owed more than $185,000 in unpaid taxes, interest and penalties."
+          }
+        ]
+      },
+      {
+        "id": "pardons-board-sponsorship-of-norman-smith-application",
+        "date": "2026-09",
+        "response": {
+          "date": "2026-10",
+          "summary": "Ford's office said Smith's mother requested the application, that it sought a sentencing modification rather than early release, that sponsoring an application does not mean a member will vote for it, and that Ford would have voted no; Ford told the Nevada Current he was being criticized for putting an item on the agenda.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-46eb7d204f",
+              "quote": "Ford's office declined an interview request but said in a statement that Norman Smith's mother requested the application, that it was a sentencing modification, not early release and that Ford would have voted against the clemency application had he not missed the meeting for an undisclosed family emergency."
+            },
+            {
+              "source": "src:thenevadaindependent-com-46eb7d204f",
+              "quote": "Pardons Board members sponsoring applications to check on the progress of an inmate is standard and doesn't mean a member will vote in favor of said application, as evidenced by numerous unanimous board votes against applications for clemency."
+            },
+            {
+              "source": "src:nevadacurrent-com-357734a3bc",
+              "quote": "“It’s a Willie Horton redo,” Ford said, referring to the notorious campaign ad George H.W. Bush used to paint Michael Dukakis as soft on crime. “I’m criticized for putting an item on the agenda.”"
+            }
+          ]
+        },
+        "summary": "The Nevada Independent reported that Ford, as a member of the Board of Pardons, sponsored a 2025 application to consider clemency for Norman Smith, convicted of voluntary manslaughter for killing a pregnant woman in 2015; the board listed Ford as sponsor at its Sept. 16, 2026 meeting, which he did not attend. Lombardo and his supporters criticized the sponsorship in campaign ads, the Nevada Independent and the Nevada Current reported.",
+        "title": "Pardons Board sponsorship of a sentence-commutation application",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-46eb7d204f",
+            "quote": "One of the ads from supporters of Gov. Joe Lombardo (R) criticized Attorney General Aaron Ford (D) for sponsoring a 2025 application to consider clemency for Norman Smith, a man convicted of voluntary manslaughter after killing a pregnant woman in 2015."
+          },
+          {
+            "source": "src:thenevadaindependent-com-46eb7d204f",
+            "quote": "The pardons board did not begin disclosing pardon sponsorships until the Sept. 16 meeting, where Ford was listed as sponsor for \"Norman Smith … Robbery with Use of Deadly Weapon x3 and Voluntary Manslaughter with Use of Deadly Weapon in 2015.\""
+          },
+          {
+            "source": "src:thenevadaindependent-com-46eb7d204f",
+            "quote": "Ford did not attend the September pardons board meeting and did not vote on Smith's application."
+          },
+          {
+            "source": "src:nevadacurrent-com-357734a3bc",
+            "quote": "Lombardo has recently criticized Ford for placing the clemency bid of a Nevada inmate who was convicted of voluntary manslaughter in the shooting death of a pregnant woman and her baby, on the state Pardons Board agenda, portraying the move as Ford coddling a criminal."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Aaron Ford controversy OR ethics OR lawsuit OR arrest OR investigation",
+        "where": "thenevadaindependent.com, lasvegassun.com, knpr.org, ktnv.com (via web search and the articles opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Aaron Ford OR Lombardo OR \"Danielle Ford\" controversy ethics",
+        "where": "nevadacurrent.com (web search restricted to the site)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Aaron Ford Nevada Commission on Ethics opinion OR court case",
+        "where": "web search (ethics.nv.gov not opened; nvcourts.gov and www.reviewjournal.com blocked here)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
