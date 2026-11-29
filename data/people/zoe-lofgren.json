@@ -49,6 +49,104 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 18th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 18th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 18th District for the\n118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:clerk-house-gov-31e5346f82",
+              "quote": "California (CA) – 18th, Democrat",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:clerk-house-gov-31e5346f82",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 19th Congressional District",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 19th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 19th District for the 113th Congress on\nNovember 6, 2012;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 16th Congressional District",
+          "current": false,
+          "first_elected": "1994-11-08",
+          "jurisdiction": "California's 16th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 16th District for the 104th Congress on November 8, 1994;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "Zoe Lofgren has been a Democratic member of the United States House of Representatives since 1995.",
+              "locator": "About Zoe, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, Santa Clara County Board of Supervisors",
+          "end": "1994",
+          "jurisdiction": "Santa Clara County",
+          "start": "1981",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Santa Clara County Board of Supervisors, 1981–\n94;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "Elected as part of the first female-majority on the Santa Clara County Board of Supervisors where she served from 1981-1994",
+              "locator": "Quick Facts, Professional Career"
+            }
+          ]
+        },
+        {
+          "office": "Member, San Jose Evergreen Community College Board of Trustees",
+          "end": "1981",
+          "jurisdiction": "San Jose Evergreen Community College District",
+          "start": "1979",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, San Jose Evergreen Community Col-\nlege Board of Trustees, 1979–81;",
+              "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+            },
+            {
+              "source": "src:lofgren-house-gov-fb280601f7",
+              "quote": "Elected to the San Jose Evergreen Community College Board, 1979",
+              "locator": "Quick Facts, Professional Career"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
