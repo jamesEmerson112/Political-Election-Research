@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ken-calvert--person.jenny-rae-le-roux--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jenny-rae-le-roux",
+  "endorser": "person:ken-calvert",
+  "citations": [
+    {
+      "source": "src:jennyraeca-com-57082d648c",
+      "quote": "Proudly Supported By ENDORSEMENTS 30+ ENDORSEMENTS AND COUNTING",
+      "locator": "home page, endorsements section heading"
+    },
+    {
+      "source": "src:jennyraeca-com-57082d648c",
+      "quote": "KEN CALVERT U.S. Representative (CA-41)",
+      "locator": "Endorsements, featured list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Selected by the research guide's order: no political party is listed; statewide and federal elected officials alphabetically by name as recorded (first name first); no statewide labor or business groups or editorial boards listed; then other organizations alphabetically. Cited to the candidate's home page endorsements section, as no endorser announcement was found."
+}
