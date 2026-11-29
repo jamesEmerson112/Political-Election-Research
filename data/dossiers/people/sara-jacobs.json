@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:sara-jacobs",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "universal-free-child-care",
+        "as_of": "2026-11-29",
+        "summary": "KPBS reported that, to lower costs, she proposes implementing universal childcare; on election night she told Times of San Diego that it is \"the perfect moment for us to enact universal free child care for every family in America.\"",
+        "title": "Universal free child care",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "To lower costs, she proposes implementing universal childcare, expanding military housing to reduce pressure on the broader housing market, ending the war in Iran to reduce gas prices and removing tariffs.",
+            "locator": "District 51, The issues, Cost of living"
+          },
+          {
+            "source": "src:timesofsandiego-com-03d4c51a83",
+            "quote": "“It is the perfect moment for us to enact universal free child care for every family in America, and I am hopeful that with this big Democratic majority, we’ll be able to get that done.”",
+            "locator": "fifth paragraph (election-night interview)"
+          }
+        ]
+      },
+      {
+        "id": "expand-military-housing",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "KPBS reported that she proposes expanding military housing to reduce pressure on the broader housing market, as one of her proposals to lower the cost of living.",
+        "title": "Expand military housing",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "To lower costs, she proposes implementing universal childcare, expanding military housing to reduce pressure on the broader housing market, ending the war in Iran to reduce gas prices and removing tariffs.",
+            "locator": "District 51, The issues, Cost of living"
+          }
+        ]
+      },
+      {
+        "id": "end-the-war-in-iran",
+        "as_of": "2026-11-29",
+        "summary": "KPBS listed ending the war in Iran among her top three priorities and reported that she proposes ending it to reduce gas prices.",
+        "title": "End the war in Iran",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "To lower costs, she proposes implementing universal childcare, expanding military housing to reduce pressure on the broader housing market, ending the war in Iran to reduce gas prices and removing tariffs.",
+            "locator": "District 51, The issues, Cost of living"
+          },
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "Reducing the cost of living\nImplementing humane immigration policies\nEnding the war in Iran",
+            "locator": "District 51, Sara Jacobs candidate overview, Top three priorities"
+          }
+        ]
+      },
+      {
+        "id": "remove-tariffs",
+        "as_of": "2026-11-29",
+        "summary": "KPBS reported that she proposes removing tariffs as one of her proposals to lower the cost of living.",
+        "title": "Remove tariffs",
+        "citations": [
+          {
+            "source": "src:kpbs-org-498be942c0",
+            "quote": "To lower costs, she proposes implementing universal childcare, expanding military housing to reduce pressure on the broader housing market, ending the war in Iran to reduce gas prices and removing tariffs.",
+            "locator": "District 51, The issues, Cost of living"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues page",
+        "where": "https://sarajacobsforca.com/ (campaign site: pages Meet Sara, The Latest, Supporters, Get Involved; no issues page); https://sarajacobsforca.com/issues answered \"Access denied\" (HTTP 403)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "District 51 candidates' proposals",
+        "where": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-us-congressional-races-explainer-districts-48-49-50-51-52 (KPBS explainer, District 51)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sara Jacobs",
+        "where": "https://timesofsandiego.com/wp-json/wp/v2/posts?search=Sara%20Jacobs&per_page=50 (Times of San Diego article search)"
+      }
+    ]
+  }
+}
