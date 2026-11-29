@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.monthanus-ratanapakdee--org.monthanus-ratanapakdee-for-san-francisco-supervisor-2026--2026--general--in_kind",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:monthanus-ratanapakdee",
+  "election_designation": "general",
+  "form": "in_kind",
+  "money": {
+    "amount_cents": 246937,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:monthanus-ratanapakdee-for-san-francisco-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-4c3188b065",
+      "locator": "Form 460 Schedule C, transaction C-16 (2026-09-01, $1,369.37, Vistaprint totebags)"
+    },
+    {
+      "source": "src:data-sf-gov-4c3188b065",
+      "locator": "Form 460 Schedule C, transaction C-21 (2026-08-10, $45.00, Constant Contact Purchase)"
+    },
+    {
+      "source": "src:data-sf-gov-4c3188b065",
+      "locator": "Form 460 Schedule C, transaction C-22 (2026-09-10, $45.00, Constant Contact Purchase)"
+    },
+    {
+      "source": "src:data-sf-gov-4c3188b065",
+      "locator": "Form 460 Schedule C, transaction C-17 (2026-09-15, $1,000.00, PR Productions, Video Production)"
+    },
+    {
+      "source": "src:data-sf-gov-5cc0830124",
+      "locator": "Form 460 Schedule C, transaction C-23 (2026-10-10, $10.00, Constant Contact Purchase)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the candidate's five itemized non-monetary contributions to her own committee on Form 460 reports for periods ending on or before the 2026-10-28 cutoff."
+}

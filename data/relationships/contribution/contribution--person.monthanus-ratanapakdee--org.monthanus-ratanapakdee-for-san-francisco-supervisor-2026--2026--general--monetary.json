@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.monthanus-ratanapakdee--org.monthanus-ratanapakdee-for-san-francisco-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:monthanus-ratanapakdee",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 180000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:monthanus-ratanapakdee-for-san-francisco-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-4c3188b065",
+      "locator": "Form 460 Schedule A, transaction A-3 (2026-09-04, $100.00; contributor Monthanus Ratanapakdee)"
+    },
+    {
+      "source": "src:data-sf-gov-28b2278bcd",
+      "locator": "Form 460 Schedule A, transaction A-24 (2026-10-22, $1,700.00; contributor Monthanus Ratanapakdee)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the candidate's two itemized monetary contributions to her own committee on Form 460 reports for periods ending on or before the 2026-10-28 cutoff."
+}
