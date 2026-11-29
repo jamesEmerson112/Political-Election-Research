@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democratic-congressional-campaign-committee--person.scott-peters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:scott-peters",
+  "endorser": "org:democratic-congressional-campaign-committee",
+  "citations": [
+    {
+      "source": "src:scottpeters-com-8803d691f1",
+      "quote": "PARTY & CAUCUS\nDEMOCRATIC CONGRESSIONAL CAMPAIGN COMMITTEE\nEndorsement",
+      "locator": "The full list, Who's with Scott"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's endorsements page; no DCCC announcement was opened."
+}

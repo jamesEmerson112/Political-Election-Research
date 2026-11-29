@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-state-association-of-letter-carriers--person.scott-peters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:scott-peters",
+  "endorser": "org:california-state-association-of-letter-carriers",
+  "citations": [
+    {
+      "source": "src:scottpeters-com-8803d691f1",
+      "quote": "LABOR\nCALIFORNIA STATE ASSOCIATION OF LETTER CARRIERS\nEndorsement",
+      "locator": "The full list, Who's with Scott"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's endorsements page; no announcement by the association was opened."
+}

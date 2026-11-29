@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-diego-county-democratic-party--person.scott-peters--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:scott-peters",
+  "endorser": "org:san-diego-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:scottpeters-com-8803d691f1",
+      "quote": "PARTY & CAUCUS\nSAN DIEGO COUNTY DEMOCRATIC PARTY\nEndorsement",
+      "locator": "The full list, Who's with Scott"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's endorsements page; the party's endorsements page (www.sddemocrats.org/endorsements) returned 404 on 2026-11-29."
+}
