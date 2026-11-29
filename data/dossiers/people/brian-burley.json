@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:brian-burley",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for Congress",
+        "where": "burley4congress.com home page ('As your Congressman, I WILL…': advocate for tax relief to families and business owners, take a stand against illegal immigration, fully support law enforcement and the military, fight to restore American family values; general statements with no specific proposal) and the 'Why I am running' text (general values)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues or platform page",
+        "where": "burley4congress.com/bio (general values); burley4congress.com/issues and /priorities (404)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "CA-42 candidate statements or questionnaires",
+        "where": "calmatters.org/california-voter-guide-2026/us-house and laist.com 2026 primary House voter guide (neither shows CA-42 candidate answers); Greater Long Beach Republican Women newsletter, Sept. 2026 (biography only)"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes as Huntington Beach City School District trustee (since 2024): board actions, adopted policies, budgets",
+        "where": "hbcsd.us/14533_2 (Board of Trustees page: biography only, no outcomes); the district's board agenda site (go.boarddocs.com/ca/hbcsd returned no readable text through fetch-text)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record as school board member",
+        "where": "burley4congress.com home and bio pages (general statements only: parental rights, academic excellence, fiscal responsibility; no dated outcome)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Burley\" \"Huntington Beach City School District\" board vote trustees 2025 OR 2026",
+        "where": "web search (no minutes, agendas or vote tallies found)"
+      }
+    ]
+  }
+}
