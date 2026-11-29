@@ -1,6 +1,99 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-trouble-lin",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "transparent-finances-for-city-funded-nonprofits",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Lin's GrowSF questionnaire says he would advocate for fully transparent finances for non-profits based in District 10 that receive city funds.",
+        "title": "Transparent finances for District 10 nonprofits that receive city funds",
+        "citations": [
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "I would have advocate for fully transparent finances for non-profits based in District 10 who receive city funds",
+            "locator": "Your Policy Goals: Public Safety & rooting out non-profit theft"
+          }
+        ]
+      },
+      {
+        "id": "livestream-bayview-captains-community-meeting",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "Lin's GrowSF questionnaire says he would advocate that the SFPD Bayview Captain's monthly community meeting be live-streamed, and says that for the Bayview station he would want online meetings.",
+        "title": "Live-streaming the SFPD Bayview Captain's monthly community meeting",
+        "citations": [
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "I would advocate that the SFPD Bayview Captain’s monthly community meeting by live-streamed.",
+            "locator": "Your Policy Goals: Public Safety & rooting out non-profit theft"
+          },
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "For the Bayview station I would want online meetings",
+            "locator": "Public Safety: three things to change about how SFPD operates"
+          }
+        ]
+      },
+      {
+        "id": "use-empty-cabins-at-jerrold-commons",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "Lin's GrowSF questionnaire says Shamaan Walton has blocked empty cabins from being part of Jerrold Commons and that he would advocate to put them to use.",
+        "title": "Putting empty cabins at Jerrold Commons to use",
+        "citations": [
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "Shamaan Walton has blocked empty cabins from being a part of Jerrold Commons. I’d advocate to put those to use.",
+            "locator": "Your Policy Goals: Homelessness & RVs"
+          }
+        ]
+      },
+      {
+        "id": "grocery-store-at-former-luckys-bayview-plaza",
+        "as_of": "2026-11-29",
+        "summary": "Lin's GrowSF questionnaire says he would advocate for a grocery store in the former Lucky's in Bayview Plaza, put pressure on the landlord to find a tenant with priority to fresh foods, and research a private/public partnership like the one announced at the Sunnydale Hub.",
+        "title": "A grocery store in the former Lucky's at Bayview Plaza",
+        "citations": [
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "Advocate for a grocery store in the former Lucky’s in Bayview Plaza",
+            "locator": "Your Policy Goals"
+          },
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "I would put pressure on the landlord to find a tenant to occupy that space with priority to fresh foods.",
+            "locator": "Your Policy Goals"
+          },
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "I would want to research the possibility of a private / public partnership akin to the one announced at the Sunnydale Hub with Mercy Housing, 18 Reasons, Bi-Rite Groceries and Crankstart.",
+            "locator": "Your Policy Goals"
+          }
+        ]
+      },
+      {
+        "id": "third-street-arts-district",
+        "as_of": "2026-11-29",
+        "summary": "Lin's GrowSF questionnaire says he would want to turn Third Street in the Bayview into an arts district with murals, and would borrow ideas from Manny Yekutiel's Vacant to Vibrant plan to create a grant program for new retail.",
+        "title": "An arts district with murals on Third Street in the Bayview",
+        "citations": [
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "Furthermore I’d want to turn 3rd street in the Bayview into an arts district and beautify the neighborhood with murals that are Instagram worthy to market the area.",
+            "locator": "Small Business: new retail business formation"
+          },
+          {
+            "source": "src:growsf-org-413572f183",
+            "quote": "I’d borrow ideas from Manny Yekutiel’s Vacant to Vibrant plan to create a grant program to help start-up new retail formation.",
+            "locator": "Small Business: new retail business formation"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-09",
     "items": [],
