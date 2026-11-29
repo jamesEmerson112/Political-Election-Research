@@ -12,6 +12,39 @@
       "name": "David Pan"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-46|legislation|person:david-pan",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "biography, offices held",
+          "where": "Campaign site bio, davidpan4congress.com/about-david (professor of German at UC Irvine since 2006; Commissioner on the State Department's Commission on Unalienable Rights 2019-2020; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "positions, appointments",
+          "where": "UC Irvine Faculty Profile System, facultyId=5475 (academic and consulting career; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Schedule E positions",
+          "where": "House Clerk candidate financial disclosure report, Filing ID #10079847 (lists editor, Telos Press; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "issues and plan pages",
+          "where": "Campaign site issues page, davidpan4congress.com/issues (policy headings; no bill he voted on or authored)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "ballot designation",
+          "where": "Secretary of State certified list of candidates, November 3, 2026 General Election, U.S. Representative District 46 (ballot designation \"Professor\")"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
