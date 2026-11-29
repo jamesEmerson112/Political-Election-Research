@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-teachers--person.robert-garcia--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:robert-garcia",
+  "endorser": "org:california-federation-of-teachers",
+  "citations": [
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "November 3 – Page 2 U.S. HOUSE",
+      "locator": "p. 2, heading"
+    },
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "CD 42 Robert Garcia*",
+      "locator": "p. 2, U.S. House"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

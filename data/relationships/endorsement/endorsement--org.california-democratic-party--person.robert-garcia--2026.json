@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.robert-garcia--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-02",
+  "endorsee": "person:robert-garcia",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "2026 General Election Endorsements & Ballot Measure Positions August 2, 2026",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 42 - Robert Garcia",
+      "locator": "p. 1, U.S. Congress"
+    },
+    {
+      "source": "src:lavote-gov-0c32143f7a",
+      "quote": "Linda Sánchez 41 Robert Garcia 42 Maxine Waters 43 Nanette Diaz Barragan 44 Derek Tran 45 Republican",
+      "locator": "United States Representative, Democratic party endorsements (list filed under Elections Code 13302(b))"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
