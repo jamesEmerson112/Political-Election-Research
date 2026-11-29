@@ -44,6 +44,134 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 10th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 10th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "ed to the 10th District for the 118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Tenth District, page 25 (PDF page 36); the word \"elect-ed\" breaks across the page"
+            },
+            {
+              "source": "src:clerk-house-gov-7661b5b2a6",
+              "quote": "California (CA) – 10th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 11th Congressional District",
+          "current": false,
+          "first_elected": "2014-11-04",
+          "jurisdiction": "California's 11th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 11th Dis- trict for the 114th Congress on November 4, 2014; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35); the printed line breaks \"Dis-trict\""
+            },
+            {
+              "source": "src:clerk-house-gov-7661b5b2a6",
+              "quote": "California (CA) – 10th, Democrat",
+              "locator": "Member profile header: he now represents the 10th District"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2015",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-state-senator",
+          "start": "2008",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Senate, 2008–15;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+            },
+            {
+              "source": "src:desaulnier-house-gov-08a5fdf234",
+              "quote": "Prior to his time in Congress, Mark served as a California State Senator and Assembly member, where 61 of his bills became California state law.",
+              "locator": "Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2008",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2006",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2006–08;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35); the printed line breaks after \"Assembly,\""
+            }
+          ]
+        },
+        {
+          "office": "Member, California Area Resources Board (name as printed in the Congressional Directory)",
+          "end": "2006",
+          "jurisdiction": "State of California",
+          "start": "1997",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California Area Resources Board, 1997–2006;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "Member, Contra Costa County Board of Supervisors",
+          "end": "2006",
+          "jurisdiction": "Contra Costa County",
+          "start": "1994",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Contra Costa Board of Supervisors, 1994–2006;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "Mayor, City of Concord",
+          "end": "1993",
+          "jurisdiction": "City of Concord",
+          "start": "1993",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "mayor, City of Concord, CA, 1993;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+            }
+          ]
+        },
+        {
+          "office": "Member, Concord City Council",
+          "end": "1994",
+          "jurisdiction": "City of Concord",
+          "start": "1991",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Concord City Council, 1991–94;",
+              "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
