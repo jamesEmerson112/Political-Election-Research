@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:eric-ching",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "no article names Eric Ching",
+        "where": "CalMatters posts search (calmatters.org/wp-json/wp/v2/posts?search=Eric Ching)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no results",
+        "where": "FEC enforcement (MUR) search, fec.gov/data/legal/search/enforcement/ (\"Eric Ching\")"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "quotes him commenting on another official's case; no matter involving him",
+        "where": "California Insider (Epoch Times) article of 2026-05-15"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements responding to allegations: none",
+        "where": "Campaign site ericchingforcongress.com (Media, Press Coverage)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Eric Ching Walnut controversy, lawsuit, ethics, FPPC",
+        "where": "ballotpedia.org (blocked, HTTP 403); web search unavailable in this session (search budget used up)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
