@@ -1,6 +1,88 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kevin-lincoln",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "support-the-clarity-act-and-the-genius-act",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he supports the CLARITY Act and the GENIUS Act and that Congress must create clear pathways for the digital asset industry to grow in the United States.",
+        "title": "Support the CLARITY Act and the GENIUS Act",
+        "citations": [
+          {
+            "source": "src:kevinlincolnforcongress-com-2e081b6b8a",
+            "quote": "He supports the CLARITY Act and the GENIUS Act",
+            "locator": "Issues page, \"Blockchain/crypto\" section"
+          },
+          {
+            "source": "src:kevinlincolnforcongress-com-2e081b6b8a",
+            "quote": "Kevin believes digital assets and blockchain technology represent the next frontier of American economic leadership, and Congress must create clear pathways for this industry to grow here rather than drive it offshore.",
+            "locator": "Issues page, \"Blockchain/crypto\" section"
+          }
+        ]
+      },
+      {
+        "id": "oppose-irs-broker-rules-for-software-developers-self-custody-of-digital-assets",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign issues page says he opposes IRS broker rules that treat software developers like financial intermediaries and believes Americans have the right to self-custody their digital assets.",
+        "title": "Oppose IRS broker rules for software developers; self-custody of digital assets",
+        "citations": [
+          {
+            "source": "src:kevinlincolnforcongress-com-2e081b6b8a",
+            "quote": "opposes IRS broker rules that treat software developers like financial intermediaries, and believes Americans have the right to self-custody their digital assets without being punished for it.",
+            "locator": "Issues page, \"Blockchain/crypto\" section"
+          }
+        ]
+      },
+      {
+        "id": "support-the-ai-action-plan",
+        "as_of": "2026-11-29",
+        "issue": "ai",
+        "summary": "His campaign issues page says he supports \"the President's AI Action Plan\", which the page says prioritizes American innovation and national security, removes regulations, builds domestic AI infrastructure and creates jobs.",
+        "title": "Support the AI Action Plan",
+        "citations": [
+          {
+            "source": "src:kevinlincolnforcongress-com-2e081b6b8a",
+            "quote": "Kevin supports the President's AI Action Plan because it prioritizes American innovation and national security, removes burdensome regulations, builds out our domestic AI infrastructure, and creates high-paying jobs for working families.",
+            "locator": "Issues page, \"Artificial intelligence\" section"
+          }
+        ]
+      },
+      {
+        "id": "oppose-early-prisoner-release-and-reduced-sentences-for-repeat-offenders",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "His campaign issues page says that in Congress he will oppose policies such as early prisoner release and reduced sentences for repeat offenders.",
+        "title": "Oppose early prisoner release and reduced sentences for repeat offenders",
+        "citations": [
+          {
+            "source": "src:kevinlincolnforcongress-com-2e081b6b8a",
+            "quote": "In Congress, he will fight soft-on-crime policies like early prisoner release and reduced sentences for repeat offenders that put our communities at risk.",
+            "locator": "Issues page, \"Backing the blue and restoring law and order\" section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "kevinlincolnforcongress.com/issues (campaign issues page; general statements on securing the border, cutting spending and lowering taxes are not recorded as specific proposals)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "agenda",
+        "where": "kevinlincolnforcongress.com home and Meet Kevin pages (biography and general agenda, no further specific proposals)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lincoln proposals",
+        "where": "Stocktonia (Oct. 22 and Oct. 23, 2026) and CalMatters (Oct. 2026) race coverage (CalMatters reports he did not outline specific suggestions for cutting taxes and spending)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
