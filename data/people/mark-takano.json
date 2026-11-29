@@ -44,6 +44,21 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative (ballot designation: U.S. Congressman)",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mark Takano Democratic\nU.S. Congressman",
+          "locator": "PDF page 12 (list page 11 of 41), United States Representative District 39 (ballot designation, the candidate's self-description)"
+        },
+        {
+          "source": "src:takano-house-gov-a019bff294",
+          "quote": "Mark Takano represents the people of Riverside, Moreno Valley, Jurupa Valley and Perris in the United States House of Representatives.",
+          "locator": "About Mark biography"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
