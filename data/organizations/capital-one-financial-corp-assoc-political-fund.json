@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "capital-one-financial-corp-assoc-political-fund",
+  "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
+  "aliases": [
+    "CAPITAL ONE FINANCIAL CORP ASSOC POLITICAL FUND"
+  ],
+  "ids": [
+    {
+      "id": "C00326595",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.across-the-aisle-pac--org.nevadans-for-steven-horsford--2026--primary--monetary",
+  "type": "contribution",
+  "conduit": "org:actblue",
+  "cycle": 2026,
+  "donor": "org:across-the-aisle-pac",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:nevadans-for-steven-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-12764dbdbc",
+      "locator": "FEC-1887449 Schedule A, line 11c, transaction 10440845 (2025-03-30, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

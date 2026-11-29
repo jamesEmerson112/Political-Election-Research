@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.allstate-insurance-company-pac--org.nevadans-for-steven-horsford--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:allstate-insurance-company-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:nevadans-for-steven-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-50486059a4",
+      "locator": "FEC-1966043 Schedule A, line 11c, transaction 11105964 (2026-03-30, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

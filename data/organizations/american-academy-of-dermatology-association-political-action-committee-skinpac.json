@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-academy-of-dermatology-association-political-action-committee-skinpac",
+  "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+  "aliases": [
+    "AMERICAN ACADEMY OF DERMATOLOGY ASSOC PAC (SKINPAC)",
+    "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION PAC (SKINPAC)"
+  ],
+  "ids": [
+    {
+      "id": "C00359539",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

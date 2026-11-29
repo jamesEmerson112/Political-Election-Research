@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.americas-credit-unions-pac--org.nevadans-for-steven-horsford--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:americas-credit-unions-pac",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:nevadans-for-steven-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-12764dbdbc",
+      "locator": "FEC-1887449 Schedule A, line 11c, transaction 10352456 (2025-01-22, $1,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-12764dbdbc",
+      "locator": "FEC-1887449 Schedule A, line 11c, transaction 10430659 (2025-03-24, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e428bff7a9",
+      "locator": "FEC-2015336 Schedule A, line 11c, transaction 11228248 (2026-05-29, $1,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

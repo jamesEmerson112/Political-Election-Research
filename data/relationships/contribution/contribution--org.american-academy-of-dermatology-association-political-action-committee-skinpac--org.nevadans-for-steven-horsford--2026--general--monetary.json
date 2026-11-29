@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-academy-of-dermatology-association-political-action-committee-skinpac--org.nevadans-for-steven-horsford--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-academy-of-dermatology-association-political-action-committee-skinpac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:nevadans-for-steven-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-50486059a4",
+      "locator": "FEC-1966043 Schedule A, line 11c, transaction 10991759 (2026-01-22, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ef15d7389b",
+      "locator": "FEC-2015333 Schedule A, line 11c, transaction 11210015 (2026-05-18, $1,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-e428bff7a9",
+      "locator": "FEC-2015336 Schedule A, line 11c, transaction 11298795 (2026-06-30, $1,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

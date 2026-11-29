@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-0cc2f09cc3",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00668228",
+    "filing_id": "FEC-1921348",
+    "form": "F3N",
+    "period": {
+      "end": "2025-09-30",
+      "start": "2025-07-01"
+    },
+    "system": "fec"
+  },
+  "published": "2025-10-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, October Quarterly 2025 report, original, Nevadans for Steven Horsford (FEC-1921348), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1921348.fec"
+}

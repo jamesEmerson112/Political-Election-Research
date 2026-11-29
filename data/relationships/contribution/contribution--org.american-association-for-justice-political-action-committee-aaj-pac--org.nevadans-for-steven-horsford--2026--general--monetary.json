@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-association-for-justice-political-action-committee-aaj-pac--org.nevadans-for-steven-horsford--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-association-for-justice-political-action-committee-aaj-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:nevadans-for-steven-horsford",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-8b0de95e6d",
+      "locator": "FEC-1940951 Schedule A, line 11c, transaction 10907338 (2025-12-19, $2,500.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-ef15d7389b",
+      "locator": "FEC-2015333 Schedule A, line 11c, transaction 11132795 (2026-04-14, $2,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

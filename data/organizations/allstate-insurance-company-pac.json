@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "allstate-insurance-company-pac",
+  "name": "ALLSTATE INSURANCE COMPANY PAC",
+  "aliases": [
+    "ALLSTATE INSURANCE CO PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00040253",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

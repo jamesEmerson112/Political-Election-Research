@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-e428bff7a9",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00668228",
+    "filing_id": "FEC-2015336",
+    "form": "F3A",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-05-21"
+    },
+    "system": "fec"
+  },
+  "published": "2026-09-27",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, July Quarterly 2026 report, amendment 1, Nevadans for Steven Horsford (FEC-2015336), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2015336.fec"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "aflac-political-action-committee-aflac-pac",
+  "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+  "aliases": [
+    "AFLAC PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00034157",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "altria-group-inc-political-action-committee-altriapac",
+  "name": "ALTRIA GROUP, INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+  "aliases": [
+    "ALTRIA GROUP INC PAC (ALTRIAPAC)"
+  ],
+  "ids": [
+    {
+      "id": "C00089136",
+      "system": "fec_committee"
+    }
+  ],
+  "jurisdiction": "federal",
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}
