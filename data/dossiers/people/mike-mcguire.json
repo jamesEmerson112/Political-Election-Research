@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mike-mcguire",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sb-946-wildfire-mitigation-payment-tax-exclusion",
+        "kind": "legislation",
+        "bill": "ca-2023-sb-946",
+        "date": "2024-09-29",
+        "summary": "Authored SB 946 (Personal Income Tax Law: Corporation Tax Law: exclusions: wildfire mitigation payments); the Governor announced its signing on September 29, 2024; no measured outcome recorded as of 2026-11-29.",
+        "title": "SB 946: income tax exclusion for wildfire mitigation payments",
+        "citations": [
+          {
+            "source": "src:gov-ca-gov-950e59e4f5",
+            "quote": "SB 946 by Senator Mike McGuire (D-North Coast) – Personal Income Tax Law: Corporation Tax Law: exclusions: wildfire mitigation payments.",
+            "locator": "List of bills the Governor announced he signed"
+          }
+        ]
+      },
+      {
+        "id": "sb-727-great-redwood-trail-agency",
+        "kind": "legislation",
+        "bill": "ca-2025-sb-727",
+        "date": "2025-10-06",
+        "summary": "Authored SB 727 (The Great Redwood Trail Agency); the Governor announced its signing on October 6, 2025; no measured outcome recorded as of 2026-11-29.",
+        "title": "SB 727: The Great Redwood Trail Agency",
+        "citations": [
+          {
+            "source": "src:gov-ca-gov-787e5249d3",
+            "quote": "SB 727 by Senator Mike McGuire (D-Santa Rosa) – The Great Redwood Trail Agency.",
+            "locator": "List of bills the Governor announced he signed"
+          }
+        ]
+      },
+      {
+        "id": "sb-669-rural-hospitals-standby-perinatal-services",
+        "kind": "legislation",
+        "bill": "ca-2025-sb-669",
+        "date": "2025-10-11",
+        "summary": "Authored SB 669 (rural hospitals: standby perinatal services); the Governor signed it on October 11, 2025, as part of a package of women's health bills; no measured outcome recorded as of 2026-11-29.",
+        "title": "SB 669: standby perinatal services at rural hospitals",
+        "citations": [
+          {
+            "source": "src:gov-ca-gov-1040aa1b40",
+            "quote": "Senator Mike McGuire (D-North Coast) – Rural hospitals: standby perinatal services.",
+            "locator": "Full list of bills the Governor signed (SB 669)"
+          },
+          {
+            "source": "src:gov-ca-gov-1040aa1b40",
+            "quote": "Governor Gavin Newsom today signed legislation advancing the public health, safety, and quality of life of all women throughout California."
+          }
+        ]
+      }
+    ]
+  }
+}
