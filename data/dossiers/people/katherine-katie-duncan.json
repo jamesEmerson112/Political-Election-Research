@@ -1,6 +1,76 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:katherine-katie-duncan",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sister-city-framework-for-las-vegas-and-north-las-vegas",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Says on her campaign site that she will establish a Sister City framework for joint planning, shared resources and coordinated investment across the North Las Vegas and Las Vegas city lines.",
+        "title": "Sister City framework for Las Vegas and North Las Vegas",
+        "citations": [
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "Katie will establish a Sister City framework for joint planning, shared resources, and coordinated investment across city lines, because the challenges we face do not stop at a border.",
+            "locator": "Issues, 02 Good Jobs"
+          },
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "For too long, the municipal boundaries between North Las Vegas and Las Vegas have created gaps in opportunity.",
+            "locator": "Issues, 02 Good Jobs"
+          }
+        ]
+      },
+      {
+        "id": "opportunity-zones-jobs-with-the-governors-office-of-economic-development",
+        "as_of": "2026-11-29",
+        "summary": "Says on her campaign site that, working with the Governor's Office of Economic Development and using Opportunity Zones, she will bring good-paying jobs into the district and support small businesses.",
+        "title": "Jobs through Opportunity Zones with the Governor's Office of Economic Development",
+        "citations": [
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "Working with the Governor's Office of Economic Development and using Opportunity Zones, she will bring good-paying jobs into the district and support the small businesses that keep families working close to home.",
+            "locator": "Issues, 02 Good Jobs"
+          }
+        ]
+      },
+      {
+        "id": "stem-and-family-values-act",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Says on her campaign site that she will work to establish a STEM and Family Values Act to prepare children for the future; the site does not give the act's provisions.",
+        "title": "STEM and Family Values Act",
+        "citations": [
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "Katie will work to establish the STEM and Family Values Act to prepare our children for the future, giving them the skills to succeed, the support of their families, and the foundation to build strong, successful lives.",
+            "locator": "Issues, 03 Better Schools"
+          }
+        ]
+      },
+      {
+        "id": "housing-money-for-district-6-renters-and-tenant-protections",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "Says on her campaign site that the 2025 Nevada Housing Access and Attainability Act (AB540) aims at households up to 150 percent of area median income, and that she will work to direct that housing money to District 6 renters and working families and put tenant protections back on the table.",
+        "title": "State housing money for District 6 renters and renewed tenant protections",
+        "citations": [
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "In 2025 the state passed the Nevada Housing Access and Attainability Act (AB540), but it aims at households earning up to 150 percent of area median income, and most families here earn far less.",
+            "locator": "Issues, 01 Affordable Homes"
+          },
+          {
+            "source": "src:duncanfornevada-com-2536b84313",
+            "quote": "Katie will fight to make that housing money actually reach District 6 renters and working families, speed up homes people here can afford, and put real tenant protections back on the table.",
+            "locator": "Issues, 01 Affordable Homes"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
