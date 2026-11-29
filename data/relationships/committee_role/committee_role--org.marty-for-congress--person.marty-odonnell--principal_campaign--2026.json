@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.marty-for-congress--person.marty-odonnell--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-3",
+  "subject": "person:marty-odonnell",
+  "committee": "org:marty-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-16f4dcc030",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00900910 REGISTRATION DATE: MARCH 31, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-16f4dcc030",
+      "quote": "O'DONNELL, MARTY Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-d8af0f68c9",
+      "quote": "REPUBLICAN PARTY House NV 03 2026 MARTY FOR CONGRESS",
+      "locator": "Form 2 (FEC-2048268, candidate H4NV03225), page 1, lines 4-7 (party, office, state and district, year of election, principal campaign committee)"
+    },
+    {
+      "source": "src:docquery-fec-gov-d1e65ff9b0",
+      "quote": "O'Donnell, Marty, , , NV REP 03",
+      "locator": "Form 1 (FEC-2048267), page 2, line 6 (candidate, state, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The FEC lists two candidate ids for Marty O'Donnell in NV-03 (H4NV03225 and H6NV03204); both name Marty for Congress (C00900910) as the principal committee."
+}

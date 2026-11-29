@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.marty-for-congress-gtm-nominee-fund-nv-03--person.marty-odonnell--authorized--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-3",
+  "subject": "person:marty-odonnell",
+  "committee": "org:marty-for-congress-gtm-nominee-fund-nv-03",
+  "cycle": 2026,
+  "role": "authorized",
+  "citations": [
+    {
+      "source": "src:fec-gov-c3670ce77a",
+      "quote": "ACTIVE - QUARTERLY HOUSE - AUTHORIZED BY A CANDIDATE ID: C00894519 REGISTRATION DATE: DECEMBER 27, 2024",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-c3670ce77a",
+      "quote": "O'DONNELL, MARTY Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-4fbb875740",
+      "quote": "Marty, O'Donnell, , , NV REP 03",
+      "locator": "Form 1 (FEC-1987137), page 2, line 6 (candidate, state, party, district)"
+    },
+    {
+      "source": "src:fec-gov-d0d4887f68",
+      "quote": "MARTY FOR CONGRESS-GTM NOMINEE FUND: NV-03 (C00894519)",
+      "locator": "FEC candidate overview (H6NV03204), Data is included from these committees"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

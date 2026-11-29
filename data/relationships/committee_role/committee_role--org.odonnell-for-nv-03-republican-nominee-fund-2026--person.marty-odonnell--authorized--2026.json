@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.odonnell-for-nv-03-republican-nominee-fund-2026--person.marty-odonnell--authorized--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-3",
+  "subject": "person:marty-odonnell",
+  "committee": "org:odonnell-for-nv-03-republican-nominee-fund-2026",
+  "cycle": 2026,
+  "role": "authorized",
+  "citations": [
+    {
+      "source": "src:fec-gov-3d2264ed6e",
+      "quote": "TERMINATED HOUSE - AUTHORIZED BY A CANDIDATE ID: C00895102 REGISTRATION DATE: JANUARY 09, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-3d2264ed6e",
+      "quote": "O'DONNELL, MARTY Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:fec-gov-3d2264ed6e",
+      "quote": "TERMINATION REPORT 2026 | Original",
+      "locator": "FEC committee profile, regularly filed reports (FEC-1986349, coverage 04/01/2026 to 06/23/2026)"
+    },
+    {
+      "source": "src:docquery-fec-gov-10120ef5e6",
+      "quote": "O'DONNELL, MARTY, , , NV REP 03",
+      "locator": "Form 1 (FEC-1983016), page 2, line 6 (candidate, state, party, district)"
+    },
+    {
+      "source": "src:fec-gov-d0d4887f68",
+      "quote": "O'DONNELL FOR NV-03 REPUBLICAN NOMINEE FUND 2026 (C00895102)",
+      "locator": "FEC candidate overview (H6NV03204), Data is included from these committees"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Terminated: its termination report (FEC-1986349) covers 04/01/2026 to 06/23/2026."
+}
