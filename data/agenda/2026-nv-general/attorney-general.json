@@ -12,6 +12,34 @@
       "name": "Adriana Guzmán Fralick"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/attorney-general|legislation|person:adriana-guzman-fralick",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "legislative office held: lists only appointed posts (Chair, Nevada Cannabis Compliance Board) and staff roles; no seat in the Legislature",
+          "where": "person record offices_held and career (adrianafornevada.com biography and KLAS 8 News Now voting guide, read 2026-11-04)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Fralick / Guzman: no match in the 2021, 2023 and 2025 Senate and Assembly member lists",
+          "where": "leg.state.nv.us NELIS Legislators pages for the 81st (2021), 82nd (2023) and 83rd (2025) sessions"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "elected office: Nevada Current reports she 'has only been appointed to boards and positions within the state' and lost a 2012 State Board of Education race",
+          "where": "nevadacurrent.com, 'Republican AG primary pits Lombardo's choice against perennial candidate with a famous name' (2026-04-28)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "campaign site (bills she supported or opposed)",
+          "where": "adrianafornevada.com (TLS certificate error / name not resolved on 2026-11-28; not readable)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
