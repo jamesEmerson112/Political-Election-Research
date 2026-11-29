@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.alexandria-ocasio-cortez--person.jimmy-gomez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jimmy-gomez",
+  "endorser": "person:alexandria-ocasio-cortez",
+  "citations": [
+    {
+      "source": "src:nbclosangeles-com-3985c57227",
+      "quote": "He has received endorsements from prominent Democrats, including former Vice President Kamala Harris and Rep. Alexandria Ocasio-Cortez, as well as Planned Parenthood Action Fund.",
+      "locator": "Article body, section on Gomez"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Reported by NBC Los Angeles (2026-10-08); the endorser's own announcement was not found (web search unavailable)."
+}
