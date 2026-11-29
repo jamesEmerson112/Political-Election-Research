@@ -51,6 +51,42 @@
           "where": "carriebuckforcongress.com (home and about pages, opened; /issues returns 404)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|legislation|person:afzal-bobby-khan",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Khan: not listed",
+          "where": "Nevada Legislature, Senate and Assembly member lists, current (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Khan: no sponsor or member entry for him (only an unrelated legislative assistant named Zachary A. Khan)",
+          "where": "Nevada Legislature, Senate History, 2023 Final Volume (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "describes him as a former car dealer and consultant for law firms; no elected office or bill named",
+          "where": "Las Vegas Review-Journal, 2025-08-09 article on his campaign (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate for House, Nevada 01, independent; no legislative service",
+          "where": "FEC candidate page H6NV01315 (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "did not load (HTTP 502)",
+          "where": "bobbykhanforcongress.com and www.bobbykhanforcongress.com"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "congress.gov (403), nvsos.gov and silverstateelection.nv.gov (bot check) could not be read",
+          "where": "blocked hosts"
+        }
+      ]
     }
   ],
   "measures": [],
