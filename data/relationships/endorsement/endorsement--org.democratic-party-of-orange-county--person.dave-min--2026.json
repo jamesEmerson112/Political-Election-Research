@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democratic-party-of-orange-county--person.dave-min--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:dave-min",
+  "endorser": "org:democratic-party-of-orange-county",
+  "citations": [
+    {
+      "source": "src:davemin-com-8ba454d119",
+      "quote": "Working people, local leaders, and advocates are all joining Team Min.",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:davemin-com-8ba454d119",
+      "quote": "California Democratic Party Democratic Party of Orange County",
+      "locator": "Organizations list, first entries (category 1: political parties)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Selected by the research guide's order: political parties, then statewide and federal elected officials alphabetically by name as recorded (first name first); cited to the candidate's endorsements page, as no endorser announcement was found."
+}
