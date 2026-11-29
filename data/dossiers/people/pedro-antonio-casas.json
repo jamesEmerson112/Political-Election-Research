@@ -1,6 +1,145 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:pedro-antonio-casas",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "jrotc-programs-in-every-high-school",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site lists establishing JROTC programs in every high school, which it says can offer free pathways to college and address military personnel shortages.",
+        "title": "JROTC programs in every high school",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Establish JROTC programs in every high school which can offer free pathways to college opportunities and address military personnel shortages.",
+            "locator": "Priorities, Local Issues"
+          }
+        ]
+      },
+      {
+        "id": "private-school-vouchers",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site lists support for implementing private school vouchers.",
+        "title": "Private school vouchers",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Support the implementation of private school vouchers.",
+            "locator": "Priorities, Local Issues"
+          }
+        ]
+      },
+      {
+        "id": "homelessness-ngo-funding-governance-and-treatment-facilities",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "His campaign site proposes a governance model to regulate tax dollars used by NGOs on homelessness, using existing homelessness funds for mental health and substance abuse treatment facilities with job re-entry training, and regulating public space.",
+        "title": "Oversight of homelessness funds used by NGOs; treatment facilities with job re-entry training",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Address the homelessness crisis: develop a governance model to regulate tax dollars used by NGO’s (currently, tax dollars are mismanaged and used for excessive pay and benefit packages of NGO’s as the crisis grows), use existing funds to allocate for homelessness to develop mental health and substance abuse treatment facilities with job re-entry training; regulate public space.",
+            "locator": "Priorities, Local Issues"
+          }
+        ]
+      },
+      {
+        "id": "restrict-sports-competition-by-sex",
+        "as_of": "2026-11-29",
+        "issue": "civil-rights",
+        "summary": "His campaign site lists restricting \"biological men\" from competing against women in sports, and his home page says biological males should compete only against their counterparts.",
+        "title": "Restrict who competes against women in sports by biological sex",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Back to basics in sports by restricting biological men from competing against women.",
+            "locator": "Priorities, Local Issues"
+          },
+          {
+            "source": "src:casasforcongress-com-e26b9c4a31",
+            "quote": "In sports, I advocate for fairness by ensuring that biological males only compete against their counterparts.",
+            "locator": "Home page"
+          }
+        ]
+      },
+      {
+        "id": "tax-cuts-and-small-business-deregulation",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His home page proposes tax cuts and a reduction of bureaucratic red tape and regulations on small businesses to stimulate economic growth.",
+        "title": "Tax cuts and fewer regulations on small businesses",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-e26b9c4a31",
+            "quote": "To stimulate economic growth, I propose tax cuts, reduction of bureaucratic red tape and excessive regulations on small businesses, allowing the free market to recalibrate itself.",
+            "locator": "Home page"
+          }
+        ]
+      },
+      {
+        "id": "secure-southern-border-and-immigration-reform",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site lists securing the southern border and immigration reforms that prioritize national security.",
+        "title": "Secure the southern border; immigration reform",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Address immigration reform, including securing the southern border.",
+            "locator": "Priorities, National Issues"
+          },
+          {
+            "source": "src:casasforcongress-com-e26b9c4a31",
+            "quote": "I will work to secure our southern border and implement immigration reforms that prioritize national security.",
+            "locator": "Home page"
+          }
+        ]
+      },
+      {
+        "id": "expand-behavioral-health-support-for-veterans",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign site lists expanding behavioral health support for veterans.",
+        "title": "Expand behavioral health support for veterans",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Expand behavioral health support for veterans.",
+            "locator": "Priorities, National Issues"
+          }
+        ]
+      },
+      {
+        "id": "oppose-defunding-law-enforcement",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "His campaign site lists supporting law enforcement while opposing any defunding measures.",
+        "title": "Oppose measures to defund law enforcement",
+        "citations": [
+          {
+            "source": "src:casasforcongress-com-0884456880",
+            "quote": "Support law enforcement while opposing any defunding measures.",
+            "locator": "Priorities, National Issues"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for the U.S. House (general goals such as bipartisan collaboration, addressing environmental issues and combating fentanyl were not recorded as promises)",
+        "where": "casasforcongress.com home, Priorities, Meet Antonio, District 38 and Get Involved pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available in this session (search budget used up); no debate transcripts or questionnaires were searched",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
