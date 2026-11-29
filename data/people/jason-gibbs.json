@@ -3,6 +3,18 @@
   "id": "jason-gibbs",
   "name": "Jason Gibbs",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jason Gibbs Republican",
+          "locator": "PDF page 9 (Page 8 of 41), United States Representative District 27; party preference"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA27306",
@@ -13,5 +25,5 @@
     "campaign_site": "https://www.jasongibbsforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
