@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jon-kamerath",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Kamerath",
+        "where": "Nevada Current site search (one April 19, 2024 article on the 2024 primary field) and post sitemaps (no 2026 article naming him)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kamerath",
+        "where": "The Nevada Independent site search (two articles: November 1, 2026 and March 19, 2024)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kamerath",
+        "where": "KNPR site search (no article returned)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kamerath ethics OR complaint OR lawsuit OR court",
+        "where": "same outlets: no article naming him in a dispute; nvcourts.gov (403), nvsos.gov and www.reviewjournal.com (403) blocked here"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "kamerathforcongress.com: connection refused through the research proxy (not reachable)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
