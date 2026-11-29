@@ -1,6 +1,39 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tamicka-n-washington",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "assessors-office-outreach-on-tiktok-and-other-social-media",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Washington said she wants to increase awareness of the Assessor's Office through TikTok or other social media platforms, where young people get information, The Nevada Independent reported.",
+        "title": "Assessor's Office outreach on TikTok and other social media",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "She wants to increase awareness of the office through the place where young people get information — TikTok or other social media platforms",
+            "locator": "Assessor section"
+          }
+        ]
+      },
+      {
+        "id": "community-events-and-town-halls-with-other-public-offices",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Washington said she wants to host community events or town halls with other public offices, The Nevada Independent reported.",
+        "title": "Community events and town halls with other public offices",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "and wants to host community events or town halls with other public offices.",
+            "locator": "Assessor section"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
