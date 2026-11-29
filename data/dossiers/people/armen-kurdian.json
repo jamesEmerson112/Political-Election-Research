@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:armen-kurdian",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "oppose-every-tax-increase",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "States in his Orange County candidate statement that he will oppose every tax increase.",
+        "title": "Oppose every tax increase",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "I will oppose every tax increase.",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      },
+      {
+        "id": "enforce-va-wait-time-standards",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "States that he will enforce wait time standards at the VA.",
+        "title": "Enforce VA wait time standards",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "I will enforce wait time standards at the VA",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      },
+      {
+        "id": "veterans-local-providers-when-va-care-not-timely",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "States that he will let veterans use local providers when the VA cannot provide timely care.",
+        "title": "Let veterans use local providers when the VA cannot provide timely care",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "let veterans use local providers when the\nVA cannot provide timely care",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      },
+      {
+        "id": "no-veteran-spends-a-night-on-the-street",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "States that he will ensure no one who served the country spends a night on the street.",
+        "title": "Ensure no veteran spends a night on the street",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "ensure no one who served our country spends\na night on the street",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      },
+      {
+        "id": "limit-prescription-drug-middlemen-charges",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "States that he will lower drug prices by preventing prescription-drug middlemen from charging customers more than pharmacies.",
+        "title": "Prevent prescription-drug middlemen from charging customers more than pharmacies",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "I will lower drug prices by preventing\nprescription-drug middlemen from charging customers more than\npharmacies.",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      },
+      {
+        "id": "manufacturing-shipbuilding-apprenticeships",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "States that he will work with business and labor to rebuild manufacturing and shipbuilding, expand apprenticeships and trade education, and cut regulations.",
+        "title": "Rebuild manufacturing and shipbuilding; expand apprenticeships and trade education",
+        "citations": [
+          {
+            "source": "src:ocvote-gov-bb545a93be",
+            "quote": "I will work with business and labor to rebuild\nmanufacturing and shipbuilding, expand apprenticeships and trade\neducation, cut regulations, and create good-paying careers close\nto home.",
+            "locator": "Candidate statement, page 1"
+          }
+        ]
+      }
+    ]
+  }
+}
