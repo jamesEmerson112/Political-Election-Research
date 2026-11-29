@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.kim-for-school-board-2026--person.phil-kim--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-board-of-education",
+  "subject": "person:phil-kim",
+  "committee": "org:kim-for-school-board-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"fppc_id\":\"1483651\",\"filer_name\":\"Kim for School Board 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1483651"
+    },
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"candidate_name\":\"Kim, Phil\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1483651"
+    },
+    {
+      "source": "src:data-sf-gov-922cf95b6b",
+      "quote": "\"fppc_id\":\"1483651\",\"filer_name\":\"Kim for School Board 2026\",\"filing_id_number\":\"217859350\",\"filing_type\":\"FiledOriginal\",\"start_date\":\"2026-10-18T00:00:00.000\",\"end_date\":\"2026-10-28T00:00:00.000\"",
+      "locator": "Campaign Finance - Transactions (pitq-e56w), filing 217859350 (Form 460, 2026-10-18 to 2026-10-28)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Phil Kim has a second committee in the Ethics Commission filer list, \"Kim for School Board June 2026\" (FPPC 1483649), whose name designates a June 2026 election and whose last filed period ends 2026-09-19; it is not linked to this November contest. The filer list shows FPPC 1483651 as TERMINATED (data_as_of 2026-11-23), after its report for 2026-10-29 to 2026-11-19."
+}
