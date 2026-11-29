@@ -46,5 +46,39 @@
   "district": 21,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:jim-costa",
+        "votes": 109894
+      },
+      {
+        "person": "person:kyle-kirkland",
+        "votes": 59097
+      }
+    ],
+    "winners": [
+      "person:jim-costa"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-e5c7a7d031",
+        "quote": "\"Reporting\": \"100% (323 of 323) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-e5c7a7d031",
+        "quote": "\"Name\": \"Jim Costa\", \"Party\": \"Dem\", \"Votes\": \"109,894\", \"Percent\": \"65.0\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-e5c7a7d031",
+        "quote": "\"Name\": \"Kyle Kirkland\", \"Party\": \"Rep\", \"Votes\": \"59,097\", \"Percent\": \"35.0\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
