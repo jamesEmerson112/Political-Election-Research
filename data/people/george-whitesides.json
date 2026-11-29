@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "george-whitesides",
+  "name": "George Whitesides",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H4CA27111",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://whitesides.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
