@@ -3,6 +3,28 @@
   "id": "kyle-kirkland",
   "name": "Kyle Kirkland",
   "aliases": [],
+  "candidate_profile": {
+    "residence_city": {
+      "value": "Fresno",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-e054022fea",
+          "quote": "Fresno 93729",
+          "locator": "FEC Form 2, image 202511169792611360, page 1, item 1(c) candidate City, State, and ZIP Code"
+        },
+        {
+          "source": "src:sjvsun-com-e762c3b530",
+          "quote": "Fresno businessman Kyle Kirkland launched a campaign for Congress on Wednesday",
+          "locator": "First paragraph"
+        },
+        {
+          "source": "src:aol-com-88844a3f84",
+          "quote": "Before purchasing Club One in 2008 and moving to Fresno a couple years later",
+          "locator": "Opinion column by Marek Warszawski"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA13199",
@@ -11,5 +33,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-e054022fea",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA13199",
+    "filing_id": "202511169792611360",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2025-11-16",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Kirkland, Kyle (H6CA13199), filed 2025-11-16",
+  "url": "https://docquery.fec.gov/pdf/360/202511169792611360/202511169792611360.pdf",
+  "notes": "Image 202511169792611360, page 1 of 1: 2026 election, CA district 21, House, Republican Party; principal campaign committee Kirkland for California. Opened via tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}
