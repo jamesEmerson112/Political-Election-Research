@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:anthony-scott-red-willett",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Willett; \"Red Willett\" (no results about the candidate)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Willett (no results about the candidate)",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Anthony Scott \"Red\" Willett (says his candidate website could not be found)",
+        "where": "The Nevada Independent site search (results page lists only recent stories, not matches) and its 2026 voter guides (Clark County; Clark State Assembly), State Assembly District 7"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Willett",
+        "where": "Las Vegas Sun search (HTTP 410, not readable) and Las Vegas Review-Journal (HTTP 403, blocked from this environment)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Willett (not listed)",
+        "where": "Nevada Legislature member lists (Assembly and Senate current; Assembly 81st 2021 and 82nd 2023; NELIS 83rd 2025 legislators)"
+      }
+    ]
+  }
+}
