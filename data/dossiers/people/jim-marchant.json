@@ -1,6 +1,72 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jim-marchant",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "2020-election-fraud-claims-and-elector-signing",
+        "date": "2020-12",
+        "response": {
+          "summary": "Nevada Current reported that Marchant told it he still believes Nevada has had fraudulent elections since 2008; no response from him about the December 2020 signing was found.",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-baef16b582",
+              "quote": "Marchant previously told the Current he still believes “we’ve had fraudulent elections since 2008.”"
+            }
+          ]
+        },
+        "summary": "The Associated Press reported that Marchant claimed he and President Donald Trump were victims of election fraud in 2020, despite officials finding no evidence of widespread fraud, and that in December 2020 he stood alongside the six Nevada Republicans who signed electoral certificates for President Donald Trump that the AP calls fake; Nevada Current reported the same December 2020 event.",
+        "title": "2020 election fraud claims and presence at the December 2020 elector certificate signing",
+        "citations": [
+          {
+            "source": "src:kolotv-com-8ca89d3502",
+            "quote": "He claimed both he and Trump were victims of election fraud in 2020 when Marchant lost his bid for Nevada’s 4th Congressional District against Democratic Rep. Steven Horsford, despite officials finding no evidence of any widespread fraud."
+          },
+          {
+            "source": "src:kolotv-com-8ca89d3502",
+            "quote": "In December 2020, he stood alongside the six Nevada Republicans who signed fake electoral certificates claiming Trump won the state — when in fact Biden won Nevada that year by more than 33,000 votes."
+          },
+          {
+            "source": "src:nevadacurrent-com-baef16b582",
+            "quote": "Marchant was among those standing next to Nevada’s fake electors in December 2020 as they signed phony electoral college certificates that were sent to Congress."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Marchant",
+        "where": "Nevada Current site search (newest first, opened) and articles of 2026-09-28 and 2026-07-02 on the race"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marchant",
+        "where": "The Nevada Independent 2026 voter guide (Secretary of State) and its 2026-08-12 issues comparison (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marchant",
+        "where": "Las Vegas Sun article sitemaps, April-November 2026 (opened; headlines matched for the name)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marchant",
+        "where": "KOLO/AP 2026-06-16 and Our Town Reno 2026-05-18 primary coverage (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searched: hosts blocked (403 / bot check)",
+        "where": "Las Vegas Review-Journal, nvcourts.gov and nvsos.gov"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "response to 2020 election or elector reporting: none found",
+        "where": "jimmarchant.com home, Why I am Running and endorsements pages (campaign site, opened)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
