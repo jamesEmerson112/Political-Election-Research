@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.raul-ruiz--us-118-hr-8641--sponsored--2024-06-05",
+  "type": "legislative_action",
+  "person": "person:raul-ruiz",
+  "action": "sponsored",
+  "bill": "us-118-hr-8641",
+  "cycle": 2026,
+  "date": "2024-06-05",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-165cfcbd39",
+      "quote": "<sponsors> <item> <bioguideId>R000599</bioguideId> <fullName>Rep. Ruiz, Raul [D-CA-25]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-165cfcbd39",
+      "quote": "<introducedDate>2024-06-05</introducedDate>",
+      "locator": "introducedDate"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Post office naming bill; became Public Law 118-249 on 2025-01-04."
+}

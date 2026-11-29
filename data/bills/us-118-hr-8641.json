@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-8641",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-01-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-165cfcbd39",
+        "quote": "<actionDate>2025-01-04</actionDate> <text>Became Public Law No: 118-249.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 401 Main Street in Brawley, California, as the \"Walter Francis Ulloa Memorial Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-165cfcbd39",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>To designate the facility of the United States Postal Service located at 401 Main Street in Brawley, California, as the \"Walter Francis Ulloa Memorial Post Office Building\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

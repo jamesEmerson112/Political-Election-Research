@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-165cfcbd39",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 8641, 118th Congress (Walter Francis Ulloa Memorial Post Office Building)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8641.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles). Read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim text. Not archived: web.archive.org was unreachable from the research environment."
+}

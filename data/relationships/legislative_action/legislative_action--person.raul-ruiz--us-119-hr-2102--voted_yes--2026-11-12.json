@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.raul-ruiz--us-119-hr-2102--voted_yes--2026-11-12",
+  "type": "legislative_action",
+  "person": "person:raul-ruiz",
+  "action": "voted_yes",
+  "bill": "us-119-hr-2102",
+  "cycle": 2026,
+  "date": "2026-11-12",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-9f8a1f8e60",
+      "quote": "<rollcall-num>323</rollcall-num> <legis-num>H R 2102</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-9f8a1f8e60",
+      "quote": "<legislator name-id=\"R000599\" sort-field=\"Ruiz\" unaccented-name=\"Ruiz\" party=\"D\" state=\"CA\" role=\"legislator\">Ruiz</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 323), passed 392-18."
+}

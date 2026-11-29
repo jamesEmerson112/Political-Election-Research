@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-8c7f6050d0",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 2102, 119th Congress (Major Richard Star Act)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2102.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles), updated 2026-11-17. Read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim text. Not archived: web.archive.org was unreachable from the research environment."
+}
