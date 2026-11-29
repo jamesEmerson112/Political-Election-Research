@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.california-alliance-of-family-owned-businesses-pac--person.alan-wong--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 6865341,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-06-03"
+    }
+  },
+  "side": "support",
+  "spender": "org:california-alliance-of-family-owned-businesses-pac",
+  "target": "person:alan-wong",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-2ec8d37eb5",
+      "quote": "\"transaction_id\":\"EDT86\",\"transaction_amount_1\":\"41176.0\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction EDT86 (2026-10-05)"
+    },
+    {
+      "source": "src:data-sf-gov-2ec8d37eb5",
+      "quote": "\"transaction_id\":\"PDT248\",\"transaction_amount_1\":\"9605.0\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction PDT248 (2026-10-05)"
+    },
+    {
+      "source": "src:data-sf-gov-2ec8d37eb5",
+      "quote": "\"transaction_id\":\"PDT249\",\"transaction_amount_1\":\"431.25\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction PDT249 (2026-10-05)"
+    },
+    {
+      "source": "src:data-sf-gov-170b9ac872",
+      "quote": "\"transaction_id\":\"EDT104\",\"transaction_amount_1\":\"17441.16\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction EDT104 (2026-10-07)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Expenditures dated after the June 2, 2026 election through the contest's finance cutoff (2026-10-17); Form 496 rows naming the candidate for the June 2, 2026 election are not counted here."
+}

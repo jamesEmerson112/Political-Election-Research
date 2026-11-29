@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.san-francisco-electrical-contractors-association-pac--person.alan-wong--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 250000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-06-03"
+    }
+  },
+  "side": "support",
+  "spender": "org:san-francisco-electrical-contractors-association-pac",
+  "target": "person:alan-wong",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-64d13df7e2",
+      "quote": "\"transaction_id\":\"EDT2\",\"transaction_amount_1\":\"2500.0\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction EDT2 (2026-10-16)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Expenditures dated after the June 2, 2026 election through the contest's finance cutoff (2026-10-17); Form 496 rows naming the candidate for the June 2, 2026 election are not counted here."
+}

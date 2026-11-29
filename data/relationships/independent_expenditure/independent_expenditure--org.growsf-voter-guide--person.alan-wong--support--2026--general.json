@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.growsf-voter-guide--person.alan-wong--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 465882,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-06-03"
+    }
+  },
+  "side": "support",
+  "spender": "org:growsf-voter-guide",
+  "target": "person:alan-wong",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-d341416f6d",
+      "quote": "\"transaction_id\":\"PDT2090\",\"transaction_amount_1\":\"1176.47\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction PDT2090 (2026-09-30)"
+    },
+    {
+      "source": "src:data-sf-gov-b052e9a4ab",
+      "quote": "\"transaction_id\":\"PDT2134\",\"transaction_amount_1\":\"2352.94\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction PDT2134 (2026-10-03)"
+    },
+    {
+      "source": "src:data-sf-gov-ebd973135b",
+      "quote": "\"transaction_id\":\"PDT2193\",\"transaction_amount_1\":\"1129.41\"",
+      "locator": "Form 496, Part 1 (independent expenditure), transaction PDT2193 (2026-10-14)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Expenditures dated after the June 2, 2026 election through the contest's finance cutoff (2026-10-17); Form 496 rows naming the candidate for the June 2, 2026 election are not counted here."
+}
