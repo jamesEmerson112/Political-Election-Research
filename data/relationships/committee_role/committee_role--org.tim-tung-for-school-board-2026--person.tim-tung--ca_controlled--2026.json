@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.tim-tung-for-school-board-2026--person.tim-tung--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-board-of-education",
+  "subject": "person:tim-tung",
+  "committee": "org:tim-tung-for-school-board-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"fppc_id\":\"1493505\",\"filer_name\":\"Tim Tung for School Board 2026\",\"filer_type\":\"Candidate or Officeholder\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1493505"
+    },
+    {
+      "source": "src:data-sf-gov-a1e57ab37d",
+      "quote": "\"candidate_name\":\"Tung, Tim\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record for FPPC 1493505"
+    },
+    {
+      "source": "src:data-sf-gov-922cf95b6b",
+      "quote": "\"fppc_id\":\"1493505\",\"filer_name\":\"Tim Tung for School Board 2026\",\"filing_id_number\":\"217862554\",\"filing_type\":\"FiledOriginal\",\"start_date\":\"2026-10-18T00:00:00.000\",\"end_date\":\"2026-10-28T00:00:00.000\"",
+      "locator": "Campaign Finance - Transactions (pitq-e56w), filing 217862554 (Form 460, 2026-10-18 to 2026-10-28)"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
