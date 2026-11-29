@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-117-hr-8--voted_yes--2021-03-11",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "voted_yes",
+  "bill": "us-117-hr-8",
+  "cycle": 2026,
+  "date": "2021-03-11",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-4250737c05",
+      "quote": "<rollcall-num>75</rollcall-num> <legis-num>H R 8</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-4250737c05",
+      "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage (Roll Call 75, 227-203)."
+}

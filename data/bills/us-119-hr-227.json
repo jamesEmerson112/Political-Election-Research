@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-227",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-10-20",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3cd00d5262",
+        "quote": "<latestAction> <actionDate>2026-10-20</actionDate> <text>Became Public Law No: 119-125.</text>",
+        "locator": "latestAction"
+      },
+      {
+        "source": "src:govinfo-gov-3cd00d5262",
+        "quote": "<actionDate>2026-10-20</actionDate> <text>Signed by President.",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To allow a period in which members of the clergy may revoke their exemption from Social Security coverage, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3cd00d5262",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To allow a period in which members of the clergy may revoke their exemption from Social Security coverage, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Clergy Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3cd00d5262",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Clergy Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

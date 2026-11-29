@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-119-hr-227--voted_yes--2026-04-27",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "voted_yes",
+  "bill": "us-119-hr-227",
+  "cycle": 2026,
+  "date": "2026-04-27",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-46b7db167d",
+      "quote": "<rollcall-num>139</rollcall-num> <legis-num>H R 227</legis-num> <vote-question>On Motion to Suspend the Rules and Pass, as Amended</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-46b7db167d",
+      "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage under suspension of the rules (Roll Call 139, 350-5)."
+}

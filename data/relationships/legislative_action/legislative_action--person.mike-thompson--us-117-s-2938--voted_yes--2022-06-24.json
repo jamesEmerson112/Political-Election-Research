@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-117-s-2938--voted_yes--2022-06-24",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "voted_yes",
+  "bill": "us-117-s-2938",
+  "cycle": 2026,
+  "date": "2022-06-24",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-79163cf892",
+      "quote": "<rollcall-num>299</rollcall-num> <legis-num>S 2938</legis-num> <vote-question>On Concurring in the Senate Amendments to the House Amendment</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-79163cf892",
+      "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 299, concurring in the Senate amendments to the House amendment), which sent the bill to the President."
+}

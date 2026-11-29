@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-735",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-06-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d143e0b30f",
+        "quote": "<actionDate>2022-06-24</actionDate> <text>Became Public Law No: 117-155.",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 502 East Cotati Avenue in Cotati, California, as the \"Arturo L. Ibleto Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d143e0b30f",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the facility of the United States Postal Service located at 502 East Cotati Avenue in Cotati, California, as the \"Arturo L. Ibleto Post Office Building\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

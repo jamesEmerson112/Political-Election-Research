@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-s-2938",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-06-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8eef50e131",
+        "quote": "<actionDate>2022-06-25</actionDate> <text>Became Public Law No: 117-159.",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "An act to make our communities safer.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8eef50e131",
+        "quote": "<titleType>Official Titles as Amended by Senate</titleType> <title>An act to make our communities safer.</title>",
+        "locator": "titles (official title as amended by the Senate)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Bipartisan Safer Communities Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8eef50e131",
+        "quote": "<titleType>Display Title</titleType> <title>Bipartisan Safer Communities Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

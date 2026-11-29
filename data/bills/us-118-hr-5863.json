@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-5863",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-12-12",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e1edeadd74",
+        "quote": "<actionDate>2024-12-12</actionDate> <text>Became Public Law No: 118-148.",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To provide tax relief with respect to certain Federal disasters.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e1edeadd74",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To provide tax relief with respect to certain Federal disasters.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Federal Disaster Tax Relief Act of 2023",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e1edeadd74",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Federal Disaster Tax Relief Act of 2023</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

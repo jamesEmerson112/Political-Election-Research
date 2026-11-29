@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6900",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-12-18",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5c443b39f2",
+        "quote": "<latestAction> <actionDate>2025-12-18</actionDate> <text>Referred to the Committee on Ways and Means, and in addition to the Committees on Education and Workforce, and Energy and Commerce",
+        "locator": "latestAction (as served 2026-11-29)"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Internal Revenue Code of 1986 to address the nation's cost-of-living crisis.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5c443b39f2",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Internal Revenue Code of 1986 to address the nation's cost-of-living crisis.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "American Affordability Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-5c443b39f2",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>American Affordability Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

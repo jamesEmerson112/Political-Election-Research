@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-118-hr-5863--cosponsored--2023-11-02",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "cosponsored",
+  "bill": "us-118-hr-5863",
+  "cycle": 2026,
+  "date": "2023-11-02",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-e1edeadd74",
+      "quote": "<bioguideId>T000460</bioguideId> <fullName>Rep. Thompson, Mike [D-CA-4]</fullName> <firstName>MIKE</firstName> <lastName>THOMPSON</lastName> <party>D</party> <state>CA</state> <district>4</district> <sponsorshipDate>2023-11-02</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cosponsor from 2023-11-02 (not an original cosponsor); the sponsor is Rep. W. Gregory Steube (R-FL-17)."
+}

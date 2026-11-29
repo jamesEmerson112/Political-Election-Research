@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-119-hr-6900--sponsored--2025-12-18",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "sponsored",
+  "bill": "us-119-hr-6900",
+  "cycle": 2026,
+  "date": "2025-12-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-5c443b39f2",
+      "quote": "<sponsors> <item> <bioguideId>T000460</bioguideId> <fullName>Rep. Thompson, Mike [D-CA-4]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-5c443b39f2",
+      "quote": "<actionDate>2025-12-18</actionDate> <text>Introduced in House",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

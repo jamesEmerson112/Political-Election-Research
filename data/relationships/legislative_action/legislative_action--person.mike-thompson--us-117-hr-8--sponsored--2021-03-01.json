@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-117-hr-8--sponsored--2021-03-01",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "sponsored",
+  "bill": "us-117-hr-8",
+  "cycle": 2026,
+  "date": "2021-03-01",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-34d205bc05",
+      "quote": "<sponsors> <item> <bioguideId>T000460</bioguideId> <fullName>Rep. Thompson, Mike [D-CA-5]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-34d205bc05",
+      "quote": "<actionDate>2021-03-01</actionDate> <text>Introduced in House",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sponsored while representing California's 5th District."
+}

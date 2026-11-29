@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mike-thompson--us-117-hr-5376--voted_yes--2022-08-12",
+  "type": "legislative_action",
+  "person": "person:mike-thompson",
+  "action": "voted_yes",
+  "bill": "us-117-hr-5376",
+  "cycle": 2026,
+  "date": "2022-08-12",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-4d2e7a6dc4",
+      "quote": "<rollcall-num>420</rollcall-num> <legis-num>H R 5376</legis-num> <vote-question>On Motion to Concur in the Senate Amendment</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-4d2e7a6dc4",
+      "quote": "<legislator name-id=\"T000460\" sort-field=\"Thompson (CA)\" unaccented-name=\"Thompson (CA)\" party=\"D\" state=\"CA\" role=\"legislator\">Thompson (CA)</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 420, motion to concur in the Senate amendment), which sent the bill to the President."
+}
