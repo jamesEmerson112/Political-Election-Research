@@ -1,6 +1,51 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:young-kim",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "term-limits-for-members-of-congress",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Her campaign site states that she supports term limits, saying public service should be about serving the American people, not personal or financial gain.",
+        "title": "Term limits for members of Congress",
+        "citations": [
+          {
+            "source": "src:youngkimforcongress-com-15e808e5f1",
+            "quote": "I support term limits because public service should be about serving the American people, not personal or financial gain.",
+            "locator": "Meet Young Kim page, Why I'm Running"
+          }
+        ]
+      },
+      {
+        "id": "ban-on-individual-stock-trading-by-members-of-congress",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Her campaign site states that she introduced legislation to ban members of Congress from trading individual stocks while in office.",
+        "title": "Ban on individual stock trading by members of Congress",
+        "citations": [
+          {
+            "source": "src:youngkimforcongress-com-15e808e5f1",
+            "quote": "I introduced legislation to ban members of Congress from trading individual stocks while in office.",
+            "locator": "Meet Young Kim page, Why I'm Running"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues, platform, proposals for the 40th District seat: two proposals (term limits, congressional stock-trading ban); statements on lowering costs and protecting Medicare are general goals without a specific proposal",
+        "where": "youngkimforcongress.com home, Meet Young Kim, News pages (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no separate issues or platform page is linked (menu: Home, Meet Young Kim, Endorsements, News, Media, Donate)",
+        "where": "youngkimforcongress.com site navigation"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
