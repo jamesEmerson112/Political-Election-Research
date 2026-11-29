@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:george-stamper",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "George Stamper Libertarian Clark County Clerk Nevada",
+        "where": "web search (earlier pass): no campaign site found; lpnevada.org blocked (HTTP 403 challenge)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "George Stamper",
+        "where": "Libertarian Party national site lp.org/meet-our-candidates (name, office and date only)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Stamper",
+        "where": "The Nevada Independent 2026-09-19 Clark County offices preview (Stamper did not respond to an interview request) and its 2026 general election guide (name and party only); Las Vegas Review-Journal 2026 voter guide (name and party only, no candidate answers)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"George Stamper\"",
+        "where": "Nevada Current site search and KNPR site search: no results"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
