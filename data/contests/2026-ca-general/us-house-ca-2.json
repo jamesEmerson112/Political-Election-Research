@@ -46,5 +46,39 @@
   "district": 2,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:jared-huffman",
+        "votes": 214892
+      },
+      {
+        "person": "person:robin-littau",
+        "votes": 106990
+      }
+    ],
+    "winners": [
+      "person:jared-huffman"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-1b0757c693",
+        "quote": "\"Reporting\": \"100% (595 of 595) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-1b0757c693",
+        "quote": "\"Name\": \"Jared Huffman\", \"Party\": \"Dem\", \"Votes\": \"214,892\", \"Percent\": \"66.8\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-1b0757c693",
+        "quote": "\"Name\": \"Robin Littau\", \"Party\": \"Rep\", \"Votes\": \"106,990\", \"Percent\": \"33.2\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
