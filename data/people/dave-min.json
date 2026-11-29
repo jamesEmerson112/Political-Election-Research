@@ -3,8 +3,25 @@
   "id": "dave-min",
   "name": "Dave Min",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 47 Dave Min Democratic United States Representative/Father",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 47 (party preference)"
+        },
+        {
+          "source": "src:clerk-house-gov-e0efad87e0",
+          "quote": "California (CA) – 47th, Democrat",
+          "locator": "Member profile header"
+        }
+      ]
+    }
+  },
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-04"
+  "last_verified": "2026-11-29"
 }
