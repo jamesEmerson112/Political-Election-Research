@@ -1,6 +1,200 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:adam-gray",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "protecting-health-care-and-lowering-costs-act-of-2025",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign issues page says he introduced the Protecting Health Care and Lowering Costs Act of 2025, to reverse the Medicaid cuts in the One Big Beautiful Bill Act and permanently extend the ACA enhanced premium tax credits.",
+        "title": "Protecting Health Care and Lowering Costs Act of 2025",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the Protecting Health Care and Lowering Costs Act of 2025 to reverse all of the Medicaid cuts in the One Big Beautiful Bill and permanently extend the ACA enhanced premium tax credits.",
+            "locator": "Issues page, \"Affordability & Costs; Health Care\" section"
+          }
+        ]
+      },
+      {
+        "id": "heats-act-geothermal-permitting",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "His campaign issues page says he introduced the bipartisan Harnessing Energy at Thermal Sources (HEATS) Act, which the page says would lower energy costs by reducing state and local regulations on geothermal activities.",
+        "title": "HEATS Act: geothermal permitting",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the bipartisan Harnessing Energy at Thermal Sources (HEATS) Act, which would lower energy costs by reducing burdensome state and local regulations around geothermal activities.",
+            "locator": "Issues page, \"Affordability & Costs\" section"
+          }
+        ]
+      },
+      {
+        "id": "stop-raising-prices-on-food-act",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he introduced the Stop Raising Prices on Food Act, which the page says would protect farmers from increased operating costs and decreased productivity related to tariffs.",
+        "title": "Stop Raising Prices on Food Act",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the Stop Raising Prices on Food Act, which would protect farmers from increased operating costs and decreased productivity related to reckless tariffs.",
+            "locator": "Issues page, \"Affordability & Costs\" section"
+          }
+        ]
+      },
+      {
+        "id": "central-valley-water-solution-act-and-end-the-california-water-crisis-package",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he introduced the End the California Water Crisis Package and the Central Valley Water Solution Act, bills that would authorize 21 more water storage projects in California, ease permitting restrictions and set enforceable timelines for environmental review.",
+        "title": "Central Valley Water Solution Act and End the California Water Crisis Package",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the End the California Water Crisis Package and the Central Valley Water Solution Act, a suite of bills that would authorize an additional 21 water storage projects in California, ease permitting restrictions, and create enforceable timelines for environmental review processes, aiming to expand California’s water storage capacity.",
+            "locator": "Issues page, \"Water Access\" section"
+          }
+        ]
+      },
+      {
+        "id": "water-act-codify-executive-order-14181",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he introduced the WATER Act, a bill to codify provisions of Executive Order 14181, \"Emergency Measures to Provide Water Resources in California and Improve Disaster Response in Certain Areas.\"",
+        "title": "WATER Act: codify Executive Order 14181",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the WATER Act, a bill to codify provisions of EO 14181, “Emergency Measures to Provide Water Resources in California and Improve Disaster Response in Certain Areas.”",
+            "locator": "Issues page, \"Water Access\" section"
+          }
+        ]
+      },
+      {
+        "id": "valley-water-protection-act",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he introduced the Valley Water Protection Act, which allows access to the Endangered Species Act exemption process where a modification to a proposed agency action may impair national security or have regional economic impacts, and that key provisions were included in the Endangered Species Amendment Act of 2025 as passed by the House Natural Resources Committee.",
+        "title": "Valley Water Protection Act",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the Valley Water Protection Act, which allows access to the exemption process where a modification to proposed agency action may impair national security or regional economic impacts. Key provisions of this bill were included in the final package of the Endangered Species Amendment Act of 2025, which passed out of the House Natural Resources Committee.",
+            "locator": "Issues page, \"Water Access\" section"
+          }
+        ]
+      },
+      {
+        "id": "expanding-medical-education-act",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign issues page says he introduced the Expanding Medical Education Act, which would help build medical schools to provide more physicians in underserved areas, with UCSF Fresno and UC Merced eligible for its grant funding.",
+        "title": "Expanding Medical Education Act",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the Expanding Medical Education Act, which would help build medical schools to provide more physicians in underserved areas. UCSF Fresno and UC Merced in particular are eligible to receive federal grant funding under this program.",
+            "locator": "Issues page, \"Education\" section"
+          }
+        ]
+      },
+      {
+        "id": "combatting-fentanyl-poisonings-act",
+        "as_of": "2026-11-29",
+        "issue": "public-health",
+        "summary": "His campaign issues page says he introduced the bipartisan Combatting Fentanyl Poisonings Act, which expands grant funding for fentanyl awareness campaigns aimed at children and supports training and equipment for law enforcement agencies tracking fentanyl traffickers.",
+        "title": "Combatting Fentanyl Poisonings Act",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the bipartisan Combatting Fentanyl Poisonings Act, which expands grant funding for fentanyl awareness campaigns aimed at children, specifically by supporting training programs & equipment for law enforcement agencies tracking & apprehending fentanyl traffickers.",
+            "locator": "Issues page, \"Public Safety\" section"
+          }
+        ]
+      },
+      {
+        "id": "telehealth-network-and-telehealth-resource-centers-grant-program-reauthorization",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign issues page says he introduced the bipartisan Telehealth Network and Telehealth Resource Centers Grant Program Reauthorization Act, to increase rural families' access to care from home, and that it passed the House.",
+        "title": "Telehealth Network and Telehealth Resource Centers Grant Program reauthorization",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the bipartisan Telehealth Network and Telehealth Resource Centers Grant Program Reauthorization act, which would increase access to care for rural families and allow people to see their doctor from home. Adam was able to get this bill passed out of the House.",
+            "locator": "Issues page, \"Health Care\" section"
+          }
+        ]
+      },
+      {
+        "id": "midwives-for-moms-act",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign issues page says he introduced the bipartisan Midwives for MOMS Act, which aims to address the shortage of maternity care in rural communities by expanding educational opportunities for midwives and access to midwifery services.",
+        "title": "Midwives for MOMS Act",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the bipartisan Midwives for MOMS Act, which aims to address the shortage of maternity care in rural communities by expanding educational opportunities for midwives and improving access to midwifery services.",
+            "locator": "Issues page, \"Health Care\" section"
+          }
+        ]
+      },
+      {
+        "id": "strive-act-of-2025-va-copays",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says he introduced the STRIVE Act of 2025, which would prevent the VA from collecting copays from veterans where the collection delay is the VA's fault.",
+        "title": "STRIVE Act of 2025: VA copays",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the STRIVE Act of 2025, which would prevent the VA from collecting copays from veterans in instances where the collection delay is the VA’s fault.",
+            "locator": "Issues page, \"Veterans\" section"
+          }
+        ]
+      },
+      {
+        "id": "farm-workforce-modernization-act-of-2025",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign issues page says he introduced the bipartisan Farm Workforce Modernization Act of 2025, which would provide a pathway for undocumented farm workers to earn legal status through continued employment in agriculture.",
+        "title": "Farm Workforce Modernization Act of 2025",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Introduced the bipartisan Farm Workforce Modernization Act of 2025, which would provide a pathway for undocumented farm workers to earn legal status through continued employment in the agricultural sector.",
+            "locator": "Issues page, \"Immigration & Border Security\" section"
+          }
+        ]
+      },
+      {
+        "id": "dignity-act-reintroduction",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign issues page says he joined a bipartisan group to reintroduce the DIGNITY Act, an immigration bill that the page says addresses legal status, grants protection to specific undocumented immigrants living in the U.S., funds border security infrastructure, mandates accountability from ICE and overhauls the visa and asylum systems.",
+        "title": "DIGNITY Act reintroduction",
+        "citations": [
+          {
+            "source": "src:adamgrayforcongress-com-7b2e70a732",
+            "quote": "Joined a bipartisan group to reintroduce the DIGNITY Act, a historic, comprehensive immigration reform bill that addresses legal status, grants targeted protection to specific undocumented immigrants already living in the U.S., invests in border security infrastructure, mandates accountability from ICE, and overhauls our visa and asylum systems to relieve the backlog.",
+            "locator": "Issues page, \"Immigration & Border Security\" section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals",
+        "where": "adamgrayforcongress.com/issues (campaign issues page; items recorded are bills he says he introduced or joined in reintroducing; cosponsored bills, past votes, funding secured and Assembly record are not recorded as promises)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "agenda",
+        "where": "adamgrayforcongress.com home and news pages (agenda statement on lowering food, housing and utility costs, water, permitting and health care; general, no further specific proposals)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
