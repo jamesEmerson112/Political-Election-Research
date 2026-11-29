@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-a1e57ab37d",
+  "kind": "government_record",
+  "accessed": "2026-11-28",
+  "publisher": "San Francisco Ethics Commission (via DataSF)",
+  "title": "Campaign Finance - Filers (DataSF dataset 4c8t-ngau, San Francisco Ethics Commission), 2026 Board of Education candidate committees by FPPC id",
+  "url": "https://data.sf.gov/resource/4c8t-ngau.json?$where=fppc_id%20in(%271491849%27,%271488901%27,%271493854%27,%271492843%27,%271491734%27,%271483651%27,%271483649%27,%271487911%27,%271490256%27,%271493505%27,%271496601%27)&$limit=50",
+  "notes": "API query of the Ethics Commission filer list; records carry data_loaded_at 2026-11-28."
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-922cf95b6b",
+  "kind": "government_record",
+  "accessed": "2026-11-28",
+  "publisher": "San Francisco Ethics Commission (via DataSF)",
+  "title": "Campaign Finance - Transactions (DataSF dataset pitq-e56w, San Francisco Ethics Commission), filings and reporting periods of the 2026 Board of Education candidate committees",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?$select=fppc_id,filer_name,filing_id_number,filing_type,start_date,end_date,filing_date,count(*)&$group=fppc_id,filer_name,filing_id_number,filing_type,start_date,end_date,filing_date&$where=fppc_id%20in(%271491849%27,%271488901%27,%271493854%27,%271492843%27,%271491734%27,%271483651%27,%271483649%27,%271487911%27,%271490256%27,%271493505%27)&$order=fppc_id,end_date&$limit=500",
+  "notes": "API query grouping the committees' transaction rows by filing (filing id, period start and end, filing date)."
+}
