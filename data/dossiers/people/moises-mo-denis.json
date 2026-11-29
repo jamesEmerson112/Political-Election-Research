@@ -1,6 +1,92 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:moises-mo-denis",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "2011-lawsuit-over-his-state-job-while-a-senator",
+        "date": "2011-11",
+        "resolution": {
+          "summary": "The Las Vegas Sun reported in 2015 that a Carson City district judge dismissed the suit and that an appeal to the Nevada Supreme Court had the same result.",
+          "citations": [
+            {
+              "source": "src:lasvegassun-com-77c63635d0",
+              "quote": "Denis resigned from the PUC the next day. The case landed in a Carson City district court but a judge dismissed the NPRI suit. An appeal to the state Supreme Court had the same result, leaving murky the application of the law.",
+              "locator": "article body (Feb. 3, 2015)"
+            }
+          ]
+        },
+        "response": {
+          "date": "2011-12",
+          "summary": "KNPR reported that Denis said he made the decision to leave the PUC job on his own and not because of the lawsuit; the Las Vegas Sun reported that he said his resignation was unrelated to the lawsuit and that the question was a legal one.",
+          "citations": [
+            {
+              "source": "src:knpr-org-cef1be67ac",
+              "quote": "Denis says he made the decision on his own and not as a result of being sued by the conservative Nevada Policy Research Institute.",
+              "locator": "program summary (Jan. 5, 2012)"
+            },
+            {
+              "source": "src:lasvegassun-com-e4bcbd8abc",
+              "quote": "Denis said his resignation, reported this week by the Sun, was unrelated to the lawsuit.",
+              "locator": "article body (Dec. 22, 2011)"
+            },
+            {
+              "source": "src:lasvegassun-com-e4bcbd8abc",
+              "quote": "Denis said the fight over whether legislators can hold employment with local or state government is a legal one. “It’s not something to be fought in the press or in the court of public opinion,” he said.",
+              "locator": "article body (Dec. 22, 2011)"
+            }
+          ]
+        },
+        "summary": "The Las Vegas Sun reported that in late 2011 the Nevada Policy Research Institute sued Denis, the state and the Public Utilities Commission, where he worked as a computer technician, arguing that holding that job while serving in the Legislature violated the constitution's separation of powers. KNPR reported that Denis left the PUC job in December 2011.",
+        "title": "2011 lawsuit over his state job while serving as a state senator",
+        "citations": [
+          {
+            "source": "src:lasvegassun-com-450fdc2e39",
+            "quote": "The conservative Nevada Policy Research Institute think tank filed suit against state Sen. Mo Denis, the state and the Nevada Public Utilities Commission, where Denis works as a computer technician.",
+            "locator": "article body (Dec. 4, 2011)"
+          },
+          {
+            "source": "src:lasvegassun-com-450fdc2e39",
+            "quote": "The lawsuit filed last week to remove a public employee from the Legislature argues that serving as an elected member of the legislative branch while working for the executive branch violates the constitution’s separation of powers.",
+            "locator": "article body (Dec. 4, 2011)"
+          },
+          {
+            "source": "src:knpr-org-cef1be67ac",
+            "quote": "State Senator Mo Denis, D-Las Vegas, decided to leave his job as a computer technician with the state's Public Utilities Commission in December.",
+            "locator": "program summary (Jan. 5, 2012)"
+          },
+          {
+            "source": "src:knpr-org-cef1be67ac",
+            "quote": "NPRI filed suit in November claiming Denis and other state legislators violated the Nevada Constitution by holding public office while also being employed by the state.",
+            "locator": "program summary (Jan. 5, 2012)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Mo Denis\" ethics OR complaint OR controversy OR criticized Nevada senator",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Denis\" \"Nevada Policy Research Institute\" lawsuit senator PUC job",
+        "where": "web search limited to lasvegassun.com, knpr.org, thenevadaindependent.com, nevadacurrent.com"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Denis criticism, controversy, complaint",
+        "where": "The Nevada Independent 2026 voter guide and 2026-09-22 regent survey; Nevada Current 2026-04-10 and 2026-09-25 District 5 articles"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Denis lawsuit, ethics, court records",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com, HTTP 403) and Nevada courts (nvcourts.gov, HTTP 403): blocked from this session; thisisreno.com and nnbw.com coverage of the suit also blocked (HTTP 403)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
