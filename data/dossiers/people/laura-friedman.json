@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:laura-friedman",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Laura Friedman",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Laura%20Friedman, 20 most relevant posts 2023-2026): policy and legislation coverage; no documented controversy about the candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics, investigation, complaint",
+        "where": "House Committee on Ethics press releases archive (ethics.house.gov/press-releases): no matter naming the candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "30th Congressional District",
+        "where": "The Signal (signalscv.com), May 2026 California Primary Preview, 30th District section"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "web search",
+        "where": "Web search unavailable in this pass (session search budget exhausted); ballotpedia.org blocked (HTTP 403)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "press releases, statements",
+        "where": "friedman.house.gov press releases list and sitemap (2025-2026): no statement responding to a controversy"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
