@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.dave-min--ca-2023-sb-1271--authored--undated",
+  "type": "legislative_action",
+  "person": "person:dave-min",
+  "action": "authored",
+  "bill": "ca-2023-sb-1271",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-0915119b5b",
+      "quote": "SB 1271 by Senator Dave Min (D-Irvine) – Electric bicycles, powered mobility devices, and storage batteries.",
+      "locator": "bill list in the release"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

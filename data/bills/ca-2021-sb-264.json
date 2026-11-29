@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-264",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-10-08",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-39b89c2fda",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed legislation to enhance protections for survivors of domestic violence and bolster the enforcement of California’s nation-leading gun safety laws, including measures to strengthen gun violence restraining orders and analyze crime gun data to track trends impacting communities across the state.",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-39b89c2fda",
+        "quote": "SB 264 by Senator Dave Min (D-Irvine) – Firearms: the OC Fair and Event Center.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Firearms: the OC Fair and Event Center",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-39b89c2fda",
+        "quote": "SB 264 by Senator Dave Min (D-Irvine) – Firearms: the OC Fair and Event Center.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

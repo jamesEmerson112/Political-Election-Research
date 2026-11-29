@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-654",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-10-09",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-925961cec5",
+        "quote": "In the final action of this legislative session, Governor Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-925961cec5",
+        "quote": "SB 654 by Senator Dave Min (D-Irvine) – Child custody.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Child custody",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-925961cec5",
+        "quote": "SB 654 by Senator Dave Min (D-Irvine) – Child custody.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

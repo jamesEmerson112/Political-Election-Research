@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1001",
+  "status": {
+    "value": "vetoed",
+    "as_of": "2022-09-23",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-f483a0dce3",
+        "quote": "The Governor also announced that he has vetoed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-f483a0dce3",
+        "quote": "SB 1001 by Senator Dave Min (D-Irvine) – California Cybersecurity Integration Center: consumer protection: credit reporting. A veto message can be found  here.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "tech",
+  "title": {
+    "value": "California Cybersecurity Integration Center: consumer protection: credit reporting",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-f483a0dce3",
+        "quote": "SB 1001 by Senator Dave Min (D-Irvine) – California Cybersecurity Integration Center: consumer protection: credit reporting. A veto message can be found  here.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

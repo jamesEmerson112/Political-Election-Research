@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-337",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-07",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 337 by Senator Dave Min (D-Irvine) – Environmental protection: lands and coastal waters conservation goal.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Environmental protection: lands and coastal waters conservation goal",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-928c6511b6",
+        "quote": "SB 337 by Senator Dave Min (D-Irvine) – Environmental protection: lands and coastal waters conservation goal.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-935",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-07-01",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-55a7a933ab",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-55a7a933ab",
+        "quote": "SB 935 by Senator Dave Min (D-Irvine) – Domestic violence: protective orders.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Domestic violence: protective orders",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-55a7a933ab",
+        "quote": "SB 935 by Senator Dave Min (D-Irvine) – Domestic violence: protective orders.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

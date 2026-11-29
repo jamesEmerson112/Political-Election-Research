@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-972",
+  "status": {
+    "value": "vetoed",
+    "as_of": "2024-09-20",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "The Governor also announced that he has vetoed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "SB 972 by Senator Dave Min (D-Irvine) – Methane emissions: organic waste: landfills. A veto message can be found  here .",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Methane emissions: organic waste: landfills",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "SB 972 by Senator Dave Min (D-Irvine) – Methane emissions: organic waste: landfills. A veto message can be found  here .",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

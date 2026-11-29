@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1242",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-08-16",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-15876d0921",
+        "quote": "Today’s signing includes the enactment of following measures that will help strengthen California’s existing laws:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-15876d0921",
+        "quote": "SB 1242 by Senator Dave Min — Crimes: fires",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Crimes: fires",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-15876d0921",
+        "quote": "SB 1242 by Senator Dave Min — Crimes: fires",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

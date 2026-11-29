@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-872",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-08",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-67726d7143",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-67726d7143",
+        "quote": "SB 872 by Senator Dave Min (D-Irvine) – Pupil enrollment: class size: report.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Pupil enrollment: class size: report",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-67726d7143",
+        "quote": "SB 872 by Senator Dave Min (D-Irvine) – Pupil enrollment: class size: report.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

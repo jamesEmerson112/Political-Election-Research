@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-374",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-07-23",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-6f00d75944",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-6f00d75944",
+        "quote": "SB 374 by Senator Dave Min (D-Irvine) – Protective orders: reproductive coercion.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Protective orders: reproductive coercion",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-6f00d75944",
+        "quote": "SB 374 by Senator Dave Min (D-Irvine) – Protective orders: reproductive coercion.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

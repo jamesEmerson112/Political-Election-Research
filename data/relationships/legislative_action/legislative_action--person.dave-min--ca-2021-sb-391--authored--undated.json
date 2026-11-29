@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.dave-min--ca-2021-sb-391--authored--undated",
+  "type": "legislative_action",
+  "person": "person:dave-min",
+  "action": "authored",
+  "bill": "ca-2021-sb-391",
+  "cycle": 2022,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-bebb187c65",
+      "quote": "SB 391 by Senator Dave Min (D-Irvine) – Common interest developments: emergency powers and procedures.",
+      "locator": "bill list in the release"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

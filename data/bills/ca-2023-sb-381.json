@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-381",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-13",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "The Governor signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "SB 381 by Senator Dave Min (D-Irvine) – Electric bicycles: study.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "transportation",
+  "title": {
+    "value": "Electric bicycles: study",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "SB 381 by Senator Dave Min (D-Irvine) – Electric bicycles: study.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

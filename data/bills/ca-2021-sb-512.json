@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-512",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-10-06",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-4802d80395",
+        "quote": "A full list of the bills signed by the Governor is below:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-4802d80395",
+        "quote": "SB 512 by Senator Dave Min (D-Irvine) – Public postsecondary education: support services for foster youth: Cooperating Agencies Foster Youth Educational Support Program.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Public postsecondary education: support services for foster youth: Cooperating Agencies Foster Youth Educational Support Program",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-4802d80395",
+        "quote": "SB 512 by Senator Dave Min (D-Irvine) – Public postsecondary education: support services for foster youth: Cooperating Agencies Foster Youth Educational Support Program.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

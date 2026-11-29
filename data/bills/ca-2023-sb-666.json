@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-666",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-10-13",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "The Governor signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "SB 666 by Senator Dave Min (D-Irvine) – Small business: commercial financing transactions.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Small business: commercial financing transactions",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-76810c51fc",
+        "quote": "SB 666 by Senator Dave Min (D-Irvine) – Small business: commercial financing transactions.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

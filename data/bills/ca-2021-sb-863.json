@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-863",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-30",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-288964b2e7",
+        "quote": "A full list of bills the Governor signed is below:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-288964b2e7",
+        "quote": "SB 863 by Senator Dave Min (D-Irvine) – Domestic violence: death review teams.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Domestic violence: death review teams",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-288964b2e7",
+        "quote": "SB 863 by Senator Dave Min (D-Irvine) – Domestic violence: death review teams.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

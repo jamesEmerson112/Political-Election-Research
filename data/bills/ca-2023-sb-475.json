@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-475",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-09-30",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-40aa8ee9c4",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-40aa8ee9c4",
+        "quote": "SB 475 by Senator Dave Min (D-Irvine) – Park property: City of Laguna Woods: City Centre Park.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Park property: City of Laguna Woods: City Centre Park",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-40aa8ee9c4",
+        "quote": "SB 475 by Senator Dave Min (D-Irvine) – Park property: City of Laguna Woods: City Centre Park.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

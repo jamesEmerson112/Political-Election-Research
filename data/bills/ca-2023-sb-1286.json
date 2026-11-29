@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1286",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-24",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-8f9bab44a5",
+        "quote": "Governor Gavin Newsom signed a package of bills",
+        "locator": "opening paragraph"
+      },
+      {
+        "source": "src:gov-ca-gov-8f9bab44a5",
+        "quote": "SB 1286 by Senator Dave Min (D-Irvine) – Rosenthal Fair Debt Collection Practices Act: covered debt: commercial debts.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "economy",
+  "title": {
+    "value": "Rosenthal Fair Debt Collection Practices Act: covered debt: commercial debts",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-8f9bab44a5",
+        "quote": "SB 1286 by Senator Dave Min (D-Irvine) – Rosenthal Fair Debt Collection Practices Act: covered debt: commercial debts.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

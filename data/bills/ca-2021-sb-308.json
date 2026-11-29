@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-308",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-07-16",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-ade16ce845",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-ade16ce845",
+        "quote": "SB 308 by Senator Dave Min (D-Irvine) – Unclaimed property: electronic funds transfer.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Unclaimed property: electronic funds transfer",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-ade16ce845",
+        "quote": "SB 308 by Senator Dave Min (D-Irvine) – Unclaimed property: electronic funds transfer.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

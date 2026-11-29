@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1271",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-27",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "SB 1271 by Senator Dave Min (D-Irvine) – Electric bicycles, powered mobility devices, and storage batteries.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "transportation",
+  "title": {
+    "value": "Electric bicycles, powered mobility devices, and storage batteries",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0915119b5b",
+        "quote": "SB 1271 by Senator Dave Min (D-Irvine) – Electric bicycles, powered mobility devices, and storage batteries.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

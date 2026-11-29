@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-1111",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-09-20",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "The Governor today also announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "SB 1111 by Senator Dave Min (D-Irvine) – Public officers: contracts: financial interest.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "Public officers: contracts: financial interest",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0f6326f973",
+        "quote": "SB 1111 by Senator Dave Min (D-Irvine) – Public officers: contracts: financial interest.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

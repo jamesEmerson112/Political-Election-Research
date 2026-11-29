@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2023-sb-241",
+  "status": {
+    "value": "enacted",
+    "as_of": "2023-09-26",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-c01f3b30c6",
+        "quote": "A complete list of the bills the Governor signed today is below:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-c01f3b30c6",
+        "quote": "SB 241 by Senator Dave Min (D-Irvine) – Firearms: dealer requirements.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Firearms: dealer requirements",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-c01f3b30c6",
+        "quote": "SB 241 by Senator Dave Min (D-Irvine) – Firearms: dealer requirements.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

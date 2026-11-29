@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-1299",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-09-15",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0df3f6d400",
+        "quote": "SACRAMENTO – Governor Gavin Newsom today announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-0df3f6d400",
+        "quote": "SB 1299 by Senator Dave Min (D-Irvine) – Pupil instruction: California State Summer School for Mathematics and Science: eligibility: funding: tuition and application fee.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Pupil instruction: California State Summer School for Mathematics and Science: eligibility: funding: tuition and application fee",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-0df3f6d400",
+        "quote": "SB 1299 by Senator Dave Min (D-Irvine) – Pupil instruction: California State Summer School for Mathematics and Science: eligibility: funding: tuition and application fee.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

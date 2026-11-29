@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2021-sb-391",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-09-23",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-bebb187c65",
+        "quote": "The Governor also announced that he has signed the following bills:",
+        "locator": "lead-in to the bill list"
+      },
+      {
+        "source": "src:gov-ca-gov-bebb187c65",
+        "quote": "SB 391 by Senator Dave Min (D-Irvine) – Common interest developments: emergency powers and procedures.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Common interest developments: emergency powers and procedures",
+    "citations": [
+      {
+        "source": "src:gov-ca-gov-bebb187c65",
+        "quote": "SB 391 by Senator Dave Min (D-Irvine) – Common interest developments: emergency powers and procedures.",
+        "locator": "bill list in the release"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

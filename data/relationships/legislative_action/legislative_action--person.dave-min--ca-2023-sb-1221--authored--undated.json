@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.dave-min--ca-2023-sb-1221--authored--undated",
+  "type": "legislative_action",
+  "person": "person:dave-min",
+  "action": "authored",
+  "bill": "ca-2023-sb-1221",
+  "cycle": 2024,
+  "citations": [
+    {
+      "source": "src:gov-ca-gov-f6c15f4ccc",
+      "quote": "SB 1221 by Senator Dave Min (D-Irvine) – Gas corporations: ceasing service: priority neighborhood decarbonization zones.",
+      "locator": "bill list in the release"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
