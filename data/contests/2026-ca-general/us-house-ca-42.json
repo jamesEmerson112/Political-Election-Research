@@ -46,5 +46,39 @@
   "district": 42,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:robert-garcia",
+        "votes": 175594
+      },
+      {
+        "person": "person:brian-burley",
+        "votes": 107784
+      }
+    ],
+    "winners": [
+      "person:robert-garcia"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-442806c360",
+        "quote": "\"Reporting\": \"100% (402 of 402) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-442806c360",
+        "quote": "\"Name\": \"Robert Garcia\", \"Party\": \"Dem\", \"Votes\": \"175,594\", \"Percent\": \"62.0\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-442806c360",
+        "quote": "\"Name\": \"Brian Burley\", \"Party\": \"Rep\", \"Votes\": \"107,784\", \"Percent\": \"38.0\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
