@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.american-federation-of-state-county-and-municipal-employees-ca-people--person.juan-vargas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:juan-vargas",
+  "endorser": "org:american-federation-of-state-county-and-municipal-employees-ca-people",
+  "citations": [
+    {
+      "source": "src:afscme57-org-ade494dcda",
+      "quote": "AFSCME CALIFORNIA PEOPLE 2026 PRIMARY ELECTION ENDORSEMENTS",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:afscme57-org-ade494dcda",
+      "quote": "Congressional District 52 Juan Vargas - D",
+      "locator": "p. 6, congressional districts"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "A primary election endorsement."
+}
