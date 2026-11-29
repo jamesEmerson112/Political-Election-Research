@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.salud-carbajal--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-04",
+  "endorsee": "person:salud-carbajal",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "Oakland, August 4, 2026",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "24 Salud Carbajal (D)",
+      "locator": "p. 2, United States Representatives in Congress (District, Candidate)"
+    },
+    {
+      "source": "src:saludcarbajal-com-ea80eecfa0",
+      "quote": "California Federation of Labor Unions, AFL-CIO",
+      "locator": "Endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
