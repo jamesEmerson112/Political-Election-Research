@@ -44,6 +44,72 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 7th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 7th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 7th District for the 118th Congress on November 8, 2022; reelected to the 119th",
+              "locator": "California, Representatives, Seventh District, page 23 (PDF page 34)"
+            },
+            {
+              "source": "src:clerk-house-gov-4e3c0bebb2",
+              "quote": "California (CA) – 7th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 6th Congressional District",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 6th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "District for the 113th Congress on November 6, 2012; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Seventh District, page 23 (PDF page 34); the sentence begins \"elected to the 6th\" at the end of the previous printed line"
+            },
+            {
+              "source": "src:clerk-house-gov-4e3c0bebb2",
+              "quote": "California (CA) – 7th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 5th Congressional District",
+          "current": false,
+          "first_elected": "2005-03-08",
+          "jurisdiction": "California's 5th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 5th District for the 109th Congress,",
+              "locator": "California, Representatives, Seventh District, page 23 (PDF page 34)"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "by special election, on March 8, 2005, to fill the vacancy caused by the death of her husband,",
+              "locator": "California, Representatives, Seventh District, page 23 (PDF page 34); continuation line"
+            },
+            {
+              "source": "src:matsui-house-gov-df1019e371",
+              "quote": "Congresswoman Matsui succeeded her late husband Robert Matsui (who served in Congress from 1979-2005) in a special election in March 2005."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
