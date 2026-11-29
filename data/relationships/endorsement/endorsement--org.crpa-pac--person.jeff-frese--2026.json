@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.crpa-pac--person.jeff-frese--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jeff-frese",
+  "endorser": "org:crpa-pac",
+  "citations": [
+    {
+      "source": "src:freseforcongress-com-62dc3cc934",
+      "quote": "CRPA PAC",
+      "locator": "A DIFFERENT FOCUS section, Endorsed by list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
