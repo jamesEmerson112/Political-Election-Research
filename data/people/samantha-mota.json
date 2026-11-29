@@ -3,6 +3,23 @@
   "id": "samantha-mota",
   "name": "Samantha Mota",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Samantha Mota Democratic",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 37; party preference"
+        },
+        {
+          "source": "src:docquery-fec-gov-a64af12ed5",
+          "quote": "DEMOCRATIC PARTY",
+          "locator": "Page 1, item 4 (party affiliation)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA37339",
@@ -15,5 +32,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
