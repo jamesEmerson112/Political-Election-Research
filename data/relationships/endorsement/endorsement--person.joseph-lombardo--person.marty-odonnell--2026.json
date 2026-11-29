@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.joseph-lombardo--person.marty-odonnell--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marty-odonnell",
+  "endorser": "person:joseph-lombardo",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-cebfe67361",
+      "quote": "The president's backing cements O'Donnell's place as the front-runner weeks after he secured the endorsement of Gov. Joe Lombardo (R)."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to The Nevada Independent's report of April 14, 2026, because Gov. Joe Lombardo's own announcement was not found (his campaign site's pages list endorsements of him, not by him) and the O'Donnell campaign site (martyforcongress.vote) was unreachable from the research environment. Lombardo also endorsed O'Donnell in the 2024 primary (The Nevada Independent, May 2, 2024); this record is the 2026 cycle only."
+}

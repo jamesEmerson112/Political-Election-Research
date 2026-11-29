@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.turning-point-action--person.marty-odonnell--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marty-odonnell",
+  "endorser": "org:turning-point-action",
+  "citations": [
+    {
+      "source": "src:tpaction-com-8a3d5fe72d",
+      "quote": "TURNING POINT ACTION IS PROUD TO ENDORSE CANDIDATES ACROSS THE NATION."
+    },
+    {
+      "source": "src:tpaction-com-8a3d5fe72d",
+      "quote": "MARTY O'DONNELL\n\nCandidate for Congressional District 3\n\nNevada",
+      "locator": "2026 Federal Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

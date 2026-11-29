@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.bull-moose-project--person.marty-odonnell--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-01-27",
+  "endorsee": "person:marty-odonnell",
+  "endorser": "org:bull-moose-project",
+  "citations": [
+    {
+      "source": "src:bullmooseproject-org-a9cea68be1",
+      "quote": "The Bull Moose Project is proud to support Marty O’Donnell and his campaign to represent Nevada’s 3rd Congressional District in the United States House of Representatives."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
