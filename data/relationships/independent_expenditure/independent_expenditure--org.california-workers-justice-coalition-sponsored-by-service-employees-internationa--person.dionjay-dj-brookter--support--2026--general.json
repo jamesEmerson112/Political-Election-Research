@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.california-workers-justice-coalition-sponsored-by-service-employees-internationa--person.dionjay-dj-brookter--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 4361584,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:california-workers-justice-coalition-sponsored-by-service-employees-internationa",
+  "target": "person:dionjay-dj-brookter",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-fceb680304",
+      "locator": "Form 496, transaction PDT359 (2026-10-23, $3,200.00, Radio Ads (Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-fceb680304",
+      "locator": "Form 496, transaction PDT360 (2026-10-24, $14,000.00, Mailer(Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-fceb680304",
+      "locator": "Form 496, transaction PDT368 (2026-10-24, $2,787.84, Digital Ads (Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-afbd96ca1e",
+      "locator": "Form 496, transaction PDT365 (2026-10-26, $10,000.00, Digital Ads (Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-afbd96ca1e",
+      "locator": "Form 496, transaction PDT367 (2026-10-26, $2,494.00, Digital Ads (Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-afbd96ca1e",
+      "locator": "Form 496, transaction PDT366 (2026-10-27, $1,548.00, Print Ads (Estimate))"
+    },
+    {
+      "source": "src:data-sf-gov-fdf96ec493",
+      "locator": "Form 496, transaction PDT369 (2026-10-27, $7,000.00, Display Ads)"
+    },
+    {
+      "source": "src:data-sf-gov-fdf96ec493",
+      "locator": "Form 496, transaction PDT370 (2026-10-28, $2,586.00, Mailer)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the 8 Form 496 expenditures with an expenditure date on or before the 2026-10-28 finance cutoff, as published on DataSF (latest version of each filing). No Form 460 Schedule D rows from this spender naming the candidate are published on DataSF, so the Form 496 late reports are used. Zero-dollar rows that refer to costs disclosed earlier are not cited."
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.tenants-and-families-united-pac-sponsored-by-center-for-empowered-politics--person.dionjay-dj-brookter--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 42851,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:tenants-and-families-united-pac-sponsored-by-center-for-empowered-politics",
+  "target": "person:dionjay-dj-brookter",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-fbea6f3826",
+      "locator": "Form 460 Schedule D, transaction 500544865 (2026-09-30, $179.83, Voter Guide Staff Time)"
+    },
+    {
+      "source": "src:data-sf-gov-fbea6f3826",
+      "locator": "Form 460 Schedule D, transaction 500544872 (2026-10-02, $116.04, Voter Guide Staff Time)"
+    },
+    {
+      "source": "src:data-sf-gov-fbea6f3826",
+      "locator": "Form 460 Schedule D, transaction 500544879 (2026-10-16, $78.01, Voter Guide Staff Time)"
+    },
+    {
+      "source": "src:data-sf-gov-b9279e61b0",
+      "locator": "Form 460 Schedule D, transaction 1250002939 (2026-10-23, $54.63, Voter Guide)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the 4 independent expenditures (transaction code IND) itemized on Schedule D of the spender's Form 460 reports for periods ending on or before the 2026-10-28 finance cutoff, as published on DataSF. The Form 496 late reports for the same spending are not added. The filing spells the candidate 'Dion-Jay Brooker' (first name Dion-Jay, Board of Supervisors, District 10)."
+}
