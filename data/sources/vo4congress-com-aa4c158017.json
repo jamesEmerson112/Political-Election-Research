@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "vo4congress-com-aa4c158017",
+  "kind": "candidate_website",
+  "accessed": "2026-11-29",
+  "publisher": "Chuong Vo for Congress",
+  "title": "Chuong Vo for Congress",
+  "url": "https://www.vo4congress.com/",
+  "notes": "Campaign home page with the \"Meet Chuong Vo\" biography, opened with tools/research/fetch-text.mjs on 2026-11-29 (the /about path returns 404). No publication date on the page. Not archived: web.archive.org was unreachable from the research environment."
+}
