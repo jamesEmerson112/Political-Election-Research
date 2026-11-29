@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mitchell-t-tracy",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "offices held, programs, outcomes",
+        "where": "mitchelltracy.com campaign site (opened): no public office or government program described"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mitchell Tracy",
+        "where": "Nevada Independent 2026-09-19 Clark County offices article and 2026 voter guide (opened): no office held"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mitchell Tracy",
+        "where": "Las Vegas Review-Journal 2022-10-06 treasurer race article (cached copy): ran for local office four times since 2010, not elected"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mitchell Tracy",
+        "where": "Nevada Current site search and Nevada Independent site search (opened): no results about him"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403) and web.archive.org (timeout) not reachable from this session"
+      }
+    ]
+  }
+}
