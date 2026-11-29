@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "bart-gov-da550be598",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "published": "2024-04-24",
+  "publisher": "San Francisco Bay Area Rapid Transit District",
+  "title": "Melissa Hernandez - Application Packet (redacted), BART Board of Directors District 5 appointment",
+  "url": "https://www.bart.gov/sites/default/files/2024-04/Melissa%20Hernandez%20-%20Application%20Packet_Redacted.pdf",
+  "notes": "Application packet the candidate submitted (dated 4/24/2024), with cover letter and resume, published by BART. Opened via tools/research/fetch-text.mjs on 2026-11-29; page markers from the PDF text. Not archived: web.archive.org was unreachable."
+}
