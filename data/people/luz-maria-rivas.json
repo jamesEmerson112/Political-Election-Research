@@ -151,6 +151,67 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 29th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:clerk-house-gov-506456f152",
+              "quote": "California (CA) – 29th, Democrat\n\nHometown: San Fernando Valley\n\nOath of Office: Jan. 03, 2025",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Twenty-ninth District, page 31 (PDF page 42), election history"
+            },
+            {
+              "source": "src:rivas-house-gov-9487aa8e6b",
+              "quote": "Congresswoman Luz Rivas is an engineer, educator, and public servant who was elected to the House of Representatives in 2025 to represent California’s 29th Congressional District",
+              "locator": "About page, first paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2024",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2018",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2018–24;",
+              "locator": "California, Representatives, Twenty-ninth District, page 31 (PDF page 42), professional history"
+            },
+            {
+              "source": "src:rivas-house-gov-9487aa8e6b",
+              "quote": "Prior to her election, Rep. Rivas served in the California State Assembly for six years",
+              "locator": "About page, third paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Commissioner, Los Angeles Public Works",
+          "end": "2017",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "commissioner, Los Ange-\nles Public Works, 2016–17;",
+              "locator": "California, Representatives, Twenty-ninth District, page 31 (PDF page 42), professional history"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
