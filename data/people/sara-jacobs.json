@@ -39,6 +39,49 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 51st Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 51st Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 51st District for the 118th\nCongress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Fifty-First District, Sara Jacobs biography, directory page 39 (PDF page 50)"
+            },
+            {
+              "source": "src:clerk-house-gov-ff32051fc9",
+              "quote": "California (CA) – 51st, Democrat",
+              "locator": "Member profile header for Sara Jacobs"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 53rd Congressional District",
+          "current": false,
+          "first_elected": "2020-11-03",
+          "jurisdiction": "California's 53rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 53rd Dis-\ntrict for the 117th Congress on November 3, 2020;",
+              "locator": "California, Fifty-First District, Sara Jacobs biography, directory page 39 (PDF page 50); the printed line breaks \"Dis-trict\""
+            },
+            {
+              "source": "src:clerk-house-gov-ff32051fc9",
+              "quote": "California (CA) – 51st, Democrat",
+              "locator": "Member profile header: she now represents the 51st District"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
