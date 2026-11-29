@@ -13,6 +13,16 @@
           "locator": "About Antonio"
         }
       ]
+    },
+    "residence_city": {
+      "value": "La Verne",
+      "citations": [
+        {
+          "source": "src:api-open-fec-gov-dc10ae0757",
+          "quote": "\"address_city\":\"LA VERNE\",\"address_state\":\"CA\"",
+          "locator": "results[0].address_city: the candidate's address on file with the FEC (city only recorded)"
+        }
+      ]
     }
   },
   "ids": [
