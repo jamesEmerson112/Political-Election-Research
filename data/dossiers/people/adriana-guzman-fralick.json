@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:adriana-guzman-fralick",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "documented outcomes of her service: the posts found record only her appointment to the Cannabis Compliance Board (January 2023), her appointment as Chair (August 2023) and her successor's appointment ('served as Chair from August 2023- November 2025'); no board decision, regulation or program is attributed to her",
+        "where": "ccb.nv.gov WordPress posts search 'Fralick' and 'Guzmán' (3 posts)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "bills, programs or budgets: none; she never held legislative office",
+        "where": "leg.state.nv.us NELIS Legislators pages for 2021, 2023 and 2025 (no match)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record in state and local posts (Ethics Commission, PUC, Carson City, Governor's office): roles named, no outcomes documented",
+        "where": "KLAS 8 News Now voting guide article; Nevada Current, 2026-04-28 and 2026-10-06"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign biography and record",
+        "where": "adrianafornevada.com (TLS certificate error / name not resolved on 2026-11-28; not readable)"
+      }
+    ]
+  }
+}
