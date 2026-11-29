@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.culinary-workers-union-local-226--person.luke-mccarthy--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-18",
+  "endorsee": "person:luke-mccarthy",
+  "endorser": "org:culinary-workers-union-local-226",
+  "citations": [
+    {
+      "source": "src:m-culinaryunion226-org-333376e68b",
+      "quote": "Culinary Union has released statewide endorsements ahead of the 2026 Nevada Primary.",
+      "locator": "statement, first paragraph"
+    },
+    {
+      "source": "src:m-culinaryunion226-org-333376e68b",
+      "quote": "Las Vegas City Council: Luke McCarthy III (Ward 2) and Nancy Brune (Ward 6).",
+      "locator": "endorsement list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-203a8b55bb",
+      "quote": "McCarthy has been endorsed by Berkley, Teamsters Nevada, Vegas Chamber of Commerce, more than 10 law enforcement agencies, Clark County IAFF and several local state firefighters unions as well as Culinary Workers Union Local 226.",
+      "locator": "The candidates"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

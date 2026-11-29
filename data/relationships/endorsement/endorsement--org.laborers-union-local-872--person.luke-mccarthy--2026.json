@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.laborers-union-local-872--person.luke-mccarthy--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:luke-mccarthy",
+  "endorser": "org:laborers-union-local-872",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-1f258aa16e",
+      "quote": "He’s been endorsed by the Laborers’ Union Local 872, among others.",
+      "locator": "Las Vegas City Races, City Of Las Vegas, Councilman Ward 2, Luke McCarthy"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

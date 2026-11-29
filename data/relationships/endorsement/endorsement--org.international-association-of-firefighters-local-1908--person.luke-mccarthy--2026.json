@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.international-association-of-firefighters-local-1908--person.luke-mccarthy--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:luke-mccarthy",
+  "endorser": "org:international-association-of-firefighters-local-1908",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-203a8b55bb",
+      "quote": "McCarthy has been endorsed by Berkley, Teamsters Nevada, Vegas Chamber of Commerce, more than 10 law enforcement agencies, Clark County IAFF and several local state firefighters unions as well as Culinary Workers Union Local 226.",
+      "locator": "The candidates"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
