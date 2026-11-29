@@ -1,6 +1,177 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:joseph-lombardo",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "train-and-retain-health-professionals",
+        "as_of": "2026-11-28",
+        "issue": "healthcare",
+        "summary": "Says he will train more doctors, nurses and health professionals in Nevada and give them incentives to stay.",
+        "title": "Train and retain health professionals in Nevada",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Train more doctors, nurses, and health professionals in Nevada, and give them real incentives to stay.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "expand-attainable-housing-down-payment-support",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will expand the Attainable Housing Program's down payment support and interest-rate buy-downs for nurses, teachers, military families and first responders.",
+        "title": "Expand Attainable Housing Program down payment support",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Expand the Attainable Housing Program’s down payment support and interest-rate buy-downs so nurses, teachers, military families, and first responders can own a home in the community they serve.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "homebuyers-not-competing-with-investors",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will ensure that Nevada families buying homes do not compete with out-of-state investors and corporate buyers.",
+        "title": "Home sales without out-of-state investor and corporate competition",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Ensure that when a home comes up for sale, Nevada families compete with each other, not with out-of-state investors and corporate buyers.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "federal-land-release-for-attainable-housing",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will work with federal partners to release more federal land for attainable housing.",
+        "title": "Release federal land for attainable housing",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Work hand in hand with federal partners to release more federal land for attainable housing - Nevada’s single biggest lever on supply.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "reading-at-grade-level-by-third-grade",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Says every child will read at grade level by third grade, with more support directed to the schools and students who need it most.",
+        "title": "Reading at grade level by third grade",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Every child reads at grade level by third grade - hard stop - with increased support directed to the schools and students who need it most.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "raise-per-pupil-funding-and-school-choice",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Says he will raise per-pupil funding and accountability for classroom results, and give a child the opportunity to attend another public, charter or private school that is a better fit.",
+        "title": "Raise per-pupil funding with accountability and school choice",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Raise per-pupil funding and raise accountability for classroom results right alongside it; if another school, public, charter, or private, is a better fit for a child, that child gets the opportunity.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "no-new-taxes-and-back-to-school-sales-tax-holiday",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Says he will keep his commitment to no new taxes and create an annual sales tax holiday timed to the back-to-school season.",
+        "title": "No new taxes and a back-to-school sales tax holiday",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Maintain the commitment to No New Taxes and create an annual sales tax holiday timed to back-to-school season.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "rewrite-tax-abatement-laws-with-guardrails",
+        "as_of": "2026-11-28",
+        "issue": "taxes",
+        "summary": "Says he will rewrite Nevada's tax abatement laws so every incentive is tied to guardrails on power, water, local jobs and investment.",
+        "title": "Rewrite tax abatement laws with guardrails",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Rewrite Nevada’s tax abatement laws so every incentive is tied to real guardrails on power, water, local jobs, and investment - no blank checks.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "no-higher-rates-to-subsidize-data-centers",
+        "as_of": "2026-11-28",
+        "issue": "energy",
+        "summary": "Says no Nevadan will lose power or pay higher rates to subsidize data centers.",
+        "title": "No higher power rates to subsidize data centers",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Hold a firm commitment that no Nevadan loses power or pays higher rates to subsidize data centers.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "data-center-revenue-share-for-k-12",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Says a share of data center and other abated revenue will be directed to K-12 education and workforce development.",
+        "title": "Data center revenue share for K-12 and workforce development",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Ensure a share of data center and other abated revenue is directed to K-12 education and workforce development.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      },
+      {
+        "id": "rewrite-fentanyl-trafficking-threshold",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Says he will rewrite the fentanyl trafficking threshold so that anyone carrying enough to kill thousands is treated as a trafficker.",
+        "title": "Rewrite the fentanyl trafficking threshold",
+        "citations": [
+          {
+            "source": "src:joelombardofornv-com-33ed8d48bd",
+            "quote": "Close the fentanyl trafficking loophole for good: rewrite the threshold so anyone carrying enough to kill thousands is treated like the trafficker they are.",
+            "locator": "“Nevadans Working Together” plan (press release, Sept. 3, 2026)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals for a second term",
+        "where": "joelombardofornv.com press release 'Governor Lombardo Announces “Nevadans Working Together” Plan' (Sept. 3, 2026); joelombardofornv.com/media press list"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign issues page",
+        "where": "joelombardo.com (HTTP 502) and joelombardofornv.com/endorsements (404)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
