@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:peter-coe-verbica",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, programs, budgets: the page names a run for Board of Equalization District 2 that reached the general election, Rotary committee founding and a foundation investment committee chair role; no public office held",
+        "where": "Campaign site About page (peterverbica.com/about, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes in office: only campaign events, releases, party roles (SPARC and California Congress of Republicans president) and a PAC he founded are listed",
+        "where": "Campaign site News and home pages (peterverbica.com/news, peterverbica.com, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Verbica: not listed as a Member",
+        "where": "Office of the Clerk, U.S. House, member data XML (clerk.house.gov/xml/lists/MemberData.xml, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peter Coe Verbica: ballot designation \"Business Owner\"; no office named",
+        "where": "Secretary of State certified list of candidates, 2026 general (elections.cdn.sos.ca.gov, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Verbica: profile names Silicon Private Wealth, San Jose State University teaching and a Board of Equalization run",
+        "where": "KSBY, 2026-10-09 candidates article (opened)"
+      }
+    ]
+  }
+}
