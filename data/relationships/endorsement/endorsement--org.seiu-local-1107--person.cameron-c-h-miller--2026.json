@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.cameron-c-h-miller--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:cameron-c-h-miller",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "SEIU 1107 ENDORSEMENTS",
+      "locator": "endorsements page heading"
+    },
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Dist. 7: Cameron \"CH\" Miller",
+      "locator": "Southern Nevada, Nevada State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
