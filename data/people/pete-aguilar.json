@@ -48,6 +48,26 @@
           "locator": "PDF page 10 (list page 9 of 41), United States Representative District 33 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Redlands",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "PETE AGUILAR, Democrat, of Redlands, CA",
+          "locator": "PDF page 44 (directory page 33), California, Thirty-Third District, Pete Aguilar biography"
+        },
+        {
+          "source": "src:clerk-house-gov-7c0180526b",
+          "quote": "Hometown: Redlands",
+          "locator": "Member profile header for Pete Aguilar"
+        },
+        {
+          "source": "src:aguilar-house-gov-9502261c2e",
+          "quote": "He resides in Redlands with his wife Alisha and their two sons.",
+          "locator": "Biography page, member biography"
+        }
+      ]
     }
   },
   "ids": [],
