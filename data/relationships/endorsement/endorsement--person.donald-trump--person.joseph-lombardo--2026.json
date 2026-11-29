@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.donald-trump--person.joseph-lombardo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:joseph-lombardo",
+  "endorser": "person:donald-trump",
+  "citations": [
+    {
+      "source": "src:rollcall-com-600e2d13a1",
+      "quote": "– Joe Lombardo for Governor",
+      "locator": "Truth Social post, November 3, 2026 @ 8:35 AM ET"
+    },
+    {
+      "source": "src:rollcall-com-600e2d13a1",
+      "quote": "These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP",
+      "locator": "Truth Social post, November 3, 2026 @ 8:35 AM ET"
+    },
+    {
+      "source": "src:ktnv-com-e3cddc5576",
+      "quote": "President Donald Trump has endorsed Republican Gov. Joe Lombardo for re-election, one year before the general election."
+    },
+    {
+      "source": "src:ktnv-com-e3cddc5576",
+      "quote": "The backing came in a post on Trump's Truth Social platform."
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "President Donald Trump's re-election endorsement was first posted on Truth Social (reported by KTNV on Nov. 7, 2025) and repeated in his November 3, 2026 post, read in the Roll Call Factba.se archive because truthsocial.com is not reachable here."
+}
