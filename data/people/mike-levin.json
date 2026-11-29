@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mike-levin",
+  "name": "Mike Levin",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H8CA49058",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://mikelevin.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
