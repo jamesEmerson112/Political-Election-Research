@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "maxine-waters",
+  "name": "Maxine Waters",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H4CA23011",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://waters.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
