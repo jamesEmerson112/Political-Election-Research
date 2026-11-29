@@ -773,6 +773,42 @@
           "where": "Ballotpedia (reference work, leads only): candidate page lists no prior office; did not complete its survey"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-10|committee|person:mike-trouble-lin",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Lin",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Supervisor 2026",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search: the only 2026 entry is 'Lin, Mike [Supervisor - District 10 - 2026]', filer_type 'Person', fppc_id 'unavailable' (an individual filer, not a committee)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "District 10",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Trouble",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "LIN, MIKE / MIKE LIN",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), filer_name like"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate committee",
+          "where": "sfelections.org and public.netfile.com (SF Ethics NetFile portal): not reachable from this environment (HTTP 403)"
+        }
+      ]
     }
   ],
   "measures": [],
