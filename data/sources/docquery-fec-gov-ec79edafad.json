@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-ec79edafad",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA45191",
+    "filing_id": "202510069790700813",
+    "form": "Form 2",
+    "system": "fec"
+  },
+  "published": "2025-10-06",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Vo, Chuong (H6CA45191), filed 10/06/2025",
+  "url": "https://docquery.fec.gov/pdf/813/202510069790700813/202510069790700813.pdf",
+  "notes": "Image 202510069790700813, one page. Opened with tools/research/fetch-text.mjs on 2026-11-29; the extracted text lists the candidate's street address with \"Cerritos CA 90703\" and the principal campaign committee's address in Irvine. Only the city is recorded. Not archived: web.archive.org was unreachable from the research environment."
+}
