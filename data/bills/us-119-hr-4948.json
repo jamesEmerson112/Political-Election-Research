@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4948",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-08-13",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b050f9e300",
+        "quote": "<latestAction> <actionDate>2025-08-13</actionDate> <text>Referred to the Subcommittee on Highways and Transit.</text> </latestAction>",
+        "locator": "latestAction (the bill's own; the earlier latestAction element belongs to the related Senate bill S. 2922)"
+      }
+    ]
+  },
+  "area": "transportation",
+  "summary": {
+    "value": "To amend title 23, United States Code, to extend the authorization for certain alternative fuel and clean vehicles to use HOV facilities, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b050f9e300",
+        "quote": "<title>To amend title 23, United States Code, to extend the authorization for certain alternative fuel and clean vehicles to use HOV facilities, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "HOV Lane Exemption Reauthorization Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-b050f9e300",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>HOV Lane Exemption Reauthorization Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

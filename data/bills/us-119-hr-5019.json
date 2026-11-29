@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5019",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-08-22",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-758fb5b1ab",
+        "quote": "<latestAction> <actionDate>2025-08-22</actionDate> <text>Referred to the Committee on Ways and Means, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Internal Revenue Code of 1986 to adjust the rate of income tax of a publicly traded corporation based on the ratio of compensation of the corporations highest paid employee to the median compensation of all the corporations employees, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-758fb5b1ab",
+        "quote": "<title>To amend the Internal Revenue Code of 1986 to adjust the rate of income tax of a publicly traded corporation based on the ratio of compensation of the corporations highest paid employee to the median compensation of all the corporations employees, and for other purposes.</title>",
+        "locator": "titles (official title as introduced; printed without apostrophes)"
+      }
+    ]
+  },
+  "title": {
+    "value": "CEO Accountability and Responsibility Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-758fb5b1ab",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>CEO Accountability and Responsibility Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

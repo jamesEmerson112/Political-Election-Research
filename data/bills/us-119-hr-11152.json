@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-11152",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-11-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-80b90310e8",
+        "quote": "<latestAction> <actionDate>2026-11-24</actionDate> <text>Referred to the House Committee on Education and Workforce.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend section 408 of the Employee Retirement Income Security Act of 1974 to prohibit kickbacks.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-80b90310e8",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend section 408 of the Employee Retirement Income Security Act of 1974 to prohibit kickbacks.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "ERISA Health Plan Anti-Kickback Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-80b90310e8",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>ERISA Health Plan Anti-Kickback Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

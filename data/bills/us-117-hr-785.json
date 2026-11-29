@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-785",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-12-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0214f4a41d",
+        "quote": "<actionDate>2022-12-27</actionDate> <text>Became Private Law No: 117-2.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "A private bill that provides for the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza, and Karla Maria Barrera De Bueso.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0214f4a41d",
+        "quote": "This bill provides for the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza, and Karla Maria Barrera De Bueso.",
+        "locator": "summaries (Passed House, 2022-06-07)"
+      },
+      {
+        "source": "src:govinfo-gov-0214f4a41d",
+        "quote": "<type>Private Law</type>",
+        "locator": "laws"
+      }
+    ]
+  },
+  "title": {
+    "value": "For the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza, and Karla Maria Barrera De Bueso.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0214f4a41d",
+        "quote": "<titleType>Display Title</titleType> <title>For the relief of Maria Isabel Bueso Barrera, Alberto Bueso Mendoza, and Karla Maria Barrera De Bueso.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

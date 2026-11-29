@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mark-desaulnier--us-119-hr-4948--sponsored--2025-08-12",
+  "type": "legislative_action",
+  "person": "person:mark-desaulnier",
+  "action": "sponsored",
+  "bill": "us-119-hr-4948",
+  "cycle": 2026,
+  "date": "2025-08-12",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-b050f9e300",
+      "quote": "<sponsors> <item> <bioguideId>D000623</bioguideId> <fullName>Rep. DeSaulnier, Mark [D-CA-10]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-b050f9e300",
+      "quote": "<introducedDate>2025-08-12</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:desaulnier-house-gov-31a24d0010",
+      "quote": "Washington, D.C. – Today, Representatives Mark DeSaulnier (CA-10) and Greg Stanton (AZ-04) introduced the HOV Lane Exemption Reauthorization Act (H.R. 4948) that would incentivize alternative fuel and electric vehicle (EV) use, alleviate roadway congestion, and protect the environment by reauthorizing the High Occupancy Vehicle (HOV) Lane Exemption program under the Department of Transportation through 2031.",
+      "locator": "Representatives DeSaulnier and Stanton Introduce Legislation to Incentivize Electric Vehicle Use, Alleviate Congestion, and Protect the Environment, August 13, 2025"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

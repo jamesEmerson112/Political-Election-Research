@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mark-desaulnier--us-119-hr-5019--sponsored--2025-08-22",
+  "type": "legislative_action",
+  "person": "person:mark-desaulnier",
+  "action": "sponsored",
+  "bill": "us-119-hr-5019",
+  "cycle": 2026,
+  "date": "2025-08-22",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-758fb5b1ab",
+      "quote": "<sponsors> <item> <bioguideId>D000623</bioguideId> <fullName>Rep. DeSaulnier, Mark [D-CA-10]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-758fb5b1ab",
+      "quote": "<introducedDate>2025-08-22</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:desaulnier-house-gov-31a24d0010",
+      "quote": "Washington, D.C. – Today, Congressman Mark DeSaulnier (CA-10) introduced the CEO Accountability and Responsibility Act (H.R. 5019), a bill that would limit corporate greed, invest in working Americans, and reduce income inequality.",
+      "locator": "Congressman DeSaulnier Introduces Bill to Crack Down on Corporate Greed and Raise Workers’ Wages, August 22, 2025"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

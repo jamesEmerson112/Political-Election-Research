@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.mark-desaulnier--us-119-hr-11152--sponsored--2026-11-24",
+  "type": "legislative_action",
+  "person": "person:mark-desaulnier",
+  "action": "sponsored",
+  "bill": "us-119-hr-11152",
+  "cycle": 2026,
+  "date": "2026-11-24",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-80b90310e8",
+      "quote": "<sponsors> <item> <bioguideId>D000623</bioguideId> <fullName>Rep. DeSaulnier, Mark [D-CA-10]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-80b90310e8",
+      "quote": "<introducedDate>2026-11-24</introducedDate>",
+      "locator": "introducedDate"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
