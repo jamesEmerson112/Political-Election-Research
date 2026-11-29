@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.mesquite-conservatives--person.judy-joe--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:judy-joe",
+  "endorser": "org:mesquite-conservatives",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "She has been endorsed by Mesquite Conservatives.",
+      "locator": "Assessor section, Judy Joe"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to news reporting."
+}
