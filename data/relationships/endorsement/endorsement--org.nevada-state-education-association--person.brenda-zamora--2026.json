@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-education-association--person.brenda-zamora--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brenda-zamora",
+  "endorser": "org:nevada-state-education-association",
+  "citations": [
+    {
+      "source": "src:nevadacurrent-com-bc20fd52bf",
+      "quote": "Notable endorsements for Zamora include Culinary Union Local 226, SEIU Local 1107, AFL-CIO, the Education Support Employees Association, and the Nevada State Education Association."
+    },
+    {
+      "source": "src:thenevadaindependent-com-2cfe41869c",
+      "quote": "Zamora's supporters included union groups, including Nevada State Education Association, which represents teachers and support staff statewide and Hispanics in Politics.",
+      "locator": "District D"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

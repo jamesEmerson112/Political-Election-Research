@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.progressive-leadership-alliance-of-nevada--person.brenda-zamora--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:brenda-zamora",
+  "endorser": "org:progressive-leadership-alliance-of-nevada",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-1f258aa16e",
+      "quote": "Progressive Leadership Alliance of Nevada",
+      "locator": "School Board Trustee, District D, Brenda Zamora, Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
