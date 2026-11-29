@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jimmy-panetta--us-119-hr-1266--sponsored--2025-02-12",
+  "type": "legislative_action",
+  "person": "person:jimmy-panetta",
+  "action": "sponsored",
+  "bill": "us-119-hr-1266",
+  "cycle": 2026,
+  "date": "2025-02-12",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-2c30d337cc",
+      "quote": "<sponsors> <item> <bioguideId>P000613</bioguideId> <fullName>Rep. Panetta, Jimmy [D-CA-19]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-2c30d337cc",
+      "quote": "<introducedDate>2025-02-12</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1266",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-09-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions (2026-09-15)"
+      },
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "<latestAction> <actionDate>2026-09-16</actionDate> <text>Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 623.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "Adds xylazine to schedule III of the Controlled Substances Act, subjects its illicit manufacture and distribution to the Act's criminal penalties, and exempts possession of xylazine lawfully dispensed for animals (CRS summary).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "<title>To prohibit certain uses of xylazine, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      },
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "This bill adds xylazine, including its salts, isomers, and salts of isomers, to schedule III of the CSA.",
+        "locator": "summaries, Introduced in House (2025-02-12)"
+      },
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "for illicit use is subject to criminal penalties under the",
+        "locator": "summaries, Introduced in House (2025-02-12)"
+      },
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "persons and entities that possess xylazine (1) lawfully dispensed by a veterinarian or pharmacy and (2) for an animal",
+        "locator": "summaries, Introduced in House (2025-02-12)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Combating Illicit Xylazine Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2c30d337cc",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Combating Illicit Xylazine Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

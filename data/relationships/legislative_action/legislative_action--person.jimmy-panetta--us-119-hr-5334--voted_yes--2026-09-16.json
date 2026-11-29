@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jimmy-panetta--us-119-hr-5334--voted_yes--2026-09-16",
+  "type": "legislative_action",
+  "person": "person:jimmy-panetta",
+  "action": "voted_yes",
+  "bill": "us-119-hr-5334",
+  "cycle": 2026,
+  "date": "2026-09-16",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-5fe2608572",
+      "quote": "<rollcall-num>308</rollcall-num> <legis-num>H R 5334</legis-num> <vote-question>On Motion to Concur in the Senate Amendments</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-5fe2608572",
+      "quote": "<legislator name-id=\"P000613\" sort-field=\"Panetta\" unaccented-name=\"Panetta\" party=\"D\" state=\"CA\" role=\"legislator\">Panetta</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 308, motion to concur in the Senate amendments), which sent the bill to the President."
+}

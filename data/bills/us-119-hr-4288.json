@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4288",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-07-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e8d8b468f5",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4478)</text>",
+        "locator": "actions (2026-07-15)"
+      },
+      {
+        "source": "src:govinfo-gov-e8d8b468f5",
+        "quote": "<latestAction> <actionDate>2026-07-16</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "Designates the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the Corporal Patrick D. Tillman Department of Veterans Affairs Clinic (CRS summary).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e8d8b468f5",
+        "quote": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in San Jose, California, as the Corporal Patrick",
+        "locator": "summaries, Introduced in House (2025-07-02)"
+      }
+    ]
+  },
+  "title": {
+    "value": "To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-e8d8b468f5",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
