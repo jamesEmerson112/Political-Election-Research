@@ -159,6 +159,36 @@
       ]
     },
     {
+      "subject": "q:transportation/bike-lanes-over-parking",
+      "stance": "support",
+      "as_of": "2026-11-04",
+      "cycle": 2026,
+      "evidence_type": "questionnaire",
+      "summary": "In his GrowSF questionnaire he answers yes to making it a priority to expand the city's protected bike lane network; in May 2024, after Mayor Breed said supervisors would have to give up their parking spaces for protected bike lanes on Polk Street in front of City Hall, Streetsblog reported him saying he would gladly give up his parking spot.",
+      "citations": [
+        {
+          "source": "src:growsf-org-aecb4e3daa",
+          "quote": "Yes, San Francisco should make it a priority to expand its protected bike lane network to ultimately have a seamless transition from bike lane to bike lane without entering unprotected and car-crowded streets.",
+          "locator": "Transit Infrastructure: Should it be the policy of San Francisco to build a citywide protected bike lane network?"
+        },
+        {
+          "source": "src:sf-streetsblog-org-af0782c788",
+          "quote": "Mayor London Breed said that her administration will install protected bike lanes on Polk Street in front of San Francisco City Hall.",
+          "locator": "paragraph 1"
+        },
+        {
+          "source": "src:sf-streetsblog-org-af0782c788",
+          "quote": "“Supervisors, you’re going to have to give up your parking spaces.”",
+          "locator": "paragraph 2, Mayor Breed's speech"
+        },
+        {
+          "source": "src:sf-streetsblog-org-af0782c788",
+          "quote": "“I don’t have a car, so I’ll gladly give up my parking spot,” said District 6 Supervisor Matt Dorsey",
+          "locator": "paragraph 6"
+        }
+      ]
+    },
+    {
       "subject": "q:transportation/local-tax-for-muni",
       "stance": "support",
       "as_of": "2026-11-04",
