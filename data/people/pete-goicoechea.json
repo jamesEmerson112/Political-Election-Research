@@ -123,6 +123,98 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "office": "Member, Nevada System of Higher Education Board of Regents (District 8)",
+          "current": true,
+          "jurisdiction": "Nevada",
+          "start": "2024-12-04",
+          "citations": [
+            {
+              "source": "src:nshe-nevada-edu-970bf1c8eb",
+              "quote": "Regent Pete Goicoechea was appointed by Governor Joe Lombardo to serve on the Board of Regents as the representative for District 8 and was sworn into office on December 4, 2024."
+            },
+            {
+              "source": "src:gov-nv-gov-1c408aab67",
+              "quote": "Today, Governor Joe Lombardo announced his appointment of Senator Pete Goicoechea to the Nevada System of Higher Education Board of Regents, District 8."
+            }
+          ]
+        },
+        {
+          "office": "Member of the Nevada Senate",
+          "current": false,
+          "end": "2024-11",
+          "jurisdiction": "Nevada",
+          "start": "2012-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-cd2d6338e9",
+              "quote": "Years in Senate:\nNovember 2012 to November 2024",
+              "locator": "PDF page 1, Legislative Service"
+            },
+            {
+              "source": "src:leg-state-nv-us-30ee3418d1",
+              "quote": "Senator Pete Goicoechea Party: Republican District 19",
+              "locator": "Legislator page, 82nd (2023) Session, header"
+            }
+          ]
+        },
+        {
+          "office": "Member of the Nevada Assembly",
+          "current": false,
+          "end": "2012-11",
+          "jurisdiction": "Nevada",
+          "start": "2002-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-cd2d6338e9",
+              "quote": "Years in Assembly:\nNovember 2002 to November 2012",
+              "locator": "PDF page 1, Legislative Service"
+            },
+            {
+              "source": "src:archive-leg-state-nv-us-288f8246cc",
+              "quote": "Assembly District No. 35",
+              "locator": "Legislative Biography, 72nd (2003) Session"
+            }
+          ]
+        },
+        {
+          "office": "Eureka County Commissioner",
+          "current": false,
+          "jurisdiction": "Eureka County, Nevada",
+          "citations": [
+            {
+              "source": "src:archive-leg-state-nv-us-288f8246cc",
+              "quote": "Sixteen-year Eureka County Commissioner",
+              "locator": "Legislative Biography, 72nd (2003) Session, Personal and Professional Achievements"
+            },
+            {
+              "source": "src:gov-nv-gov-1c408aab67",
+              "quote": "A rancher by profession, Goicoechea also served as a Eureka County Commissioner for 16 years."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "office terms and dates",
+          "where": "Nevada Legislature Legislative Biography (Revised November 2024, leg.state.nv.us Goicoechea15.pdf) and 72nd (2003) Session biography (archive.leg.state.nv.us)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "regent appointment and term",
+          "where": "NSHE regent page (nshe.nevada.edu/regents/regents/pete-goicoechea/); Governor's press release, 2024-12-03 (gov.nv.gov)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Eureka County Commission years served",
+          "where": "The Nevada Independent Indy Q&A, 2023-06-29; Pahrump Valley Times, 2024-12-11: 16 years given, no start or end years"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
