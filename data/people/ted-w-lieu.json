@@ -60,6 +60,26 @@
           "locator": "Member profile header for Ted Lieu"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Torrance",
+      "citations": [
+        {
+          "source": "src:lieu-house-gov-654afa063e",
+          "quote": "They live in Torrance and have two sons, Brennan and Austin.",
+          "locator": "Meet Ted, family paragraph"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "TED LIEU, Democrat, of Torrance, CA;",
+          "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+        },
+        {
+          "source": "src:clerk-house-gov-275c1a799f",
+          "quote": "Hometown: Torrance",
+          "locator": "Member profile header for Ted Lieu"
+        }
+      ]
     }
   },
   "ids": [
