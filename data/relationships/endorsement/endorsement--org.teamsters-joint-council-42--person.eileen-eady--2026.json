@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.teamsters-joint-council-42--person.eileen-eady--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:eileen-eady",
+  "endorser": "org:teamsters-joint-council-42",
+  "citations": [
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "NEVADA TEAMSTERS ENDORSEMENTS GENERAL ELECTION Tuesday, November 3, 2026",
+      "locator": "Nevada section"
+    },
+    {
+      "source": "src:teamstersjc42-com-592df65304",
+      "quote": "AD 4 Eileen Eady",
+      "locator": "Nevada section, STATE ASSEMBLY"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

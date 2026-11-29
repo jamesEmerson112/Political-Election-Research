@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.eileen-eady--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-01",
+  "endorsee": "person:eileen-eady",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "The following recommendations were approved by the delegates at the 2026 Committee on Political Education (COPE) Conference on Friday, May 1, 2026.",
+      "locator": "page 1, 2026 Primary Election Endorsements"
+    },
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "AD 4: Eileen Eady",
+      "locator": "page 1, Nevada State Assembly"
+    },
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS AFSCME AFL-CIO Teamsters Nevada State Education Association",
+      "locator": "State Assembly, District 4: Eileen Eady"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.afscme-local-4041--person.eileen-eady--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-05-15",
+  "endorsee": "person:eileen-eady",
+  "endorser": "org:afscme-local-4041",
+  "citations": [
+    {
+      "source": "src:nvafscme-org-482aad4cd6",
+      "quote": "Assembly District 4, Eileen Eady",
+      "locator": "2026 primary endorsements list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS AFSCME AFL-CIO Teamsters Nevada State Education Association",
+      "locator": "State Assembly, District 4: Eileen Eady"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
