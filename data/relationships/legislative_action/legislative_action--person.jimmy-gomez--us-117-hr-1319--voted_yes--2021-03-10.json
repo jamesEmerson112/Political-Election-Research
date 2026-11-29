@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jimmy-gomez--us-117-hr-1319--voted_yes--2021-03-10",
+  "type": "legislative_action",
+  "person": "person:jimmy-gomez",
+  "action": "voted_yes",
+  "bill": "us-117-hr-1319",
+  "cycle": 2026,
+  "date": "2021-03-10",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-d197bc5f1c",
+      "quote": "<rollcall-num>72</rollcall-num> <legis-num>H R 1319</legis-num> <vote-question>On Motion to Concur in the Senate Amendment</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-d197bc5f1c",
+      "quote": "<legislator name-id=\"G000585\" sort-field=\"Gomez\" unaccented-name=\"Gomez\" party=\"D\" state=\"CA\" role=\"legislator\">Gomez</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 72, motion to concur in the Senate amendment), which sent the bill to the President."
+}

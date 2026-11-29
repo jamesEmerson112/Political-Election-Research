@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2015-ab-1550",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-14",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "Sep. 14—Approved by the Governor.\nSep. 14—Chaptered by Secretary of State − Chapter 369, Statutes of 2016.",
+        "locator": "PDF page 391, history entry for A.B. No. 1550"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "An act to amend Section 39713 of the Health and Safety Code, relating to greenhouse gases.",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "A.B. No. 1550—Gomez.\nAn act to amend Section 39713 of the Health and Safety Code, relating to greenhouse\ngases.",
+        "locator": "PDF page 391, history entry for A.B. No. 1550"
+      }
+    ]
+  },
+  "title": {
+    "value": "Greenhouse gases: investment plan: disadvantaged communities",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-f46700bd86",
+        "quote": "1550 369 Gomez . . . . . . . . . . . . . Greenhouse gases: investment plan: disadvantaged communities. . Sep. 14, 2016",
+        "locator": "PDF page 1323, table of Assembly bills approved by Governor and chaptered—2016 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

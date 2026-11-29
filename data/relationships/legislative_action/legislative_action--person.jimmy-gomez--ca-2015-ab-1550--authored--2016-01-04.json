@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jimmy-gomez--ca-2015-ab-1550--authored--2016-01-04",
+  "type": "legislative_action",
+  "person": "person:jimmy-gomez",
+  "action": "authored",
+  "bill": "ca-2015-ab-1550",
+  "cycle": 2026,
+  "date": "2016-01-04",
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "A.B. No. 1550—Gomez.",
+      "locator": "PDF page 391, history entry for A.B. No. 1550"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-f46700bd86",
+      "quote": "Jan. 4—Read first time. To print.",
+      "locator": "PDF page 391, history entry for A.B. No. 1550 (introduction)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Dated by its first reading (introduction)."
+}
