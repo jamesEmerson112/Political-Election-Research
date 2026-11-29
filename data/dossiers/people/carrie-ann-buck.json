@@ -1,6 +1,62 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:carrie-ann-buck",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "deleted-social-media-posts-on-abortion-tariffs-and-the-2025-budget-law",
+        "date": "2026-09",
+        "response": {
+          "summary": "The Nevada Current reported that Buck did not respond to its requests for comment on whether her positions on those issues have changed.",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-845ca9cfdb",
+              "quote": "Buck did not respond to requests for comment on whether her positions on those issues have changed."
+            }
+          ]
+        },
+        "summary": "The Nevada Current reported in September 2026 that Buck had removed social media posts praising tariffs and the One Big Beautiful Bill Act and a 2023 post that, the Current reported, equated abortion with Hitler's genocide. The Nevada Independent separately reported that in a since-deleted post she compared abortions to Nazism.",
+        "title": "Deleted social media posts on abortion, tariffs and the 2025 budget law",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-845ca9cfdb",
+            "quote": "In recent months, Buck has scrubbed social media posts in which she exalted tariffs and the One Big Beautiful Bill, and compared women who have abortions to Adolf Hitler."
+          },
+          {
+            "source": "src:nevadacurrent-com-845ca9cfdb",
+            "quote": "A third post deleted by Buck equated abortion with Hitler’s attempted genocide of Jews and others."
+          },
+          {
+            "source": "src:thenevadaindependent-com-77b6fc7bd3",
+            "quote": "In a since-deleted social media post, she compared abortions to Nazism."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "also found: a parent's complaint to the State Public Charter School Authority about an August 2026 campaign visit to Pinecrest Academy Sloan Canyon (2026-10-12) and campaign contributions from a defense contractor who settled a False Claims Act suit (2026-08-14); each reported by the Nevada Current only, with no agency finding found, so not recorded",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Carrie+Buck and Buck+charter+school), 2025-2026 articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "controversies",
+        "where": "The Nevada Independent, 2026-09-27 profile and 2025-08-05 launch article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response to deleted posts: none",
+        "where": "carriebuckforcongress.com (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "www.reviewjournal.com (403), lasvegassun.com search (410); web search unavailable in this session",
+        "where": "blocked hosts"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
