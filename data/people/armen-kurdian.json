@@ -150,6 +150,21 @@
           "locator": "Candidate statement, page 1"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Vista",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-dc9cf8e0b0",
+          "quote": "Vista CA 92081",
+          "locator": "FEC Form 2 (image 202604109857080624), page 1, candidate name and address block (line 1); the committee address (line 7) is in Imperial Beach"
+        },
+        {
+          "source": "src:thecoastnews-com-523cfc5dad",
+          "quote": "Armen Kurdian, Vista, District 4",
+          "locator": "Candidates questionnaire, Vista: Armen Kurdian, Vista, District 4 (2022)"
+        }
+      ]
     }
   },
   "ids": [

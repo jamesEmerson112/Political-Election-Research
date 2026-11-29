@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-dc9cf8e0b0",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA49169",
+    "filing_id": "202604109857080624",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2026-04-10",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy: Armen Kurdian (H6CA49169)",
+  "url": "https://docquery.fec.gov/pdf/624/202604109857080624/202604109857080624.pdf",
+  "notes": "Image 202604109857080624, filed 04/10/2026; designates KURDIAN FOR CONGRESS as principal campaign committee. Opened with tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable."
+}
