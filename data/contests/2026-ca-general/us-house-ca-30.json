@@ -46,5 +46,39 @@
   "district": 30,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:laura-friedman",
+        "votes": 201946
+      },
+      {
+        "person": "person:scott-alan-meyers",
+        "votes": 58184
+      }
+    ],
+    "winners": [
+      "person:laura-friedman"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-757fd1567e",
+        "quote": "\"Reporting\": \"100% (193 of 193) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-757fd1567e",
+        "quote": "\"Name\": \"Laura Friedman\", \"Party\": \"Dem\", \"Votes\": \"201,946\", \"Percent\": \"77.6\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-757fd1567e",
+        "quote": "\"Name\": \"Scott Alan Meyers\", \"Party\": \"Rep\", \"Votes\": \"58,184\", \"Percent\": \"22.4\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
