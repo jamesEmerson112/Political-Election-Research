@@ -3,6 +3,28 @@
   "id": "vince-fong",
   "name": "Vince Fong",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Vince Fong Republican",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 20 (party preference)"
+        },
+        {
+          "source": "src:clerk-house-gov-b3ed62fefa",
+          "quote": "California (CA) – 20th, Republican",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:kget-com-9e383b1a95",
+          "quote": "Party registration: Lifelong Republican",
+          "locator": "Vince Fong's answers"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA20181",
@@ -15,5 +37,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
