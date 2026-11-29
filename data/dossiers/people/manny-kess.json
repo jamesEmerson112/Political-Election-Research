@@ -1,6 +1,71 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:manny-kess",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "quarterly-homelessness-reporting-by-area",
+        "as_of": "2026-11-28",
+        "issue": "homelessness",
+        "summary": "Says he will require quarterly public reporting on homelessness by area, including District E, and work to ensure County-funded providers focus on moving people from the streets into stability.",
+        "title": "Quarterly public reporting on homelessness by area",
+        "citations": [
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "He will require clear quarterly public reporting by area — including District E hotspots — so residents can see transparent progress."
+          },
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "And he will work to ensure County-funded providers are focused on outcomes that move people from the streets into stability."
+          }
+        ]
+      },
+      {
+        "id": "commercial-center-implementation-plan",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will push for a step-by-step implementation plan with defined timelines for the Commercial Center District, addressing lighting, cleanliness, safety, parking and code compliance first.",
+        "title": "Step-by-step implementation plan for the Commercial Center District",
+        "citations": [
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "He will push for a step-by-step implementation plan with defined timelines and priorities so progress can be measured."
+          },
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "Basic quality-of-life improvements — lighting, cleanliness, safety, parking, and code compliance — will be addressed first to create immediate momentum."
+          }
+        ]
+      },
+      {
+        "id": "expand-housing-supply-and-cut-delays",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says he will prioritize expanding housing supply, cutting delays that drive construction costs, and measuring how many homes are built and occupied each year.",
+        "title": "Expand housing supply and cut construction delays",
+        "citations": [
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "Manny Kess will prioritize expanding housing supply, cutting unnecessary delays that drive construction costs, and measuring success by how many homes are actually built and occupied each year."
+          }
+        ]
+      },
+      {
+        "id": "tie-spending-to-outcomes-and-review-contracts",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Says county spending will be tied to measurable outcomes, contracts will be reviewed on performance and effectiveness, and ethics and disclosure standards will be made easily accessible to the public.",
+        "title": "Tie county spending to measurable outcomes and review contracts on performance",
+        "citations": [
+          {
+            "source": "src:votekess-com-9f4defe6d6",
+            "quote": "Spending will be clearly tied to measurable outcomes. Contracts will be reviewed based on performance and effectiveness. Ethics and disclosure standards will be straightforward, consistently applied, and easily accessible to the public."
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
