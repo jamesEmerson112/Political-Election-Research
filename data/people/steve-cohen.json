@@ -64,6 +64,21 @@
           "locator": "PDF page 14 (list page 13 of 41), United States Representative District 50 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "San Diego",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-af4992c02f",
+          "quote": "San Diego, California, United 92109",
+          "locator": "Page 1, line 1(c), candidate's city, state and ZIP code (street line left blank on the form)"
+        },
+        {
+          "source": "src:cohenforcongressca50-com-587b99ed2e",
+          "quote": "I'm not a politician. I'm a San Diegan who has spent fifty years holding the powerful accountable — and I'm not stopping now.",
+          "locator": "Home page, 'A Commitment to Our Community's Future' section"
+        }
+      ]
     }
   },
   "ids": [

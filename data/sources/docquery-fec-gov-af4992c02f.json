@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-af4992c02f",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H6CA50324",
+    "filing_id": "202603059837890979",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2026-03-05",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy, Stephen Jay Cohen (H6CA50324), image 202603059837890979",
+  "url": "https://docquery.fec.gov/pdf/979/202603059837890979/202603059837890979.pdf",
+  "notes": "Statement of Candidacy dated 03/05/2026 designating Cohen for Congress, California District 50. Opened with tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}
