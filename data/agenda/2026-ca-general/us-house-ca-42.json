@@ -12,6 +12,39 @@
       "name": "Brian Burley"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-42|endorsements|person:brian-burley",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements list",
+          "where": "burley4congress.com/endorsements (readable text names no endorsers: 'ALL THE TOP REPUBLICAN GROUPS AGREE'); burley4congress.com home and bio pages"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 42",
+          "where": "cagop.org/endorsements (California Republican Party: Brian Burley, recorded)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "United States Representative District 42",
+          "where": "lavote.gov Party Endorsements for Voter-Nominated Offices, November 3, 2026 (American Independent and Republican lists: Brian Burley, recorded)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "ocgop.com/endorsements (no readable list); lagop.org/endorsements (404); hjta.org HJTA PAC primary endorsements PDF, 2026-04-16 (no CD 42 entry); cacollegegop.org Orange County guide (no list in text); Greater Long Beach Republican Women newsletter, Sept. 2026 (candidate forum notice, not an endorsement)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Brian Burley\" Congress endorsement 2026; Brian Burley Republican Party of Orange County CD 42",
+          "where": "web search"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
