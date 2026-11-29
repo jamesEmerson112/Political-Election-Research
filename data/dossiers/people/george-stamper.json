@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:george-stamper",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"George Stamper\"",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"George Stamper\"): no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"George Stamper\"",
+        "where": "KNPR site search (knpr.org/search): no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "George Stamper",
+        "where": "The Nevada Independent 2026-09-19 Clark County offices preview and its 2026 general election guides (Clark County; local Southern Nevada): no controversy reported"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "George Stamper",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search and /news/search returned HTTP 410/404, not searchable); Las Vegas Review-Journal (www.reviewjournal.com blocked, HTTP 403); The Nevada Independent site search (?s=) returns the same page for every query, not usable"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
