@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:pete-goicoechea",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "sb-113-2023-groundwater-management-plans",
+        "kind": "legislation",
+        "date": "2023-06-01",
+        "summary": "Sponsored Senate Bill 113 (2023) with Senators Titus, Buck, Hansen, Stone and Krasner, requiring the State Engineer to affirm or modify a basin's perennial yield when designating a critical management area and revising groundwater management plan rules; approved by the Governor June 1, 2023 (Chapter 159); no measured outcome recorded as of 2026-11-28.",
+        "title": "SB 113 (2023): perennial yield and groundwater management plans",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-fd56088cbe",
+            "quote": "Senate Bill No. 113–Senators Goicoechea, Titus, Buck, Hansen, Stone; and Krasner (by request)",
+            "locator": "2023 Statutes of Nevada, page 841, Chapter 159"
+          },
+          {
+            "source": "src:leg-state-nv-us-fd56088cbe",
+            "quote": "[Approved: June 1, 2023]",
+            "locator": "2023 Statutes of Nevada, page 841, Chapter 159"
+          },
+          {
+            "source": "src:leg-state-nv-us-fd56088cbe",
+            "quote": "AN ACT relating to water; requiring the State Engineer to affirm or modify the perennial yield of a basin in a designated critical management area; revising provisions relating to groundwater management plans; and providing other matters properly relating thereto.",
+            "locator": "2023 Statutes of Nevada, page 841, Chapter 159"
+          },
+          {
+            "source": "src:thenevadaindependent-com-4854e4c64a",
+            "quote": "We did get [SB113] out, which reaffirmed Nevada's water priority law."
+          }
+        ]
+      },
+      {
+        "id": "tuition-and-fee-increase-motion-2026",
+        "kind": "budget",
+        "date": "2026-01-23",
+        "summary": "Moved the Board of Regents' Option 1 tuition and fee increases (UNLV, UNR and NSU: 3.0%, 4.0% and 5.0% for academic years 2026-27 to 2028-29; community colleges' lower division: 2.0%, 3.0% and 4.0%), which he called a band-aid for a $47 million deficit; the Board approved it 8-5 on January 23, 2026.",
+        "title": "Motion on NSHE tuition and fee increases, academic years 2026-27 to 2028-29",
+        "citations": [
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "Regent Goicoechea made a motion to approve the\nfollowing tuition and fee increases presented as\nOption 1 in the reference material: UNLV, UNR,\nNSU: 3.0% for Academic Year 2026-27; 4.0% for\nAcademic Year 2027-28; 5.0% for Academic Year\n2028-29.",
+            "locator": "page 7, item 3 (Agenda Item 5)"
+          },
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "CSN, GBC, TMCC, WNC (lower\ndivision): 2.0% for Academic Year 2026-27; 3.0%\nforAcademic Year 2027-28; 4.0% forAcademic Year\n2028-29.",
+            "locator": "page 7, item 3 (Agenda Item 5)"
+          },
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "He voiced his support\nfor Option 1, characterizing the 2% and 3% increments as a band-aid approach to shore up\nthe $47 million deficit while building a more robust legislative package for the next session.",
+            "locator": "page 7, item 3 (Agenda Item 5)"
+          },
+          {
+            "source": "src:nshe-nevada-edu-26d56be3b4",
+            "quote": "Upon a roll call vote, the motion carried. Vice Chair\nGoodman and Regents Arrascada, Brager, Brown,\nDel Carlo, Fernandez, Goicoechea, and McGrath\nvoted yes. Chair Brooks and Regents Bautista,\nBoylan, Carvalho, and Downs voted no.",
+            "locator": "page 9, item 3 (Agenda Item 5)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "bills sponsored, enacted",
+        "where": "Nevada Legislature biography (Goicoechea15.pdf) and 82nd (2023) legislator page: no bill list; bills selected are those he named himself in The Nevada Independent Indy Q&A (2023-06-29): SB113 (enacted, recorded), SB176 and SB224 (did not pass, not outcomes), a 2015 home rule bill (not identified with certainty, not recorded)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Senate Bill No. 113 Chapter 159",
+        "where": "Statutes of Nevada 2023 (leg.state.nv.us/Statutes/82nd2023/Stats202308.html)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Goicoechea motion vote",
+        "where": "NSHE Board of Regents special meeting minutes, January 23, 2026 (nshe.nevada.edu)"
+      }
+    ]
+  }
+}
