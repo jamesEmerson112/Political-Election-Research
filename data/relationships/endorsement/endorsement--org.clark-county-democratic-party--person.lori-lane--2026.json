@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-democratic-party--person.lori-lane--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:lori-lane",
+  "endorser": "org:clark-county-democratic-party",
+  "citations": [
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "Regent - District 8 Lori Lane",
+      "locator": "page 2, Board of Regents"
+    },
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "DEMOCRATIC PARTY\n2026 BALLOT GUIDE",
+      "locator": "page 2"
+    },
+    {
+      "source": "src:clarkdems-com-61f292510b",
+      "quote": "Paid for by the Clark County Democratic Party.",
+      "locator": "page 2"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "General-election slate card (Election Day November 3), the party's own document. Lane's endorsements page said on 9/17/26 that she had no endorsements and had not sought any, and The Nevada Independent's post-election report says she \"does not have any endorsements\"; the party's slate card lists her all the same."
+}
