@@ -89,6 +89,16 @@
           "locator": "PDF page 12, United States Representative District 43 (party preference column)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Torrance",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-eb377b199a",
+          "quote": "Torrance 90504",
+          "locator": "Page 1, line 1(c), candidate's city and ZIP code"
+        }
+      ]
     }
   },
   "ids": [
