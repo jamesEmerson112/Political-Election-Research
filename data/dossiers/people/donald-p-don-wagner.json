@@ -1,6 +1,264 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:donald-p-don-wagner",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sopranos-remark-and-apology-on-the-assembly-floor-2011",
+        "date": "2011-06",
+        "response": {
+          "date": "2011-06",
+          "summary": "On the floor, Wagner said his apology, \"if one is needed, is sincere\" and that his remark was not an attack on anyone, NBC Los Angeles reported. CBS Los Angeles and Patch reported days later that he defended the remarks and the apology.",
+          "citations": [
+            {
+              "source": "src:nbclosangeles-com-bdd8e3cadd",
+              "quote": "\"My apology, if one is needed, is sincere... This is not an attack on anyone. This bill is a bait and switch.\""
+            },
+            {
+              "source": "src:cbsnews-com-4489d39d6b",
+              "quote": "A state assemblyman from Orange County isn't backing down on Monday from \"shocking\" comments that have outraged a national Italian-American group."
+            },
+            {
+              "source": "src:patch-com-f1b751568e",
+              "quote": "Wagner defended his remarks as a sincere apology, but nearly came to blows with Assemblyman Warren Furutani, D-Gardena, over the alleged slur."
+            }
+          ]
+        },
+        "summary": "NBC Los Angeles and KQED reported that in a June 2011 Assembly debate on the Democratic bill to effectively abolish local redevelopment agencies, Wagner likened the way Democrats had framed the bills to the intimidation techniques of Tony Soprano's crew. NBC reported that Assemblyman Anthony Portantino demanded an apology to Italian-Americans, that Wagner said he would apologize \"to any Italian-Americans who are not in the Mafia and engaged in insurance scams,\" and that Wagner and Assemblyman Warren Furutani approached each other before members and staff separated them. CBS Los Angeles reported that the head of the western branch of the National Italian-American Foundation called the comments \"shocking.\"",
+        "title": "\"Sopranos\" remark and apology on the Assembly floor, 2011",
+        "citations": [
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "Lawmakers were discussing the fate of community redevelopment agencies when Assemblyman Donald Wagner, R-Irvine, said the way Democrats had framed the bills resembled the intimidation techniques of Tony Soprano's crew."
+          },
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "Immediately after Wagner explained his opposition to the bill, Assemblyman Anthony Portantino, D-La Canada Flintridge, demanded an apology to Italian-Americans for the reference to the Hollywood Mafia stereotype."
+          },
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "Wagner responded: \"I will apologize to any Italian-Americans who are not in the Mafia and engaged in insurance scams."
+          },
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "Assemblyman Warren Furutani, a Lakewood Democrat, then called for Wagner to be cut off."
+          },
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "The two men approached each other, talking heatedly, the Associated Press reported."
+          },
+          {
+            "source": "src:nbclosangeles-com-bdd8e3cadd",
+            "quote": "One put a hand on the other's arm before other members and Assembly staff separated them, according to the AP."
+          },
+          {
+            "source": "src:kqed-org-efc8442ecc",
+            "quote": "Assemblyman Don Wagner, R-Irvine, was speaking about the Democratic bill to effectively abolish local redevelopment agencies."
+          },
+          {
+            "source": "src:cbsnews-com-4489d39d6b",
+            "quote": "The leader of the western branch of the National Italian-American Foundation, Jeffrey M. Carpaccio, told the San Francisco Chronicle that the Orange County Republican's comments were \"shocking\" and \"reinforced a negative generalization about an entire community.\""
+          }
+        ]
+      },
+      {
+        "id": "warning-letter-for-a-late-paper-campaign-statement-2014-assembly-campaign",
+        "date": "2016-08-12",
+        "resolution": {
+          "date": "2016-08-12",
+          "summary": "The Enforcement Division noted that an electronic version of the statement had been filed and closed the matter with a warning letter, which it describes as a case resolution without administrative prosecution or fine.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-80c815b36f",
+              "quote": "However, since you did file an electronic version of this statement,",
+              "locator": "p. 1"
+            },
+            {
+              "source": "src:fppc-ca-gov-80c815b36f",
+              "quote": "A warning letter is an Enforcement Division case resolution without administrative prosecution or fine.",
+              "locator": "p. 2"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "FPPC warning letter FPPC No. 16/261 and stipulation FPPC No. 15/1099 (fppc.ca.gov): neither records a statement from Wagner"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Wagner for Assembly 2014",
+              "where": "FPPC search, Case Resolutions and Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Donald Wagner\" and \"Don Wagner\")"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Don Wagner FPPC",
+              "where": "CalMatters archive (calmatters.org WordPress search): no article on Wagner and the FPPC"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "FPPC, warning letter, fine",
+              "where": "Campaign site wagnerforcalifornia.com (home page; its WordPress posts search returns 404)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Wagner FPPC",
+              "where": "x.com/DonWagnerCA (HTTP 403, not readable here)"
+            },
+            {
+              "date": "2026-11-09",
+              "query": "\"Donald Wagner\" OR \"Don Wagner\" FPPC warning letter OR stipulation Irvine Assembly",
+              "where": "Web search (2026-11-09 pass; results showed only the FPPC letter, no news coverage or statement from Wagner)"
+            }
+          ]
+        },
+        "summary": "In an August 12, 2016 warning letter to Wagner for Assembly 2014 and Donald Wagner, the Fair Political Practices Commission's Enforcement Division, acting on a referral from the Secretary of State's office, found that the committee did not file its semi-annual statement for October 19 to December 31, 2014 in paper format by February 2, 2015, and filed three statements instead of one semi-annual statement.",
+        "title": "Warning letter for a late paper campaign statement, 2014 Assembly campaign",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-80c815b36f",
+            "quote": "This letter is in response to a referral from the Office of the Secretary of State that alleged you failed to file two semi-annual campaign disclosure statements one in paper format and the other not at all.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-80c815b36f",
+            "quote": "Specifically, we found that you and your committee failed to file a semi-annual campaign statement for the period of October 19. 2014 through December 31, 2014 due February 2, 2015 in paper format.",
+            "locator": "p. 1 (text as scanned)"
+          },
+          {
+            "source": "src:fppc-ca-gov-80c815b36f",
+            "quote": "And you filed three statements instead of one semi-annual campaign statement.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-80c815b36f",
+            "quote": "Your actions violated the Act because you failed to file your semi-annual campaign statement, in paper format, by February 2, 2015.",
+            "locator": "p. 1"
+          }
+        ]
+      },
+      {
+        "id": "400-penalty-for-a-late-50-annual-committee-fee",
+        "resolution": {
+          "summary": "The stipulation form states that the respondent acknowledges the violation and that all fees and penalties have been paid; the copy posted online leaves the signature and order dates blank.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-b2e99ae91d",
+              "quote": "All fees\nand penalties in connection with this violation have now been paid.",
+              "locator": "page 1, statement by respondent"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "response",
+              "where": "FPPC warning letter FPPC No. 16/261 and stipulation FPPC No. 15/1099 (fppc.ca.gov): neither records a statement from Wagner"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Wagner for Assembly 2014",
+              "where": "FPPC search, Case Resolutions and Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Donald Wagner\" and \"Don Wagner\")"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Don Wagner FPPC",
+              "where": "CalMatters archive (calmatters.org WordPress search): no article on Wagner and the FPPC"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "FPPC, warning letter, fine",
+              "where": "Campaign site wagnerforcalifornia.com (home page; its WordPress posts search returns 404)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Wagner FPPC",
+              "where": "x.com/DonWagnerCA (HTTP 403, not readable here)"
+            },
+            {
+              "date": "2026-11-09",
+              "query": "\"Donald Wagner\" OR \"Don Wagner\" FPPC warning letter OR stipulation Irvine Assembly",
+              "where": "Web search (2026-11-09 pass; results showed only the FPPC letter, no news coverage or statement from Wagner)"
+            }
+          ]
+        },
+        "summary": "A Fair Political Practices Commission Streamlined Program stipulation (FPPC No. 15/1099) against Wagner for Assembly 2014, the committee named with Donald Wagner in the FPPC's 2016 warning letter, sets a total penalty of $400 for a $50 annual fee violation; it lists a fee due February 15, 2013 that was not timely paid.",
+        "title": "$400 penalty for a late $50 annual committee fee",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-b2e99ae91d",
+            "quote": "$50 Annual Fee Violation",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-b2e99ae91d",
+            "quote": "FPPC CASE NO.: 15/1099\nRESPONDENT: WAGNER FOR ASSEMBLY 2014\nGOV’T CODE SECTION VIOLATED: 84101.5\nTotal Penalty: $400",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-b2e99ae91d",
+            "quote": "1 February 15, 2013 No No $200",
+            "locator": "page 3, description of violation (columns: count, $50 due date, $50 timely paid, $150 penalty timely paid, enforcement penalty)"
+          },
+          {
+            "source": "src:fppc-ca-gov-80c815b36f",
+            "quote": "Donald Wagner\nWagner for Assembly 2014",
+            "locator": "p. 1, addressee"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "\"Wagner\" FPPC fine Orange County supervisor Don Wagner campaign",
+        "where": "FPPC enforcement decisions, stipulations and warning letters (fppc.ca.gov), via web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Don Wagner Orange County supervisor controversy",
+        "where": "Web search (LAist, Voice of OC, Spectrum News, OC Register, Wikipedia as lead only)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Supervisor Don Wagner accused Brown Act OR \"conflict of interest\" OR ethics complaint Orange County",
+        "where": "Web search (LAist, Voice of OC, City News Service, FPPC)"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Wagner Andrew Do ethics disclosure proposal",
+        "where": "LAist (2024-01-23) and Voice of OC (2024-01-23) on the Board's 2-2 vote on a family-disclosure proposal after the Andrew Do grants: Wagner's recorded vote and statements on a policy proposal, no finding about his own conduct, so not recorded as a controversy"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Don Wagner Irvine mayor controversy Great Park veterans cemetery lawsuit",
+        "where": "Web search (Irvine Great Park veterans cemetery coverage: Voice of OC, LAist)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wagner: stipulation FPPC No. 15/1099 against Wagner for Assembly 2014 (recorded); other results are other Wagners or list his committees only as contribution recipients",
+        "where": "FPPC search, Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Donald Wagner\", 35 results, pages 1-2; \"Don Wagner\", 29 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Wagner: warning letter FPPC No. 16/261 (recorded); no other letter naming him",
+        "where": "FPPC search, Case Resolutions without fine (searchTerm \"Donald Wagner\", 55 results, pages 1-3; \"Don Wagner\", 53 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Don Wagner FPPC; Don Wagner Sopranos (no results)",
+        "where": "CalMatters archive (calmatters.org WordPress search)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
