@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jenny-rae-le-roux",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Le Roux",
+        "where": "calmatters.org WordPress search (17 posts, 2018-2026: 2021 recall and 2022 governor campaign coverage, a 2022 convention speech and a 2026 law she criticized; no documented controversy about her)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Le Roux",
+        "where": "voiceofoc.org WordPress search (6 posts; none about her conduct)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Le Roux",
+        "where": "ocregister.com WordPress search (query not applied by the site; returned only the latest posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "controversy, criticism, court, ethics",
+        "where": "jennyraeca.com home page media list and /issues"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "official records",
+        "where": "no court filing, ethics or audit finding found in the sources reachable here; bioguide, ballotpedia and the SoS sites were blocked"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
