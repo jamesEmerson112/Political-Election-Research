@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gil-cisneros--us-119-hr-10652--sponsored--2026-10-01",
+  "type": "legislative_action",
+  "person": "person:gil-cisneros",
+  "action": "sponsored",
+  "bill": "us-119-hr-10652",
+  "cycle": 2026,
+  "date": "2026-10-01",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-494210bc3d",
+      "quote": "<sponsors> <item> <bioguideId>C001123</bioguideId> <fullName>Rep. Cisneros, Gilbert Ray [D-CA-31]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-494210bc3d",
+      "quote": "<introducedDate>2026-10-01</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:cisneros-house-gov-24258b860d",
+      "quote": "Congressman Gil Cisneros (CA-31) and Congresswoman Judy Chu (CA-28) introduced the San Gabriel Basin Restoration Fund Reauthorization Act, which would remove the funding cap for the ongoing groundwater treatment by the San Gabriel Basin Water Quality Authority, reauthorize funding at $250 million, and support the completion of the ongoing water restoration project.",
+      "locator": "Press release of October 1, 2026, first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

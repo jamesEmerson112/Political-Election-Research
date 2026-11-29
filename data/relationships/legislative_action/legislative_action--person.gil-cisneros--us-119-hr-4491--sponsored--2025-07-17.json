@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gil-cisneros--us-119-hr-4491--sponsored--2025-07-17",
+  "type": "legislative_action",
+  "person": "person:gil-cisneros",
+  "action": "sponsored",
+  "bill": "us-119-hr-4491",
+  "cycle": 2026,
+  "date": "2025-07-17",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-eb4f550fd6",
+      "quote": "<sponsors> <item> <bioguideId>C001123</bioguideId> <fullName>Rep. Cisneros, Gilbert Ray [D-CA-31]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-eb4f550fd6",
+      "quote": "<introducedDate>2025-07-17</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:cisneros-house-gov-d178d5ce92",
+      "quote": "Yesterday, the House voted unanimously to pass the Small Business Administration (SBA) IT Modernization Reporting Act, bipartisan legislation sponsored by Reps. Gil Cisneros (D-CA-31) and Brian Jack (R-GA-03).",
+      "locator": "Press release of December 2, 2025, first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Passed the House by voice vote on 2025-12-01 (bill status actions); no recorded vote."
+}

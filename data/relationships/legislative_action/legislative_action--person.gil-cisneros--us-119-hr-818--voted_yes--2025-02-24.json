@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gil-cisneros--us-119-hr-818--voted_yes--2025-02-24",
+  "type": "legislative_action",
+  "person": "person:gil-cisneros",
+  "action": "voted_yes",
+  "bill": "us-119-hr-818",
+  "cycle": 2026,
+  "date": "2025-02-24",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-babc371b5b",
+      "quote": "<rollcall-num>45</rollcall-num> <legis-num>H R 818</legis-num> <vote-question>On Motion to Suspend the Rules and Pass</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-babc371b5b",
+      "quote": "<legislator name-id=\"C001123\" sort-field=\"Cisneros\" unaccented-name=\"Cisneros\" party=\"D\" state=\"CA\" role=\"legislator\">Cisneros</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Roll Call 45, motion to suspend the rules and pass; passed 384-25 (Daily Digest)."
+}

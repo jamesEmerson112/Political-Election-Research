@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-house-gov-babc371b5b",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2025-02-24",
+  "publisher": "Office of the Clerk, U.S. House of Representatives",
+  "title": "Roll Call 45, 119th Congress, 1st Session: H R 818, On Motion to Suspend the Rules and Pass (February 24, 2025)",
+  "url": "https://clerk.house.gov/evs/2025/roll045.xml",
+  "notes": "Official roll call vote XML, read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gil-cisneros--us-119-hr-818--cosponsored--2025-01-28",
+  "type": "legislative_action",
+  "person": "person:gil-cisneros",
+  "action": "cosponsored",
+  "bill": "us-119-hr-818",
+  "cycle": 2026,
+  "date": "2025-01-28",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-4df8c30f80",
+      "quote": "<fullName>Rep. Cisneros, Gilbert Ray, Jr. [D-CA-31]</fullName> <firstName>Gilbert</firstName> <lastName>Cisneros</lastName> <party>D</party> <state>CA</state> <middleName>Ray</middleName> <district>31</district> <sponsorshipDate>2025-01-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:cisneros-house-gov-84ccf16e8c",
+      "quote": "Rep. Cisneros introduced the SPUR Act alongside Republican Congressman Pete Stauber (MN-08) and Democratic Congresswoman Marie Gluesenkamp Perez (WA-03).",
+      "locator": "Press release of February 25, 2025"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The bill status names Rep. Pete Stauber as sponsor and Rep. Cisneros as an original cosponsor; his office's release describes him as introducing it alongside Rep. Stauber."
+}

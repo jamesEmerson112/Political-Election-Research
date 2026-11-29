@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gil-cisneros--us-119-hr-3838--voted_no--2025-09-10",
+  "type": "legislative_action",
+  "person": "person:gil-cisneros",
+  "action": "voted_no",
+  "bill": "us-119-hr-3838",
+  "cycle": 2026,
+  "date": "2025-09-10",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-911cd1781c",
+      "quote": "<rollcall-num>262</rollcall-num> <legis-num>H R 3838</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-911cd1781c",
+      "quote": "<legislator name-id=\"C001123\" sort-field=\"Cisneros\" unaccented-name=\"Cisneros\" party=\"D\" state=\"CA\" role=\"legislator\">Cisneros</legislator> <vote>No</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote on its own National Defense Authorization Act for Fiscal Year 2026 (Roll Call 262, passed 231-196). The final FY2026 NDAA was enacted as S. 1071."
+}
