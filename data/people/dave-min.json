@@ -24,6 +24,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Economics (B.A. per the Congressional Directory; B.S. from the Wharton School per his House website)",
+          "institution": "University of Pennsylvania",
+          "year": 1999,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., economics, University of Pennsylvania, Philadelphia, PA 1999;",
+              "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49)"
+            },
+            {
+              "source": "src:min-house-gov-0ac9f5673d",
+              "quote": "the Wharton School of Business (B.S. Economics)",
+              "locator": "About page, paragraph 5"
+            }
+          ]
+        },
+        {
+          "degree": "B.A., philosophy",
+          "institution": "University of Pennsylvania",
+          "year": 1999,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., philosophy, Univer- sity of Pennsylvania, Philadelphia, PA, 1999;",
+              "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49); the printed line breaks \"Univer-sity\""
+            },
+            {
+              "source": "src:min-house-gov-0ac9f5673d",
+              "quote": "where he earned degrees in the College of Arts and Sciences (B.A. Philosophy)",
+              "locator": "About page, paragraph 5"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Harvard University (Harvard Law School)",
+          "year": 2002,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Harvard University, Cambridge, MA, 2002;",
+              "locator": "California, Representatives, Forty-seventh District, page 38 (PDF page 49)"
+            },
+            {
+              "source": "src:min-house-gov-0ac9f5673d",
+              "quote": "Harvard Law School, where he earned his Juris Doctorate",
+              "locator": "About page, paragraph 5"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
