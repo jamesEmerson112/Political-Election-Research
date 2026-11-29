@@ -29,6 +29,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., communications",
+          "institution": "California State University, Long Beach",
+          "year": 2002,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., communications, California State University, Long Beach, CA, 2002;",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "Cal State Long Beach, where he also earned his B.A. in Communications",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.A., communications",
+          "institution": "University of Southern California",
+          "year": 2005,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.A.,\ncommunications, University of Southern California, Los Angeles, CA, 2005;",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "He holds an M.A. from the University of Southern California",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "Ed.D., higher education",
+          "institution": "California State University, Long Beach",
+          "year": 2010,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "Ed.D., higher edu-\ncation, California State University, Long Beach, CA, 2010;",
+              "locator": "PDF page 47 (directory page 36), California, Forty-Second District, Robert Garcia biography"
+            },
+            {
+              "source": "src:robertgarcia-house-gov-7ab61f2707",
+              "quote": "an Ed.D. in Higher Education from Cal State Long Beach",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
