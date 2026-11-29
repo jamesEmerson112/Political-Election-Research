@@ -43,6 +43,57 @@
           "where": "Nevada Current and KNPR site searches"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/assembly-7|endorsements|person:anthony-scott-red-willett",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "none found: The Nevada Independent 2026 Clark State Assembly voter guide says 'Candidate website could not be found.' (opened); web search found none",
+          "where": "campaign site"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "lists 'Anthony Willett, State Assembly 7' and says he 'is a Libertarian Party candidate for State Assembly'; a candidate directory entry, not an endorsement statement, so not recorded (the same reading as for other Libertarian candidates in this election)",
+          "where": "category 1, political parties: Libertarian Party national site, lp.org/meet-our-candidates (opened) and candidate page lp.org/candidate/anthony-willett/ (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "HTTP 403 challenge in an earlier pass (2026-11-28), not readable",
+          "where": "Libertarian Party of Nevada site (lpnevada.org)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Willett: not named",
+          "where": "category 2, statewide and federal elected officials: Joe Lombardo and Aaron Ford campaign endorsement pages (opened; they list each campaign's own endorsers)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Assembly District 7: the labor lists name Cameron \"C.H.\" Miller; LVPPA has no District 7 entry; none names Willett",
+          "where": "category 3, labor organizations: Culinary Workers Union Local 226 primary list, SEIU Local 1107, AFSCME Local 4041 primary list, Nevada State AFL-CIO final 2026 COPE endorsements PDF, Teamsters Joint Council 42 Nevada list, UAW Region 6 Nevada list, LVPPA Endorsement List 2026 (all opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Assembly District 7",
+          "where": "category 4, business associations: Vegas Chamber 2026 general election endorsements (opened; District 7: Cameron \"C.H.\" Miller), Keystone Corporation 2026 endorsements (opened; no District 7 entry), NFIB PAC (HTTP 403, not readable)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Assembly District 7: the Sun marks its choices in italics and the Weekly in bold, which the page text does not carry, so no editorial endorsement could be determined for either candidate",
+          "where": "category 5, newspaper editorial boards: Las Vegas Sun Oct. 14, 2026 legislative endorsements and Las Vegas Weekly Oct. 15, 2026 endorsements (both opened); Las Vegas Review-Journal (HTTP 403, blocked)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Willett: not named",
+          "where": "category 6, other organizations: Nevada Conservation League 2026 endorsements (opened; CH Miller (AD 7)), Veterans In Politics International 2026 general list (opened; no District 7 entry), iVoterGuide profile 94959 (opened; no endorsements listed), BallotReady profile (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Red Willett\" OR \"Anthony Willett\" Nevada Assembly District 7 Libertarian 2026 (no endorsement found)",
+          "where": "web search"
+        }
+      ]
     }
   ],
   "measures": [],
