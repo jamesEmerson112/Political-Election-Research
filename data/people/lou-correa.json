@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "lou-correa",
+  "name": "Lou Correa",
+  "aliases": [
+    "J. Luis Correa"
+  ],
+  "ids": [
+    {
+      "id": "H6CA46116",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://correa.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
