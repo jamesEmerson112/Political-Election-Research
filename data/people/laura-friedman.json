@@ -53,6 +53,26 @@
           "locator": "PDF page 10 (Page 9 of 41), United States Representative District 30 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Glendale",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "LAURA FRIEDMAN, Democrat, of Glendale, CA",
+          "locator": "PDF page 43 (directory page 32), California, Thirtieth District, Laura Friedman biography"
+        },
+        {
+          "source": "src:clerk-house-gov-9f6152f6ee",
+          "quote": "Hometown: Glendale",
+          "locator": "Member profile header for Laura Friedman"
+        },
+        {
+          "source": "src:friedman-house-gov-b707ef763d",
+          "quote": "Currently, she lives in Glendale with her husband and daughter.",
+          "locator": "About page, Biography"
+        }
+      ]
     }
   },
   "ids": [
