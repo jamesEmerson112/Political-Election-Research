@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "james-gallagher",
+  "name": "James Gallagher",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA01285",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://gallagher.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
