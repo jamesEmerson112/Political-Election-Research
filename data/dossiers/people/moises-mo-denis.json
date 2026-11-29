@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:moises-mo-denis",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "sb-391-2017-nevada-promise-scholarships",
+        "kind": "legislation",
+        "date": "2017-06-08",
+        "summary": "Sponsored, with six other senators and three Assembly joint sponsors, SB 391 (2017), authorizing community colleges to award Nevada Promise Scholarships and appropriating $3,500,000 for FY 2018-2019; it passed 21-0 and 42-0 and the Governor approved it June 8, 2017 (Chapter 461); no measured outcome recorded as of 2026-11-28.",
+        "title": "SB 391 (2017): Nevada Promise Scholarships at community colleges",
+        "citations": [
+          {
+            "source": "src:archive-leg-state-nv-us-705de640c6",
+            "quote": "Senate Bill No. 391–Senators Denis, Cancela, Woodhouse, Segerblom, Ford; Harris and Ratti Joint Sponsors: Assemblymen Thompson, Diaz and McCurdy II",
+            "locator": "PDF page 1, sponsor line"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-705de640c6",
+            "quote": "authorizing community colleges in the Nevada System of Higher Education to award a scholarship to certain students who are enrolled in such colleges",
+            "locator": "PDF page 1, title"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-705de640c6",
+            "quote": "There is hereby appropriated from the State General Fund to the Nevada Promise Scholarship Account created by section 8 of this act for the Fiscal Year 2018-2019 the sum of $3,500,000",
+            "locator": "PDF pages 17-18, Sec. 18.3"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-47ce183fda",
+            "quote": "Read third time. Passed, as amended. Title approved. (Yeas: 21, Nays: None.)",
+            "locator": "Bill History, Jun 03, 2017 (Senate)"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-47ce183fda",
+            "quote": "Read third time. Passed, as amended. Title approved, as amended. (Yeas: 42, Nays: None.)",
+            "locator": "Bill History, Jun 05, 2017 (Assembly)"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-47ce183fda",
+            "quote": "Enrolled and delivered to Governor. Approved by the Governor. Chapter 461.",
+            "locator": "Bill History, Jun 08, 2017"
+          }
+        ]
+      },
+      {
+        "id": "sb-350-2019-nevada-promise-scholarship-program",
+        "kind": "legislation",
+        "date": "2019-05-29",
+        "summary": "Sponsored, with three other senators and eight Assembly joint sponsors, SB 350 (2019), creating the Nevada Promise Scholarship Program administered by the Board of Regents and revising eligibility; it passed 21-0 and 40-0 and the Governor approved it May 29, 2019 (Chapter 218); no measured outcome recorded as of 2026-11-28.",
+        "title": "SB 350 (2019): Nevada Promise Scholarship Program under the Board of Regents",
+        "citations": [
+          {
+            "source": "src:archive-leg-state-nv-us-431ce9b2a6",
+            "quote": "Senate Bill No. 350–Senators Denis, Woodhouse, D. Harris and Dondero Loop Joint Sponsors: Assemblymen Torres, Thompson, Flores, Carrillo, Neal; Benitez-Thompson, Duran and Martinez",
+            "locator": "PDF page 1, sponsor line"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-431ce9b2a6",
+            "quote": "creating the Nevada Promise Scholarship Program to be administered by the Board of Regents of the University of Nevada",
+            "locator": "PDF page 1, title"
+          },
+          {
+            "source": "src:archive-leg-state-nv-us-431ce9b2a6",
+            "quote": "revising the eligibility criteria for a student to receive a Nevada Promise Scholarship",
+            "locator": "PDF page 1, title"
+          },
+          {
+            "source": "src:leg-state-nv-us-b4b5a8ead2",
+            "quote": "Read third time. Passed. Title approved. (Yeas: 21, Nays: None.) To Assembly.",
+            "locator": "Bill History, Apr 10, 2019 (Senate)"
+          },
+          {
+            "source": "src:leg-state-nv-us-b4b5a8ead2",
+            "quote": "Read third time. Passed, as amended. Title approved. (Yeas: 40, Nays: None, Excused: 1, Vacant: 1.)",
+            "locator": "Bill History, May 23, 2019 (Assembly)"
+          },
+          {
+            "source": "src:leg-state-nv-us-b4b5a8ead2",
+            "quote": "May 29, 2019 Approved by the Governor.",
+            "locator": "Bill History"
+          },
+          {
+            "source": "src:leg-state-nv-us-b4b5a8ead2",
+            "quote": "May 30, 2019 Chapter 218.",
+            "locator": "Bill History"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "bills Denis names in his campaign statements",
+        "where": "Nevada Current 2026-04-10 District 5 primary preview and The Nevada Independent 2026-09-22 regent survey (Denis's own words name the Nevada Promise Scholarship; no agenda questions are set for this contest, so the bills named in his own statements were taken first)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Nevada Promise Scholarship bills, sponsors, votes, governor action",
+        "where": "Nevada Legislature archive (archive.leg.state.nv.us) and NELIS (www.leg.state.nv.us): SB391 (2017) history and enrolled text; SB350 (2019) overview and enrolled text"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Nevada Promise Scholarship SB 391 2017 Denis leg.state.nv.us NELIS; SB350 2019 Nevada Promise Scholarship Program NELIS",
+        "where": "web search"
+      }
+    ]
+  }
+}
