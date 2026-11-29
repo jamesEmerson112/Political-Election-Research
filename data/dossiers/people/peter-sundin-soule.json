@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:peter-sundin-soule",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Soule; \"Peter Soule\"; \"Soule for Congress\"",
+        "where": "FEC enforcement search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): \"Soule\" returns only older matters about other people; the two exact phrases return no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Soule",
+        "where": "San José Spotlight site search (sanjosespotlight.com/?s=): 3 results, none about the candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peter Soule",
+        "where": "CalMatters site search (calmatters.org/?s=) and Palo Alto Online site search: no results about the candidate"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "controversy, complaint, lawsuit",
+        "where": "Campaign site souleforcongress.com: home, About, Issues and Endorsements pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peter Soule",
+        "where": "Not reachable or not available: web search (session search budget used up), ballotpedia.org (HTTP 403), www.sos.ca.gov and cal-access.sos.ca.gov (bot check); FPPC enforcement records were not searched"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
