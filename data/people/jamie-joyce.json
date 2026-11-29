@@ -3,6 +3,23 @@
   "id": "jamie-joyce",
   "name": "Jamie Joyce",
   "aliases": [],
+  "candidate_profile": {
+    "residence_city": {
+      "value": "Berkeley",
+      "citations": [
+        {
+          "source": "src:jamiejoyce-com-8b47b0307e",
+          "quote": "From her home in Berkeley, she manages a historic building as a part-time job",
+          "locator": "Section \"Jamie’s Social and Community Service\", Community Work paragraph"
+        },
+        {
+          "source": "src:share-transistor-fm-af384ab829",
+          "quote": "36-year-old Berkeley resident Jamie Joyce",
+          "locator": "Episode details (description), episode 50, August 18, 2026"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA12209",
@@ -13,5 +30,5 @@
     "campaign_site": "https://www.jamiejoyce.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
