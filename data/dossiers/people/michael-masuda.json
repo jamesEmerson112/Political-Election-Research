@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:michael-masuda",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "elected or appointed office, enacted legislation, programs, budgets",
+        "where": "https://www.votemasuda.com/ and https://www.votemasuda.com/about (campaign site: engineer at the Johns Hopkins University Applied Physics Laboratory, AAAS fellow and Foreign Affairs Officer at the U.S. Department of State; no public office held)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "office held / record in office",
+        "where": "Turlock Journal, 2025-08-20 interview, 2025-11-22 opinion piece and 2026-05-09 Modesto Focus debate transcript (describes civil-service work; no office held)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "office held / record in office",
+        "where": "myMotherLode.com, 2026-03-02 town hall report"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Masuda",
+        "where": "Person record offices_held (empty list with its own search log): no government outcome to attribute to the candidate"
+      }
+    ]
+  }
+}
