@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4079",
+  "status": {
+    "value": "other",
+    "as_of": "2025-12-01",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, H.R. 2483 relationship details"
+      },
+      {
+        "source": "src:govinfo-gov-0f1d118146",
+        "quote": "<title>Safer Response Act of 2025</title> <congress>119</congress> <number>4079</number> <type>HR</type>",
+        "locator": "relatedBills"
+      },
+      {
+        "source": "src:govinfo-gov-0f1d118146",
+        "quote": "<actionDate>2025-12-01</actionDate> <text>Became Public Law No: 119-44.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To amend the Public Health Service Act to reauthorize grants for first responder training. Referred to the House Committee on Energy and Commerce on June 23, 2025; the Library of Congress bill status lists it as contained in Public Law 119-44 (H.R. 2483, which became law on December 1, 2025).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Public Health Service Act to reauthorize grants for first responder training.</title>",
+        "locator": "titles"
+      },
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<actionDate>2025-06-23</actionDate> <text>Referred to the House Committee on Energy and Commerce.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<title>SUPPORT for Patients and Communities Reauthorization Act of 2025</title> <congress>119</congress> <number>2483</number> <type>HR</type> <latestAction> <actionDate>2025-12-01</actionDate> <text>Became Public Law No: 119-44.</text> </latestAction>",
+        "locator": "relatedBills"
+      },
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<type>Contained in public law</type>",
+        "locator": "relatedBills, H.R. 2483 relationship details"
+      }
+    ]
+  },
+  "title": {
+    "value": "Safer Response Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-edae928985",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Safer Response Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

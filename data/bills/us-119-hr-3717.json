@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3717",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-09-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d99394d45d",
+        "quote": "<actionDate>2026-09-16</actionDate> <committees> <item> <systemCode>hsii13</systemCode> <name>Water, Wildlife and Fisheries Subcommittee</name> </item> </committees>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-d99394d45d",
+        "quote": "<text>Subcommittee Hearings Held</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To amend the Nonindigenous Aquatic Nuisance Prevention and Control Act of 1990 to establish a demonstration program with respect to the golden mussel.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d99394d45d",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Nonindigenous Aquatic Nuisance Prevention and Control Act of 1990 to establish a demonstration program with respect to the golden mussel.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Golden Mussel Eradication and Control Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-d99394d45d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Golden Mussel Eradication and Control Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

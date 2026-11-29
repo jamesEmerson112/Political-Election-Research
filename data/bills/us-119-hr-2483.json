@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-2483",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-12-01",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0f1d118146",
+        "quote": "<actionDate>2025-12-01</actionDate> <text>Became Public Law No: 119-44.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "To reauthorize certain programs that provide for opioid use disorder prevention, treatment, and recovery, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0f1d118146",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To reauthorize certain programs that provide for opioid use disorder prevention, treatment, and recovery, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "SUPPORT for Patients and Communities Reauthorization Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-0f1d118146",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>SUPPORT for Patients and Communities Reauthorization Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
