@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.reform-california--person.peter-coe-verbica--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:peter-coe-verbica",
+  "endorser": "org:reform-california",
+  "citations": [
+    {
+      "source": "src:reformcalifornia-org-3fe7a839f9",
+      "quote": "District 19: Peter Coe Verbica",
+      "locator": "CA Statewide Voter Guide, U.S. Congress Races, U.S. House of Representatives"
+    },
+    {
+      "source": "src:peterverbica-com-5846ab6d22",
+      "quote": "Reform California endorses Pete Verbica for US Congress, California, District 19",
+      "locator": "News page, \"More Good News\" item"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.central-coast-congress-of-republicans--person.peter-coe-verbica--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-02-17",
+  "endorsee": "person:peter-coe-verbica",
+  "endorser": "org:central-coast-congress-of-republicans",
+  "citations": [
+    {
+      "source": "src:peterverbica-com-5846ab6d22",
+      "quote": "Central Coast Congress of Republicans Endorses Peter Coe Verbica for US Congress",
+      "locator": "News page, February 17, 2026 item (heading)"
+    },
+    {
+      "source": "src:peterverbica-com-5846ab6d22",
+      "quote": "Peter Coe Verbica, U.S. Representative, District 19 candidate has been endorsed by the Central Coast Congress of Republicans!",
+      "locator": "News page, February 17, 2026 item"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the candidate's news page; no endorsement announcement from the organization itself was found."
+}
