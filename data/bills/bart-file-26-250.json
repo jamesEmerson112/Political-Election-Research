@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "bart-file-26-250",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-06-11",
+    "citations": [
+      {
+        "source": "src:bart-legistar1-com-847393c4de",
+        "quote": "MOTION: The Board adopts the attached Resolution in the matter of approving the Annual Budget for the",
+        "locator": "PDF page 5 (minutes page 4), item 3.C vote summary"
+      },
+      {
+        "source": "src:bart-legistar1-com-847393c4de",
+        "quote": "Result: 8-1-0, motion carried by roll call vote.",
+        "locator": "PDF page 5 (minutes page 4), item 3.C vote summary"
+      }
+    ]
+  },
+  "area": "transportation",
+  "title": {
+    "value": "Resolution to Adopt the Fiscal Year 2027 Budget (BART Board of Directors file 26-250)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-28872ac36b",
+        "quote": "\"MatterFile\":\"26-250\",\"MatterName\":null,\"MatterTitle\":\"Resolution to Adopt the Fiscal Year 2027 Budget."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

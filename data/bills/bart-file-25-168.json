@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "bart-file-25-168",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-06-12",
+    "citations": [
+      {
+        "source": "src:bart-legistar1-com-985997dd22",
+        "quote": "Upon motion by President Foley to approve the item, and seconded by Director Raburn, the Board adopted",
+        "locator": "PDF page 7 (minutes page 6), item 7.A"
+      },
+      {
+        "source": "src:bart-legistar1-com-985997dd22",
+        "quote": "Result: 8-1-0, motion carried by majority vote.",
+        "locator": "PDF page 7 (minutes page 6), item 7.A vote summary"
+      }
+    ]
+  },
+  "area": "transportation",
+  "title": {
+    "value": "Resolution to Approve the Fiscal Year 2026 Budget (BART Board of Directors file 25-168)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-1685b1904e",
+        "quote": "\"MatterFile\":\"25-168\",\"MatterName\":null,\"MatterTitle\":\"Resolution to Approve the Fiscal Year 2026 Budget."
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

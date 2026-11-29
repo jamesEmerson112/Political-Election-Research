@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.melissa-hernandez--bart-file-25-168--voted_yes--2025-06-12",
+  "type": "legislative_action",
+  "person": "person:melissa-hernandez",
+  "action": "voted_yes",
+  "bill": "bart-file-25-168",
+  "cycle": 2026,
+  "date": "2025-06-12",
+  "citations": [
+    {
+      "source": "src:bart-legistar1-com-985997dd22",
+      "quote": "Aye: Vice President Hernandez, Directors Flores, Ghosh, Li, Raburn, Rinn, Wright and President Foley.",
+      "locator": "PDF page 7 (minutes page 6), item 7.A vote summary"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Recorded in the draft minutes of the June 12, 2025 BART Board meeting, attached to the Board's approval-of-minutes item (file 25-177). The resolution passed 8-1 (Director Ames voted no)."
+}
