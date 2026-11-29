@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.michael-t-nguyen--sf-file-250700--publicly_opposed--undated",
+  "type": "legislative_action",
+  "person": "person:michael-t-nguyen",
+  "action": "publicly_opposed",
+  "bill": "sf-file-250700",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:sfexaminer-com-cfd1c154fe",
+      "quote": "He said he opposed Lurie’s recently approved Family Zoning plan, which provided for denser development in parts of The City to meet state mandates, in part because he did not think there were adequate protections against demolition of rent-controlled apartments.",
+      "locator": "Michael Nguyen section"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The San Francisco Examiner (June 17, 2026) reported his opposition to Mayor Lurie's Family Zoning plan; it names the plan, not a file number. Ordinance No. 244-25 (File 250700, the Zoning Map ordinance) states it implements the Family Zoning Plan, which also includes General Plan and Planning Code amendments in separate files. Nguyen has held no Board of Supervisors or state legislative office. His seat on the San Francisco Democratic County Central Committee is a party committee post, not a legislative office."
+}
