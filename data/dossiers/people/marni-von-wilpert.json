@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:marni-von-wilpert",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"von Wilpert\" (no ethics, court or audit matter about her reported)",
+        "where": "timesofsandiego.com (WordPress search, 50 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"von Wilpert\" (no ethics, court or audit matter about her reported)",
+        "where": "voiceofsandiego.org (WordPress search, 50 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"von Wilpert\" (no ethics, court or audit matter reported)",
+        "where": "calmatters.org (WordPress search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "allegations, complaints or findings (none)",
+        "where": "sandiego.gov Council District 5 News Room press list"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements on any allegation (none found)",
+        "where": "campaign website (endorsements, issues, news pages)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available: the session's web search budget was used up",
+        "where": "web search"
+      }
+    ]
+  }
+}
