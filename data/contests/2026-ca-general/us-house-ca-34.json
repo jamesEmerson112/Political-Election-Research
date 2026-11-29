@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-34",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 34",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:jimmy-gomez",
+      "ballot_designation": "U.S. Representative/Parent",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 34\nJimmy Gomez Democratic\nU.S. Representative/Parent",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 34"
+        },
+        {
+          "source": "src:clerk-house-gov-f1686d729b",
+          "quote": "California (CA) – 34th, Democrat",
+          "locator": "Member profile header for Jimmy Gomez"
+        }
+      ]
+    },
+    {
+      "person": "person:angela-gonzales-torres",
+      "ballot_designation": "Advocate For Justice",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Angela Gonzales-Torres Democratic\nAdvocate For Justice",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 34"
+        },
+        {
+          "source": "src:clerk-house-gov-f1686d729b",
+          "quote": "California (CA) – 34th, Democrat",
+          "locator": "Member profile header: the current holder of California's 34th district seat is Jimmy Gomez, another person"
+        }
+      ]
+    }
+  ],
+  "district": 34,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
