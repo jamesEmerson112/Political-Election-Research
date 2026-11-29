@@ -3,8 +3,25 @@
   "id": "adam-gray",
   "name": "Adam Gray",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Adam Gray Democratic",
+          "locator": "PDF page 6 (Page 5 of 41), United States Representative District 13; party preference"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "ADAM GRAY, Democrat, of Merced, CA",
+          "locator": "PDF page 36 (directory page 25), California, Thirteenth District, Adam Gray biography"
+        }
+      ]
+    }
+  },
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-04"
+  "last_verified": "2026-11-29"
 }
