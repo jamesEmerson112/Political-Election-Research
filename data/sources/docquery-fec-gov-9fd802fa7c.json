@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-9fd802fa7c",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00795005",
+    "filing_id": "FEC-2010557",
+    "form": "F3A",
+    "period": {
+      "end": "2026-03-31",
+      "start": "2026-01-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-09-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, April Quarterly 2026 report, amendment 4, Kevin Mullin for Congress (FEC-2010557), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2010557.fec"
+}

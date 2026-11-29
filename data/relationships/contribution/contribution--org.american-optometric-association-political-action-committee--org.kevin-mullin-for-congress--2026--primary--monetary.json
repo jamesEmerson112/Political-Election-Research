@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-optometric-association-political-action-committee--org.kevin-mullin-for-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-optometric-association-political-action-committee",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2024-10-01"
+    }
+  },
+  "recipient": "org:kevin-mullin-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-bc6efd9022",
+      "locator": "FEC-2005436 Schedule A, line 11c, transaction IA6897 (2025-03-31, $2,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-65fe0ad67d",
+      "locator": "FEC-2005437 Schedule A, line 11c, transaction IA7388 (2025-06-24, $2,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-4fcaaec87a",
+      "locator": "FEC-2010302 Schedule A, line 11c, transaction IA8697 (2026-04-02, $1,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

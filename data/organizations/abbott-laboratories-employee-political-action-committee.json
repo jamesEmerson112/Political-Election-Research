@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "abbott-laboratories-employee-political-action-committee",
+  "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+  "aliases": [
+    "Abbott Laboratories Employee PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00040279",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

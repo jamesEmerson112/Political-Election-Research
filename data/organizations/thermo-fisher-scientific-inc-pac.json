@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "thermo-fisher-scientific-inc-pac",
+  "name": "THERMO FISHER SCIENTIFIC INC. PAC",
+  "aliases": [
+    "Thermo Fisher Scientific Inc. PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00292318",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

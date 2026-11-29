@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "gilead-sciences-inc-healthcare-policy-pac",
+  "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
+  "aliases": [
+    "Gilead Sciences Inc. Healthcare Policy PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00396895",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}
