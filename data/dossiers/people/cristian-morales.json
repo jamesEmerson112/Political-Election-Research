@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:cristian-morales",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Cristian Morales\" Torrance Republican congressional candidate lawsuit OR court OR fine OR controversy (no report found)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Morales: no ethics, legal or conduct matter reported",
+        "where": "NBC Los Angeles, 2026-10-12 CA-43 race article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Cristian Morales\" Maxine Waters 2026 challenger (no controversy reported)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Morales (403 / bot check, not searched)",
+        "where": "Ballotpedia, Vote Smart"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
