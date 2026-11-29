@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.titus-for-congress--person.dina-titus--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:dina-titus",
+  "committee": "org:titus-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-62bfc2e67e",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00499467 REGISTRATION DATE: JULY 22, 2011",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-62bfc2e67e",
+      "quote": "TITUS, DINA Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-764f6cbdbd",
+      "quote": "Titus for Congress PO Box 72454",
+      "locator": "Form 2 (FEC-1921026), page 1, line 7 (Designation of Principal Campaign Committee)"
+    },
+    {
+      "source": "src:docquery-fec-gov-764f6cbdbd",
+      "quote": "2026 NV 01 House DEMOCRATIC PARTY",
+      "locator": "Form 2 (FEC-1921026), page 1, lines 4-6 (year of election, state and district, office, party)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
