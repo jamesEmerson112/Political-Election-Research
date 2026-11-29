@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:james-gallagher",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Gallagher\" Assembly Republican leader criticized OR controversy OR lawsuit OR complaint Yuba City 2024 2025 (results: his 2020 lawsuit against the Governor's executive orders and a committee boycott he organized, actions he took rather than allegations about him; not recorded)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "fppc.ca.gov enforcement \"Gallagher\" warning letter Assembly \"James Gallagher\" OR \"Gallagher for Assembly\" (only letters to other people named Gallagher found); also \"James Gallagher Assembly controversy criticism FPPC fine ethics complaint\"",
+        "where": "web search (FPPC enforcement records)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "allegation, complaint, investigation, fine",
+        "where": "shastascout.org 2026-06-22 article and mendovoice.com 2026-05-20 article"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response to criticism, complaint",
+        "where": "gallagher.house.gov press releases index and electjamesgallagher.com (home, endorsements, news pages)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
