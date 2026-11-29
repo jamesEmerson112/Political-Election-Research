@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "scott-peters",
+  "name": "Scott Peters",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H2CA52089",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "official_site": "https://scottpeters.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
