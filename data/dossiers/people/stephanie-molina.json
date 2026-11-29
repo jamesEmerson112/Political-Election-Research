@@ -1,6 +1,131 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:stephanie-molina",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "reduce-administrative-layers-before-raising-tuition",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "In The Nevada Independent's 2026 candidate survey, Molina said NSHE should reduce unnecessary executive and administrative layers and give institutions more flexibility to compete on price before raising tuition.",
+        "title": "Reduce executive and administrative layers before raising tuition",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "Before raising tuition, NSHE should reduce unnecessary executive and administrative layers and give institutions more flexibility to compete on price.",
+            "locator": "\"On tuition increase.\" Molina response"
+          }
+        ]
+      },
+      {
+        "id": "keep-and-strengthen-the-diversity-committee",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina told The Nevada Independent she would strengthen the committee rather than eliminate it, rename it if its name has become a distraction while preserving its work, and push for ex officio participation from every NSHE institution.",
+        "title": "Keep and strengthen the Inclusion, Diversity, Equity and Access committee",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "I would strengthen the committee, not eliminate it. If its name has become a distraction, rename it while preserving the work: access, legal compliance, fairness, measurable outcomes. I would also push for stronger ex officio participation from every NSHE institution so the committee is practical, accountable, and systemwide.",
+            "locator": "\"On diversity committee.\" Molina response"
+          }
+        ]
+      },
+      {
+        "id": "support-worker-organizing-and-collective-bargaining",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina told The Nevada Independent that as regent she would listen to workers, respect their right to organize and work alongside them as they pursue collective bargaining.",
+        "title": "Support NSHE workers' organizing and collective bargaining efforts",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "As a regent, I would listen to workers, respect their right to organize, and work alongside them as they build campus support and pursue collective bargaining",
+            "locator": "\"On collective bargaining.\" Molina response"
+          }
+        ]
+      },
+      {
+        "id": "evaluate-alternatives-before-leaving-the-state-health-plan",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina told The Nevada Independent she would not commit to leaving the Public Employees' Benefits Program without evaluating the alternatives.",
+        "title": "Evaluate alternatives before any move away from the state employee health plan",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "I would not commit to leaving PEBP without evaluating the alternatives.",
+            "locator": "\"On healthcare benefits.\" Molina response"
+          }
+        ]
+      },
+      {
+        "id": "hold-regular-town-halls",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina's campaign site says she plans to listen directly to communities through regular town halls.",
+        "title": "Hold regular town halls with communities",
+        "citations": [
+          {
+            "source": "src:molinafornevada-com-1da1152c76",
+            "quote": "Stephanie is running with a clear vision for a higher education system that works for more people by listening directly to communities through regular town halls",
+            "locator": "Home page, \"The candidate with a plan to improve education and opportunity.\""
+          }
+        ]
+      },
+      {
+        "id": "pursue-competitive-education-and-workforce-funding",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina's campaign site says she would pursue competitive education and workforce funding.",
+        "title": "Pursue competitive education and workforce funding",
+        "citations": [
+          {
+            "source": "src:molinafornevada-com-1da1152c76",
+            "quote": "pursuing competitive education and workforce funding",
+            "locator": "Home page, \"The candidate with a plan to improve education and opportunity.\""
+          }
+        ]
+      },
+      {
+        "id": "expand-short-term-learning-opportunities",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Molina's campaign site says she would expand short-term learning opportunities that help more Nevadans move forward.",
+        "title": "Expand short-term learning opportunities",
+        "citations": [
+          {
+            "source": "src:molinafornevada-com-1da1152c76",
+            "quote": "expanding short-term learning opportunities that help more Nevadans move forward",
+            "locator": "Home page, \"The candidate with a plan to improve education and opportunity.\""
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, proposals, would, plan",
+        "where": "Campaign site https://www.molinafornevada.com/ (home, /about, /about/platform): the platform page's five sections (Board of Regents & System Administration; Faculty, Staff, & Students; Community & District 5; Campaign Finance Transparency; Unused Funds) did not render as text, so only the home page's plan sentence is recorded"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina proposals as regent",
+        "where": "The Nevada Independent, 2026-09-22, 'Here's where Board of Regents candidates stand on issues facing Nevada's higher education' (survey answers)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina plans, would, proposals",
+        "where": "Nevada Current, 2026-04-10 District 5 primary preview and 2026-09-25 District 5 race article"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina questionnaire answers",
+        "where": "Nevada Faculty Alliance 2026 Board of Regents Elections page (lists District 5 questionnaires; the responses themselves were not reachable as text)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
