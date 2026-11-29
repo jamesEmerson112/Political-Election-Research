@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:brandon-davis",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Brandon Davis\"",
+        "where": "thenevadaindependent.com site search: one report, \"Website linking Assembly candidate to Taliban supporters called Islamophobic\" (Oct. 16, 2024), on a 2024 campaign website about his opponent; not recorded because a second independent publisher could not be opened"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "sign depicting Nevada assembly candidate in hijab",
+        "where": "8newsnow.com (KLAS-TV), Oct. 18, 2024 report named in Wikipedia's Hanadi Nadeem article (a lead): HTTP 403, blocked from the research environment"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brandon Davis\"; Islamophobic",
+        "where": "nevadacurrent.com site search (no report on the website or signs)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "nadeem, islam, taliban, hijab, brandon-davis in article URLs",
+        "where": "lasvegassun.com article sitemaps for September, October and November 2024 (no matching article)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brandon Davis\"",
+        "where": "lasvegassun.com search (HTTP 410) and reviewjournal.com (403): not searchable from the research environment"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "court, ethics or agency findings",
+        "where": "no official record found; nvsos.gov (blocked) not searched"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
