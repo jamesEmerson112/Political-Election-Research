@@ -1,6 +1,109 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:robert-garcia",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "piers-reinvestment-act",
+        "as_of": "2026-04-27",
+        "issue": "transportation",
+        "summary": "Introduced the Piers Reinvestment Act (H.R. 8508), which his office says would make piers eligible for Department of Transportation grant funding and increase total funding for the PROTECT resilience program.",
+        "title": "Federal grant eligibility for municipal piers (Piers Reinvestment Act)",
+        "citations": [
+          {
+            "source": "src:robertgarcia-house-gov-cf081b0ea4",
+            "quote": "Today, Congressman Robert Garcia (CA-42) announced the introduction of the Piers Reinvestment Act to help coastal communities repair and upgrade aging piers by expanding access to federal infrastructure funding.",
+            "locator": "press release, first paragraph"
+          },
+          {
+            "source": "src:robertgarcia-house-gov-cf081b0ea4",
+            "quote": "The Piers Reinvestment Act would make piers eligible for federal grant funding through the Department of Transportation to help support local governments and coastal economies. It would also increase total funding for the Promoting Resilient Operations for Transformative, Efficient, and Cost-saving Transportation (PROTECT) Program to support investments to make community infrastructure resilient to climate change, extreme weather, and sea level rise.",
+            "locator": "press release, fourth paragraph"
+          },
+          {
+            "source": "src:govinfo-gov-e46061e60a",
+            "quote": "<sponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+            "locator": "sponsors"
+          }
+        ]
+      },
+      {
+        "id": "end-federal-parking-minimums-people-over-parking-act",
+        "as_of": "2025-04-08",
+        "issue": "housing",
+        "summary": "Reintroduced the People Over Parking Act (H.R. 2710), which his office says would eliminate mandatory parking minimums in local zoning laws to promote new residential and commercial construction.",
+        "title": "Eliminate mandatory parking minimums (People Over Parking Act)",
+        "citations": [
+          {
+            "source": "src:robertgarcia-house-gov-b775a48863",
+            "quote": "Today, Congressman Robert Garcia (CA-42) reintroduced the People Over Parking Act",
+            "locator": "press release, first paragraph"
+          },
+          {
+            "source": "src:robertgarcia-house-gov-b775a48863",
+            "quote": "This legislation would eliminate mandatory parking minimums in local zoning laws and promote the construction of new and affordable residential, retail, industrial, and commercial developments.",
+            "locator": "press release, first paragraph"
+          },
+          {
+            "source": "src:govinfo-gov-96936a778c",
+            "quote": "<sponsors> <item> <bioguideId>G000598</bioguideId> <fullName>Rep. Garcia, Robert [D-CA-42]</fullName>",
+            "locator": "sponsors"
+          }
+        ]
+      },
+      {
+        "id": "background-checks-and-licensing-for-ammunition-sales-ammo-act",
+        "as_of": "2025-06-27",
+        "issue": "public-safety",
+        "summary": "Reintroduced the AMMO Act with Sen. Elizabeth Warren; his office describes it as restricting bulk ammunition sales by requiring sellers to run background checks on buyers and to hold the same federal license as gun dealers.",
+        "title": "Background checks and federal licensing for ammunition sellers (AMMO Act)",
+        "citations": [
+          {
+            "source": "src:robertgarcia-house-gov-b0d1ae3e4f",
+            "quote": "Washington, D.C. – Today, Congressman Robert Garcia (CA-42) and Senator Elizabeth Warren (D-MA) reintroduced the “Ammunition Modernization and Monitoring Oversight (AMMO) Act.”",
+            "locator": "issue page, release dated June 27, 2025"
+          },
+          {
+            "source": "src:robertgarcia-house-gov-b0d1ae3e4f",
+            "quote": "The bill would restrict bulk sales of ammunition by requiring businesses to conduct background checks on buyers and would require businesses who sell ammunition to obtain the same federal license as gun dealers.",
+            "locator": "issue page, release dated June 27, 2025"
+          }
+        ]
+      },
+      {
+        "id": "universal-background-checks-assault-weapons-ban-and-age-21-minimum",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "His official issue page says he believes Congress should pass legislation mandating universal background checks for all firearm purchases, banning assault-style weapons, prohibiting gun ownership under age 21 and establishing a federal licensing system.",
+        "title": "Universal background checks, assault-style weapons ban, minimum age of 21 and federal licensing for guns",
+        "citations": [
+          {
+            "source": "src:robertgarcia-house-gov-b0d1ae3e4f",
+            "quote": "He believes Congress needs to come together and pass legislation that mandates universal background checks for all firearm purchases, bans assault-style weapons, prohibits gun ownership by those under the age of 21 and establishes a strong federal licensing system.",
+            "locator": "issue statement"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "campaign issues and platform",
+        "where": "robertgarcia.com (campaign site; /, /issues, /about, /endorsements and its WordPress API all refused: Cloudflare bot check or HTTP 401)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals and introduced bills",
+        "where": "robertgarcia.house.gov press releases (first page, Oct 28, 2026 back to Apr 27, 2026) and issue pages on housing and gun violence"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "CA-42 candidate statements or questionnaires",
+        "where": "calmatters.org/california-voter-guide-2026/us-house and laist.com 2026 primary House voter guide (neither shows CA-42 candidate answers)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
