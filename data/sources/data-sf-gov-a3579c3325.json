@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-a3579c3325",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1496601",
+    "filing_id": "217918507",
+    "form": "460",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-10-18"
+    },
+    "system": "other"
+  },
+  "published": "2026-11-18",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, San Franciscans for Strong Public Education supporting LaCroix, Lee, and McFadden for San Francisco Community College Board 2026 and Tello, Hazelton and Cheung for San Francisco Board of Education 2, 2026-10-18 to 2026-10-28 (FiledAmendment, filing 217918507)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217918507&$limit=1000",
+  "notes": "Itemized transactions of this filing as published by the San Francisco Ethics Commission on DataSF; filer_nid 217420279."
+}

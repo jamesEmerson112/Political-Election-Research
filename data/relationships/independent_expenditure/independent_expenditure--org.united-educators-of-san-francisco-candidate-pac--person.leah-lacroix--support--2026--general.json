@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.united-educators-of-san-francisco-candidate-pac--person.leah-lacroix--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 66781,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "side": "support",
+  "spender": "org:united-educators-of-san-francisco-candidate-pac",
+  "target": "person:leah-lacroix",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction daNv14CH24jA (2026-09-24, $97.78, Campaign Stickers)"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction R29a22U5ALFZ (2026-09-25, $108.64, Campaign Stickers)"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction bgSYHcb4Gu5q (2026-09-25, $81.31, Election Posters)"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction OwdtRqBKd7ik (2026-10-05, $107.43, Palm Cards, Posters)"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction 9CrMeUlM1wki (2026-10-08, $92.34, Campaign Stickers)"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "locator": "Form 460 Schedule D, transaction LGxm6Jzuqy6y (2026-10-16, $180.31, Foam Core Signs)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Sum of the 6 independent expenditures (transaction code IND) that the spender itemized on Schedule D of its Form 460 filing(s) 217856448 for the period 2026-09-20 to 2026-10-17, in rows naming this candidate (\"LaCroix\") for Community College Board (office_code CCB), as published on DataSF (Campaign Finance - Transactions, pitq-e56w). The spender's $500 direct contribution to the candidate's committee on the same schedule (transaction code MON) is a contribution, not an independent expenditure, and is left out. Its Form 460 for 2026-10-18 to 2026-10-28 (filing 217861928) has no row naming this candidate, and DataSF shows no Form 496 from this spender naming the candidate (each expenditure is under $1,000)."
+}
