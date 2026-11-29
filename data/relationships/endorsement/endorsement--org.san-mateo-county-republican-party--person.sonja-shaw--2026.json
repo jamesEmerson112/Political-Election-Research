@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-mateo-county-republican-party--person.sonja-shaw--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sonja-shaw",
+  "endorser": "org:san-mateo-county-republican-party",
+  "citations": [
+    {
+      "source": "src:smgop-org-659ab26a0b",
+      "quote": "Sonia Shaw\n\nSuperintendent of Public Instruction",
+      "locator": "SMGOP Voter Guide, General Election - November 3, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The guide spells the name \"Sonia Shaw\"; it lists her for Superintendent of Public Instruction, the office Sonja Shaw is on the ballot for."
+}
