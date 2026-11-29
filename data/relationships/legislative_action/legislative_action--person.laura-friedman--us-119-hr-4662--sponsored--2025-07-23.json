@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.laura-friedman--us-119-hr-4662--sponsored--2025-07-23",
+  "type": "legislative_action",
+  "person": "person:laura-friedman",
+  "action": "sponsored",
+  "bill": "us-119-hr-4662",
+  "cycle": 2026,
+  "date": "2025-07-23",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-25560b3196",
+      "quote": "<sponsors> <item> <bioguideId>F000483</bioguideId> <fullName>Rep. Friedman, Laura [D-CA-30]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-25560b3196",
+      "quote": "<actionDate>2025-07-23</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:friedman-house-gov-535f6a12cf",
+      "quote": "Today, June 29, 2026, the U.S. House of Representatives passed Congresswoman Laura Friedman’s (CA-30) legislation to designate the United States Postal Service facility on San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office.\"",
+      "locator": "paragraph 1"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
