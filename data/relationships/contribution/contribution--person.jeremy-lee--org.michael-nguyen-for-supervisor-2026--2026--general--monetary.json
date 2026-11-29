@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.jeremy-lee--org.michael-nguyen-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:jeremy-lee",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 20000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:michael-nguyen-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-a88294c334",
+      "locator": "Form 460 Schedule A, transaction INC2102 (2025-12-14, $100.00)"
+    },
+    {
+      "source": "src:data-sf-gov-4f93908f51",
+      "locator": "Form 460 Schedule A, transaction INC1833 (2026-07-01, $100.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"Jeremy Lee\", occupation \"Asset Manager\", employer \"Chinatown Community Development Center\"."
+}

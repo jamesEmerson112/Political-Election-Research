@@ -20,6 +20,29 @@
       "name": "Emanuel \"Manny\" Yekutiel"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/sf-supervisor-district-8|contributions|person:michael-t-nguyen",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1484606, form_type A and C, end_date <= 2026-10-28",
+          "where": "San Francisco Ethics Commission Form 460 itemized transactions on DataSF (data.sf.gov/resource/pitq-e56w), committee FPPC 1484606 (Michael Nguyen for Supervisor 2026), Schedules A and C of every filing for periods ending on or before 2026-10-28 (latest versions as published: 217858447, 217858477, 217858487, 217858492, 217858586): 530 Schedule A rows; 4 recordable donors (2 committees: American Federation of Teachers 2121 COPE Candidates and United Educators of San Francisco-Candidate PAC; the candidate; Jeremy Lee, Asset Manager, Chinatown Community Development Center). A donor named Virginia Cheung (Not Employed) was not matched to the Board of Education candidate of that name because the row's occupation differs. Individual contributors below the $10,000 privacy threshold in data/config.json are not recorded; individual donors were screened only against candidates and public figures already in the dataset, matched by name plus the occupation or employer on the row, or by name on the candidate's own committee."
+        },
+        {
+          "date": "2026-11-29",
+          "query": "fppc_id=1484606, all form types grouped by filing",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w): no Schedule C rows; no loans (Schedule B1) itemized; no Form 497 rows for this committee"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not searched: both hosts refuse automated requests (HTTP 403)",
+          "where": "sfelections.org and public.netfile.com"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:san-francisco-supervisor",
   "questions": [
