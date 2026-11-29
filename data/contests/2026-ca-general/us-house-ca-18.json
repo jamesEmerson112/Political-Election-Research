@@ -46,5 +46,39 @@
   "district": 18,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:zoe-lofgren",
+        "votes": 146338
+      },
+      {
+        "person": "person:shane-lewis",
+        "votes": 53841
+      }
+    ],
+    "winners": [
+      "person:zoe-lofgren"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-8dd7255615",
+        "quote": "\"Reporting\": \"100% (376 of 376) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-8dd7255615",
+        "quote": "\"Name\": \"Zoe Lofgren\", \"Party\": \"Dem\", \"Votes\": \"146,338\", \"Percent\": \"73.1\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-8dd7255615",
+        "quote": "\"Name\": \"Shane Lewis\", \"Party\": \"Rep\", \"Votes\": \"53,841\", \"Percent\": \"26.9\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
