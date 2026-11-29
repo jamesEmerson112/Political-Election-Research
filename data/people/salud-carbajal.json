@@ -18,6 +18,55 @@
           "locator": "Biography, \"Meet Salud\", first paragraph"
         }
       ]
+    },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2016-11-08",
+          "jurisdiction": "California's 24th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2017",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the\n115th Congress on November 8, 2016; reelected to each succeeding Congress.",
+              "locator": "PDF pages 40-41 (directory pages 29-30), California, Twenty-fourth District, Salud O. Carbajal biography"
+            },
+            {
+              "source": "src:clerk-house-gov-cd12bc2560",
+              "quote": "California (CA) – 24th, Democrat",
+              "locator": "Member profile header for Salud O. Carbajal"
+            },
+            {
+              "source": "src:keyt-com-e0a6b6964e",
+              "quote": "Carbajal has been in the seat since 2017 and formerly served on the Santa Barbara County Board of Supervisors.",
+              "locator": "second paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, Santa Barbara County Board of Supervisors (First District)",
+          "current": false,
+          "end": "2016",
+          "jurisdiction": "Santa Barbara County",
+          "start": "2004",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "ty Board of Supervisors (first district supervisor, 2004–16)",
+              "locator": "PDF page 41 (directory page 30), first line, continuing \"Santa Barbara Coun-\" from the end of PDF page 40, Salud O. Carbajal biography"
+            },
+            {
+              "source": "src:carbajal-house-gov-f43e44fb40",
+              "quote": "Prior to his election to Congress, he served on the Santa Barbara County Board of Supervisors for 12 years",
+              "locator": "Biography, \"Meet Salud\""
+            }
+          ]
+        }
+      ]
     }
   },
   "ids": [],
