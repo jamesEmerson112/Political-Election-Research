@@ -3,6 +3,35 @@
   "id": "peter-sundin-soule",
   "name": "Peter Sundin Soulé",
   "aliases": [],
+  "candidate_profile": {
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "University of California, Santa Barbara",
+          "citations": [
+            {
+              "source": "src:souleforcongress-com-8c66763e3b",
+              "quote": "B.A. from UCSB",
+              "locator": "About page, Education"
+            }
+          ]
+        },
+        {
+          "degree": "M.B.A., Finance",
+          "institution": "Golden Gate University",
+          "citations": [
+            {
+              "source": "src:souleforcongress-com-8c66763e3b",
+              "quote": "M.B.A. in Finance from Golden Gate University",
+              "locator": "About page, Education"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA16176",
@@ -13,5 +42,5 @@
     "campaign_site": "https://www.souleforcongress.com/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
