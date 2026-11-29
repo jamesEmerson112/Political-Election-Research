@@ -88,6 +88,58 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "office": "Member, Nevada Assembly (District 37)",
+          "current": false,
+          "end": "2020-11",
+          "jurisdiction": "Nevada",
+          "start": "2018-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-5f25eddfe6",
+              "quote": "Years in Assembly: November 2018 to November 2020; November 2022 to Current",
+              "locator": "PDF page 44, Legislative Biography—2025 Session, Shea M. Backus"
+            },
+            {
+              "source": "src:leg-state-nv-us-5f25eddfe6",
+              "quote": "Democrat Assembly District 37 Clark County (part) Attorney",
+              "locator": "PDF page 44, Legislative Biography—2025 Session, Shea M. Backus"
+            },
+            {
+              "source": "src:thenevadaindependent-com-fe8491ae3f",
+              "quote": "first won the district that covers Summerlin in the northwest Las Vegas Valley in 2018 by a mere 135 votes, then lost it in 2020 to Republican Andy Matthews by 657 votes.",
+              "locator": "article body, 3rd paragraph"
+            }
+          ]
+        },
+        {
+          "office": "Member, Nevada Assembly (District 37)",
+          "current": true,
+          "jurisdiction": "Nevada",
+          "start": "2022-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-5f25eddfe6",
+              "quote": "Years in Assembly: November 2018 to November 2020; November 2022 to Current",
+              "locator": "PDF page 44, Legislative Biography—2025 Session, Shea M. Backus"
+            },
+            {
+              "source": "src:leg-state-nv-us-7bae331e8f",
+              "quote": "Backus, Shea M. Democratic No. 37 Clark (Part) Currently Serving",
+              "locator": "83rd (2025) Session Assembly roster"
+            },
+            {
+              "source": "src:thenevadaindependent-com-fe8491ae3f",
+              "quote": "She won it back in 2022 by 806 votes, and again in 2024 by 1,064 votes.",
+              "locator": "article body, 3rd paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
@@ -129,5 +181,5 @@
     "official_site": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/37"
   },
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
