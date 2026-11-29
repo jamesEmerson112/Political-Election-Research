@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:shannon-nordstrom",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Shannon Nordstrom complaint OR lawsuit OR ethics OR criticized OR discipline",
+        "where": "web search limited to nevadacurrent.com, thenevadaindependent.com, lasvegassun.com, knpr.org, news3lv.com, fox5vegas.com, 8newsnow.com and ktnv.com: campaign and results coverage only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Luke McCarthy\" OR \"Shannon Nordstrom\" Las Vegas",
+        "where": "web search limited to lasvegassun.com and knpr.org: campaign coverage and old business listings only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "candidate coverage read in full",
+        "where": "Nevada Current 2026-04-15 and 2026-09-29; The Nevada Independent 2026-09-29 and 2026 general voter guide (Clark County); Las Vegas Review-Journal 2025-03-08 and 2026 endorsements list (cached copies)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "official records",
+        "where": "City of Las Vegas Ward 2 and Municipal Court pages (lasvegasnevada.gov): no findings; Nevada Secretary of State (nvsos.gov) and Nevada courts (nvcourts.gov) were blocked from this session"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov, nvcourts.gov (403), www.reviewjournal.com (403) and web.archive.org were not reachable"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
