@@ -1,6 +1,184 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:theo-ellington",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "questions-about-his-2024-lobbying-for-realpage",
+        "date": "2026-09-01",
+        "response": {
+          "summary": "Gazetteer SF reported that Ellington said he had only facilitated meetings between RealPage and San Francisco officials as policy director for the law firm Brownstein, and pointed to the public record of his meetings. Mission Local reported that he said he did not necessarily agree with some of his lobbyist clients, applauded the city's ban, and said all his meetings are publicly disclosed.",
+          "citations": [
+            {
+              "source": "src:sf-gazetteer-co-71e6f61cfd",
+              "quote": "Ellington downplayed the situation, saying that he merely “facilitated meetings” between RealPage and San Francisco officials as policy director for law firm Brownstein."
+            },
+            {
+              "source": "src:sf-gazetteer-co-71e6f61cfd",
+              "quote": "“You can see who I met with, what I met with them about, how long I met with them, and what date I met with them,” Ellington said with a smile."
+            },
+            {
+              "source": "src:missionlocal-org-f43ff4a459",
+              "quote": "Ellington admitted to not necessarily agreeing with some of his lobbyist clients, like  Realpage ."
+            },
+            {
+              "source": "src:missionlocal-org-f43ff4a459",
+              "quote": "Ellington said he applauded that move, even though he was the one to set up meetings with city officials. But the good news, Ellington said, is that all his meetings are publicly disclosed, so everyone can see who he’s met with and what was discussed."
+            }
+          ]
+        },
+        "summary": "Gazetteer SF and Mission Local reported that at a District 10 debate on Tuesday night, Sept. 1, 2026, J.R. Eppler asked Ellington why he had agreed to represent the property management software company RealPage. Gazetteer SF reported that the lobbying took place in 2024, while the company was being investigated by the federal government for allowing corporate landlords to collude and inflate rents; Mission Local reported that the company, which critics argued allowed landlords to collude and drive up rents, was banned by the city.",
+        "title": "Questions about his 2024 lobbying work for RealPage",
+        "citations": [
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "Dion-Jay Brookter, Theo Ellington, and J.R. Eppler (left to right) on Sept. 1, 2026."
+          },
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "Three of the 10 (!) candidates vying to be supervisor for District 10 met at the Potrero Hill Neighborhood House on Tuesday night for a debate hosted by the Potrero Hill Democratic Club with the Potrero Boosters Neighborhood Association, and moderated by Mission Local’s Joe Eskenazi."
+          },
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "Eppler went after Ellington’s history lobbying City Hall on behalf of the property management software company RealPage in 2024 at a time when the company was being investigated by the federal government for allowing corporate landlords to collude and inflate rent prices."
+          },
+          {
+            "source": "src:missionlocal-org-f43ff4a459",
+            "quote": "Eppler first asked about Ellington’s work as a lobbyist: “Given what we knew then about how [Realpage] could hurt people who are just trying to meet their basic needs, why did you agree to represent them?”"
+          },
+          {
+            "source": "src:missionlocal-org-f43ff4a459",
+            "quote": "The company, which critics argued allowed landlords to collude and drive up rents, was banned by the city."
+          }
+        ]
+      },
+      {
+        "id": "debate-dispute-over-his-shipyard-lawsuit",
+        "date": "2026-09-01",
+        "response": {
+          "summary": "Gazetteer SF reported that Ellington described the suit as an example of holding developers and big corporations accountable and answered that the remark showed what you get when you haven't spent enough time in the neighborhood; Mission Local reported that Ellington said it was Brookter who was too close to Lennar.",
+          "citations": [
+            {
+              "source": "src:sf-gazetteer-co-71e6f61cfd",
+              "quote": "“That is the type of supervisor you have in me. Someone who is going to hold developers accountable, someone who is going to hold big corporations accountable,” he said."
+            },
+            {
+              "source": "src:sf-gazetteer-co-71e6f61cfd",
+              "quote": "“This is a pure example of what you get when you haven’t spent enough time in this neighborhood,” he said."
+            },
+            {
+              "source": "src:missionlocal-org-f43ff4a459",
+              "quote": "Not so, perceived frontrunner Ellington said: It was Brookter who was too close to Lennar, the developer tied to the troubled megaproject."
+            }
+          ]
+        },
+        "summary": "Mission Local reported that Lennar was sued in 2018 by Ellington and other homeowners for allegedly failing to disclose the potential risks of the land's contaminated soil, and Gazetteer SF reported that he organized homeowners and residents to sue Tetra Tech and Lennar. Both outlets reported that at the Sept. 1, 2026 debate DJ Brookter suggested the lawsuit was for Ellington's own financial gain.",
+        "title": "Debate dispute over his lawsuit over the Hunters Point Shipyard",
+        "citations": [
+          {
+            "source": "src:missionlocal-org-407e3a52b1",
+            "quote": "Lennar, the developer behind new homes near the shipyard, was sued in 2018 by Ellington and other homeowners for allegedly failing to disclose the potential risks of the land’s contaminated soil."
+          },
+          {
+            "source": "src:missionlocal-org-407e3a52b1",
+            "quote": "Brookter, for his part, suggested that Ellington’s lawsuit was for his own financial gain."
+          },
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "Dion-Jay Brookter, Theo Ellington, and J.R. Eppler (left to right) on Sept. 1, 2026."
+          },
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "Ellington touted his experience organizing a group of homeowners and residents to sue Tetra Tech and multinational housing developer Lennar, which acquired a parcel on the shipyard site to build apartments."
+          },
+          {
+            "source": "src:sf-gazetteer-co-71e6f61cfd",
+            "quote": "“We actually just heard someone share they went after and sued Tetra Tech and some of the big developers, but what we should make sure [to] note is that it was for that own individual’s gain and profits,” Brookter said, not deigning to even name Ellington, who was a plaintiff in the lawsuit."
+          }
+        ]
+      },
+      {
+        "id": "criticism-of-chris-larsen-contribution-to-a-committee-supporting-him",
+        "date": "2026-09-05",
+        "response": {
+          "summary": "Mission Local reported that Ellington said the contribution went to a third party he does not control, that the fallout had made it \"more trouble than it's worth,\" and that his policy decisions would not be influenced by it; the Chronicle editorial board wrote that he emphasized the money did not go to him personally.",
+          "citations": [
+            {
+              "source": "src:missionlocal-org-c5a8dde08b",
+              "quote": "Ellington said the fallout from the $540,000 contribution, to a third party he does not control, has made the contribution “more trouble than it’s worth.”"
+            },
+            {
+              "source": "src:missionlocal-org-c5a8dde08b",
+              "quote": "“We all agree that District 10 can’t be bought,” said Ellington, who argued that his policy decisions would not be influenced by the contribution."
+            },
+            {
+              "source": "src:sfchronicle-com-951d96853c",
+              "quote": "Ellington emphasized to the board that the money did not go to him personally."
+            }
+          ]
+        },
+        "summary": "Mission Local reported that on Sept. 5 cryptocurrency billionaire Chris Larsen gave to a political action committee backing Ellington and that opponents DJ Brookter and J.R. Eppler adopted the social media slogan \"District 10 can't be bought.\" The San Francisco Chronicle editorial board wrote that Ellington faced criticism over the contribution to an independent political committee supporting his campaign.",
+        "title": "Criticism of a Chris Larsen contribution to an independent committee supporting him",
+        "citations": [
+          {
+            "source": "src:missionlocal-org-c5a8dde08b",
+            "quote": "That changed on Sept. 5 when cryptocurrency billionaire Chris Larsen  donated $500,000  to a political action committee backing frontrunner Theo Ellington."
+          },
+          {
+            "source": "src:missionlocal-org-c5a8dde08b",
+            "quote": "Brookter and Eppler have adopted “District 10 can’t be bought” as a social media slogan."
+          },
+          {
+            "source": "src:sfchronicle-com-951d96853c",
+            "quote": "He has also faced criticism over a $500,000 contribution from crypto billionaire Chris Larsen to an independent political committee supporting his campaign."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Theo Ellington\" controversy OR lawsuit OR ethics OR criticism",
+        "where": "Web search (general)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ellington",
+        "where": "Mission Local article search (missionlocal.org/wp-json/wp/v2/posts?search=...), all years, up to 100 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ellington",
+        "where": "San Francisco Ethics Commission site search (sfethics.org/?s=...)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Theo Ellington",
+        "where": "GrowSF November 2026 District 10 Supervisor voter guide (growsf.org)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Theo Ellington",
+        "where": "Gazetteer SF, 'D10 supervisor debate gets personal' (Sept. 2, 2026); Mission Local District 10 forum report (Sept. 2, 2026), criticism Q&A (Sept. 24, 2026) and race report (Oct. 27, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Theo Ellington",
+        "where": "San Francisco Chronicle editorial board District 10 endorsement (Oct. 22, 2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ellington",
+        "where": "SF Ethics Commission search returned one result, the Final Audit Report for Theo Ellington for Supervisor 2018 (FPPC #1398949); an earlier pass found its PDF is a scanned image with no readable text here; no enforcement action found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Theo Ellington Instagram, campaign statements",
+        "where": "Responses taken as reported in the same outlets; the campaign website is blocked here (403)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-09",
     "items": [
