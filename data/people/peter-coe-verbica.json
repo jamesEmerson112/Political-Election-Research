@@ -3,6 +3,23 @@
   "id": "peter-coe-verbica",
   "name": "Peter Coe Verbica",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Peter Coe Verbica Republican",
+          "locator": "PDF page 8 (list page 7 of 41), United States Representative District 19 (party preference column)"
+        },
+        {
+          "source": "src:fec-gov-4f3f9c3d24",
+          "quote": "CANDIDATE FOR HOUSE CALIFORNIA - 19 ID: H6CA19154 REPUBLICAN PARTY",
+          "locator": "Candidate profile header"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA19154",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
