@@ -12,6 +12,39 @@
       "name": "Patrick L. Villa"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/board-of-regents-2|legislation|person:jennifer-mcgrath",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "McGrath",
+          "where": "Nevada Legislature current member lists (www.leg.state.nv.us/App/Legislator/A/Assembly/Current and /Senate/Current): not a member; the 'Former' member lists returned HTTP 500"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "offices held",
+          "where": "NSHE regent biography (nshe.nevada.edu/regents/regents/jennifer-j-mcgrath): only office is Regent, District 2, appointed (current term March 1, 2025 - January 4, 2027); no legislative office"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "McGrath appointment",
+          "where": "Governor's press release of 2025-02-28 (gov.nv.gov): appointed to the NSHE Board of Regents; no legislative office"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "McGrath bills legislation",
+          "where": "Nevada Current (2026-04-16, 2026-09-22), The Nevada Independent (2026-09-22 Board of Regents issues article), Las Vegas Review-Journal 2026 voter guide: no bills authored or voted on"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Board of Regents votes",
+          "where": "NSHE Board of Regents special meeting minutes, 2026-01-23: the board votes on Handbook and fee items, which are not bills or local legislative files; her recorded vote on the tuition and fee increase is in the track_record section"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
