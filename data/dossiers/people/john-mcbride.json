@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:john-mcbride",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "priorities-to-eliminate-government-waste",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Asked by iVoterGuide's 2026 primary questionnaire for his top priorities to eliminate government waste, he listed: stop funding NGOs, eliminate no-bid contracts for government jobs and procurement, and spend minimal dollars overseas where there is no accountability for how the money is spent.",
+        "title": "Stop funding NGOs; eliminate no-bid contracts; minimal spending overseas",
+        "citations": [
+          {
+            "source": "src:ivoterguide-com-ea8171f855",
+            "quote": "List your top 3-5 priorities to eliminate government waste.\n1. Stop Funding NGO's 2. Eliminate \"No Bid\" contracts for government jobs and procurement. 3. Spend minimal dollars overseas where we have zero accountability as to how the money is spent.",
+            "locator": "Questionnaire, Economy"
+          }
+        ]
+      },
+      {
+        "id": "moratorium-on-nearly-all-immigration",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "In iVoterGuide's 2026 primary questionnaire he wrote that there should be a moratorium on nearly all immigration until the millions of people he says entered illegally during the Biden Administration are dealt with, and that the U.S. should then admit the best and brightest who will assimilate.",
+        "title": "Moratorium on nearly all immigration",
+        "citations": [
+          {
+            "source": "src:ivoterguide-com-ea8171f855",
+            "quote": "I think there should be a moratorium on nearly all immigration until we can successfully deal with the millions of illegal immigrants who entered this country during the Biden Administration. Then we should allow the best and brightest who will assimilate into this country.",
+            "locator": "Questionnaire, Immigration"
+          }
+        ]
+      },
+      {
+        "id": "blue-card-for-long-term-residents-without-legal-status",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "Stocktonia reported that he believes law-abiding people in the country illegally who have strong community roots should have a path to stay, short of citizenship, and that he proposes a \"blue card\" covering non-citizens who do not have a green card.",
+        "title": "\"Blue card\" for non-citizens without a green card",
+        "citations": [
+          {
+            "source": "src:localnewsmatters-org-355f96d2d7",
+            "quote": "But he believes there should be a path for law-abiding people in the country illegally who have established strong community roots to stay in the U.S., short of becoming citizens. He proposes the creation of a “blue card” that would cover non-citizens who don’t have a green card.",
+            "locator": "Section \"McBride’s second run\""
+          }
+        ]
+      },
+      {
+        "id": "photo-id-and-one-day-elections",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "In iVoterGuide's 2026 primary questionnaire he wrote that only citizens should vote, photo ID should be required, and elections should be held on one day only.",
+        "title": "Citizen-only voting, photo ID and one-day elections",
+        "citations": [
+          {
+            "source": "src:ivoterguide-com-ea8171f855",
+            "quote": "Only citizens should be allowed to vote in our elections, photo ID should be required and one day elections only.",
+            "locator": "Questionnaire, Elections and Voting"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues or platform page: the site shows only an inactive hosting placeholder",
+        "where": "Campaign website johnmcbrideforcongress.com (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issue stances list topic headings only (e.g. Criminal Justice / Public Safety); no specific proposals in the page text",
+        "where": "BallotReady candidate profile (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "general summary only (cut government spending, natural healing, small farms); no specific proposal",
+        "where": "FOX40 candidate preview via AOL, 2026-05-30 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked from the research environment (HTTP 403); not retried",
+        "where": "Ballotpedia Candidate Connection survey (ballotpedia.org)"
+      }
+    ]
+  }
+}
