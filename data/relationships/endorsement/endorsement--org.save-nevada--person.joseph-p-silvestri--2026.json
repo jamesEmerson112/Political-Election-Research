@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.save-nevada--person.joseph-p-silvestri--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:joseph-p-silvestri",
+  "endorser": "org:save-nevada",
+  "citations": [
+    {
+      "source": "src:ivoterguide-com-d7f6a2f9ad",
+      "quote": "OTHER (1)\n\nSave Nevada",
+      "locator": "ENDORSEMENTS section"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Listed in the endorsements section of the candidate's iVoterGuide profile; no announcement by the endorser and no endorsements page on the campaign site were found (searched 2026-11-28)."
+}
