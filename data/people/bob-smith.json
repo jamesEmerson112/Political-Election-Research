@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "bob-smith",
+  "name": "Bob Smith",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA24345",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://bobsmithforcongress.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
