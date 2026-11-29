@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.cair-action--person.angelica-maria-duenas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:angelica-maria-duenas",
+  "endorser": "org:cair-action",
+  "citations": [
+    {
+      "source": "src:angelica4congress-com-11afa94795",
+      "quote": "CAIR Action",
+      "locator": "2026 Endorsements list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
