@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.yassamin-ansari--person.richard-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:richard-pan",
+  "endorser": "person:yassamin-ansari",
+  "citations": [
+    {
+      "source": "src:drpanforcongress-com-333191819f",
+      "quote": "Rep. Yassamin Ansari (AZ-03)",
+      "locator": "Endorsements page, Elected Officials, Federal"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

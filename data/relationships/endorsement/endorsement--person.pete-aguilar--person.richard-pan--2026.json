@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.pete-aguilar--person.richard-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:richard-pan",
+  "endorser": "person:pete-aguilar",
+  "citations": [
+    {
+      "source": "src:drpanforcongress-com-333191819f",
+      "quote": "Chair Pete Aguilar (CA-33) House Democratic Caucus Chair",
+      "locator": "Endorsements page, Elected Officials, Federal"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

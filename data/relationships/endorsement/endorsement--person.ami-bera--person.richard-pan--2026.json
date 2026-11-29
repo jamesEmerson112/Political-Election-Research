@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ami-bera--person.richard-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:richard-pan",
+  "endorser": "person:ami-bera",
+  "citations": [
+    {
+      "source": "src:drpanforcongress-com-333191819f",
+      "quote": "Rep. Ami Bera (CA-06)",
+      "locator": "Endorsements page, Elected Officials, Federal"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
