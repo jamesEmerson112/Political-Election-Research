@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.emily-randall--person.marni-von-wilpert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marni-von-wilpert",
+  "endorser": "person:emily-randall",
+  "citations": [
+    {
+      "source": "src:marnivonwilpert-com-54566d55d0",
+      "quote": "Emily Randall\nU.S. REPRESENTATIVE (WA-06)",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

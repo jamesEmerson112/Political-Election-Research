@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.bobby-scott--person.marni-von-wilpert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:marni-von-wilpert",
+  "endorser": "person:bobby-scott",
+  "citations": [
+    {
+      "source": "src:marnivonwilpert-com-54566d55d0",
+      "quote": "Bobby Scott\nU.S. REPRESENTATIVE (VA-03)",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
