@@ -1,0 +1,226 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jared-huffman",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "coastal-habitat-conservation-act",
+        "kind": "legislation",
+        "bill": "us-118-hr-2950",
+        "date": "2024-12-11",
+        "summary": "Sponsored H.R. 2950, introduced April 27, 2023, which provides statutory authority for the U.S. Fish and Wildlife Service's Coastal Program (CRS summary); the House passed it by voice vote on September 24, 2024, the Senate by voice vote on November 21, 2024, and it became Public Law 118-138 on December 11, 2024. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 2950 (118th Congress): Coastal Habitat Conservation Act of 2023",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "<sponsors> <item> <bioguideId>H001068</bioguideId> <fullName>Rep. Huffman, Jared [D-CA-2]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "<introducedDate>2023-04-27</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "This act provides statutory authority for the Coastal Program of the U.S. Fish and Wildlife Service (FWS).",
+            "locator": "summaries, Public Law version (2024-12-11)"
+          },
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5727-5728)</text>",
+            "locator": "actions, 2024-09-24"
+          },
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "<actionDate>2024-11-21</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-bde905791b",
+            "quote": "<actionDate>2024-12-11</actionDate> <text>Became Public Law No: 118-138.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "shasta-trinity-marina-fee-authority",
+        "kind": "legislation",
+        "bill": "us-118-hr-3324",
+        "date": "2024-12-23",
+        "summary": "Sponsored H.R. 3324, introduced May 15, 2023, which extends through FY2029 the Department of Agriculture's authority to collect and spend fees for a marina in the Shasta-Trinity National Forest (CRS summary); the House passed it 415-0 on September 13, 2023, the Senate by unanimous consent on December 17, 2024, and it became Public Law 118-166 on December 23, 2024. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 3324 (118th Congress): Shasta-Trinity Marina fee authority through FY2029",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "<sponsors> <item> <bioguideId>H001068</bioguideId> <fullName>Rep. Huffman, Jared [D-CA-2]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "<introducedDate>2023-05-15</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "This act extends through FY2029 the authority of the Department of Agriculture to collect and spend fees for a marina in the Shasta-Trinity National Forest in California.",
+            "locator": "summaries, Public Law version (2024-12-23)"
+          },
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "<actionDate>2023-09-13</actionDate> <actionTime>14:06:52</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 415 - 0 (Roll no. 387).",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "<actionDate>2024-12-17</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-c93db07049",
+            "quote": "<actionDate>2024-12-23</actionDate> <text>Became Public Law No: 118-166.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "ab-361-benefit-corporations",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-361",
+        "date": "2011-10-09",
+        "summary": "As a State Assembly member, authored AB 361 (principal coauthor Blumenfield), adding Part 13 to the Corporations Code on benefit corporations; the Assembly passed it 58-17, the Senate 23-7, and the Governor approved it on October 9, 2011 (Chapter 728, Statutes of 2011). No measured outcome recorded as of 2026-11-29.",
+        "title": "AB 361 (2011): Benefit corporations",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 361—Huffman (Principal coauthor: Blumenfield)",
+            "locator": "PDF page 279, history of A.B. No. 361"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "An act to add Part 13 (commencing with Section 14600) to Division 3 of Title 1 of the Corporations Code, relating to benefit corporations.",
+            "locator": "PDF page 279, history of A.B. No. 361"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "May 26—Read third time. Passed. Ordered to the Senate. (Ayes 58. Noes 17.",
+            "locator": "PDF page 279, history of A.B. No. 361"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Aug. 22—Read third time. Passed. Ordered to the Assembly. (Ayes 23. Noes 7.",
+            "locator": "PDF page 279, history of A.B. No. 361 (Senate floor vote)"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Oct. 9—Chaptered by Secretary of State − Chapter 728, Statutes of 2011.",
+            "locator": "PDF page 280, history of A.B. No. 361"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "361 728 Huffman . . . . . . . . . . . . Benefit corporations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Oct. 9, 2011",
+            "locator": "PDF page 1765, table of Assembly bills approved by Governor and chaptered—2011"
+          }
+        ]
+      },
+      {
+        "id": "ab-1589-state-parks-sustainability-and-protection",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-1589",
+        "date": "2012-09-25",
+        "summary": "As a State Assembly member, authored AB 1589 with Chesbro, Dickinson, Gatto and Jeffries, amending the Public Resources Code and the Revenue and Taxation Code relating to state parks; the Governor approved it on September 25, 2012 (Chapter 533, Statutes of 2012). No measured outcome recorded as of 2026-11-29.",
+        "title": "AB 1589 (2012): State parks: sustainability and protection",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 1589—Huffman, Chesbro, Dickinson, Gatto, and Jeffries",
+            "locator": "PDF page 1038, history of A.B. No. 1589"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Revenue and Taxation Code, relating to state\nparks.",
+            "locator": "PDF page 1038, history of A.B. No. 1589 (act description)"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Sep. 25—Chaptered by Secretary of State − Chapter 533, Statutes of 2012.",
+            "locator": "PDF page 1039, history of A.B. No. 1589"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "1589 533 Huffman . . . . . . . . . . . . State parks: sustainability and protection. . . . . . . . . . . . . . . . . . . . . Sep. 25, 2012",
+            "locator": "PDF page 1777, table of Assembly bills approved by Governor and chaptered—2012"
+          }
+        ]
+      },
+      {
+        "id": "ab-2402-department-of-fish-and-game",
+        "kind": "legislation",
+        "bill": "ca-2011-ab-2402",
+        "date": "2012-09-25",
+        "summary": "As a State Assembly member, authored AB 2402, amending the Fish and Game Code, the Government Code and the Labor Code relating to fish and wildlife resources; the Governor approved it on September 25, 2012 (Chapter 559, Statutes of 2012). No measured outcome recorded as of 2026-11-29.",
+        "title": "AB 2402 (2012): Department of Fish and Game: Fish and Game Commission",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "A.B. No. 2402—Huffman.",
+            "locator": "PDF page 1462, history of A.B. No. 2402"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Government Code, and to amend Section 4800 of the Labor Code, relating to fish and\nwildlife resources",
+            "locator": "PDF page 1462, history of A.B. No. 2402 (act description)"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "Sep. 25—Chaptered by Secretary of State − Chapter 559, Statutes of 2012.",
+            "locator": "PDF page 1462, history of A.B. No. 2402"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+            "quote": "2402 559 Huffman . . . . . . . . . . . . Department of Fish and Game: Fish and Game Commission. . . . . . Sep. 25, 2012",
+            "locator": "PDF page 1784, table of Assembly bills approved by Governor and chaptered—2012"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Point Arena-Stornetta, AB 1109, AB 1470, AB 1343, AB 1589, AB 2402, AB 361",
+        "where": "huffman.house.gov Meet Jared page (opened): bills named in his own materials"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "enacted bills",
+        "where": "huffman.house.gov press release 'Coastal Habitat Conservation Act Signed into Law' (2024-12-13, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, actions, public law",
+        "where": "govinfo.gov BILLSTATUS XML for H.R. 2950 and H.R. 3324 (118th) and H.R. 1411 (113th)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "A.B. 361, 1589, 2402 histories and chaptered table",
+        "where": "clerk.assembly.ca.gov Assembly Final History 2011-12 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "AB 1109, AB 1470 (2007-08) and AB 1343 (2009-10): not recorded, history not reachable",
+        "where": "clerk.assembly.ca.gov Final History or Weekly History for 2007-08 and 2009-10 (awh113008.pdf and awh113010.pdf return 404; archive listing gives no file links)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "California Coastal National Monument Expansion Act",
+        "where": "H.R. 1411 (113th): passed the House 2013-07-22 and was referred to a Senate committee; not enacted, so not a track-record outcome"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: hosts return 403",
+        "where": "congress.gov and bioguide.congress.gov"
+      }
+    ]
+  }
+}
