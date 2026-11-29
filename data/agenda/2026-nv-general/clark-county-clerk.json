@@ -16,6 +16,39 @@
       "name": "George Stamper"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/clark-county-clerk|legislation|person:lynn-marie-goya",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Lynn Marie Goya offices held",
+          "where": "person record offices_held (Clark County Clerk since January 2015; no legislative office) and Office of the Clark County Clerk site weddings.vegas/about: elected Clark County Clerk only, never a member of the Nevada Legislature or the Clark County Commission"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "legislation Goya worked on",
+          "where": "campaign posts lynnmariegoya.com (WordPress post list, 20 posts 2026-04 to 2026-11): names only 2017 AB 317 (fictitious firm names imitating government entities), which she says she worked on with the Legislature; she was not its sponsor (enrolled text: 'Assembly Bill No. 317–Assemblywoman Spiegel')"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "AB317 2017",
+          "where": "Nevada Legislature: enrolled bill AB317_EN.pdf and Statutes of Nevada 2017 (Chapter 139, approved May 26, 2017). Not recorded as a legislative_action: the frozen format's BillRef pattern accepts only California (ca-), federal (us-) and local file refs, not Nevada state bills; a format request is needed"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "wedding promotion fund; county clerk technology fund",
+          "where": "weddings.vegas/about and lynnmariegoya.com/vote-for-lynn: say she worked with the Legislature on these funds but name no bill numbers"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Goya",
+          "where": "Nevada Current site search (nevadacurrent.com/?s=\"Goya\"): 2023 SB 211 story (marriage certificate name changes) appears; not opened further because Nevada bills cannot be recorded in the current format"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
