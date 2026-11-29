@@ -4,6 +4,57 @@
   "name": "Steve Manos",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date",
+          "where": "manosforcongress.com home page ('About Steve Manos' and 'Steve's resume'; says only 'grew up in the Inland Empire' and 'Raised in the Inland Empire since 1987')"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography page",
+          "where": "manosforcongress.com/about, /meet-steve, /steves-record (HTTP 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography",
+          "where": "electstevemanos.com (empty directory index, no content)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date",
+          "where": "FEC candidate record H6CA39145 (api.open.fec.gov) and fec.gov candidate page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Steve Manos council member biography",
+          "where": "lake-elsinore.org (city site; council pages tried returned 404, no member biography found)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date",
+          "where": "patch.com Lake Elsinore articles (Oct 30, 2025 council vacancy; Nov 3, 2020 council results)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Steve Manos Lake Elsinore City Council mayor biography",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Steve Manos\" Lake Elsinore grew up attended high school college born",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "manosforcongress.com Steve Manos meet Steve born education",
+          "where": "web search"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
