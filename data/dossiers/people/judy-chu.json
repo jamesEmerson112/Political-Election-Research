@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:judy-chu",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "filing-relief-for-natural-disasters-act",
+        "kind": "legislation",
+        "bill": "us-119-hr-517",
+        "date": "2025-07-24",
+        "summary": "Co-sponsored, as an original cosponsor, H.R. 517 (sponsor: Rep. David Kustoff), which authorizes the IRS to postpone federal tax deadlines for taxpayers affected by a qualified state declared disaster at a governor's request; the House passed it 388-0 on March 31, 2025 (Chu voted yes) and it became Public Law 119-29 on July 24, 2025. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 517 (119th Congress): Filing Relief for Natural Disasters Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-e993ef70f1",
+            "quote": "<sponsors> <item> <bioguideId>K000392</bioguideId> <fullName>Rep. Kustoff, David [R-TN-8]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-e993ef70f1",
+            "quote": "<bioguideId>C001080</bioguideId> <fullName>Rep. Chu, Judy [D-CA-28]</fullName> <firstName>Judy</firstName> <lastName>Chu</lastName> <party>D</party> <state>CA</state> <district>28</district> <sponsorshipDate>2025-01-16</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-e993ef70f1",
+            "quote": "This act authorizes the Internal Revenue Service (IRS) to postpone federal tax deadlines for taxpayers affected by a qualified state declared disaster, upon written request by the state governor.",
+            "locator": "summaries, Public Law version (2025-07-24)"
+          },
+          {
+            "source": "src:govinfo-gov-e993ef70f1",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 0 (Roll no. 84). (text: CR H1347: 1)</text>",
+            "locator": "actions, 2025-03-31"
+          },
+          {
+            "source": "src:clerk-house-gov-86ffb388b8",
+            "quote": "<legislator name-id=\"C001080\" sort-field=\"Chu\" unaccented-name=\"Chu\" party=\"D\" state=\"CA\" role=\"legislator\">Chu</legislator> <vote>Yea</vote>",
+            "locator": "vote-data"
+          },
+          {
+            "source": "src:govinfo-gov-e993ef70f1",
+            "quote": "<actionDate>2025-07-24</actionDate> <text>Became Public Law No: 119-29.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "house-resolution-of-regret-for-the-chinese-exclusion-act",
+        "kind": "legislation",
+        "bill": "us-112-hres-683",
+        "date": "2012-06-18",
+        "summary": "Sponsored H.Res. 683, introduced June 8, 2012, expressing the regret of the House of Representatives for the passage of laws that adversely affected the Chinese in the United States, including the Chinese Exclusion Act; the House agreed to it by voice vote on June 18, 2012.",
+        "title": "H.Res. 683 (112th Congress): resolution of regret for laws including the Chinese Exclusion Act",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-f6d7c1b03c",
+            "quote": "<sponsors> <item> <bioguideId>C001080</bioguideId> <fullName>Rep. Chu, Judy [D-CA-32]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-f6d7c1b03c",
+            "quote": "<actionDate>2012-06-08</actionDate> <text>Introduced in House</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-f6d7c1b03c",
+            "quote": "<titleType>Display Title</titleType> <title>Expressing the regret of the House of Representatives for the passage of laws that adversely affected the Chinese in the United States, including the Chinese Exclusion Act.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-f6d7c1b03c",
+            "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by voice vote.(text: CR H3715-3716)</text>",
+            "locator": "actions, 2012-06-18"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "signed into law, became law, passed, enacted",
+        "where": "chu.house.gov Biography and Issues pages (20 issue pages opened, e.g. Energy and Environment, Military Hazing, Asian American, Native Hawaiian, and Pacific Islander Community)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, cosponsors, became public law, passed/agreed to",
+        "where": "govinfo.gov bill status XML for H.R. 517, 924, 1589, 2928, 3316, 4667, 6938, 7053, 8604 (119th Congress) and H.Res. 683 (112th Congress)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not found at the URL pattern used for later sessions (HTTP 404); not searched",
+        "where": "clerk.assembly.ca.gov Assembly Final History volumes for 2001-02, 2003-04 and 2005-06 (Chu's Assembly years)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked from the research environment (HTTP 403); not searched",
+        "where": "congress.gov and bioguide.congress.gov"
+      }
+    ]
+  }
+}
