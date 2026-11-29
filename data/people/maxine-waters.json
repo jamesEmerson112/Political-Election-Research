@@ -34,6 +34,32 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., sociology",
+          "institution": "California State University, Los Angeles",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., sociology, California State University at Los Angeles, Los Angeles, CA,\n1971;",
+              "locator": "California, Representatives, Forty-third District, page 36 (PDF page 47)"
+            },
+            {
+              "source": "src:history-house-gov-46e31d7ab4",
+              "quote": "B.A., California State University, Los Angeles, Calif., 1970;",
+              "locator": "Concise Biography; the two official sources give different years (1971 and 1970), so no year is recorded"
+            },
+            {
+              "source": "src:waters-house-gov-78c3ef6043",
+              "quote": "She attended California State University at Los Angeles, where she earned a Bachelor of Arts degree.",
+              "locator": "Personal Background"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "United States Congresswoman",
       "citations": [
