@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.fiona-ma--person.melissa-hernandez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:melissa-hernandez",
+  "endorser": "person:fiona-ma",
+  "citations": [
+    {
+      "source": "src:melissahernandez2026-com-e13e8f1842",
+      "quote": "Fiona Ma\n\nCalifornia State Treasurer",
+      "locator": "State & County Leaders"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the campaign's endorsement list; no announcement by the endorser was found from this environment (web search unavailable)."
+}

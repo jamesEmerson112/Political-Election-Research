@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.brad-schneider--person.melissa-hernandez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:melissa-hernandez",
+  "endorser": "person:brad-schneider",
+  "citations": [
+    {
+      "source": "src:melissahernandez2026-com-e13e8f1842",
+      "quote": "Brad Schneider\n\nU.S. Representative, IL-10",
+      "locator": "Federal Leaders, Members of Congress"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cited to the campaign's endorsement list; no announcement by the endorser was found from this environment (web search unavailable)."
+}
