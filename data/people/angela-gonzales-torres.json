@@ -70,6 +70,48 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "institution": "Pasadena City College",
+          "citations": [
+            {
+              "source": "src:prospect-org-ad834c50dc",
+              "quote": "Gonzales-Torres put herself through school while working two jobs, first at Pasadena City College before transferring to UCLA.",
+              "locator": "Article body"
+            },
+            {
+              "source": "src:prospect-org-ad834c50dc",
+              "quote": "works as an academic counselor at her alma mater, Pasadena City College",
+              "locator": "Article body"
+            }
+          ]
+        },
+        {
+          "institution": "UCLA",
+          "citations": [
+            {
+              "source": "src:prospect-org-ad834c50dc",
+              "quote": "Gonzales-Torres put herself through school while working two jobs, first at Pasadena City College before transferring to UCLA.",
+              "locator": "Article body"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "degree, graduation year",
+          "where": "angela4congress.com/about (says only 'Angela pursued higher education')"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "degree, graduation year",
+          "where": "The American Prospect 2025-09-04, Los Angeles Times 2025-09-04, The Intercept 2025-09-04, NBC Los Angeles 2026-10-08"
+        }
+      ]
+    },
     "occupation": {
       "value": "Advocate For Justice (ballot designation); academic counselor in a Pasadena City College program for formerly incarcerated students",
       "citations": [
