@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:howell-shaw",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Howell Shaw public office, official actions",
+        "where": "person record offices_held (no elected or appointed public office) and campaign biography howellshaw.pages.dev/biography (design, teaching, ministry and civic roles; no government office)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record",
+        "where": "campaign site howellshaw.pages.dev home page ('The record speaks first'), priorities, news and endorsement pages: career and ministry items only, no government program, budget or legislation outcome"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Shaw",
+        "where": "Clark County Election Department lists of elected officials; Clark County Legistar (clark.legistar.com) not applicable since he has held no county office"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Howell Shaw\"",
+        "where": "The Nevada Independent 2026-09-19 Clark County offices preview; Nevada Current site search; KNPR site search: no official record of outcomes"
+      }
+    ]
+  }
+}
