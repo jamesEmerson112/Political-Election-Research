@@ -60,6 +60,48 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Degree in electrical engineering",
+          "institution": "California Polytechnic State University, San Luis Obispo (Cal Poly)",
+          "citations": [
+            {
+              "source": "src:turlockjournal-com-e21f2b3a91",
+              "quote": "After graduating from Cal Poly, San Luis Obispo with a degree in electrical engineering, my wife and I moved to the Washington, DC area.",
+              "locator": "Opinion piece by the candidate, fifth paragraph"
+            },
+            {
+              "source": "src:votemasuda-com-96d0baba67",
+              "quote": "In 2007,  Michael left for Cal Poly, San Luis Obispo to pursue an electrical engineering degree.",
+              "locator": "About page"
+            },
+            {
+              "source": "src:turlockjournal-com-2066f4e0be",
+              "quote": "I graduated from Amador High School, and then I went to Cal Poly and majored in electrical engineering.",
+              "locator": "Interview answer to \"Please tell me a little bit about yourself\""
+            }
+          ]
+        },
+        {
+          "degree": "High school graduate",
+          "institution": "Amador High School",
+          "citations": [
+            {
+              "source": "src:turlockjournal-com-2066f4e0be",
+              "quote": "I graduated from Amador High School, and then I went to Cal Poly and majored in electrical engineering.",
+              "locator": "Interview answer to \"Please tell me a little bit about yourself\""
+            },
+            {
+              "source": "src:votemasuda-com-96d0baba67",
+              "quote": "Michael attended Sutter Creek Elementary, Ione Junior High, and Amador High School where he played basketball and baseball.",
+              "locator": "About page"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Engineer (ballot designation: Foreign Affairs Officer)",
       "citations": [
