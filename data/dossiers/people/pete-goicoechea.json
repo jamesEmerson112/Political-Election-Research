@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:pete-goicoechea",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Pete Goicoechea controversy OR ethics OR complaint OR criticism",
+        "where": "Web search limited to nevadacurrent.com, thenevadaindependent.com, lasvegassun.com, knpr.org"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Pete Goicoechea",
+        "where": "Nevada Current District 8 preview (2026-09-28); The Nevada Independent 2026 primary and general Board of Regents voter guides and issues preview (2026-09-22)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Pete Goicoechea",
+        "where": "Nevada Commission on Ethics opinions page (ethics.nv.gov/Opinions/Opinions/): opinions sit in a searchable database not readable as text here; no opinion naming the candidate on the page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Pete Goicoechea",
+        "where": "Las Vegas Review-Journal (reviewjournal.com) returns 403 here, nvcourts.gov returns 403 here: not searched"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Goicoechea criticism",
+        "where": "Results opened were policy disagreements, not documented matters (no official finding, no matter reported by two publishers): Las Vegas Sun 2010-09-05 profile (robo-calls over his groceries-tax remarks); The Nevada Independent column 2020-12-20 (an unsworn public comment it says may have misquoted him); Nevada Current 2026-09-28 says he has not been the subject of widespread criticism"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [],
