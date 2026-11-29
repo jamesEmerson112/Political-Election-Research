@@ -1,6 +1,67 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tick-segerblom",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom; Segerblom ethics; Segerblom lawsuit; Segerblom complaint",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom; Segerblom Mack Miller",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tick Segerblom",
+        "where": "The Nevada Independent 2026 general election guide, Clark County (thenevadaindependent.com/elections/2026/general/clark-county)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tick Segerblom",
+        "where": "The Nevada Independent site search (returned no result list in the fetch tool)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tick Segerblom",
+        "where": "Las Vegas Sun site search (HTTP 410, not readable)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom",
+        "where": "Clark County Legistar web API (webapi.legistar.com/v1/clark), matter titles"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Tick Segerblom",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com returns 403 today; only pages cached earlier were read)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom lawsuit",
+        "where": "Nevada Current, 'Segerblom wins legal battle against man who alleged defamation' (2022-09-12): a defamation suit by Mack Miller dismissed under Nevada's anti-SLAPP law; only one publisher found and no court record reachable (nvcourts.gov blocked), so not recorded"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom ethics",
+        "where": "Nevada Current, 'Commissioner-elect claims no conflict on Red Rock' (2018-11-14): the conflict question concerns Commissioner Justin Jones, not Segerblom"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Segerblom",
+        "where": "Las Vegas Sun, 'When are lawmakers too close for comfort?' (2015-02-03): notes he represents cab drivers before the taxicab authority, a relationship he must disclose; no finding or dispute reported"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "response to criticism",
+        "where": "tick4nevada.com home, About, Issues and News pages"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
