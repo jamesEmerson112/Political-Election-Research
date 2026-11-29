@@ -3,6 +3,23 @@
   "id": "mike-levin",
   "name": "Mike Levin",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mike Levin Democratic",
+          "locator": "PDF page 14 (Page 13 of 41), United States Representative District 49; party preference"
+        },
+        {
+          "source": "src:clerk-house-gov-101dd1dbbd",
+          "quote": "California (CA) – 49th, Democrat",
+          "locator": "Member profile header for Mike Levin"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H8CA49058",
@@ -13,5 +30,5 @@
     "official_site": "https://mikelevin.house.gov"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
