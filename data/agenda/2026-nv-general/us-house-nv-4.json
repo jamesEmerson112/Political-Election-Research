@@ -197,6 +197,27 @@
           "where": "FEC site search 'william johnson'"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-4|independent_expenditures|person:russell-best",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "0 results",
+          "where": "FEC independent expenditures, candidate H0NV02167, regularly scheduled reports, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "1 result: Principled Patriots PAC, support, text messaging, 10/30/2026, $1,901.10; after the 2026-10-14 finance cutoff, so not recorded",
+          "where": "FEC independent expenditures, candidate H0NV02167, 24- and 48-hour reports, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "no spending listed for Best",
+          "where": "FEC election page, Nevada House District 04, 2026: independent expenditures table"
+        }
+      ]
     }
   ],
   "measures": [],
