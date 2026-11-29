@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:david-gomez",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"David Gomez\": no controversy reported in the results",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"David Gomez\") and the articles it lists"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"David Gomez\" controversy, complaint, lawsuit, ethics, investigation, fine: none reported",
+        "where": "Nevada Current 2026-09-23 District D article; The Nevada Independent 2026-11-06 results article and 2026 Clark County voter guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"David Gomez\": the site search page returns no article list as text",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search and /?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"David Gomez\": search pages unavailable (HTTP 404/410) or rendered only by script",
+        "where": "Las Vegas Sun search (lasvegassun.com/search, /news/search); KNPR search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "reviewjournal.com blocked here (403); not searched",
+        "where": "Las Vegas Review-Journal"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"David Gomez\" in official records: board minutes on BoardDocs return no text; no ethics, audit or court record found in the records opened",
+        "where": "CCSD Board of School Trustees pages and BoardDocs; CCSD AZAC minutes 2021-2026; nvcourts.gov blocked (403), nvsos.gov blocked (bot check)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "controversy or criticism",
+        "where": "Campaign website https://www.d-gomezfortrustee.com/; iVoterGuide profile"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
