@@ -117,6 +117,54 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 36th District",
+          "current": false,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California's 36th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 36th District for the 113th Congress\non November 6, 2012; reelected to each succeeding Congress",
+              "locator": "PDF page 41 (directory page 30), California, Twenty-fifth District, Raul Ruiz biography"
+            },
+            {
+              "source": "src:docs-house-gov-d74465a181",
+              "quote": "He represents California’s 36th District, which includes the entire\nCoachella Valley",
+              "locator": "PDF page 1, last paragraph (biography filed February 2019)"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 25th District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 25th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 25th District for\nthe 118th Congress on November 8, 2022; reelected to the 119th Congress on November 5,\n2024.",
+              "locator": "PDF page 41 (directory page 30), California, Twenty-fifth District, Raul Ruiz biography"
+            },
+            {
+              "source": "src:clerk-house-gov-863cc01249",
+              "quote": "California (CA) – 25th, Democrat",
+              "locator": "Member profile header for Raul Ruiz"
+            },
+            {
+              "source": "src:ruiz-house-gov-be6f1e0065",
+              "quote": "He represents California’s 25th District, which includes Imperial County, the Eastern Coachella Valley, and the cities of Banning, Beaumont, Blythe, Hemet, Needles, and San Jacinto.",
+              "locator": "Biography page, sixth paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
