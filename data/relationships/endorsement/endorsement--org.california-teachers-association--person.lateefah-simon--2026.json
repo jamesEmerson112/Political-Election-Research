@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-teachers-association--person.lateefah-simon--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:lateefah-simon",
+  "endorser": "org:california-teachers-association",
+  "citations": [
+    {
+      "source": "src:cta-org-6f3842b6bd",
+      "quote": "2026 Candidate Recommendations",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:cta-org-6f3842b6bd",
+      "quote": "CD 12 Lateefah Simon (D)",
+      "locator": "U.S. House list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
