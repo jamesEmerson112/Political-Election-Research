@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jeff-belle",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "six-proposed-bills",
+        "as_of": "2026-11-29",
+        "summary": "His campaign site says he has proposed six bills, naming among them a small business bailout, a Tijuana River crisis resolution, immigration reform and AI student loan relief; the site gives no bill texts or numbers.",
+        "title": "Six proposed bills, including a small business bailout, Tijuana River, immigration reform and AI student loan relief",
+        "citations": [
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I've proposed six bills to drive progress, including small business bailout, Tijuana River crisis resolution, immigration reform, and AI student loan relief.",
+            "locator": "Home page, Meet Jeff section"
+          }
+        ]
+      },
+      {
+        "id": "housing-supply-and-faster-approvals",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "His campaign site says he will support policies that increase housing supply, speed up approvals and make it easier to build starter homes, apartments near transit and affordable units, and will push federal housing programs to work better in high-cost regions like San Diego.",
+        "title": "Increase housing supply and speed up approvals",
+        "citations": [
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I will support policies that increase housing supply, speed up approvals, and make it easier to build starter homes, apartments near transit, and affordable units for working families. I will also push federal housing programs to work better in high-cost regions like San Diego so first-time buyers and renters get real relief.",
+            "locator": "Home page, Issues section, Housing"
+          }
+        ]
+      },
+      {
+        "id": "border-security-and-lawful-immigration-process",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site says he supports stronger border security, tougher action against cartels and smugglers, and a lawful, swift immigration process that works for employers, families and the economy.",
+        "title": "Stronger border security and a lawful, swift immigration process",
+        "citations": [
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I support stronger border security, tougher action against cartels and smugglers, and a lawful immigration, swift process that works for employers, families, and our economy.",
+            "locator": "Home page, Issues section, Immigration"
+          }
+        ]
+      },
+      {
+        "id": "fairer-federal-school-funding-formulas",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site says he will fight for fairer formulas and more stable federal funding so San Diego-area schools receive support for low-income students, special education, tutoring and career training.",
+        "title": "Fairer and more stable federal funding formulas for public schools",
+        "citations": [
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "federal funding should help support low-income students, special education, tutoring, and career training.",
+            "locator": "Home page, Issues section, Public Schools"
+          },
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I will fight for fairer formulas and more stable funding so San Diego-area schools receive the support they need.",
+            "locator": "Home page, Issues section, Public Schools"
+          }
+        ]
+      },
+      {
+        "id": "small-business-red-tape-and-access-to-capital",
+        "as_of": "2026-11-29",
+        "summary": "His campaign site says he will work to reduce red tape, improve access to capital and make federal programs easier to use for small businesses, and supports workforce and apprenticeship programs.",
+        "title": "Less red tape and more access to capital for small businesses",
+        "citations": [
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I will work to reduce red tape, improve access to capital, and make federal programs easier to use for neighborhood shops, contractors, and family-owned companies.",
+            "locator": "Home page, Issues section, Small Businesses"
+          },
+          {
+            "source": "src:belleforcongress-com-4e9feaf6a2",
+            "quote": "I also support workforce and apprenticeship programs that help small businesses find good employees and grow.",
+            "locator": "Home page, Issues section, Small Businesses"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals for Congress",
+        "where": "belleforcongress.com (campaign site, single page with Meet Jeff and Issues sections, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jeff Belle proposals",
+        "where": "Times of San Diego WordPress search (Jeff Belle; 4 matching 2026 election articles, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "other Belle campaign pages",
+        "where": "jeffbelle.com, jeffbelleforcongress.com and jeffbelle4congress.com did not connect; web search was unavailable in this session"
+      }
+    ]
+  }
+}
