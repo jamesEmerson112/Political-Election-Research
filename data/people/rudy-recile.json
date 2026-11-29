@@ -59,6 +59,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "Bachelor of Arts",
+          "institution": "Eastern Illinois University",
+          "citations": [
+            {
+              "source": "src:ivoterguide-com-4bd29b509c",
+              "quote": "Eastern Illinois University, Charleston, IL, Baccalaureate, 1995",
+              "locator": "Biography, Education (gives 1995)"
+            },
+            {
+              "source": "src:contracostaherald-com-e4fcf9549b",
+              "quote": "According to his LinkedIn page, Recile earned a Bachelor’s of Arts degree from Eastern Illinois University in 1996",
+              "locator": "Gives 1996; the two sources differ on the year"
+            }
+          ]
+        },
+        {
+          "degree": "Master of Science in Quality Systems Management",
+          "institution": "National Graduate School of Quality Management",
+          "year": 2005,
+          "citations": [
+            {
+              "source": "src:contracostaherald-com-e4fcf9549b",
+              "quote": "a Master of Science degree in Quality Systems Management in 2005 from the National Graduate School of Quality Management."
+            },
+            {
+              "source": "src:ivoterguide-com-4bd29b509c",
+              "quote": "National Graduate School, Falmouth, MA, Masters Science, 2005",
+              "locator": "Biography, Education"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Business Owner/Consultant",
       "citations": [
