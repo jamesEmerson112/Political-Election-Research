@@ -46,5 +46,39 @@
   "district": 23,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:jay-obernolte",
+        "votes": 110239
+      },
+      {
+        "person": "person:tessa-lynn-hodge",
+        "votes": 107332
+      }
+    ],
+    "winners": [
+      "person:jay-obernolte"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-5c119352d6",
+        "quote": "\"Reporting\": \"100% (1,324 of 1,324) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-5c119352d6",
+        "quote": "\"Name\": \"Tessa Lynn Hodge\", \"Party\": \"Dem\", \"Votes\": \"107,332\", \"Percent\": \"49.3\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-5c119352d6",
+        "quote": "\"Name\": \"Jay Obernolte\", \"Party\": \"Rep\", \"Votes\": \"110,239\", \"Percent\": \"50.7\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
