@@ -47,6 +47,27 @@
           "where": "Nevada Current site search (nevadacurrent.com/?s=\"Goya\"): 2023 SB 211 story (marriage certificate name changes) appears; not opened further because Nevada bills cannot be recorded in the current format"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/clark-county-clerk|legislation|person:howell-shaw",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Howell Shaw offices held",
+          "where": "person record offices_held (no elected or appointed public office) and campaign biography howellshaw.pages.dev/biography: no legislative or other public office"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "bills Shaw supported or opposed",
+          "where": "campaign site howellshaw.pages.dev: home, priorities (The Plan), endorsement and news pages: cites Texas SB 907 as a model, names no Nevada bill he authored, voted on or took a side on"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Howell Shaw\"",
+          "where": "Nevada Current site search (nevadacurrent.com) and KNPR site search (knpr.org): no legislative activity found"
+        }
+      ]
     }
   ],
   "measures": [],
