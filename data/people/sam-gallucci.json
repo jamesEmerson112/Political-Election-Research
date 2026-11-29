@@ -45,6 +45,47 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "samgallucci.com (campaign site home page with Meet Sam section; /meet-sam, /about and /issues return 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "signalscv.com/2026/05/the-signals-california-primary-preview-2 (self-submitted candidate bio)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth (gives only 'Age (as of Election Day) 63' for the 2021 recall)",
+          "where": "patch.com 2021 recall candidate profile (candidate questionnaire)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "date and place of birth",
+          "where": "fec.gov/data/candidate/H6CA26241 and FEC Form 2 (docquery image 202503259754500793)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth",
+          "where": "nbcnews.com, kclu.org and kogo.iheart.com 2021 recall candidate articles"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Sam Gallucci congress CA-26 pastor Embrace Church Oxnard biography",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Gallucci\" 2021 recall governor candidate pastor Oxnard Embrace church business executive",
+          "where": "web search"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
