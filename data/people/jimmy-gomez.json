@@ -39,6 +39,54 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2017-06-06",
+          "jurisdiction": "California's 34th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 115th Congress, by special\nelection, to fill the vacancy caused by the resignation of U.S. Representative Xavier Becerra,\non June 6, 2017; reelected to the 116th Congress on November 6, 2018; reelected to each suc-\nceeding Congress.",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Fourth District, Jimmy Gomez biography"
+            },
+            {
+              "source": "src:clerk-house-gov-f1686d729b",
+              "quote": "California (CA) – 34th, Democrat",
+              "locator": "Member profile header for Jimmy Gomez"
+            },
+            {
+              "source": "src:gomez-house-gov-d7379371cc",
+              "quote": "Prior to his election to Congress in June of 2017",
+              "locator": "Biography page, official House biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "current": false,
+          "end": "2017",
+          "office_ref": "office:california-assembly-member",
+          "start": "2012",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Cali-\nfornia State Assembly, 2012–17",
+              "locator": "PDF page 44 (directory page 33), California, Thirty-Fourth District, Jimmy Gomez biography"
+            },
+            {
+              "source": "src:gomez-house-gov-d7379371cc",
+              "quote": "Congressman Gomez served four and a half years in the California State Assembly, where he served as Chair of the Assembly Appropriations Committee.",
+              "locator": "Biography page, official House biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
