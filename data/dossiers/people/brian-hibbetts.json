@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:brian-hibbetts",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "first results page reviewed: legislative coverage (traffic penalties, AB 215, 2025 special session) and the 2026 judicial race of Tracy Hibbetts; none reports a dispute, legal matter or official finding involving him",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Hibbetts)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "result list reviewed; the 2026-11-16 article reports his loss and his comments on it, with no dispute, legal matter or official finding",
+        "where": "The Nevada Independent article search (thenevadaindependent.com wp-json article search=Hibbetts) and its 2026-11-16 article on Assembly seats Democrats flipped (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "returned HTTP 410; the Sun's 2026-10-14 legislative endorsements page was opened and lists the District 13 candidates with no dispute reported",
+        "where": "Las Vegas Sun site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked from the research environment (HTTP 403), not searched",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no response statements or disputes found",
+        "where": "campaign sites and accounts (andrews4nevada.com, brianhibbetts.com, Instagram @gage4nv)"
+      }
+    ]
+  }
+}
