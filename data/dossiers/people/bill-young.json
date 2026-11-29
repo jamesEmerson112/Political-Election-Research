@@ -42,6 +42,66 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "search-records-for-deed-flaws-and-notify-owners",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "Young's campaign site says he will take steps to search records for accuracy and deed flaws and notify owners so they can get them corrected.",
+        "title": "Search records for deed flaws and notify owners",
+        "citations": [
+          {
+            "source": "src:billyoung4clarkcountynvrecorder-com-709010e56c",
+            "quote": "I will also take steps to search your records for accuracy and DEED FLAWS, then take action to notify you to get them corrected.",
+            "locator": "home page, Deed Fraud, Deed Flaws, Prevention"
+          }
+        ]
+      },
+      {
+        "id": "restore-friday-service-at-the-recorders-office",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Young's campaign site says it is time to add Fridays back to the office's service schedule, a decision that needs County Commission approval, and that at least phone support should be offered on Fridays; The Nevada Independent reported (Sept. 19, 2026) that he wants to return to a five-day work week.",
+        "title": "Restore Friday service at the Recorder's Office",
+        "citations": [
+          {
+            "source": "src:billyoung4clarkcountynvrecorder-com-709010e56c",
+            "quote": "I believe it is time to add Fridays back to our service schedule to better serve the citizens of Clark County.",
+            "locator": "home page, COVID is over!"
+          },
+          {
+            "source": "src:billyoung4clarkcountynvrecorder-com-709010e56c",
+            "quote": "The decision to open on Fridays will need to be approved by our County Commissioners. At the very least, we should provide phone support on Fridays, staffed by trained employees, to assist those who may need help navigating our website and accessing information.",
+            "locator": "home page, COVID is over!"
+          },
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "He also said he wants to return to a five-day work week so that residents can get service on Fridays.",
+            "locator": "Recorder section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the Recorder's Office: deed-flaw searches and Friday service recorded; the pledges to lobby the Legislature on deed fraud and squatters name no law or change, and the retail-style 'service model' names no practice, so they are general aims and not recorded",
+        "where": "Campaign site billyoung4clarkcountynvrecorder.com (home page, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Young proposals: five-day work week recorded; running the office 'more efficiently and accurately' is a general aim, not recorded",
+        "where": "The Nevada Independent: 'These small Clark County offices' (Sept. 19, 2026, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Young proposals",
+        "where": "The Nevada Independent 2026 general Clark County voter guide (opened in the earlier pass)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
