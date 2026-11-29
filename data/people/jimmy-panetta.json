@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "jimmy-panetta",
+  "name": "Jimmy Panetta",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA20152",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "Q27733776",
+      "system": "wikidata"
+    }
+  ],
+  "links": {
+    "official_site": "https://panetta.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
