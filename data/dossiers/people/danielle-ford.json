@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:danielle-ford",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "colored-students-remark-at-2019-ccsd-board-meeting",
+        "date": "2019-04",
+        "response": {
+          "date": "2019-04",
+          "summary": "Ford apologized at the meeting and said she meant to say people of color; at a public meeting the following Monday she apologized again and said she would not step down, KTNV reported.",
+          "citations": [
+            {
+              "source": "src:ktnv-com-ce811acbbe",
+              "quote": "“I'm so sorry for saying that. I am so sorry for saying that,” said Ford."
+            },
+            {
+              "source": "src:ktnv-com-ce811acbbe",
+              "quote": "Ford continued to apologize claiming she meant to say people of color."
+            },
+            {
+              "source": "src:ktnv-com-89c25b36ef",
+              "quote": "She began the meeting by issuing an apology - adding she won't be stepping down but instead will be stepping up."
+            }
+          ]
+        },
+        "summary": "KTNV reported that at an April 2019 Clark County School District board meeting on racist social media posts targeting Black students at Arbor View High School, trustee Ford referred to \"the safety of colored students\", and several parents left the meeting. The Nevada Independent reported in October 2026 that the remark prompted calls for her resignation.",
+        "title": "Remark about \"colored students\" at a 2019 CCSD board meeting",
+        "citations": [
+          {
+            "source": "src:ktnv-com-ce811acbbe",
+            "quote": "After two hours of a meeting intended to address racist social media posts targeting black students at Arbor View High School, CCSD trustee Danielle Ford made what seemed an innocuous statement at first about where the district needs to go next."
+          },
+          {
+            "source": "src:ktnv-com-ce811acbbe",
+            "quote": "\"One is our lack of safety protocols, and the other one is the safety of colored students in general.”"
+          },
+          {
+            "source": "src:ktnv-com-ce811acbbe",
+            "quote": "As several parents headed for the door, it wasn't until she turned off her microphone and a fellow trustee clued her in that she appears aware of her misstep."
+          },
+          {
+            "source": "src:thenevadaindependent-com-75e9f1f413",
+            "quote": "As a Clark County School Board trustee, Danielle Ford also called Black students \"colored\" during a community meeting about racist threats against a local school, prompting calls for her resignation."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Danielle Ford controversy OR ethics OR lawsuit OR arrest OR investigation",
+        "where": "thenevadaindependent.com, lasvegassun.com, knpr.org, ktnv.com (via web search and the articles opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Aaron Ford OR Lombardo OR \"Danielle Ford\" controversy ethics",
+        "where": "nevadacurrent.com (web search restricted to the site)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Danielle Ford Nevada Commission on Ethics opinion OR court case",
+        "where": "web search (ethics.nv.gov not opened; nvcourts.gov and www.reviewjournal.com blocked here)"
+      }
+    ]
+  }
+}
