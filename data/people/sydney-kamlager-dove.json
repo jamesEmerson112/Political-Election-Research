@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "sydney-kamlager-dove",
+  "name": "Sydney Kamlager-Dove",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H2CA37304",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "C00795823",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {
+    "official_site": "https://kamlager-dove.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
