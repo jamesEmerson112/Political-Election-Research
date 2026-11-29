@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:jimmy-panetta",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "seed-act-early-childhood-educator-expense-deduction",
+        "kind": "legislation",
+        "bill": "us-119-hr-5334",
+        "date": "2026-09-18",
+        "summary": "Sponsored H.R. 5334 (SEED Act), introduced September 11, 2025, extending the above-the-line educator expense deduction to early childhood educators; the Senate added Russia and Iran sanctions provisions, the House concurred 262-159 on September 16, 2026, and it became Public Law 119-111 on September 18, 2026 (CRS summaries). No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 5334 (119th Congress): SEED Act, enacted as the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "<sponsors> <item> <bioguideId>P000613</bioguideId> <fullName>Rep. Panetta, Jimmy [D-CA-19]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "<introducedDate>2025-09-11</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "to include early childhood educators. (An above-the-line tax deduction is subtracted from gross income to calculate adjusted gross income.)",
+            "locator": "summaries, Introduced in House (2025-09-11)"
+          },
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "This bill imposes a variety of sanctions, tariffs, and prohibitions related to Russia, extends an Iran-related sanctions law, and expands a tax deduction",
+            "locator": "summaries, Passed Senate (2026-08-07)"
+          },
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "<text>On motion that the House agree to the Senate amendments Agreed to by the Yeas and Nays: 262 - 159 (Roll no. 308).</text>",
+            "locator": "actions (2026-09-16)"
+          },
+          {
+            "source": "src:govinfo-gov-5ee8cf9bda",
+            "quote": "<actionDate>2026-09-18</actionDate> <text>Became Public Law No: 119-111.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills sponsored and enacted: \"Signed Into Law\" releases (SEED Act, his own bill; Stop Secret Spending Act and a disaster tax relief bill described as co-led or applauded, not sponsored by him)",
+        "where": "panetta.house.gov press releases, pages 1-7 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "H.R. 5334, H.R. 1266, H.R. 4288 sponsor, actions and status",
+        "where": "govinfo.gov BILLSTATUS XML, 119th Congress (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta bills by subject (xylazine: H.R. 1266; Tillman VA Clinic: H.R. 4288)",
+        "where": "Congressional Record Index 2025 (govinfo.gov CRI-2025, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "enacted bills from earlier Congresses: the About page says he \"has passed into law legislation\" on clean energy, forests and pollinators, health care workers, military family hunger and veterans' legal services but names no bill; not researched further (congress.gov and bioguide.congress.gov answer 403)",
+        "where": "panetta.house.gov About page (opened)"
+      }
+    ]
+  }
+}
