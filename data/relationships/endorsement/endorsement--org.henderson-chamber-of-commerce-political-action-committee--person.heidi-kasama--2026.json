@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.henderson-chamber-of-commerce-political-action-committee--person.heidi-kasama--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:heidi-kasama",
+  "endorser": "org:henderson-chamber-of-commerce-political-action-committee",
+  "citations": [
+    {
+      "source": "src:heidikasama-com-2407dcb8c7",
+      "quote": "Henderson Chamber of Commerce Political Action Committee",
+      "locator": "Endorsed by Nevada Leaders"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
