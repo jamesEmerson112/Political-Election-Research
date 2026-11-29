@@ -1,6 +1,91 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:j-r-eppler",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "district-10-community-listening-tour-and-priorities-report",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Eppler's GrowSF questionnaire says he would launch a District 10 Community Listening Tour, holding town halls and office hours in each District 10 neighborhood in his first 100 days, and by Day 100 publish a public District 10 Priorities Report mapping each priority to a city department, budget line or legislative action.",
+        "title": "District 10 listening tour and a public Priorities Report by Day 100",
+        "citations": [
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "Launch a District 10 Community Listening Tour, and publish what I hear.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 1"
+          },
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "In the first 100 days, I'll hold town halls and office hours in each of D10's neighborhoods: Bayview, Hunters Point, Potrero Hill, Dogpatch, Visitacion Valley, and Silver Terrace, and meet with neighborhood groups, merchants, tenant leaders, faith leaders, and frontline service providers.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 1"
+          },
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "And by day 100 I'll publish a public District 10 Priorities Report summarizing my learnings and mapping each priority to a specific city department, budget line, or legislative action.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 1"
+          }
+        ]
+      },
+      {
+        "id": "d10-city-services-dashboard",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Eppler's GrowSF questionnaire says he will work with the Controller's Office on a public dashboard of District 10 service metrics (street cleaning response times, Muni on-time performance, park maintenance, 311 response rates), benchmarked against citywide averages, with the dashboard and outreach materials published in Spanish, Cantonese, Samoan and other languages, live and fully translated by Day 100.",
+        "title": "D10 City Services Dashboard in residents' languages",
+        "citations": [
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "Establish a D10 City Services Dashboard, in every language our residents speak.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 3"
+          },
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "I'll work with the Controller's Office to build a simple, public-facing dashboard tracking key service metrics in D10, street cleaning response times, Muni on-time performance on our corridors, park maintenance, and 311 response rates, benchmarked against citywide averages.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 3"
+          },
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "Critically, the dashboard and all associated outreach materials will be published in the languages our communities actually speak: Spanish, Cantonese, Samoan, and others as needed.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 3"
+          },
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "The metric: dashboard live, fully translated, and publicly accessible by Day 100.",
+            "locator": "District-Specific Questions: 100 day plan answer, item 3"
+          }
+        ]
+      },
+      {
+        "id": "accept-and-maintain-unaccepted-streets",
+        "as_of": "2026-11-29",
+        "summary": "Eppler's GrowSF questionnaire says he will prioritize policies giving District 10 neighborhoods a fair share of city services, starting with accepting and maintaining the district's 35 miles of unaccepted streets.",
+        "title": "Acceptance and maintenance of District 10's unaccepted streets",
+        "citations": [
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "I will prioritize policies that ensure our neighborhoods receive a fair share of city services—starting with accepting and maintaining our 35 miles of unaccepted streets, improving transit reliability, and investing in parks, libraries, and public spaces so every neighborhood is complete, vibrant, and connected.",
+            "locator": "Your Policy Goals: policies to change or preserve, item 1"
+          }
+        ]
+      },
+      {
+        "id": "bayview-caltrain-station-and-t-third-signal-priority",
+        "as_of": "2026-11-29",
+        "issue": "transportation",
+        "summary": "Eppler's GrowSF questionnaire says he will advocate for a Bayview Caltrain station, full signal priority for the T Third and restoration of key routes such as the 10 Townsend.",
+        "title": "Bayview Caltrain station, T Third signal priority and the 10 Townsend",
+        "citations": [
+          {
+            "source": "src:growsf-org-2bfee09a33",
+            "quote": "I will advocate for a Bayview Caltrain station, full signal priority for the T Third, restoration of key routes like the 10 Townsend, and better pedestrian, bike and bus infrastructure so residents can reliably get to work, school, and services.",
+            "locator": "Your Policy Goals: policies to change or preserve, item 3"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-09",
     "items": [],
