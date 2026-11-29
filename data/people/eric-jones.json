@@ -18,6 +18,78 @@
           "locator": "Eric's Story page, opening"
         }
       ]
+    },
+    "career": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "role": "Finance job in New York (11 months)",
+          "citations": [
+            {
+              "source": "src:ericjones-us-999f275f1c",
+              "quote": "I was at that job in New York for 11 months, and I was so ready to leave.",
+              "locator": "Business Leader page, opening (the page names no employer)"
+            }
+          ]
+        },
+        {
+          "organization": "Dragoneer Investment Group",
+          "role": "First analyst, later partner",
+          "start": "2013",
+          "citations": [
+            {
+              "source": "src:ericjones-us-999f275f1c",
+              "quote": "In 2013, I moved to California to join a firm that didn't really exist yet. I was one of the first people hired at Dragoneer — the first analyst, the first partner who wasn't one of the founders.",
+              "locator": "Business Leader page, 'First hire'"
+            },
+            {
+              "source": "src:ericjones-us-999f275f1c",
+              "quote": "With the exception of my board seat at Maven Clinic and advising my wife as she builds her firm, I have left my business career completely.",
+              "locator": "Business Leader page, 'On the money' (no end date given)"
+            }
+          ]
+        },
+        {
+          "organization": "Maven Clinic",
+          "role": "Unpaid board member",
+          "citations": [
+            {
+              "source": "src:ericjones-us-999f275f1c",
+              "quote": "It's the company I put myself most into, and I still contribute as an unpaid board member.",
+              "locator": "Business Leader page, 'Healthcare, because of my father'"
+            }
+          ]
+        },
+        {
+          "organization": "The Rachel and Eric Jones Foundation",
+          "role": "Co-founder, with his wife Rachel",
+          "start": "2021",
+          "citations": [
+            {
+              "source": "src:ericjones-us-b7bba5346b",
+              "quote": "We created the family foundation in 2021, and in 2025 we made it a full 501(c)(3), hired staff, and expanded the mission: women, children, families, veterans, and communities in Northern California.",
+              "locator": "Nonprofit Work page, 'The Rachel and Eric Jones Foundation'"
+            },
+            {
+              "source": "src:ericjones-us-1dc7dddfa2",
+              "quote": "Rachel and I run a family foundation based in Napa.",
+              "locator": "Meet Eric page, 'What we give back'"
+            }
+          ]
+        },
+        {
+          "organization": "American Dream Institute",
+          "role": "Founder",
+          "start": "2024",
+          "citations": [
+            {
+              "source": "src:ericjones-us-b7bba5346b",
+              "quote": "I founded and funded the American Dream Institute in 2024.",
+              "locator": "Nonprofit Work page, 'The American Dream Institute'"
+            }
+          ]
+        }
+      ]
     }
   },
   "ids": [
