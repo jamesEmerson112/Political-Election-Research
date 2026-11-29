@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:samantha-mota",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Samantha Mota\"",
+        "where": "FEC legal search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): 0 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mota",
+        "where": "FEC legal search, closed Matters Under Review: 35 results, none naming Samantha Mota or her committee"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Samantha Mota",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts): no article about her"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign statements",
+        "where": "motaforcongress.com home, about and issues pages: no response to any reported matter"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "news coverage",
+        "where": "web search unavailable (search budget used up); cal-access.sos.ca.gov and ballotpedia.org blocked"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
