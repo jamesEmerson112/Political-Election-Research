@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "yahoo-com-8e65dba9e7",
+  "kind": "news_report",
+  "accessed": "2026-11-29",
+  "published": "2024-02-15",
+  "publisher": "FOX40 (KTXL Sacramento), via Yahoo News",
+  "title": "These are the candidates running in California’s 9th Congressional District",
+  "url": "https://www.yahoo.com/news/candidates-running-california-9th-congressional-005413112.html",
+  "notes": "By Aydian Ahmad, about the March 5, 2024 primary; quotes a statement from John McBride. Opened with tools/research/fetch-text.mjs on 2026-11-29. Not archived: web.archive.org was unreachable from the research environment."
+}
