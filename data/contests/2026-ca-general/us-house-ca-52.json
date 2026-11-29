@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-52",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 52",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:juan-vargas",
+      "ballot_designation": "Member of Congress",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 52\nJuan Vargas Democratic\nMember of Congress",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 52"
+        },
+        {
+          "source": "src:clerk-house-gov-7db7bc9811",
+          "quote": "California (CA) – 52nd, Democrat",
+          "locator": "Member profile header for Juan Vargas"
+        }
+      ]
+    },
+    {
+      "person": "person:jeff-belle",
+      "ballot_designation": "Business Owner",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Jeff Belle Republican\nBusiness Owner",
+          "locator": "PDF page 14 (list page 13 of 41), United States Representative District 52"
+        },
+        {
+          "source": "src:clerk-house-gov-7db7bc9811",
+          "quote": "California (CA) – 52nd, Democrat",
+          "locator": "Member profile header: the current holder of California's 52nd district seat is Juan Vargas, another person"
+        }
+      ]
+    }
+  ],
+  "district": 52,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
