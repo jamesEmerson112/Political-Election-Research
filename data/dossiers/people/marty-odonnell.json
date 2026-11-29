@@ -1,6 +1,74 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:marty-odonnell",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "rescinded-invitation-to-a-halo-anniversary-panel",
+        "date": "2026-08",
+        "response": {
+          "summary": "O'Donnell wrote, \"If you thought we defeated Cancel Culture in 2024, guess again!\" and said on a podcast that the accusations came from his political opponent and her allies; he told The Nevada Independent his words were twisted and that \"when it comes to adults' choices of who they want to love and everything else, I'm fine.\"",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-c3331317af",
+              "quote": "If you thought we defeated Cancel Culture in 2024, guess again!” O’Donnell wrote."
+            },
+            {
+              "source": "src:nevadacurrent-com-c3331317af",
+              "quote": "What they’re accusing me of, of course, came from my political opponent and her, you know, lackeys in the industry, political industry,” O’Donnell said on a podcast Wednesday morning."
+            },
+            {
+              "source": "src:thenevadaindependent-com-54590de1cf",
+              "quote": "He says his words were twisted."
+            },
+            {
+              "source": "src:thenevadaindependent-com-54590de1cf",
+              "quote": "When it comes to adults' choices of who they want to love and everything else, I'm fine,\" he says."
+            }
+          ]
+        },
+        "summary": "The Nevada Current reported in August 2026 that O'Donnell posted that his invitation to a Halo reunion in California had been rescinded because LGBTQ staff did not \"feel comfortable\" about his attendance, citing his campaign statements. The Nevada Independent reported that an anime convention in Sacramento rescinded his invitation to a Halo 25th anniversary reunion panel, citing discomfort among LGBTQ volunteer staff, after an interview in which he called Marxism \"an existential threat\" and named \"the LGBTQ+ people\" among groups that \"like to pretend like they're oppressed.\"",
+        "title": "Rescinded invitation to a Halo anniversary panel at a Sacramento convention",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-c3331317af",
+            "quote": "This week, O’Donnell posted the rescission of his invitation to attend a Halo reunion in California next month because LGBTQ staff did not “feel comfortable” about his attendance, citing his statements on the campaign trail."
+          },
+          {
+            "source": "src:thenevadaindependent-com-54590de1cf",
+            "quote": "An anime convention in Sacramento, California, rescinded his invitation to a Halo 25th anniversary reunion panel, citing discomfort among LGBTQ volunteer staff."
+          },
+          {
+            "source": "src:thenevadaindependent-com-54590de1cf",
+            "quote": "Those incidents followed an interview in which O'Donnell called Marxism \"an existential threat\" to America, adding there was \"a weird alliance of all these groups that like to pretend like they're oppressed,\" including \"the LGBTQ+ people.\""
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Marty O'Donnell",
+        "where": "Nevada Current post sitemaps (2026 URLs on the race; opened the April 14 and August 13 articles) and The Nevada Independent October 18, 2026 profile"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marty O'Donnell",
+        "where": "KNPR site search (results list only, no further dispute found)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Marty O'Donnell ethics OR complaint OR lawsuit OR court",
+        "where": "same outlets; nvcourts.gov (403), nvsos.gov and www.reviewjournal.com (403) blocked here"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "martyforcongress.vote (About, Priorities, Endorsements pages): connection refused through the research proxy on 2026-11-28; only the home page text cached on 2026-11-04 was readable (general values, no specific proposals)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
