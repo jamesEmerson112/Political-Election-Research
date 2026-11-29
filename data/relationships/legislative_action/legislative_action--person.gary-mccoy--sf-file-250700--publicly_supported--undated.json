@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.gary-mccoy--sf-file-250700--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:gary-mccoy",
+  "action": "publicly_supported",
+  "bill": "sf-file-250700",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:garymccoysf-com-cdc1df6a99",
+      "quote": "I’m supportive of Mayor Daniel Lurie’s Family Zoning plan to expand family-friendly housing options across the city.",
+      "locator": "Priorities page, Housing section"
+    },
+    {
+      "source": "src:garymccoysf-com-cdc1df6a99",
+      "quote": "Support Mayor Lurie’s Family Zoning plan to build badly-needed new housing and ensure San Francisco meets its state-mandated housing goals",
+      "locator": "Priorities page, Housing section"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "His campaign site names Mayor Lurie's Family Zoning plan, not a file number. Ordinance No. 244-25 (File 250700, the Zoning Map ordinance) states it implements the Family Zoning Plan, which also includes General Plan and Planning Code amendments in separate files. McCoy has held no Board of Supervisors or state legislative office."
+}
