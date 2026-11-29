@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.east-area-progressive-democrats--person.angela-gonzales-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:angela-gonzales-torres",
+  "endorser": "org:east-area-progressive-democrats",
+  "citations": [
+    {
+      "source": "src:citywatchla-com-bc807aa94d",
+      "quote": "One year later, in August 2026, Angela Gonzales-Torres earned the endorsement of her fellow members of EAPD with 91 percent of the vote.",
+      "locator": "Column body"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The column's author is the club's president, Hans Johnson; the club vote was in August 2026."
+}

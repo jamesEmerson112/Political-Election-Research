@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ro-khanna--person.angela-gonzales-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:angela-gonzales-torres",
+  "endorser": "person:ro-khanna",
+  "citations": [
+    {
+      "source": "src:angela4congress-com-75067af591",
+      "quote": "Ro Khanna\n*CONGRESSMAN (CA-17)",
+      "locator": "Endorsements page list"
+    },
+    {
+      "source": "src:angela4congress-com-0336758e0b",
+      "quote": "\"We need leaders in Washington who will take on the Epstein class, fight back against corrupt corporations polluting our air and water, and protect our communities from ICE.\"",
+      "locator": "Home page, quote attributed to Ro Khanna, California Congressman"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.sasha-renee-perez--person.angela-gonzales-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:angela-gonzales-torres",
+  "endorser": "person:sasha-renee-perez",
+  "citations": [
+    {
+      "source": "src:angela4congress-com-75067af591",
+      "quote": "Sasha Renée Pérez\n*CA STATE SENATOR",
+      "locator": "Endorsements page list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

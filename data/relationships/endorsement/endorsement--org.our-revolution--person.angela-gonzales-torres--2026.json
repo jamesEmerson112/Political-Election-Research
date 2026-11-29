@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.our-revolution--person.angela-gonzales-torres--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:angela-gonzales-torres",
+  "endorser": "org:our-revolution",
+  "citations": [
+    {
+      "source": "src:ourrevolution-com-8e9e385670",
+      "quote": "And Our Revolution is proud to have her back!",
+      "locator": "Endorsement page body"
+    },
+    {
+      "source": "src:ourrevolution-com-8e9e385670",
+      "quote": "Angela Gonzales-Torres for Congress (CA-34)",
+      "locator": "Page title"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
