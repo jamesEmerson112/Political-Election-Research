@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:ritesh-tandon",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Ritesh Tandon: no ethics, legal or conduct matter reported",
+        "where": "San José Spotlight site search (sanjosespotlight.com/?s=Ritesh+Tandon), 5 results 2020-2024"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Ritesh Tandon (no results returned)",
+        "where": "calmatters.org site search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements or responses about a dispute involving the candidate (none; posts are policy statements and criticism of his opponent)",
+        "where": "tandonforcongress.com News page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no court, ethics or agency record found; cal-access.sos.ca.gov and www.sos.ca.gov (bot check), ballotpedia.org (403) and web.archive.org (timeout) could not be searched; web search was unavailable in this session",
+        "where": "official records"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
