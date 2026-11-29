@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--ca-2011-ab-706--authored--undated",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "authored",
+  "bill": "ca-2011-ab-706",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 706—Torres",
+      "locator": "PDF page 495, history of A.B. No. 706 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "706 533 Torres . . . . . . . . . . . . . . Metro Gold Line Foothill Extension Construction Authority. . . . . . Oct. 7, 2011",
+      "locator": "PDF page 1767, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-2733",
+  "status": {
+    "value": "stalled",
+    "as_of": "2020-09-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ae51b8e6c0",
+        "quote": "<actionDate>2020-09-16</actionDate> <text>Placed on the Union Calendar, Calendar No. 408.</text>",
+        "locator": "actions (last action on H.R. 2733)"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To direct the Attorney General to review, revise, and develop law enforcement and justice protocols appropriate to address missing and murdered Indians, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ae51b8e6c0",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To direct the Attorney General to review, revise, and develop law enforcement and justice protocols appropriate to address missing and murdered Indians, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Savanna’s Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ae51b8e6c0",
+        "quote": "<titleType>Display Title</titleType> <title>Savanna’s Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

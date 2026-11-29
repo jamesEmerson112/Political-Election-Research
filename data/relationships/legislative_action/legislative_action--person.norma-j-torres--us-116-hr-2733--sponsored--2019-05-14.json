@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--us-116-hr-2733--sponsored--2019-05-14",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "sponsored",
+  "bill": "us-116-hr-2733",
+  "cycle": 2020,
+  "date": "2019-05-14",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-ae51b8e6c0",
+      "quote": "<sponsors> <item> <bioguideId>T000474</bioguideId> <fullName>Rep. Torres, Norma J. [D-CA-35]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-ae51b8e6c0",
+      "quote": "<actionDate>2019-05-14</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House version of Savanna's Act; the Senate bill S. 227 (us-116-s-227) became Public Law 116-165."
+}

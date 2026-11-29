@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-114-hr-3842",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-12-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-87b3f44cae",
+        "quote": "<actionDate>2016-12-16</actionDate> <text>Became Public Law No: 114-285.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To improve homeland security, including domestic preparedness and response to terrorism, by reforming Federal Law Enforcement Training Centers to provide training to first responders, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-87b3f44cae",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To improve homeland security, including domestic preparedness and response to terrorism, by reforming Federal Law Enforcement Training Centers to provide training to first responders, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Federal Law Enforcement Training Centers Reform and Improvement Act of 2015",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-87b3f44cae",
+        "quote": "<titleType>Display Title</titleType> <title>Federal Law Enforcement Training Centers Reform and Improvement Act of 2015</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

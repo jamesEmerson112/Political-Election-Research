@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-s-227",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-10-10",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-deb5efc992",
+        "quote": "<actionDate>2020-10-10</actionDate> <text>Became Public Law No: 116-165.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "A bill to direct the Attorney General to review, revise, and develop law enforcement and justice protocols appropriate to address missing and murdered Indians, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-deb5efc992",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>A bill to direct the Attorney General to review, revise, and develop law enforcement and justice protocols appropriate to address missing and murdered Indians, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Savanna's Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-deb5efc992",
+        "quote": "<titleType>Display Title</titleType> <title>Savanna's Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

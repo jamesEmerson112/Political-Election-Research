@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-114-hr-3878",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2015-12-16",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bb7414b6a2",
+        "quote": "<actionDate>2015-12-16</actionDate> <actionTime>12:42:47</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.(text: CR H9353)</text>",
+        "locator": "actions, 2015-12-16"
+      },
+      {
+        "source": "src:govinfo-gov-bb7414b6a2",
+        "quote": "<latestAction> <actionDate>2016-02-01</actionDate> <text>Star Print ordered on the bill.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To enhance cybersecurity information sharing and coordination at ports in the United States, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bb7414b6a2",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To enhance cybersecurity information sharing and coordination at ports in the United States, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Strengthening Cybersecurity Information Sharing and Coordination in Our Ports Act of 2015",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bb7414b6a2",
+        "quote": "<titleType>Display Title</titleType> <title>Strengthening Cybersecurity Information Sharing and Coordination in Our Ports Act of 2015</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

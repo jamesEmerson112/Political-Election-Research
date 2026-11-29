@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--ca-2011-ab-805--authored--undated",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "authored",
+  "bill": "ca-2011-ab-805",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 805—Torres",
+      "locator": "PDF page 556, history of A.B. No. 805 (author named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "805 180 Torres . . . . . . . . . . . . . . Common interest developments. . . . . . . . . . . . . . . . . . . . . . . . . . . . Aug. 17, 2012",
+      "locator": "PDF page 1774, table of Assembly bills approved by Governor and chaptered (Author column)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

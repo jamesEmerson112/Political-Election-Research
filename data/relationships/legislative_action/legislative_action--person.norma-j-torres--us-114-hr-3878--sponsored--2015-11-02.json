@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--us-114-hr-3878--sponsored--2015-11-02",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "sponsored",
+  "bill": "us-114-hr-3878",
+  "cycle": 2016,
+  "date": "2015-11-02",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-bb7414b6a2",
+      "quote": "<sponsors> <item> <bioguideId>T000474</bioguideId> <fullName>Rep. Torres, Norma J. [D-CA-35]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-bb7414b6a2",
+      "quote": "<actionDate>2015-11-02</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

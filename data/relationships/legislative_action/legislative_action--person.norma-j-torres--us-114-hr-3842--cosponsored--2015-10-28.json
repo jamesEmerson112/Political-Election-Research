@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--us-114-hr-3842--cosponsored--2015-10-28",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "cosponsored",
+  "bill": "us-114-hr-3842",
+  "cycle": 2016,
+  "date": "2015-10-28",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-87b3f44cae",
+      "quote": "<fullName>Rep. Torres, Norma J. [D-CA-35]</fullName> <firstName>Norma</firstName> <lastName>Torres</lastName> <party>D</party> <state>CA</state> <middleName>J.</middleName> <district>35</district> <sponsorshipDate>2015-10-28</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor was Rep. Earl L. \"Buddy\" Carter (R-GA-1)."
+}

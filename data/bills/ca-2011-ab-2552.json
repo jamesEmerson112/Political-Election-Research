@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-2552",
+  "status": {
+    "value": "enacted",
+    "as_of": "2012-09-29",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "2552 753 Torres . . . . . . . . . . . . . . Vehicles: driving under the influence: alcoholic beverage or drug. . Sep. 29, 2012",
+        "locator": "PDF page 1785, table of Assembly bills approved by Governor and chaptered—2012"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Sep. 29—Chaptered by Secretary of State − Chapter 753, Statutes of 2012.",
+        "locator": "PDF page 1534, history of A.B. No. 2552"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Vehicles: driving under the influence: alcoholic beverage or drug",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "2552 753 Torres . . . . . . . . . . . . . . Vehicles: driving under the influence: alcoholic beverage or drug. . Sep. 29, 2012",
+        "locator": "PDF page 1785, table of Assembly bills approved by Governor and chaptered—2012 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.norma-j-torres--us-116-s-227--publicly_supported--2020-09-21",
+  "type": "legislative_action",
+  "person": "person:norma-j-torres",
+  "action": "publicly_supported",
+  "bill": "us-116-s-227",
+  "cycle": 2020,
+  "date": "2020-09-21",
+  "citations": [
+    {
+      "source": "src:torres-house-gov-a2b5ae64ca",
+      "quote": "to celebrate the passage of Savanna's Act, legislation the bipartisan group of lawmakers championed in the House and Senate in honor of Savanna LaFontaine-Greywind.",
+      "locator": "press release, paragraph 1"
+    },
+    {
+      "source": "src:govinfo-gov-deb5efc992",
+      "quote": "<actionDate>2020-09-21</actionDate> <actionTime>14:03:55</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>",
+      "locator": "actions, 2020-09-21"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Her office's release of the day the House passed S. 227 by voice vote; no recorded vote, so no individual vote is listed."
+}
