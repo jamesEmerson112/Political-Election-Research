@@ -809,6 +809,42 @@
           "where": "sfelections.org and public.netfile.com (SF Ethics NetFile portal): not reachable from this environment (HTTP 403)"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-10|committee|person:ellsworth-ell-m-jennison-jr",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Jennison",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search: only a 2010 'Jennison, Ellsworth' Person filer, no 2026 committee"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Ellsworth",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Supervisor 2026",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "District 10",
+          "where": "DataSF Campaign Finance - Filers (4c8t-ngau), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "JENNISON",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), filer_name like"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "candidate committee",
+          "where": "sfelections.org and public.netfile.com (SF Ethics NetFile portal): not reachable from this environment (HTTP 403)"
+        }
+      ]
     }
   ],
   "measures": [],
