@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:heidi-kasama",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ab-325-2021-certified-paper-copies-of-electronic-documents-for-county-recorders",
+        "kind": "legislation",
+        "date": "2021-05-31",
+        "summary": "Sponsored AB 325 (2021) as first-named sponsor, authorizing submission of a certified paper copy of an electronic document to certain county recorders and prescribing a certificate for certifying such copies; approved May 31, 2021; no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 325 (2021): certified paper copies of electronic documents for county recorders",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-0006104639",
+            "quote": "Assembly Bill No. 325 — Assemblymen Kasama, Titus, Leavitt, Dickman, Ellison; Hafen, Hardy, Krasner, Matthews, McArthur, O’Neill, Roberts, Tolles and Wheeler. Joint Sponsors: Senators Buck and Seevers Gansert. Approved May 31, 2021",
+            "locator": "2021 Statutes of Nevada, Contents: Assembly Bill No. 325 entry"
+          },
+          {
+            "source": "src:leg-state-nv-us-0006104639",
+            "quote": "AN ACT relating to records; authorizing the submission of a certified paper copy of an electronic document to certain county recorders; prescribing a certificate sufficient for certifying that a paper copy is a true and correct copy of an electronic document; and providing other matters properly relating thereto.",
+            "locator": "2021 Statutes of Nevada, Contents: Assembly Bill No. 325 entry"
+          }
+        ]
+      },
+      {
+        "id": "ab-334-2025-dental-hygienist-license-by-endorsement",
+        "kind": "legislation",
+        "date": "2025-05-30",
+        "summary": "Sponsored AB 334 (2025) as first-named sponsor, revising the qualifications of applicants for a license by endorsement as a dental hygienist; approved by the Governor May 30, 2025 (Chapter 143); no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 334 (2025): dental hygienist license by endorsement",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-ba83e6664c",
+            "quote": "Assembly Bill No. 334—Assemblymembers Kasama, Yurek; Hardy and Koenig. Approved May 30, 2025",
+            "locator": "2025 Statutes of Nevada, Contents: Assembly Bill No. 334 entry"
+          },
+          {
+            "source": "src:leg-state-nv-us-ba83e6664c",
+            "quote": "AN ACT relating to health care; revising provisions governing the qualifications of applicants for a license by endorsement as a dental hygienist; and providing other matters properly relating thereto.",
+            "locator": "2025 Statutes of Nevada, Contents: Assembly Bill No. 334 entry"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "May 30—Approved by the Governor. Chapter 143.",
+            "locator": "A.B. 334 history, PDF page 149"
+          }
+        ]
+      },
+      {
+        "id": "ab-466-2025-portable-electronics-insurance-notice-requirements",
+        "kind": "legislation",
+        "date": "2025-05-31",
+        "summary": "Sponsored AB 466 (2025) as its only sponsor, revising certain notice requirements for insurers that issue portable electronics insurance policies; approved by the Governor May 31, 2025 (Chapter 176); no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 466 (2025): portable electronics insurance notice requirements",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-ba83e6664c",
+            "quote": "Assembly Bill No. 466—Assemblymember Kasama. Approved May 31, 2025",
+            "locator": "2025 Statutes of Nevada, Contents: Assembly Bill No. 466 entry"
+          },
+          {
+            "source": "src:leg-state-nv-us-ba83e6664c",
+            "quote": "AN ACT relating to insurance; revising certain notice requirements imposed on an insurer who issues a policy of portable electronics insurance; and providing other matters properly relating thereto.",
+            "locator": "2025 Statutes of Nevada, Contents: Assembly Bill No. 466 entry"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "May 31—Approved by the Governor. Chapter 176.",
+            "locator": "A.B. 466 history, PDF page 203"
+          }
+        ]
+      }
+    ]
+  }
+}
