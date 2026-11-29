@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.chuong-v-vo--us-119-hr-1--publicly_supported--undated",
+  "type": "legislative_action",
+  "person": "person:chuong-v-vo",
+  "action": "publicly_supported",
+  "bill": "us-119-hr-1",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:laist-com-53e00e332c",
+      "quote": "Vo touts the benefits of President Donald Trump’s signature legislation, which included trillions of dollars in tax cuts over the next decade.",
+      "locator": "fifth paragraph"
+    },
+    {
+      "source": "src:laist-com-53e00e332c",
+      "quote": "“Thank God for the Big Beautiful Bill this year because I don’t know about you, but I got some money back for the first time ever,” Vo told supporters at a Gardena restaurant in April.",
+      "locator": "sixth paragraph"
+    },
+    {
+      "source": "src:laist-com-53e00e332c",
+      "quote": "Despite Vo’s public support for H.R. 1,",
+      "locator": "paragraph after the Bich-Tram Le quote"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Remarks to supporters in April 2026 as reported by Capital & Main; he was not a member of Congress when H.R. 1 passed."
+}
