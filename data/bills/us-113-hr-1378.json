@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-113-hr-1378",
+  "status": {
+    "value": "enacted",
+    "as_of": "2014-12-18",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-917d5ac4d7",
+        "quote": "<actionDate>2014-12-18</actionDate> <text>Became Public Law No: 113-241.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the United States Federal Judicial Center located at 333 West Broadway in San Diego, California, as the \"John Rhoades Federal Judicial Center\" and to designate the United States courthouse located at 333 West Broadway in San Diego, California, as the \"James M. Carter and Judith N. Keep United States Courthouse\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-917d5ac4d7",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the United States Federal Judicial Center located at 333 West Broadway in San Diego, California, as the \"John Rhoades Federal Judicial Center\" and to designate the United States courthouse located at 333 West Broadway in San Diego, California, as the \"James M. Carter and Judith N. Keep United States Courthouse\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

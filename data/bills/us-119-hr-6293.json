@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-6293",
+  "status": {
+    "value": "other",
+    "as_of": "2026-07-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-58d3788ae4",
+        "quote": "<actionDate>2025-11-25</actionDate> <text>Referred to the House Committee on Financial Services.</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-58d3788ae4",
+        "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction> <relationshipDetails> <item> <type>Contained in public law</type>",
+        "locator": "relatedBills (H.R. 6644)"
+      }
+    ]
+  },
+  "area": "housing",
+  "summary": {
+    "value": "To update the definition of manufactured home, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-58d3788ae4",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To update the definition of manufactured home, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Housing Supply Expansion Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-58d3788ae4",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Housing Supply Expansion Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

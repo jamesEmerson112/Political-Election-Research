@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.scott-peters--us-119-hr-2309--sponsored--2025-03-24",
+  "type": "legislative_action",
+  "person": "person:scott-peters",
+  "action": "sponsored",
+  "bill": "us-119-hr-2309",
+  "cycle": 2026,
+  "date": "2025-03-24",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-ee524fbc5b",
+      "quote": "<sponsors> <item> <bioguideId>P000608</bioguideId> <fullName>Rep. Peters, Scott H. [D-CA-50]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-ee524fbc5b",
+      "quote": "<actionDate>2025-03-24</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "His office's page says the bill became law as part of the One Big Beautiful Bill Act; the bill status record read 2026-11-29 lists no containing public law."
+}

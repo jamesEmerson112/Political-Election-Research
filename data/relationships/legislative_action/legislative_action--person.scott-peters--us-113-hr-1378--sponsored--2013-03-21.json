@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.scott-peters--us-113-hr-1378--sponsored--2013-03-21",
+  "type": "legislative_action",
+  "person": "person:scott-peters",
+  "action": "sponsored",
+  "bill": "us-113-hr-1378",
+  "cycle": 2014,
+  "date": "2013-03-21",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-917d5ac4d7",
+      "quote": "<sponsors> <item> <bioguideId>P000608</bioguideId> <fullName>Rep. Peters, Scott H. [D-CA-52]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-917d5ac4d7",
+      "quote": "<introducedDate>2013-03-21</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-3005",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-12-21",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a2b345fc11",
+        "quote": "<actionDate>2020-12-21</actionDate> <text>Became Public Law No: 116-230.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 13308 Midland Road in Poway, California, as the Ray Chavez Post Office Building.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a2b345fc11",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the facility of the United States Postal Service located at 13308 Midland Road in Poway, California, as the Ray Chavez Post Office Building.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

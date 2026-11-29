@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.scott-peters--us-119-hr-6293--cosponsored--2025-11-25",
+  "type": "legislative_action",
+  "person": "person:scott-peters",
+  "action": "cosponsored",
+  "bill": "us-119-hr-6293",
+  "cycle": 2026,
+  "date": "2025-11-25",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-58d3788ae4",
+      "quote": "<bioguideId>P000608</bioguideId> <fullName>Rep. Peters, Scott H. [D-CA-50]</fullName> <firstName>Scott</firstName> <lastName>Peters</lastName> <party>D</party> <state>CA</state> <middleName>H.</middleName> <district>50</district> <sponsorshipDate>2025-11-25</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:scottpeters-house-gov-409a6e54c2",
+      "quote": "The bill became law as part of the 21st Century ROAD to Housing Act in July 2026.",
+      "locator": "H.R.6293, Housing Supply Expansion Act"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor; the sponsor is Rep. John W. Rose (R-TN-6). The bill status lists H.R. 6644 (21st Century ROAD to Housing Act, Public Law 119-101) as containing it."
+}
