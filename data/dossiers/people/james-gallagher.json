@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:james-gallagher",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ab-556-disaster-relief-base-year-value-transfer",
+        "kind": "legislation",
+        "bill": "ca-2023-ab-556",
+        "date": "2023-10-08",
+        "summary": "Authored AB 556 (property taxation: transfer of base year value: disaster relief); the Governor announced its signing on October 8, 2023, and it was chaptered as Chapter 443, Statutes of 2023; no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 556: property tax base year value transfer for disaster relief",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+            "quote": "A.B. No. 556—Gallagher—Property taxation: transfer of base year value:\ndisaster relief. (Chaptered − Chapter 443, Statutes of 2023.)",
+            "locator": "PDF page 207"
+          },
+          {
+            "source": "src:gov-ca-gov-210b410cef",
+            "quote": "AB 556 by Assemblymember James Gallagher (R-Yuba City) – Property taxation: transfer of base year value: disaster relief.",
+            "locator": "List of bills the Governor announced he signed"
+          }
+        ]
+      },
+      {
+        "id": "ab-2750-biomass-electricity-procurement",
+        "kind": "legislation",
+        "bill": "ca-2023-ab-2750",
+        "date": "2024-09-25",
+        "summary": "Authored AB 2750 (electricity: procurement: generation from biomass), with coauthor Joe Patterson; it passed the Assembly 58–0 and the Senate 35–3, and the Governor approved it on September 25, 2024 (Chapter 575, Statutes of 2024); no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 2750: electricity procurement from biomass generation",
+        "citations": [
+          {
+            "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+            "quote": "A.B. No. 2750—Gallagher (Coauthor: Joe Patterson).",
+            "locator": "PDF page 1013"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+            "quote": "May 20—Read third time. Passed. Ordered to the Senate. (Ayes 58. Noes 0.)",
+            "locator": "PDF page 1013, A.B. No. 2750 history"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+            "quote": "Aug. 29—Read third time. Passed. Ordered to the Assembly. (Ayes 35. Noes 3.).",
+            "locator": "PDF page 1013, A.B. No. 2750 history"
+          },
+          {
+            "source": "src:clerk-assembly-ca-gov-2edbdbd7c7",
+            "quote": "Sep. 25—Approved by the Governor.\nSep. 25—Chaptered by Secretary of State − Chapter 575, Statutes of 2024.",
+            "locator": "PDF page 1013, A.B. No. 2750 history"
+          },
+          {
+            "source": "src:gov-ca-gov-f6c15f4ccc",
+            "quote": "AB 2750 by Assemblymember James Gallagher (R-Yuba City) – Electricity: procurement: generation from biomass.",
+            "locator": "List of bills the Governor announced he signed"
+          }
+        ]
+      },
+      {
+        "id": "ab-1438-paradise-unified-administrator-ratio",
+        "kind": "legislation",
+        "bill": "ca-2025-ab-1438",
+        "date": "2025-10-01",
+        "summary": "Authored AB 1438 (school finance: administrative employee-to-teacher ratio: Paradise Unified School District); the Governor announced its signing on October 1, 2025; no measured outcome recorded as of 2026-11-29.",
+        "title": "AB 1438: school finance administrator ratio for Paradise Unified School District",
+        "citations": [
+          {
+            "source": "src:gov-ca-gov-2d49098c82",
+            "quote": "AB 1438 by Assemblymember James Gallagher (R-East Nicolaus) – School finance: administrative employee-to-teacher ratio: Paradise Unified School District.",
+            "locator": "List of bills the Governor announced he signed"
+          }
+        ]
+      }
+    ]
+  }
+}
