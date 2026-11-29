@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-3",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 3",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:ami-bera",
+      "ballot_designation": "United States Congressman",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 3\nAmi Bera Democratic\nUnited States Congressman",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 3"
+        },
+        {
+          "source": "src:clerk-house-gov-212948af42",
+          "quote": "California (CA) – 3rd, Independent",
+          "locator": "Member profile header: the current holder of California's 3rd district seat is Kevin Kiley, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:robb-tucker",
+      "ballot_designation": "County Supervisor/Businessman",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 3\nAmi Bera Democratic\nUnited States Congressman\nRobb Tucker Republican\nCounty Supervisor/Businessman",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 3"
+        },
+        {
+          "source": "src:clerk-house-gov-212948af42",
+          "quote": "California (CA) – 3rd, Independent",
+          "locator": "Member profile header: the current holder of California's 3rd district seat is Kevin Kiley, another person"
+        }
+      ]
+    }
+  ],
+  "district": 3,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
