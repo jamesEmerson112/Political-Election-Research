@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:brad-lee-barnhill",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Barnhill: not listed; no legislative office",
+        "where": "Nevada Legislature, Assembly and Senate member lists, current (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "background: 'federal contractor, systems analyst, paralegal and consultant'; 2024 State Senate District 6 candidacy; no office held, so no official outcomes",
+        "where": "The Nevada Independent 2026 general election voter guide, Secretary of State (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no office held; names a drafted redistricting amendment (not introduced or adopted) and a pending federal suit, Barnhill v. Aguilar (no outcome)",
+        "where": "electbarnhill.net home, About, Policy Positions and Endorsements pages (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "no article about this candidate",
+        "where": "Nevada Current site search 'Barnhill' (newest first, opened)"
+      }
+    ]
+  }
+}
