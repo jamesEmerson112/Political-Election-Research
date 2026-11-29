@@ -63,6 +63,26 @@
           "locator": "Member profile header"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Pomona",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-24c59a2c45",
+          "quote": "Hometown: Pomona",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "NORMA J. TORRES, Democrat, of Pomona, CA;",
+          "locator": "California, Representatives, Thirty-fifth District, page 34 (PDF page 45)"
+        },
+        {
+          "source": "src:dailybulletin-com-62711e85e2",
+          "quote": "City where you reside: Pomona",
+          "locator": "Questionnaire answers"
+        }
+      ]
     }
   },
   "ids": [
