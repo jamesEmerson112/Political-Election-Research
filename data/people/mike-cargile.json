@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mike-cargile",
+  "name": "Mike Cargile",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H0CA35146",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "C00730812",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
