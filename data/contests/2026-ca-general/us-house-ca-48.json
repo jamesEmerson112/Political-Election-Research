@@ -46,5 +46,39 @@
   "district": 48,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:marni-von-wilpert",
+        "votes": 168799
+      },
+      {
+        "person": "person:jim-desmond",
+        "votes": 113028
+      }
+    ],
+    "winners": [
+      "person:marni-von-wilpert"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-d56101f19c",
+        "quote": "\"Reporting\": \"100% (692 of 692) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-d56101f19c",
+        "quote": "\"Name\": \"Marni von Wilpert\", \"Party\": \"Dem\", \"Votes\": \"168,799\", \"Percent\": \"59.9\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-d56101f19c",
+        "quote": "\"Name\": \"Jim Desmond\", \"Party\": \"Rep\", \"Votes\": \"113,028\", \"Percent\": \"40.1\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
