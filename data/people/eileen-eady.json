@@ -96,6 +96,40 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "office": "Member, Nevada Assembly, District 4",
+          "current": true,
+          "first_elected": "2026",
+          "jurisdiction": "Nevada",
+          "start": "2026-11",
+          "citations": [
+            {
+              "source": "src:leg-state-nv-us-0fd43b1098",
+              "quote": "Assemblymember Eileen Eady Party: Democratic District 4",
+              "locator": "Member page header (current session listing)"
+            },
+            {
+              "source": "src:leg-state-nv-us-d4fdc298e9",
+              "quote": "Eady, Eileen Democratic No. 4 Clark (Part) Term Ends: 2028",
+              "locator": "Assembly member list (current), District 4 row"
+            },
+            {
+              "source": "src:leg-state-nv-us-405ebdef21",
+              "quote": "The members of the Assembly shall be chosen biennially by the qualified electors of their respective districts, on the Tuesday next after the first Monday in November and their term of Office shall be two years from the day next after their election.",
+              "locator": "Article 4, Section 3, subsection 1"
+            },
+            {
+              "source": "src:elections-clarkcountynv-gov-0b8757ce7c",
+              "quote": "DEM - EADY, EILEEN 15,688 53.36%",
+              "locator": "STATE ASSEMBLY DISTRICT 4 (2026 General Election Official Results)"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
@@ -130,5 +164,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-28"
 }
