@@ -99,6 +99,57 @@
           "locator": "PDF page 8 (list page 7 of 41), United States Representative District 23 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date, birthplace, residence city, education, offices held",
+          "where": "tessaforca.com/about (campaign biography)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography",
+          "where": "tessaforca.com (campaign home page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence city",
+          "where": "San Bernardino County Voter Information Guide, November 3, 2026 (candidate statement, PDF page 26; says only \"lifelong resident of our district\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate statement biography",
+          "where": "San Bernardino County Voter Information Guide, June 2, 2026 (candidate statement, PDF page 14)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "residence city",
+          "where": "avdailynews.com news profile (article datelined Lake Los Angeles; does not say where she lives)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate address city",
+          "where": "api.open.fec.gov candidate record H6CA23230 (FEC; lists only a P.O. box mailing address, not a residence)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Tessa Hodge congress 23rd district social worker Hesperia OR Victorville OR \"Apple Valley\"",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Tessa Lynn Hodge\" OR \"Tessa Hodge\" candidate Q&A residence lives Apple Valley OR Hesperia OR \"Lucerne Valley\" OR Barstow",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Tessa Hodge\" OR \"Tessa Lynn Hodge\" Obernolte Daily Press OR vvdailypress OR calmatters",
+          "where": "web search"
+        }
+      ]
     }
   },
   "ids": [
