@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:scott-peters",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "housing-supply-expansion-act-of-2025",
+        "kind": "legislation",
+        "bill": "us-119-hr-6293",
+        "date": "2026-07-11",
+        "summary": "Co-sponsored, as an original cosponsor with sponsor Rep. John W. Rose (R-TN), H.R. 6293, introduced November 25, 2025, to update the federal definition of a manufactured home; the bill status lists it as contained in H.R. 6644, the 21st Century ROAD to Housing Act, which became Public Law 119-101 on July 11, 2026. No measured outcome recorded as of 2026-11-29.",
+        "title": "H.R. 6293 (119th Congress): Housing Supply Expansion Act of 2025",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-58d3788ae4",
+            "quote": "<sponsors> <item> <bioguideId>R000612</bioguideId> <fullName>Rep. Rose, John W. [R-TN-6]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-58d3788ae4",
+            "quote": "<fullName>Rep. Peters, Scott H. [D-CA-50]</fullName> <firstName>Scott</firstName> <lastName>Peters</lastName> <party>D</party> <state>CA</state> <middleName>H.</middleName> <district>50</district> <sponsorshipDate>2025-11-25</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+            "locator": "cosponsors"
+          },
+          {
+            "source": "src:govinfo-gov-58d3788ae4",
+            "quote": "<title>To update the definition of manufactured home, and for other purposes.</title>",
+            "locator": "titles (official title as introduced)"
+          },
+          {
+            "source": "src:govinfo-gov-58d3788ae4",
+            "quote": "<title>21st Century ROAD to Housing Act</title> <congress>119</congress> <number>6644</number> <type>HR</type> <latestAction> <actionDate>2026-07-11</actionDate> <text>Became Public Law No: 119-101.</text> </latestAction> <relationshipDetails> <item> <type>Contained in public law</type>",
+            "locator": "relatedBills (H.R. 6644)"
+          }
+        ]
+      },
+      {
+        "id": "ray-chavez-post-office-building",
+        "kind": "legislation",
+        "bill": "us-116-hr-3005",
+        "date": "2020-12-21",
+        "summary": "Sponsored H.R. 3005, introduced May 23, 2019, naming the U.S. Postal Service facility at 13308 Midland Road in Poway, California, the Ray Chavez Post Office Building; the Senate passed it by unanimous consent on December 3, 2020, and it became Public Law 116-230 on December 21, 2020.",
+        "title": "H.R. 3005 (116th Congress): Ray Chavez Post Office Building",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-a2b345fc11",
+            "quote": "<sponsors> <item> <bioguideId>P000608</bioguideId> <fullName>Rep. Peters, Scott H. [D-CA-52]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-a2b345fc11",
+            "quote": "<introducedDate>2019-05-23</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-a2b345fc11",
+            "quote": "<title>To designate the facility of the United States Postal Service located at 13308 Midland Road in Poway, California, as the Ray Chavez Post Office Building.</title>",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-a2b345fc11",
+            "quote": "<actionDate>2020-12-03</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-a2b345fc11",
+            "quote": "<actionDate>2020-12-21</actionDate> <text>Became Public Law No: 116-230.</text>",
+            "locator": "actions"
+          }
+        ]
+      },
+      {
+        "id": "james-m-carter-and-judith-n-keep-united-states-courthouse",
+        "kind": "legislation",
+        "bill": "us-113-hr-1378",
+        "date": "2014-12-18",
+        "summary": "Sponsored H.R. 1378, introduced March 21, 2013, naming the U.S. courthouse at 333 West Broadway in San Diego the James M. Carter and Judith N. Keep United States Courthouse; the Senate passed it by unanimous consent on December 15, 2014, and it became Public Law 113-241 on December 18, 2014.",
+        "title": "H.R. 1378 (113th Congress): James M. Carter and Judith N. Keep United States Courthouse",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-917d5ac4d7",
+            "quote": "<sponsors> <item> <bioguideId>P000608</bioguideId> <fullName>Rep. Peters, Scott H. [D-CA-52]</fullName>",
+            "locator": "sponsors"
+          },
+          {
+            "source": "src:govinfo-gov-917d5ac4d7",
+            "quote": "<introducedDate>2013-03-21</introducedDate>",
+            "locator": "bill"
+          },
+          {
+            "source": "src:govinfo-gov-917d5ac4d7",
+            "quote": "to designate the United States courthouse located at 333 West Broadway in San Diego, California, as the \"James M. Carter and Judith N. Keep United States Courthouse\".",
+            "locator": "titles"
+          },
+          {
+            "source": "src:govinfo-gov-917d5ac4d7",
+            "quote": "<actionDate>2014-12-15</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.(consideration: CR S6840)</text>",
+            "locator": "actions"
+          },
+          {
+            "source": "src:govinfo-gov-917d5ac4d7",
+            "quote": "<actionDate>2014-12-18</actionDate> <text>Became Public Law No: 113-241.</text>",
+            "locator": "actions"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "bills he introduced that became law; standalone enactments checked against govinfo bill status",
+        "where": "scottpeters.house.gov, Bills Introduced That Have Become Law page (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "sponsor, actions, public law",
+        "where": "govinfo.gov BILLSTATUS XML for H.R. 6293 (119th), H.R. 2309 (119th), H.R. 3005 (116th), H.R. 1378 (113th) (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "laws named by the campaign; provisions enacted inside larger bills not recorded where the bill status does not show the containing law",
+        "where": "scottpeters.com Accomplishments page (opened)"
+      }
+    ]
+  }
+}
