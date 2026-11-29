@@ -46,5 +46,39 @@
   "district": 25,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:raul-ruiz",
+        "votes": 147805
+      },
+      {
+        "person": "person:joe-males",
+        "votes": 75643
+      }
+    ],
+    "winners": [
+      "person:raul-ruiz"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-a26944e4d0",
+        "quote": "\"Reporting\": \"100% (656 of 656) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-a26944e4d0",
+        "quote": "\"Name\": \"Raul Ruiz\", \"Party\": \"Dem\", \"Votes\": \"147,805\", \"Percent\": \"66.1\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-a26944e4d0",
+        "quote": "\"Name\": \"Joe Males\", \"Party\": \"Rep\", \"Votes\": \"75,643\", \"Percent\": \"33.9\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
