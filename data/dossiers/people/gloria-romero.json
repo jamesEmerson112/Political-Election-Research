@@ -1,6 +1,138 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:gloria-romero",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fppc-warning-letter-for-lobbying-legislators-within-a-year-of-leaving-office",
+        "date": "2011-06-16",
+        "resolution": {
+          "date": "2011-06-16",
+          "summary": "The Enforcement Division closed the case with a written warning and no fine.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "we have decided to close this case.",
+              "locator": "page 2"
+            },
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "This letter serves as a written warning.",
+              "locator": "page 2"
+            },
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "A warning letter is an FPPC case resolution without administrative prosecution or fine.",
+              "locator": "page 2"
+            }
+          ]
+        },
+        "response": {
+          "date": "2011-06-16",
+          "summary": "The FPPC letter states that once Romero realized she had violated the one-year prohibition, she stopped contacting legislators on those bills and promptly brought the matter to the commission's attention through a letter from her attorney.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "This letter is in response to a letter sent to us by your attorney, Mr. Kaufman, regarding your violation of the 87406 (b).",
+              "locator": "page 1"
+            },
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "once you realized you had violated the one-year lobbying prohibition of Section 87406 (b), you ceased any contact with members of the Legislature on these",
+              "locator": "page 1"
+            },
+            {
+              "source": "src:fppc-ca-gov-a3f738fe7d",
+              "quote": "promptly brought the matter to our attention",
+              "locator": "page 2"
+            }
+          ]
+        },
+        "summary": "A June 2011 warning letter from the Fair Political Practices Commission's Enforcement Division states that Romero violated the Political Reform Act's one-year ban on former legislators lobbying the Legislature for compensation, because within a year of leaving the Senate she contacted members of the Legislature to state the position of her employer, Democrats for Education Reform, on one Assembly bill and two Senate bills (SB 161 and SB 355).",
+        "title": "FPPC warning letter for contacting legislators within a year of leaving the Senate (2011)",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-a3f738fe7d",
+            "quote": "The Act provides that a former Legislator's lobbying the State Legislature within a year after leaving the Legislature is a violation.",
+            "locator": "page 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-a3f738fe7d",
+            "quote": "Your actions violated the Act because, within a year of having left office with the Senate, you contacted members of the Legislature for the purpose of stating the position of your employer, Democrats for Education Reform, regarding one Assembly Bill, AS 203, and two Senate Bills, SB 161 and SB 355.",
+            "locator": "page 1 (text as scanned; the Assembly bill number reads \"AS 203\" in the scan)"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-09",
+        "query": "Gloria Romero controversy state senator investigation OR fine OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" FPPC fine",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" lieutenant governor 2026 criticism OR controversy OR comments backlash",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" senator lawsuit OR ethics OR \"campaign funds\" OR investigation 2008 OR 2009 OR 2010",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" Republican party switch criticized remarks",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" 2010 superintendent of public instruction race controversy",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "\"Gloria Romero\" lawsuit OR fine OR audit OR investigation",
+        "where": "web search limited to sfist.com, foxnews.com, cbsnews.com, abc7news.com, calmatters.org, sfchronicle.com, bondbuyer.com"
+      },
+      {
+        "date": "2026-11-09",
+        "query": "Romero",
+        "where": "CalMatters, 2026-06-02 primary coverage of the lieutenant governor race (no controversy reported for Romero)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gloria Romero: no stipulation or fine naming her (results are other Romeros, and one 2001 contribution to her Senate committee listed in another respondent's case)",
+        "where": "FPPC search, Administrative Fines and Penalties (fppc.ca.gov/search, searchTerm \"Gloria Romero\", 32 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gloria Romero: a June 16, 2011 warning letter (FPPC No. 11/462, recorded) and a January 27, 2010 no-violation letter (FPPC No. 09/786) closing an allegation about gifts on her 2008 Statement of Economic Interests after she showed the gifts were over-reported or not received (closed with no violation, not recorded)",
+        "where": "FPPC search, Case Resolutions without fine (warning, advisory, no-action and no-violation letters since July 2009; searchTerm \"Gloria Romero\", 104 results)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Romero: no entry for Gloria Romero",
+        "where": "FPPC Summary of Enforcement Decisions and Enforcement Decision Citations, 1975-2022 (2023 Appendices II and III, fppc.ca.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gloria Romero; Gloria Romero lobbying; Gloria Romero FPPC (no report of a controversy or of the warning letter)",
+        "where": "CalMatters archive (calmatters.org WordPress search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gloria Romero (no results on SFist; no statement on the warning letter on the campaign site)",
+        "where": "SFist site search (sfist.com/?s=Gloria+Romero) and the campaign site gloriaromero4ltgov.com"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-04",
     "items": [
