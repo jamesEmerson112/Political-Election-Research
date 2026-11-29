@@ -111,6 +111,60 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-28",
+      "items": [
+        {
+          "office": "Clark County Coroner (appointed)",
+          "current": false,
+          "end": "2015",
+          "jurisdiction": "Clark County, Nevada",
+          "start": "2002",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-cbb4689bb4",
+              "quote": "Murphy served as Clark County coroner, an appointed position, from 2002 to 2015."
+            },
+            {
+              "source": "src:reviewjournal-com-f451cfcb3c",
+              "quote": "the county appointed Murphy as the chief of its coroner’s office, where he served from 2002 to 2015."
+            }
+          ]
+        },
+        {
+          "office": "Acting Clark County Coroner",
+          "current": false,
+          "jurisdiction": "Clark County, Nevada",
+          "start": "2020",
+          "citations": [
+            {
+              "source": "src:nevadacurrent-com-9885a2f870",
+              "quote": "being called back to serve as acting coroner when John Fudenberg took early retirement during the Covid pandemic in 2020."
+            }
+          ]
+        },
+        {
+          "office": "Interim administrator, Clark County Public Administrator's Office",
+          "current": false,
+          "jurisdiction": "Clark County, Nevada",
+          "start": "2022-05",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-d1d39ba818",
+              "quote": "He said he was brought aboard in May 2022 to address some of the allegations uncovered in German's article while Telles was still in office."
+            },
+            {
+              "source": "src:thenevadaindependent-com-d1d39ba818",
+              "quote": "his 11-month stint as interim administrator"
+            },
+            {
+              "source": "src:thenevadaindependent-com-6c96b90747",
+              "quote": "Murphy had served as the interim public administrator for more than a year after Telles was removed from office."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
@@ -176,5 +230,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
