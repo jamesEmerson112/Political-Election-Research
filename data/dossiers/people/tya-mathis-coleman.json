@@ -1,6 +1,228 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tya-mathis-coleman",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "millennium-scholarship-funding-and-changes",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Nevada Current reported that Mathis-Coleman would work with the Legislature to fully fund the Millennium Scholarship for at least the next two years; The Nevada Independent reported she would consider larger scholarships for fewer students and look into partnerships and donations from Nevada sports teams.",
+        "title": "Millennium Scholarship funding and changes",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "Mathis-Coleman said she would work with the Legislature to fully fund the program for at least the next two years, and ensure students who are relying on the scholarship receive their expected funds.",
+            "locator": "Tya Mathis-Coleman section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "She also said that as treasurer, she will consider ways to make the scholarship more effective, including potentially providing larger scholarships to fewer students.",
+            "locator": "Millennium Scholarship section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+            "quote": "Although she doesn't have any specific plans yet to boost funding, she is curious about looking into new revenue streams, such as partnerships and donations from sports teams in the state.",
+            "locator": "Millennium Scholarship paragraph"
+          }
+        ]
+      },
+      {
+        "id": "continue-divestment-from-assault-weapon-manufacturers",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "The Nevada Independent reported that Mathis-Coleman would continue Treasurer Zach Conine's divestment of state investments from assault weapon manufacturers and would prioritize data-driven investment decisions.",
+        "title": "Continue divestment from assault weapon manufacturers",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman: Mathis-Coleman said that she would prioritize making data-driven decisions on investment strategies and focus on \"not losing money.\"",
+            "locator": "Divestment section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman previously told The Indy that she would continue current Treasurer Zach Conine's divestment from assault weapon manufacturers and sees no reason \"to go backwards\" on that.",
+            "locator": "Divestment section"
+          }
+        ]
+      },
+      {
+        "id": "prepaid-tuition-529-matching-and-apprenticeships",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "The Nevada Independent reported that Mathis-Coleman would emphasize Nevada Prepaid Tuition, increase matching funds for 529 plans, and expand partnerships with building trades for registered apprenticeships; Nevada Current reported she would expand Nevada's 529 college savings plans.",
+        "title": "Prepaid tuition, 529 matching funds and apprenticeship partnerships",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman: Mathis-Coleman said she would like to place an emphasis on Nevada Prepaid Tuition to make higher education more affordable and accessible.",
+            "locator": "College savings section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "She also said she would like to increase partnerships with building trades to expand registered apprenticeships that help young people establish \"strong, middle‑class\" careers without overwhelming student loan debt.",
+            "locator": "College savings section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "She also said she plans on prioritizing down payment assistance and increasing matching funds for 529 plans.",
+            "locator": "Expanding programs section"
+          },
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "Mathis-Coleman said she would also like to expand Nevada’s  529 college savings plans, which offer prepaid tuition programs.",
+            "locator": "Tya Mathis-Coleman section"
+          }
+        ]
+      },
+      {
+        "id": "state-infrastructure-bank-affordable-housing",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Mathis-Coleman said she would continue using the State Infrastructure Bank for affordable housing and push the Legislature for more money for the bank, Nevada Current and The Nevada Independent reported.",
+        "title": "State Infrastructure Bank funding for affordable housing",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "If elected, she said she would continue working on expanding affordable housing.",
+            "locator": "Tya Mathis-Coleman section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-16b726504e",
+            "quote": "Mathis-Coleman said she would like to continue to push the Legislature for more funds in the infrastructure bank.",
+            "locator": "Home affordability section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman: Mathis-Coleman said that she would like to continue the work she has done with the State Infrastructure Bank, noting that she was on a senior leadership team that used it to help build more than 10,000 affordable housing units across Nevada.",
+            "locator": "State Infrastructure Bank section"
+          }
+        ]
+      },
+      {
+        "id": "infrastructure-bank-financing-for-rural-health-facilities",
+        "as_of": "2026-11-28",
+        "issue": "healthcare",
+        "summary": "Nevada Current reported that Mathis-Coleman said the State Infrastructure Bank could help finance new health care facilities in rural communities.",
+        "title": "Infrastructure Bank financing for rural health facilities",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "She also said the Nevada State Infrastructure Bank could be leveraged to help finance the construction of new health care facilities in rural communities.",
+            "locator": "Tya Mathis-Coleman section"
+          }
+        ]
+      },
+      {
+        "id": "expand-health-professional-loan-assistance",
+        "as_of": "2026-11-28",
+        "issue": "healthcare",
+        "summary": "Mathis-Coleman said she would expand the state's loan assistance program for medical professionals who work in underserved urban and rural communities, The Nevada Independent and Nevada Current reported.",
+        "title": "Expand loan assistance for health professionals in underserved areas",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman said she would like to expand Nevada's Health Access and Loan Assistance Program, which offers student loan forgiveness to medical professionals who work in underserved urban and rural communities.",
+            "locator": "Expanding programs section"
+          },
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "While the state treasurer’s office does not directly fund healthcare, Mathis-Coleman said the office could expand the state’s Health Equity and Loan Assistance (HEAL) Program, which provides loan forgiveness to healthcare professionals who commit to providing healthcare services in rural or urban underserved communities.",
+            "locator": "Tya Mathis-Coleman section"
+          }
+        ]
+      },
+      {
+        "id": "down-payment-assistance-for-first-time-homebuyers",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Nevada Current reported that Mathis-Coleman would prioritize mortgage down payment assistance for first-time homebuyers, especially veterans.",
+        "title": "Down payment assistance for first-time homebuyers",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-fe1ded0500",
+            "quote": "Mathis-Coleman said she would also prioritize mortgage down payment assistance to first time homebuyers, especially for veterans.",
+            "locator": "Tya Mathis-Coleman section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "She also said she plans on prioritizing down payment assistance and increasing matching funds for 529 plans.",
+            "locator": "Expanding programs section"
+          }
+        ]
+      },
+      {
+        "id": "unclaimed-property-staffing-technology-and-fraud-prevention",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "The Nevada Independent reported that Mathis-Coleman would invest in staffing and technology to connect people with unclaimed property while prioritizing fraud prevention.",
+        "title": "Unclaimed property staffing, technology and fraud prevention",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-a9b630ae20",
+            "quote": "Mathis-Coleman: Mathis-Coleman said that as treasurer, she'll continue to invest in staffing and technology to help connect people with their unclaimed property, while also prioritizing fraud prevention efforts to ensure seniors and Nevada residents are protected from bad actors.",
+            "locator": "Unclaimed property section"
+          }
+        ]
+      },
+      {
+        "id": "resource-program-for-veterans",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "The Nevada Independent reported that Mathis-Coleman would like to establish a program providing resources to veterans, and that she was unsure of its specifics.",
+        "title": "Resource program for veterans",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-16b726504e",
+            "quote": "Mathis-Coleman said she would like to establish a program to help provide resources to veterans, especially with so many federal programs for the demographic being cut.",
+            "locator": "Expanding programs section"
+          },
+          {
+            "source": "src:thenevadaindependent-com-16b726504e",
+            "quote": "Although she said she was unsure about the specifics of such a program, she would like to \"serve the people who served us.\"",
+            "locator": "Expanding programs section"
+          }
+        ]
+      },
+      {
+        "id": "financial-literacy-and-community-outreach",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Mathis-Coleman said she would emphasize community outreach and financial literacy opportunities, including for single mothers and senior citizens, The Nevada Independent and Nevada Current reported.",
+        "title": "Financial literacy and community outreach",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+            "quote": "If elected, Mathis-Coleman said that she plans to emphasize community outreach and financial literacy.",
+            "locator": "article body"
+          },
+          {
+            "source": "src:nevadacurrent-com-9c79cc85dd",
+            "quote": "If elected treasurer, Mathis-Coleman says she wants to emphasize to Nevadans the available financial literacy opportunities, not just for college students but also single moms and senior citizens.",
+            "locator": "Tya Mathis-Coleman section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, issues page",
+        "where": "campaign website: tyafornevada.com, tyamathiscoleman.com and tyafortreasurer.com (parked lander pages, not her site); no campaign site found"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mathis-Coleman's stated plans as treasurer",
+        "where": "The Nevada Independent, Feb. 11, Apr. 24 and Aug. 10, 2026; Nevada Current, Apr. 7 and Sept. 30, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "platform statements",
+        "where": "nvdems.com posts API search 'Mathis-Coleman' (June 9 and Nov. 4, 2026 statements)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
