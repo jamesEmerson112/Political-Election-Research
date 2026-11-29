@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:tya-mathis-coleman",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "statewide-database-of-financial-aid-for-higher-education",
+        "kind": "program",
+        "date": "2019",
+        "summary": "Helped the State Treasurer's Office put together its first scholarship database, State Treasurer Zach Conine told The Nevada Independent; the 2019 Legislature added NRS 226.400, requiring the Treasurer to create and maintain a statewide database of financial aid sources for higher education; no measured outcome recorded as of 2026-11-28.",
+        "title": "Statewide database of financial aid for higher education (2019 law)",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+            "quote": "He said that Mathis-Coleman \"revolutionized\" the way the Treasury deals with college savings, including helping the office put together its first scholarship database (a proposal that passed the Legislature in 2019.)",
+            "locator": "paragraph quoting Treasurer Zach Conine"
+          },
+          {
+            "source": "src:leg-state-nv-us-9b71d0470b",
+            "quote": "The State Treasurer shall create and maintain a statewide database of sources of financial assistance for persons pursuing higher education.",
+            "locator": "NRS 226.400(1)"
+          },
+          {
+            "source": "src:leg-state-nv-us-9b71d0470b",
+            "quote": "(Added to NRS by 2019, 2324)",
+            "locator": "NRS 226.400, source note"
+          }
+        ]
+      },
+      {
+        "id": "student-loan-ombudsman-in-the-treasurers-office",
+        "kind": "program",
+        "date": "2019",
+        "summary": "Helped create the Nevada Student Loan Ombudsman role to assist people with student loan issues, The Nevada Independent reported in an article quoting State Treasurer Zach Conine; the 2019 Legislature added NRS 226.560, requiring the Treasurer to designate the ombudsman; no measured outcome recorded as of 2026-11-28.",
+        "title": "Student Loan Ombudsman in the State Treasurer's Office (2019 law)",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b6e1a5f2e0",
+            "quote": "She also helped create a new role, known as the Nevada student loan ombudsman, to assist individuals with student loan issues.",
+            "locator": "paragraph after Conine's endorsement remarks"
+          },
+          {
+            "source": "src:leg-state-nv-us-9b71d0470b",
+            "quote": "The State Treasurer shall designate a Student Loan Ombudsman within the Office of the State Treasurer to:",
+            "locator": "NRS 226.560"
+          },
+          {
+            "source": "src:leg-state-nv-us-9b71d0470b",
+            "quote": "(Added to NRS by 2019, 2505)",
+            "locator": "NRS 226.560, source note"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "programs, outcomes of the College Savings division under her",
+        "where": "nevadatreasurer.nv.gov staff biography and home page"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "documented outcomes attributed to her work at the Treasury (her own claims of office-wide results, e.g. credit rating increases, investment returns and housing units, were not recorded: they are office results she describes as part of the leadership team, not tied to a government record of her role)",
+        "where": "The Nevada Independent, Feb. 11 and Apr. 24, 2026; Nevada Current, Apr. 7 and Sept. 30, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "database of financial assistance; Student Loan Ombudsman; source notes",
+        "where": "www.leg.state.nv.us NRS Chapter 226 (State Treasurer)"
+      }
+    ]
+  }
+}
