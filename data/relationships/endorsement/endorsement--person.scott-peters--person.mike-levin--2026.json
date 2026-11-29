@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.scott-peters--person.mike-levin--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-levin",
+  "endorser": "person:scott-peters",
+  "citations": [
+    {
+      "source": "src:mikelevin-org-c00c4734e0",
+      "quote": "Scott Peters\nUS REPRESENTATIVE, CA-50",
+      "locator": "Endorsements page, Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

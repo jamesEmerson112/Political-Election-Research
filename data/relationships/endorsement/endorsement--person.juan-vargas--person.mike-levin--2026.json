@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.juan-vargas--person.mike-levin--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-levin",
+  "endorser": "person:juan-vargas",
+  "citations": [
+    {
+      "source": "src:mikelevin-org-c00c4734e0",
+      "quote": "Juan Vargas\nUS REPRESENTATIVE, CA-52",
+      "locator": "Endorsements page, Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

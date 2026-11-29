@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-schiff--person.mike-levin--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-levin",
+  "endorser": "person:adam-schiff",
+  "citations": [
+    {
+      "source": "src:mikelevin-org-c00c4734e0",
+      "quote": "Adam Schiff\nUS SENATOR, CA",
+      "locator": "Endorsements page, Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

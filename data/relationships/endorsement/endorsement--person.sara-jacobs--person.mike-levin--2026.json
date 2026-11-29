@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.sara-jacobs--person.mike-levin--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-levin",
+  "endorser": "person:sara-jacobs",
+  "citations": [
+    {
+      "source": "src:mikelevin-org-c00c4734e0",
+      "quote": "Sara Jacobs\nUS REPRESENTATIVE, CA-51",
+      "locator": "Endorsements page, Elected Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
