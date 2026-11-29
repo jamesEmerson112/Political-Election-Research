@@ -130,6 +130,16 @@
           "locator": "PDF page 12 (list page 11 of 41), United States Representative District 39 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Lake Elsinore",
+      "citations": [
+        {
+          "source": "src:api-open-fec-gov-e68af47d11",
+          "quote": "\"address_city\":\"LAKE ELSINORE\",\"address_state\":\"CA\"",
+          "locator": "candidate record H6CA39145, address fields (from Form 2); street address deliberately not recorded"
+        }
+      ]
     }
   },
   "ids": [

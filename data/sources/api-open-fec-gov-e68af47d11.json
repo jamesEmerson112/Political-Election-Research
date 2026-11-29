@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "api-open-fec-gov-e68af47d11",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "publisher": "Federal Election Commission",
+  "title": "OpenFEC API candidate record H6CA39145 (MANOS, STEVE)",
+  "url": "https://api.open.fec.gov/v1/candidate/H6CA39145/?api_key=DEMO_KEY",
+  "notes": "FEC candidate record (JSON) built from the candidate's Statement of Candidacy (Form 2; last_f2_date 2026-06-09). Opened via tools/research/fetch-text.mjs on 2026-11-29 with the public DEMO_KEY. Only the city is used; the street address is not recorded. Not archived: web.archive.org was unreachable from the research environment."
+}
