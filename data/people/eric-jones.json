@@ -90,6 +90,26 @@
           ]
         }
       ]
+    },
+    "residence_city": {
+      "value": "Napa",
+      "citations": [
+        {
+          "source": "src:ericjones-us-0ebb8a4cdd",
+          "quote": "I'm raising two kids in Napa now",
+          "locator": "Home page, 'Meet Eric Jones'"
+        },
+        {
+          "source": "src:ericjones-us-45ab9541f5",
+          "quote": "We moved to Napa in 2021.",
+          "locator": "Family page, 'Choosing Napa'"
+        },
+        {
+          "source": "src:calmatters-org-0ea687534d",
+          "quote": "Jones, who moved to Napa in 2021",
+          "locator": "Article body"
+        }
+      ]
     }
   },
   "ids": [
