@@ -217,6 +217,27 @@
           "where": "Web search (sfbos.org, sf.gov): no Board of Supervisors file sponsored by or naming a vote by Tim Tung found"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-board-of-education|independent_expenditures|person:laurance-lee",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Form 496 and Schedule D rows filed since 2026-01-01 with candidate_last_name like GARIBAY, CHEUNG, FISHER, HAZELTON, KIM, LAURANCE, TELLO, TUNG or equal to LEE",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), https://data.sf.gov/resource/pitq-e56w.json grouped by form, office, filer and candidate: the only Lee rows name Jeremy Lee (Community College Board) and David Lee; none name Laurance Lee"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "form_type=F496 AND office_code=BED",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), all Form 496 rows with office_code BED filed since 2026-01-01 (145 rows): rows name Autumn Brown Garibay, Virginia Cheung, Alida Fisher, Ryan Hazelton, Phil Kim, Reina Tello and Tim Tung; none name Laurance Lee"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "form_type list for transaction_date >= 2026-01-01 (no Form 465 rows; Form 461 Part 5 rows name only Phil Kim)",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), form types present in 2026 rows"
+        }
+      ]
     }
   ],
   "measures": [],
