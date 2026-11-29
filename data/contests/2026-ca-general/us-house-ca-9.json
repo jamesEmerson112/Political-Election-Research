@@ -46,5 +46,39 @@
   "district": 9,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:josh-harder",
+        "votes": 145395
+      },
+      {
+        "person": "person:john-mcbride",
+        "votes": 70686
+      }
+    ],
+    "winners": [
+      "person:josh-harder"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-1701b23672",
+        "quote": "\"Reporting\": \"100% (322 of 322) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-1701b23672",
+        "quote": "\"Name\": \"Josh Harder\", \"Party\": \"Dem\", \"Votes\": \"145,395\", \"Percent\": \"67.3\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-1701b23672",
+        "quote": "\"Name\": \"John McBride\", \"Party\": \"Rep\", \"Votes\": \"70,686\", \"Percent\": \"32.7\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
