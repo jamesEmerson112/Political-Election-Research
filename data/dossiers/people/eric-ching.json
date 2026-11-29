@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:eric-ching",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Council actions 2012-2024 (ordinances, resolutions, budgets): only 2025-2026 agendas and minutes are posted; earlier records are available only on request from the City Clerk's Office",
+        "where": "City of Walnut City Council Meetings & Agendas page (walnutca.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "page returns 404",
+        "where": "walnutca.gov former member page for Eric Ching"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "documented outcomes: the site credits the City with keeping over 100% of reserves and cites Patch (2017) and Money Magazine (2013) rankings, and says he cannot completely credit these to himself; no government record of an outcome is cited, so nothing was recorded",
+        "where": "Campaign site ericchingforcongress.com (Meet Eric, Proven Record)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Walnut City Council actions by Eric Ching",
+        "where": "California Insider (Epoch Times) article of 2026-05-15; CalMatters posts search ('Eric Ching')"
+      }
+    ]
+  }
+}
