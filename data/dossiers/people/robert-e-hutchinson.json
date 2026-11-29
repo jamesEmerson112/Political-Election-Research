@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:robert-e-hutchinson",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "expand-student-worker-program",
+        "as_of": "2026-04-30",
+        "issue": "education",
+        "summary": "Hutchinson told the Nevada Current that, if elected, he would work to expand a student worker program he says he created.",
+        "title": "Expand the student worker program",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "If elected, he said he would work to expand a student worker program he created.",
+            "locator": "section \"Robert Hutchinson\""
+          }
+        ]
+      },
+      {
+        "id": "expand-safe-routes-to-school",
+        "as_of": "2026-04-30",
+        "issue": "transportation",
+        "summary": "Hutchinson told the Nevada Current he would prioritize expanding the Safe Routes to School program and advocate for more funding and measurable timelines; he named the same expansion in an LVSportsBiz interview.",
+        "title": "Expand Safe Routes to School, with funding and timelines",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "Hutchinson said if elected, he would also prioritize expanding the Safe Routes to School program, and advocate for more funding and measurable timelines.",
+            "locator": "section \"Robert Hutchinson\""
+          },
+          {
+            "source": "src:lvsportsbiz-com-f4137cc735",
+            "quote": "Safe Routes to School expansion, with real funding and measurable timelines.",
+            "locator": "answer to the first question"
+          }
+        ]
+      },
+      {
+        "id": "ccsd-rtc-school-zone-safety-projects",
+        "as_of": "2026-04-30",
+        "issue": "transportation",
+        "summary": "Hutchinson told the Nevada Current he would advocate for stronger partnerships between CCSD and the Regional Transportation Commission of Southern Nevada to prioritize school-zone safety projects, including protected bike lanes, flashing beacons and traffic monitoring near schools.",
+        "title": "CCSD and RTC partnership on school-zone safety projects",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-87999e1986",
+            "quote": "He said he would advocate for stronger partnerships between the Clark County School District and the Regional Transportation Commission of Southern Nevada to prioritize school-zone safety projects, including protected bike lanes, flashing beacons, and traffic monitoring near schools.",
+            "locator": "section \"Robert Hutchinson\""
+          }
+        ]
+      },
+      {
+        "id": "road-safety-education-program",
+        "as_of": "2026-04-15",
+        "issue": "transportation",
+        "summary": "Asked by LVSportsBiz whether the district needs a comprehensive road safety public awareness program with driver education for students, Hutchinson said yes, naming driver awareness campaigns for school zones and student road safety education.",
+        "title": "District road safety awareness and education program",
+        "citations": [
+          {
+            "source": "src:lvsportsbiz-com-f4137cc735",
+            "quote": "RH: Yes, absolutely! Infrastructure alone isn’t enough, behavior matters, too. We need a comprehensive safety program similar to what I helped develop during my presidency with SNVBC, which includes: Driver awareness campaigns focused on school zones, and pedestrian safety.",
+            "locator": "answer to the third question"
+          },
+          {
+            "source": "src:lvsportsbiz-com-f4137cc735",
+            "quote": "Student education, which helps children understand how to navigate roads safely whether walking, biking, or riding transit,",
+            "locator": "answer to the third question"
+          }
+        ]
+      },
+      {
+        "id": "expand-career-technical-education",
+        "as_of": "2026-07-30",
+        "issue": "education",
+        "summary": "Hutchinson told Las Vegas Weekly the district needs to expand career technical education so every student has a path, whether college or a trade.",
+        "title": "Expand career technical education",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "We need to expand career technical education so every student has a clear, valuable path, whether they choose college or a trade.",
+            "locator": "answer on enrollment loss"
+          }
+        ]
+      },
+      {
+        "id": "layered-campus-security",
+        "as_of": "2026-07-30",
+        "issue": "public-safety",
+        "summary": "Hutchinson told Las Vegas Weekly he would push for layered school security, from perimeter control to modern access systems, and would reallocate waste to fund the updates.",
+        "title": "Layered campus security funded by reallocated spending",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "RH: As someone who has managed facilities for years, I know that layered security — from perimeter control to modern access systems — is the only way to protect our students and staff. I’d reallocate waste to fund these updates, ensuring our schools are secure and professional environments where students and staff can thrive.",
+            "locator": "answer on a new safety initiative"
+          }
+        ]
+      },
+      {
+        "id": "licensed-counselors-in-schools",
+        "as_of": "2026-07-30",
+        "issue": "education",
+        "summary": "Hutchinson told Las Vegas Weekly he supports integrating licensed counselors directly into schools so help is accessible, proactive and stigma-free.",
+        "title": "Licensed counselors integrated into schools",
+        "citations": [
+          {
+            "source": "src:lasvegasweekly-com-331a2e58c0",
+            "quote": "I support integrating licensed counselors directly into our school ecosystems so that help is accessible, proactive and stigma-free.",
+            "locator": "answer on mental health support"
+          }
+        ]
+      },
+      {
+        "id": "cut-non-instructional-contracts",
+        "as_of": "2026-08-26",
+        "issue": "education",
+        "summary": "Hutchinson told The Nevada Independent the district could save money by cutting spending on administration and non-instructional contracts, citing a $1.5 million roofing contract he said equals the cost of 12 employees.",
+        "title": "Cut administration and non-instructional contract spending",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b4d20f797d",
+            "quote": "Hutchinson said the district could save money by cutting back on spending on administration and non-instructional contracts.",
+            "locator": "section \"Dealing with budget constraints\""
+          },
+          {
+            "source": "src:thenevadaindependent-com-b4d20f797d",
+            "quote": "He cited a $1.5 million contract for a roofing contractor to support his facilities maintenance team of four. Hutchinson said the contract's worth is the equivalent of 12 employees.",
+            "locator": "section \"Dealing with budget constraints\""
+          }
+        ]
+      },
+      {
+        "id": "parent-led-safety-boards",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Hutchinson's campaign site lists parent-led safety boards among the measures under its Safe & Secure Schools priority, with mental health support and secure routes to school.",
+        "title": "Parent-led safety boards",
+        "citations": [
+          {
+            "source": "src:robforccsd-com-312e63a8b8",
+            "quote": "Rob will ensure every child and teacher feels safe, with a welcoming campus, mental health support, parent-led safety boards, and secure routes to school.",
+            "locator": "home page, \"Safe & Secure Schools\""
+          }
+        ]
+      }
+    ]
+  }
+}
