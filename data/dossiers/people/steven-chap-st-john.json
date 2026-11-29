@@ -1,6 +1,27 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:steven-chap-st-john",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "no report",
+        "where": "Nevada Current site search (Chap St John; St John); The Nevada Independent CD1 articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no controversy reported",
+        "where": "Las Vegas Review-Journal, 2014-02-05 article"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "www.reviewjournal.com now 403 (its 2025-08-09 article was read from the shared cache); lasvegassun.com search 410; justice.gov 403; courtlistener.com 401; fbi.gov 503; nvsos.gov bot check; web search unavailable in this session (search budget used up)",
+        "where": "blocked hosts"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
