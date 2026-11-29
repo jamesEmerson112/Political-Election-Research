@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-crystal-sugar-company-political-action-committee",
+  "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00110338",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

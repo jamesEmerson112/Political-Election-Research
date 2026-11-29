@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "elect-democratic-women",
+  "name": "ELECT DEMOCRATIC WOMEN",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00685297",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

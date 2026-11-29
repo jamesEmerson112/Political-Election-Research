@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.pac-to-the-future--org.connie-chan-for-congress--2026--primary--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:pac-to-the-future",
+  "election_designation": "primary",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 500000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2025-11-20"
+    }
+  },
+  "recipient": "org:connie-chan-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-53bc6169ba",
+      "locator": "FEC-1996027 Schedule A, line 11c, transaction 9235824 (2026-05-27, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

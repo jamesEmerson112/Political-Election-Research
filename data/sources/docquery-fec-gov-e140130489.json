@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-e140130489",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00927558",
+    "filing_id": "FEC-1966982",
+    "form": "F3N",
+    "period": {
+      "end": "2026-03-31",
+      "start": "2026-01-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-04-15",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, April Quarterly 2026 report, original, Connie Chan for Congress (FEC-1966982), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/1966982.fec"
+}
