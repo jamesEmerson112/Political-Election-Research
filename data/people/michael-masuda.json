@@ -60,6 +60,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "Engineer (ballot designation: Foreign Affairs Officer)",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Michael Masuda Democratic\nForeign Affairs Officer",
+          "locator": "PDF page 5 (Page 4 of 41), United States Representative District 5; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:votemasuda-com-49513f2ca5",
+          "quote": "AN ENGINEER,\nNOT A POLITICIAN.",
+          "locator": "Home page banner"
+        },
+        {
+          "source": "src:mymotherlode-com-db64bfdff3",
+          "quote": "Masuda noted that he is an engineer by trade and worked in the US State Department",
+          "locator": "Third paragraph"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
