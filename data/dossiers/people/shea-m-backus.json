@@ -42,6 +42,57 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "middle-housing-infill-bill",
+        "as_of": "2026-08-28",
+        "issue": "housing",
+        "summary": "The Nevada Independent reported that Backus said she is working on a new housing bill targeting infill and development of \"middle housing\" such as duplexes, triplexes and townhomes; the Legislature's list shows a housing bill draft request in her name for the 2027 session.",
+        "title": "Housing bill on infill and \"middle housing\"",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-fe8491ae3f",
+            "quote": "She added she's continuing to draw on that same report for a new housing bill this session targeting infill and development of \"middle housing\" such as duplexes, triplexes and townhomes.",
+            "locator": "section \"The issues\", housing paragraph"
+          },
+          {
+            "source": "src:thenevadaindependent-com-fe8491ae3f",
+            "quote": "For the 2027 session, she's filed bill draft requests on housing, economic development and healthcare, according to the Legislature's list.",
+            "locator": "section \"The issues\", housing paragraph"
+          },
+          {
+            "source": "src:leg-state-nv-us-ac07923586",
+            "quote": "315\n\nAssemblymember Backus\nRevises provisions relating to housing.\n7/31/2026",
+            "locator": "BDR 315"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "platform, proposals (recorded only items naming a specific bill, program or mechanism; general goals and views left out, e.g. Meet Shea page goals on education, economic growth, clean energy and health care, her view that school choice should stay inside the public system, and homeownership as a priority)",
+        "where": "campaign site backusfornevada.com Meet Shea page (opened) and The Nevada Independent AD37 preview, 2026-08-28 (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Backus proposals",
+        "where": "The Nevada Independent AD37 candidate questionnaire table (Datawrapper F4l52: agree/disagree views, no proposals); backusfornevada.com Endorsements and Media pages have no text"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Shea M. Backus",
+        "where": "Las Vegas Review-Journal 2026 voter guide (experience statement only)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Backus bill draft requests",
+        "where": "NELIS 84th (2027) Session BDR list 300-399 (BDRs 315, 316 and 317 in her name; titles name subjects only)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
