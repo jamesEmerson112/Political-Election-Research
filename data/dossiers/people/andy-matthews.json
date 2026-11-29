@@ -1,6 +1,86 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:andy-matthews",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "nevada-office-of-inspector-general",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes reintroducing legislation to create a Nevada Office of Inspector General that could conduct independent, forensic audits of any entity receiving state funds; the Nevada Current reported he has submitted a bill draft request for 2027.",
+        "title": "Nevada Office of Inspector General",
+        "citations": [
+          {
+            "source": "src:andyfornevada-com-b93aa242a1",
+            "quote": "Introduce legislation to create a Nevada Office of Inspector General, empowered to conduct independent, forensic audits of any entity that receives state funds to ensure your tax dollars are being spent appropriately and effectively.",
+            "locator": "In his second term, Andy will:"
+          },
+          {
+            "source": "src:nevadacurrent-com-6b2a4dc64e",
+            "quote": "Although the bill did not advance, Matthews promised to reintroduce it in 2027 and has submitted a bill draft request."
+          }
+        ]
+      },
+      {
+        "id": "local-government-spending-transparency",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes continuing to work with counties, cities and school districts to give the public better access to information on local-government spending.",
+        "title": "Local-government spending information",
+        "citations": [
+          {
+            "source": "src:andyfornevada-com-b93aa242a1",
+            "quote": "Continue to work with Nevada’s local governments — counties, cities and school districts — to provide the public with better access to information on local-government spending across the Silver State.",
+            "locator": "In his second term, Andy will:"
+          }
+        ]
+      },
+      {
+        "id": "faster-state-financial-reports",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Proposes building on recent reforms so that state auditing and financial reports provide data more quickly and efficiently.",
+        "title": "Faster state audit and financial reports",
+        "citations": [
+          {
+            "source": "src:andyfornevada-com-b93aa242a1",
+            "quote": "Build on his recent, successful reforms to ensure state auditing and financial reports provide data more quickly and efficiently.",
+            "locator": "In his second term, Andy will:"
+          }
+        ]
+      },
+      {
+        "id": "debt-collection-system-modernization",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Says his office intends to seek funding to modernize its 10-year-old debt collection system so it works with the state's finance system, plus an AI-related initiative and additional staffing, The Nevada Independent reported.",
+        "title": "Debt collection system modernization",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "He said his office intends to pursue funding to modernize its 10-year-old debt collection system so that it can work alongside the state's existing finance system."
+          },
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "The office also plans to pursue an AI-related initiative to modernize the debt collection process — which it said could save time used for collection calls — and additional staffing to help with these projects."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "second-term proposals",
+        "where": "andyfornevada.com priorities and about pages"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews controller",
+        "where": "The Nevada Independent, Oct. 2, 2026; Nevada Current, Sept. 25, 2026 (Matthews did not respond to its interview request); nevadacurrent.com and thenevadaindependent.com site searches"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
