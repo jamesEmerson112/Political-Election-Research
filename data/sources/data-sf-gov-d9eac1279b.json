@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-d9eac1279b",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1491734",
+    "filing_id": "217230111",
+    "form": "460",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-01-01"
+    },
+    "system": "other"
+  },
+  "published": "2026-08-13",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Ryan Hazelton for San Francisco Board of Education 2026, 2026-01-01 to 2026-06-30 (FiledAmendment, filing 217230111)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217230111&$limit=1000",
+  "notes": "Itemized transactions of this campaign statement as published by the San Francisco Ethics Commission on DataSF; filer_nid 216824591."
+}

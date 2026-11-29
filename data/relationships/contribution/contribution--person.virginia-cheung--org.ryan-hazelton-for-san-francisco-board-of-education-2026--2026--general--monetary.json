@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.virginia-cheung--org.ryan-hazelton-for-san-francisco-board-of-education-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:virginia-cheung",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 12500,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:ryan-hazelton-for-san-francisco-board-of-education-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-147a065e44",
+      "locator": "Form 460 Schedule A: transaction Vp9GyzrIFCCE (2026-07-08, $25.00); transaction IeRpU8kzkuwa (2026-08-08, $25.00); transaction WdlptbVqXbTX (2026-09-08, $25.00); transaction qhBKO9vu3d7v (2026-09-16, $25.00)"
+    },
+    {
+      "source": "src:data-sf-gov-4353ab518c",
+      "locator": "Form 460 Schedule A: transaction 4k64GHnRVP4e (2026-10-08, $25.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The filing's donor row names Virginia Cheung (Notprofit Executive, Self Employed; San Francisco ZIP 94134), matched by name to the candidate of that name in this contest."
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.ryan-hazelton--org.ryan-hazelton-for-san-francisco-board-of-education-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:ryan-hazelton",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 39900,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:ryan-hazelton-for-san-francisco-board-of-education-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-d9eac1279b",
+      "locator": "Form 460 Schedule A: transaction DT6XPCyczjir (2026-05-15, $399.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Contribution by the candidate to the candidate's own committee; the filing's row names Ryan Hazelton (Executive Director, Mariposa Kids)."
+}
