@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.tanya-flanagan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tanya-flanagan",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "SEIU 1107 ENDORSEMENTS",
+      "locator": "endorsements page heading"
+    },
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Recorder: Tanya Flanagan",
+      "locator": "Southern Nevada, Clark County list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-review-journal--person.tanya-flanagan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tanya-flanagan",
+  "endorser": "org:las-vegas-review-journal",
+  "citations": [
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "The Las Vegas Review-Journal editorial board has announced its endorsements for Nevada’s November 3, 2026, general election."
+    },
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "-County Recorder: Tanya Flanagan",
+      "locator": "county offices list"
+    },
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "“Tanya Flanagan has the experience and is the better choice.”",
+      "locator": "county offices list"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Editorial board endorsement for the general election."
+}

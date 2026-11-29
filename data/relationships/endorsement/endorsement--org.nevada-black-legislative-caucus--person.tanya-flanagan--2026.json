@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-black-legislative-caucus--person.tanya-flanagan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tanya-flanagan",
+  "endorser": "org:nevada-black-legislative-caucus",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-8102f7e6b3",
+      "quote": "She's a member of the Service Employees International Union Local (SEIU) 1107 and has been endorsed by SEIU 1107, as well as the Culinary Workers Union Local 226 and the Nevada Black Legislative Caucus, among others.",
+      "locator": "Recorder section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Reported by The Nevada Independent (May 16, 2026); no announcement by the caucus itself was found."
+}
