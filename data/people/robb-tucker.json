@@ -4,6 +4,57 @@
   "name": "Robb Tucker",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "birth date or year",
+          "where": "robbtucker.com/about (campaign biography)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date or year",
+          "where": "robbtucker.com (campaign home page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date, age",
+          "where": "yubanet.com campaign launch release (2026-02-17) and campaign announcement story (2026-02-10)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date, age",
+          "where": "fox40.com race explainer (CA-3)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date, age",
+          "where": "sierrathread.com candidate piece for Nevada County Supervisor District 2 (written by Robb Tucker)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Robb Tucker\" Nevada County age born year congress candidate",
+          "where": "web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date (not a field of the record)",
+          "where": "api.open.fec.gov candidate record H6CA03174"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "District 2 supervisor biography",
+          "where": "nevadacountyca.gov (Board of Supervisors pages: URLs tried returned 404 or redirected elsewhere)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date (HTTP 429, could not be read)",
+          "where": "theunion.com profile 'Getting to know District 2 Supervisor Robb Tucker'"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
