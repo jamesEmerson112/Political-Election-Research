@@ -86,6 +86,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., political science with a minor in public policy",
+          "institution": "University of California, Los Angeles",
+          "year": 2000,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "B.A., political science with a minor in public policy, Univer- sity of California, Los Angeles, CA, 2000;",
+              "locator": "PDF page 48 (directory page 37), California, Forty-Fourth District, Nanette Diaz Barragán biography; the printed line breaks \"Univer-sity\""
+            },
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "obtained her undergraduate degree from UCLA and her Juris Doctor from USC Gould School of Law.",
+              "locator": "About Nanette"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "University of Southern California (Gould School of Law)",
+          "year": 2005,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., University of Southern California, Los Angeles, CA, 2005;",
+              "locator": "PDF page 48 (directory page 37), California, Forty-Fourth District, Nanette Diaz Barragán biography"
+            },
+            {
+              "source": "src:barragan-house-gov-d34da16ec1",
+              "quote": "obtained her undergraduate degree from UCLA and her Juris Doctor from USC Gould School of Law.",
+              "locator": "About Nanette"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
