@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-3633",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-09-15",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8a2cc3fe35",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 294 - 134 (Roll no. 199).</text>",
+        "locator": "actions, 2025-07-17"
+      },
+      {
+        "source": "src:govinfo-gov-8a2cc3fe35",
+        "quote": "<text>Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 234. (CR S4706)</text>",
+        "locator": "actions, 2026-09-15"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8a2cc3fe35",
+        "quote": "<title>To provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Digital Asset Market Clarity Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8a2cc3fe35",
+        "quote": "<titleType>Display Title</titleType>\n<titleTypeCode>45</titleTypeCode>\n<title>Digital Asset Market Clarity Act</title>",
+        "locator": "titles"
+      },
+      {
+        "source": "src:govinfo-gov-8a2cc3fe35",
+        "quote": "<title>CLARITY Act of 2025</title>",
+        "locator": "titles (short title from the bill text as referred to the Senate)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
