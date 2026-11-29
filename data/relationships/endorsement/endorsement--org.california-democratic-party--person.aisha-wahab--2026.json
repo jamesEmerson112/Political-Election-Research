@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.aisha-wahab--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:aisha-wahab",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 14 - Aisha Wahab",
+      "locator": "p. 1, U.S. Congress"
+    },
+    {
+      "source": "src:acdems-org-29193dbc4d",
+      "quote": "Dr. AISHA WAHAB is the ONLY candidate for Congress endorsed by the California and Alameda County Democratic Party."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
