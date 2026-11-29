@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.steven-st-john-for-congress--person.steven-chap-st-john--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-1",
+  "subject": "person:steven-chap-st-john",
+  "committee": "org:steven-st-john-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-2ed86206cb",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00919613 REGISTRATION DATE: SEPTEMBER 12, 2025",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-2ed86206cb",
+      "quote": "STJOHN, STEVE Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-8be7be823d",
+      "quote": "St John, Steven, , Mr, NV NON 01",
+      "locator": "Form 1 (FEC-1971350), page 2, line 5 (candidate, state, party, district)"
+    },
+    {
+      "source": "src:fec-gov-ab20de3630",
+      "quote": "CANDIDATE FOR HOUSE NEVADA - 01 ID: H4NV03134 NONE",
+      "locator": "FEC candidate profile header"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The FEC candidate page lists no Statement of Candidacy (Form 2) for H4NV03134, and the committee's filings page lists no regularly filed reports for 2025-2026; the principal-campaign designation is the FEC's committee profile and the committee's Form 1."
+}

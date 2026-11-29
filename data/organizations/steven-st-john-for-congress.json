@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "steven-st-john-for-congress",
+  "name": "Steven St John for Congress",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "C00919613",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "candidate_committee",
+  "last_verified": "2026-11-29"
+}
