@@ -1,6 +1,93 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-mcguire",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "fppc-behested-payment-reports-warning-letter-withdrawn",
+        "date": "2022-01",
+        "resolution": {
+          "date": "2022-01-28",
+          "summary": "After correspondence from the chief counsel of the Senate Committee on Legislative Ethics, the FPPC re-reviewed the case, stated that the Form 803s had been filed on December 14, 2021, within the statutory window, withdrew the warning letter and closed the matter without further action.",
+          "citations": [
+            {
+              "source": "src:fppc-ca-gov-fbea69a332",
+              "quote": "Ms. Peth explained that although the original filings of the Form 803s included an incorrect payment date, the Form 803s were filed with the FPPC on December 14, 2021, within the statutory window as outlined in Section 84224 of the Act.",
+              "locator": "p. 1"
+            },
+            {
+              "source": "src:fppc-ca-gov-fbea69a332",
+              "quote": "the Enforcement Division has withdrawn the warning letter issued to you on January 12, 2022, and we are closing this matter without further action.",
+              "locator": "p. 1"
+            }
+          ]
+        },
+        "response": {
+          "status": "not_found",
+          "as_of": "2026-11-29",
+          "search_log": [
+            {
+              "date": "2026-11-29",
+              "query": "McGuire statement or response",
+              "where": "FPPC No. 2022-00032 letter (the re-review followed correspondence from the Senate Committee on Legislative Ethics' chief counsel; no statement by McGuire in the document)"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "FPPC, behested payment, Form 803",
+              "where": "sd02.senate.ca.gov press releases index"
+            },
+            {
+              "date": "2026-11-29",
+              "query": "Mike McGuire FPPC behested payment warning letter 2022",
+              "where": "web search"
+            }
+          ]
+        },
+        "summary": "A Fair Political Practices Commission letter dated January 28, 2022 states that its Enforcement Division received three referrals alleging that McGuire failed to timely file Behested Payment Reports (Form 803), and closed the case with a warning letter on January 12, 2022, before re-reviewing the facts.",
+        "title": "FPPC warning letter on behested payment reports, later withdrawn",
+        "citations": [
+          {
+            "source": "src:fppc-ca-gov-fbea69a332",
+            "quote": "As you are aware, the Enforcement Division received three referrals alleging that you failed to timely file Behested Payment Reports (Form 803). We closed that case with a warning letter.",
+            "locator": "p. 1"
+          },
+          {
+            "source": "src:fppc-ca-gov-fbea69a332",
+            "quote": "is hereby withdrawing the warning letter issued to you on January 12, 2022 and is instead closing the matter without further action.",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Mike McGuire senator controversy criticism FPPC fine ethics complaint",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Mike McGuire FPPC behested payment warning letter 2022",
+        "where": "web search (FPPC enforcement records)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "criticism (mentions unnamed critics of his legislative priorities, one publisher; not recorded)",
+        "where": "calmatters.org 2025-11 'Democrat Mike McGuire challenges GOP Rep. Doug LaMalfa for new Prop. 50 seat'"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "allegation, complaint, investigation, fine",
+        "where": "mendovoice.com (2025-11-13 and 2026-05-20 articles), lostcoastoutpost.com (2025-11-13 launch release)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response to criticism, complaint",
+        "where": "sd02.senate.ca.gov press releases index and votemikemcguire.com (home and about pages)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
