@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-2ae0b002fb",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-28",
+  "filing": {
+    "filer_id": "842018",
+    "filing_id": "217843472",
+    "form": "460",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-09-20"
+    },
+    "system": "other"
+  },
+  "published": "2026-10-28",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Alice B. Toklas LGBTQ Democratic Club PAC, 2026-09-20 to 2026-10-17 (FiledAmendment, filing 217843472)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217843472&$limit=1000",
+  "notes": "Itemized transactions of this filing as published by the San Francisco Ethics Commission on DataSF; filer_nid 6673011."
+}

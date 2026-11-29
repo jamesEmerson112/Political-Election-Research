@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.building-a-working-sf-sponsored-by-labor-organizations--person.gary-mccoy--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 53294551,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-08-19"
+    }
+  },
+  "side": "support",
+  "spender": "org:building-a-working-sf-sponsored-by-labor-organizations",
+  "target": "person:gary-mccoy",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-d2e7db45e8",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: EDT30 2026-08-19 $65,000.00; PDT150 2026-08-21 $1,782.42"
+    },
+    {
+      "source": "src:data-sf-gov-1dbabaf197",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT153 2026-08-29 $3,630.84"
+    },
+    {
+      "source": "src:data-sf-gov-0aae308243",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT155 2026-09-04 $40,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-6e8342fd0b",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT158 2026-09-08 $10,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-0ad825c229",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT159 2026-09-10 $45,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-c1a0735544",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT162 2026-09-10 $822.67; PDT164 2026-09-11 $23,522.14"
+    },
+    {
+      "source": "src:data-sf-gov-3db5448a09",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT167 2026-09-12 $15,000.00; PDT240 2026-09-14 $4,495.89"
+    },
+    {
+      "source": "src:data-sf-gov-b7e56f31f6",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT168 2026-09-19 $23,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-71f4cb58cf",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT181 2026-09-25 $2,995.94; PDT185 2026-09-26 $8,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-958f354d3b",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT194 2026-10-02 $24,000.00; PDT192 2026-10-03 $3,522.00"
+    },
+    {
+      "source": "src:data-sf-gov-37e1c2cb67",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT198 2026-10-07 $21,613.91; PDT202 2026-10-07 $678.85"
+    },
+    {
+      "source": "src:data-sf-gov-14da153c03",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT206 2026-10-08 $76,150.00; PDT209 2026-10-08 $20,000.00; PDT210 2026-10-08 $0.00"
+    },
+    {
+      "source": "src:data-sf-gov-7373e19c71",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT204 2026-10-09 $5,000.00; PDT205 2026-10-09 $5,000.00"
+    },
+    {
+      "source": "src:data-sf-gov-32da215fdc",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT211 2026-10-12 $1,500.00"
+    },
+    {
+      "source": "src:data-sf-gov-d86444e191",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT244 2026-10-13 $1,830.00; PDT212 2026-10-14 $23,206.63"
+    },
+    {
+      "source": "src:data-sf-gov-6f86a2f0b7",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT218 2026-10-16 $10,025.00"
+    },
+    {
+      "source": "src:data-sf-gov-4e6042cc8a",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT231 2026-10-20 $3,971.83"
+    },
+    {
+      "source": "src:data-sf-gov-14a703070b",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT257 2026-10-21 $38,000.00; PDT258 2026-10-21 $3,500.00; PDT259 2026-10-21 $7,500.00; PDT253 2026-10-22 $4,119.26"
+    },
+    {
+      "source": "src:data-sf-gov-208e1a5668",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT280 2026-10-22 $1,500.00; EDT37 2026-10-28 $366.13"
+    },
+    {
+      "source": "src:data-sf-gov-cf949b8192",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT260 2026-10-23 $20,655.77"
+    },
+    {
+      "source": "src:data-sf-gov-d41304b518",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT265 2026-10-26 $7,200.00"
+    },
+    {
+      "source": "src:data-sf-gov-96366b436c",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate Gary McCoy: PDT270 2026-10-28 $10,193.10; PDT274 2026-10-28 $163.13"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the spender's Form 496 (24-hour independent expenditure report) rows on DataSF (Campaign Finance - Transactions, pitq-e56w) naming this candidate for Supervisor, District 8, with expenditure dates 2026-08-19 through the contest's finance cutoff 2026-10-28 (22 filings). Rows dated after the cutoff are left out. Form 460 Schedule D rows are not added, so the amounts are not counted twice. The spender's Form 460 Schedule D independent expenditure rows for this candidate and side, for periods through 2026-10-28, total $535,495.86 instead of $532,945.51: the two reports do not list the same set of expenditures."
+}

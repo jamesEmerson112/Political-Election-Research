@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-7373e19c71",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-28",
+  "filing": {
+    "filer_id": "1471862",
+    "filing_id": "217616081",
+    "form": "496",
+    "system": "other"
+  },
+  "published": "2026-10-10",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 496, Building a Working SF Sponsored by Labor Organizations, filed 2026-10-10 (FiledOriginal, filing 217616081)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217616081&$limit=1000",
+  "notes": "Itemized transactions of this 24-hour independent expenditure report as published by the San Francisco Ethics Commission on DataSF; filer_nid 211792942."
+}

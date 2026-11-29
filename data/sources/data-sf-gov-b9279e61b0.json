@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-b9279e61b0",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-28",
+  "filing": {
+    "filer_id": "1448304",
+    "filing_id": "217859923",
+    "form": "460",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-10-18"
+    },
+    "system": "other"
+  },
+  "published": "2026-10-30",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Tenants and Families United PAC sponsored by Center for Empowered Politics, 2026-10-18 to 2026-10-28 (FiledOriginal, filing 217859923)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217859923&$limit=1000",
+  "notes": "Itemized transactions of this filing as published by the San Francisco Ethics Commission on DataSF; filer_nid 203582329."
+}

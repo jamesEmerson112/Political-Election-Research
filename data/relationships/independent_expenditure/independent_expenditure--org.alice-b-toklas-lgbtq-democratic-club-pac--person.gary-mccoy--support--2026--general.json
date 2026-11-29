@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.alice-b-toklas-lgbtq-democratic-club-pac--person.gary-mccoy--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 94078,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-06-25"
+    }
+  },
+  "side": "support",
+  "spender": "org:alice-b-toklas-lgbtq-democratic-club-pac",
+  "target": "person:gary-mccoy",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-6286baf0c7",
+      "locator": "Form 460 Schedule D independent expenditure rows (form_type D, transaction_code IND), candidate Gary McCoy: PDT2166 2026-06-25 $375.00; PDT2170 2026-06-25 $162.50"
+    },
+    {
+      "source": "src:data-sf-gov-2ae0b002fb",
+      "locator": "Form 460 Schedule D independent expenditure rows (form_type D, transaction_code IND), candidate Gary McCoy: PDT2372 2026-10-04 $13.57; PDT2421 2026-10-04 $17.59; PDT2219 2026-10-05 $275.36; PDT2271 2026-10-05 $57.69; PDT2321 2026-10-05 $39.07"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The spender filed no Form 496 naming this candidate; this is the sum of its Form 460 Schedule D rows coded as independent expenditures (transaction_code IND) for this candidate on DataSF (Campaign Finance - Transactions, pitq-e56w), with expenditure dates 2026-06-25 through the contest's finance cutoff 2026-10-28 (2 filings)."
+}
