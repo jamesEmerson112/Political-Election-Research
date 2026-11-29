@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:stephanie-molina",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "programs implemented, budgets, legislation, documented outcomes",
+        "where": "Campaign site https://www.molinafornevada.com/ (home, /about, /about/platform, /about/press): describes her current work (a cybersecurity program in North Las Vegas, apprenticeship partnerships, STEAM programming) without dates, figures or official records; the platform sections did not render as text"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina record, programs, outcomes",
+        "where": "The Nevada Independent 2026 voter guide (general and primary Board of Regents pages) and 2026-09-22 regent survey"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina record, programs, outcomes",
+        "where": "Nevada Current 2026-04-10 District 5 primary preview and 2026-09-25 District 5 race article (no prior elected office)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Stephanie Molina\" Nevada regent OR \"Nevada State University\" OR UNLV",
+        "where": "web search"
+      }
+    ]
+  }
+}
