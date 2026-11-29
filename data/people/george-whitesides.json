@@ -24,6 +24,35 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "A.B.",
+          "institution": "Princeton University",
+          "year": 1996,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: A.B., Princeton University, Princeton, NJ, 1996",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Seventh District, George Whitesides biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.Phil.",
+          "institution": "University of Cambridge",
+          "year": 2000,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.Phil., University of Cam-\nbridge, Cambridge, England, 2000",
+              "locator": "PDF page 42 (directory page 31), California, Twenty-Seventh District, George Whitesides biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative (ballot designation: U.S. Representative/Father)",
       "citations": [
