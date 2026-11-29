@@ -1,6 +1,103 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:brittney-m-miller",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "reconfigure-the-per-pupil-school-funding-formula",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Miller's campaign site (Issues page, undated) says the per-pupil funding formula needs to be reconfigured to increase school funding.",
+        "title": "Reconfigure the per-pupil school funding formula",
+        "citations": [
+          {
+            "source": "src:miller4thepeople-com-d263be1e07",
+            "quote": "We need the per pupil funding formula reconfigured in order to increase school funding",
+            "locator": "Issues, Education"
+          }
+        ]
+      },
+      {
+        "id": "reduce-standardized-testing-and-data-collection-in-schools",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Miller's campaign site (Issues page, undated) says she supports reducing the amount of standardized testing and data collection students face during the year.",
+        "title": "Reduce standardized testing and data collection in schools",
+        "citations": [
+          {
+            "source": "src:miller4thepeople-com-d263be1e07",
+            "quote": "I support reducing the excessive amount of standardized testing and data collection our students are subjected to throughout the year.",
+            "locator": "Issues, Education"
+          }
+        ]
+      },
+      {
+        "id": "more-social-workers-counselors-and-mental-health-providers-in-schools",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Miller's campaign site (Issues page, undated) calls for increasing the number of social workers, counselors and mental health providers in schools.",
+        "title": "More social workers, counselors and mental health providers in schools",
+        "citations": [
+          {
+            "source": "src:miller4thepeople-com-d263be1e07",
+            "quote": "We need to increase the number of social workers, counselors, and mental health providers in our school to holistically address our students’ needs.",
+            "locator": "Issues, Education"
+          }
+        ]
+      },
+      {
+        "id": "sentencing-reform-and-more-drug-courts-veterans-courts-and-reentry-programs",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Miller's campaign site (Issues page, undated) says she supports reforming sentencing guidelines and expanding drug courts, veterans courts and prisoner reentry programs.",
+        "title": "Sentencing reform and more drug courts, veterans courts and reentry programs",
+        "citations": [
+          {
+            "source": "src:miller4thepeople-com-d263be1e07",
+            "quote": "I support reforming sentencing guidelines, and expanding drug courts, veteran’s courts, and prisoner re-entry programs.",
+            "locator": "Issues, Criminal Justice / Public Safety"
+          }
+        ]
+      },
+      {
+        "id": "create-a-state-office-of-the-inspector-general",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Miller's campaign site (Issues page, undated) says she will continue to pursue creating an Office of the Inspector General to monitor state and public entities in Nevada.",
+        "title": "Create a state Office of the Inspector General",
+        "citations": [
+          {
+            "source": "src:miller4thepeople-com-d263be1e07",
+            "quote": "I will continue to pursue the creation of the Office of the Inspector General in order to monitor state and public entities in Nevada.",
+            "locator": "Issues, Government Accountability"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "issues, priorities, will, support",
+        "where": "Campaign site miller4thepeople.com (home, Meet Brittney, Issues, District 5, blog pages); the Issues page is undated and the home page refers to the 2017 session as 'this past session'"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Brittney Miller platform 2026",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide (biography and endorsements only, no proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Brittney Miller\"",
+        "where": "Nevada Current site search (legislative coverage; no 2026 campaign platform)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "general statements not recorded as promises",
+        "where": "Issues page statements on economy, veterans, community policing and health care (values or questions, not specific proposals)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
