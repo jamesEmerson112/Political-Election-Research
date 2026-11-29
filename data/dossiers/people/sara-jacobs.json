@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sara-jacobs",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Sara Jacobs for Congress\"",
+        "where": "FEC enforcement search, closed Matters Under Review (https://www.fec.gov/data/legal/search/enforcement/?search=%22Sara+Jacobs+for+Congress%22): 0 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sara Jacobs",
+        "where": "https://timesofsandiego.com/wp-json/wp/v2/posts?search=Sara%20Jacobs&per_page=50 (Times of San Diego article search, latest 50 posts): no reported ethics finding, court case, fine or complaint"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sara Jacobs",
+        "where": "https://voiceofsandiego.org/wp-json/wp/v2/posts?search=Sara%20Jacobs&per_page=50 (Voice of San Diego article search, latest 50 posts): no reported ethics finding, court case, fine or complaint"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sara Jacobs",
+        "where": "https://calmatters.org/wp-json/wp/v2/posts?search=Sara%20Jacobs&per_page=50 (CalMatters article search): no reported ethics finding, court case, fine or complaint"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "committee reports",
+        "where": "https://ethics.house.gov/committee-reports (House Ethics Committee): page could not be read (HTTP 404 from the research environment)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Sara Jacobs",
+        "where": "https://www.fec.gov/data/legal/search/enforcement/?search=Sara+Jacobs (FEC closed MURs, keyword search: 453 keyword matches; the first page shows matters about other people named Jacobs, none naming her or her committee as respondent)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "setting the record straight",
+        "where": "https://sarajacobsforca.com/setting-record-straight (campaign site link): redirects to the home page, no content"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
