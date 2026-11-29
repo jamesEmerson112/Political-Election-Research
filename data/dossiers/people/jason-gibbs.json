@@ -1,6 +1,81 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jason-gibbs",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "oppose-new-taxes",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign site says he will work to lower the cost of living by opposing new taxes, supporting energy affordability and holding government accountable for wasteful spending.",
+        "title": "Oppose new taxes",
+        "citations": [
+          {
+            "source": "src:jasongibbsforcongress-com-976872924e",
+            "quote": "Jason will fight to lower the cost of living by opposing new taxes, supporting energy affordability, and holding government accountable for wasteful spending.",
+            "locator": "Home page, Cost of Living"
+          }
+        ]
+      },
+      {
+        "id": "end-catch-and-release",
+        "as_of": "2026-11-29",
+        "issue": "public-safety",
+        "summary": "His campaign site says he will push to end \"catch-and-release justice\" and restore consequences for criminal behavior.",
+        "title": "End \"catch-and-release\" justice",
+        "citations": [
+          {
+            "source": "src:jasongibbsforcongress-com-976872924e",
+            "quote": "He’ll push to end catch-and-release justice and restore consequences for criminal behavior.",
+            "locator": "Home page, Public Safety"
+          }
+        ]
+      },
+      {
+        "id": "border-security-and-fentanyl-trafficking",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign site says he supports securing the border, cracking down on fentanyl trafficking and ending policies that, in its words, reward illegal entry.",
+        "title": "Border security and fentanyl trafficking",
+        "citations": [
+          {
+            "source": "src:jasongibbsforcongress-com-976872924e",
+            "quote": "Jason supports securing the border, cracking down on fentanyl trafficking, and ending policies that reward illegal entry.",
+            "locator": "Home page, Border Security"
+          }
+        ]
+      },
+      {
+        "id": "oppose-one-size-fits-all-mandates",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "His campaign site says he will stand up against one-size-fits-all mandates and protect local decision-making on housing, schools and public safety.",
+        "title": "Oppose one-size-fits-all mandates on local governments",
+        "citations": [
+          {
+            "source": "src:jasongibbsforcongress-com-976872924e",
+            "quote": "Jason believes local communities—not state or federal politicians—know best how to manage housing, schools, and public safety. He’ll stand up against one-size-fits-all mandates and protect local decision-making.",
+            "locator": "Home page, Local Control"
+          }
+        ]
+      },
+      {
+        "id": "career-pathways-and-technical-training",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "His campaign site says he will work to expand career pathways and technical training for students, not only those going to a four-year college.",
+        "title": "Career pathways and technical training",
+        "citations": [
+          {
+            "source": "src:jasongibbsforcongress-com-976872924e",
+            "quote": "He’ll work to expand career pathways, technical training, and opportunity for every student—not just those heading to a four-year college.",
+            "locator": "Home page, Education & Opportunity"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
