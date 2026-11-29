@@ -67,6 +67,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative, California's 14th District (sworn in September 2, 2026); ballot designation: State Senator",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-6f44dbfc1a",
+          "quote": "California (CA) – 14th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:clerk-house-gov-6f44dbfc1a",
+          "quote": "Oath of Office: Sep. 02, 2026",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Aisha Wahab Democratic\nState Senator",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 14: the ballot designation is the candidate's self-description, certified 8/27/2026"
+        }
+      ]
+    },
     "offices_held": {
       "as_of": "2026-11-29",
       "items": [
