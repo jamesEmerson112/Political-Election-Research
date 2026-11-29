@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.kevin-mullin-for-congress--person.kevin-mullin--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/us-house-ca-15",
+  "subject": "person:kevin-mullin",
+  "committee": "org:kevin-mullin-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-b135f03e95",
+      "quote": "7. I hereby designate the following named political committee as my Principal Campaign Committee for the 2026 election(s).\n    Kevin Mullin for Congress\n    FEC ID #: C00795005",
+      "locator": "Form 2 (FEC-1848320), line 7"
+    },
+    {
+      "source": "src:docquery-fec-gov-b135f03e95",
+      "quote": "5-6. State & District of Candidate: California - 15",
+      "locator": "Form 2 (FEC-1848320), lines 5-6"
+    },
+    {
+      "source": "src:docquery-fec-gov-a1b767c62e",
+      "quote": "3. FEC Committee ID #: C00795005 This committee is a Principal Campaign Committee. Candidate: Kevin Mullin",
+      "locator": "Form 1 (FEC-1897389), line 3"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
