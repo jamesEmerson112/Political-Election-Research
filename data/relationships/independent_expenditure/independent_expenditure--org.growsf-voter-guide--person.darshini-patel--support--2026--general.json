@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.growsf-voter-guide--person.darshini-patel--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 6868664,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-10-14"
+    }
+  },
+  "side": "support",
+  "spender": "org:growsf-voter-guide",
+  "target": "person:darshini-patel",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-bd5ead22ec",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate DARSHINI PATEL: PDT2195 2026-10-14 $1,128.00"
+    },
+    {
+      "source": "src:data-sf-gov-12bcb337f2",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate DARSHINI PATEL: PDT2208 2026-10-18 $22,500.00; PDT2211 2026-10-18 $5,000.00; PDT2247 2026-10-18 $440.63; PDT2291 2026-10-18 $9,400.00"
+    },
+    {
+      "source": "src:data-sf-gov-db9c483f9f",
+      "locator": "Form 496 expenditure rows (form_type F496), candidate DARSHINI PATEL: PDT2354 2026-10-20 $14,077.56; PDT2355 2026-10-20 $16,140.45"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the spender's Form 496 (24-hour independent expenditure report) rows on DataSF (Campaign Finance - Transactions, pitq-e56w) naming this candidate for Supervisor, District 8, with expenditure dates 2026-10-14 through the contest's finance cutoff 2026-10-28 (3 filings). Rows dated after the cutoff are left out. Form 460 Schedule D rows are not added, so the amounts are not counted twice. The spender's Form 460 Schedule D independent expenditure rows for this candidate and side, for periods through 2026-10-28, total $69,386.64 instead of $68,686.64: the two reports do not list the same set of expenditures."
+}
