@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:ken-calvert",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "complaint-over-property-information-on-financial-disclosures",
+        "date": "2024-08",
+        "response": {
+          "date": "2024-08",
+          "summary": "Calvin Moore, a spokesman for Calvert's campaign, called the complaint meritless, said it came from a super PAC that had endorsed Calvert's opponent and contained factual errors, and said Calvert has always provided transparency in his disclosures; a spokesman for Calvert's office said one of two other properties named in the complaint was disclosed properly and the other was a personal loan Calvert disclosed although not required to.",
+          "citations": [
+            {
+              "source": "src:hsjchronicle-com-8bd369febf",
+              "quote": "“This is a meritless complaint from a far-left super PAC that’s endorsed Ken’s opponent, and worse — one that gets the facts wrong,” said Calvin Moore, a spokesman for Calvert’s reelection campaign."
+            },
+            {
+              "source": "src:hsjchronicle-com-8bd369febf",
+              "quote": "Moore said that Calvert “has always gone above and beyond to provide transparency in his financial disclosure statements.”"
+            },
+            {
+              "source": "src:hsjchronicle-com-8bd369febf",
+              "quote": "Jason Gagnon, a spokesman for Calvert’s office, said one property was disclosed properly and the other was a personal loan that Calvert disclosed “even though he was not required to do so.”"
+            },
+            {
+              "source": "src:idyllwildtowncrier-com-92e0bcd624",
+              "quote": "“This is a meritless political stunt from a far-left superPAC that has endorsed Congressman Calvert’s opponent. End Citizens United’s complaint makes multiple factual errors and simply is not accurate,“ Calvin Moore, spokesman for Calvert’s campaign, wrote in an email to the Town Crier."
+            }
+          ]
+        },
+        "summary": "The Hemet & San Jacinto Chronicle (an article by Laura Nelson) and the Idyllwild Town Crier reported that in August 2024 End Citizens United, a campaign finance reform group, filed a complaint with the Office of Congressional Ethics alleging that Calvert failed to disclose information about rental properties he owns in Riverside County; the Town Crier reported the complaint also questioned whether three earmarks he sponsored were meant to benefit his properties. The Chronicle reported that Calvert filed six years of amended disclosures to report his purchase of an automotive repair center in Corona, an omission his office called a clerical error. No decision on the complaint was found as of 2026-11-29.",
+        "title": "Complaint over property information on financial disclosures",
+        "citations": [
+          {
+            "source": "src:hsjchronicle-com-8bd369febf",
+            "quote": "The campaign finance reform group End Citizens United filed a complaint Tuesday with the Office of Congressional Ethics alleging that Calvert failed to disclose information about various rental properties that he owns in Riverside County."
+          },
+          {
+            "source": "src:hsjchronicle-com-8bd369febf",
+            "quote": "The Times found that Calvert failed to disclose the purchase of an automotive repair center in Corona that he acquired in 2016, an omission that his office described as a clerical error."
+          },
+          {
+            "source": "src:hsjchronicle-com-8bd369febf",
+            "quote": "Calvert filed six years of amended financial disclosures last week to disclose his purchase of the automotive repair center."
+          },
+          {
+            "source": "src:idyllwildtowncrier-com-92e0bcd624",
+            "quote": "Last week, End Citizens United, a pro-active group in favor of overturning the Supreme Court decision in “Citizens United’ and favoring Democratic candidates, filed a formal complaint with the Office of Congressional Ethics over Rep. Ken Calvert’s disclosures regarding rental properties and potential conflicts with congressional earmarks."
+          },
+          {
+            "source": "src:idyllwildtowncrier-com-92e0bcd624",
+            "quote": "End Citizens United identified three specific earmarks which they allege were done to enhance Calvert’s properties."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "no ethics, legal or conduct matter reported",
+        "where": "CalMatters site search (calmatters.org WordPress API, search \"Ken Calvert\", 20 most recent posts, 2025-2026)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "End Citizens United complaint over property disclosures (recorded)",
+        "where": "web search (ethics complaint, financial disclosure, investigation, 2024-2026); Idyllwild Town Crier and Hemet & San Jacinto Chronicle articles opened"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "also describes a 2006 earmark allegation that the House Committee on Standards of Official Conduct reviewed in 2007; one publisher seen and the committee record was not opened, so not recorded",
+        "where": "Idyllwild Town Crier, August 14, 2024 article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign attack releases are not independent reporting; not recorded",
+        "where": "youngkimforcongress.com news page (opponent's campaign releases, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no House Ethics Committee statement on Calvert found; congress.gov and ballotpedia.org refused (403)",
+        "where": "official records"
+      }
+    ]
+  }
+}
