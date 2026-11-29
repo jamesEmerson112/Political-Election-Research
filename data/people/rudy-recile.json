@@ -220,6 +220,16 @@
           "locator": "Line 4, party affiliation"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Vacaville",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-6bff63766c",
+          "quote": "Recile, Rudy, , ,\nVACAVILLE 95687",
+          "locator": "FEC Form 2 (image 202412029720095039, page 1 of 1), line 1(c) candidate's city, state and ZIP code; street address not shown"
+        }
+      ]
     }
   },
   "ids": [
