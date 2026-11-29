@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jimmy-panetta",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Panetta: no article reporting an ethics, legal or conduct matter",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Panetta, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta: result list shows no ethics, legal or conduct matter in the headlines listed",
+        "where": "Santa Cruz Sentinel site search (santacruzsentinel.com/?s=Panetta, first results page, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta: no controversy reported",
+        "where": "KSBY, 2026-10-09 CD19 candidates article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta: a reader comment under the article asks about contributions from a political committee; that is not reporting by the publisher, and no second publisher or official record was found",
+        "where": "Monterey County Now, 2026-04-23 primary candidates article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta: an opponent release criticizes his endorsement in the governor race; a campaign argument, not a documented matter with an official record or two independent publishers",
+        "where": "Verbica campaign News page (peterverbica.com/news, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Panetta (blocked: HTTP 429 from Monterey County Now search; ballotpedia.org 403; web search unavailable in this session)",
+        "where": "Monterey County Now site search, Ballotpedia, web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "FEC closed enforcement matters search for \"Panetta\" (53 results; first page opened): the matters listed name other committees as respondents and mention Jimmy Panetta only in a complaint's description of an event (MUR 8254) or name Leon Panetta; no matter with him or his committee as respondent on that page. No court or ethics record found",
+        "where": "fec.gov enforcement search (www.fec.gov/data/legal/search/enforcement/?search=Panetta, opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
