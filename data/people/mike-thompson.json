@@ -3,6 +3,23 @@
   "id": "mike-thompson",
   "name": "Mike Thompson",
   "aliases": [],
+  "candidate_profile": {
+    "birthplace": {
+      "value": "St. Helena, California",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "born in St. Helena, CA, January 24,",
+          "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography"
+        },
+        {
+          "source": "src:mikethompson-house-gov-2510543e74",
+          "quote": "he was born and grew up in St. Helena, California",
+          "locator": "Biography page, second paragraph"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H8CA01109",
@@ -13,5 +30,5 @@
     "official_site": "https://mikethompson.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
