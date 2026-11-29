@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-2",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 2",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:jared-huffman",
+      "ballot_designation": "U.S. Representative",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 2\nJared Huffman Democratic\nU.S. Representative",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 2"
+        },
+        {
+          "source": "src:clerk-house-gov-870030fd0a",
+          "quote": "California (CA) – 2nd, Democrat",
+          "locator": "Member profile header for Jared Huffman"
+        }
+      ]
+    },
+    {
+      "person": "person:robin-littau",
+      "ballot_designation": "Enterprise Elementary School Board Member",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 2\nJared Huffman Democratic\nU.S. Representative\nRobin Littau Republican\nEnterprise Elementary School Board Member",
+          "locator": "PDF page 4 (list page 3 of 41), United States Representative District 2"
+        },
+        {
+          "source": "src:clerk-house-gov-870030fd0a",
+          "quote": "California (CA) – 2nd, Democrat",
+          "locator": "Member profile header: the current holder of California's 2nd district seat is Jared Huffman, another person"
+        }
+      ]
+    }
+  ],
+  "district": 2,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
