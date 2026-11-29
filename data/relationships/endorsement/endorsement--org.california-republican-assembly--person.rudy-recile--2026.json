@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-assembly--person.rudy-recile--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-07-03",
+  "endorsee": "person:rudy-recile",
+  "endorser": "org:california-republican-assembly",
+  "citations": [
+    {
+      "source": "src:cragop-org-c9dab7187f",
+      "quote": "U.S. House of Representatives District 5 – Tom McClintock District 8 – Rudy Recile",
+      "locator": "U.S. House of Representatives"
+    },
+    {
+      "source": "src:cragop-org-c9dab7187f",
+      "quote": "by CRA GOP STAFF | Jul 3, 2026 | CRA NEWS",
+      "locator": "post byline"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

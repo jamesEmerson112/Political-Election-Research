@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-college-republicans--person.rudy-recile--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:rudy-recile",
+  "endorser": "org:california-college-republicans",
+  "citations": [
+    {
+      "source": "src:cacollegegop-org-08c4514b5f",
+      "quote": "District 8: Rudy Recile",
+      "locator": "Solano County Voter Guide, U.S. Congress Races, U.S. House of Representatives"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
