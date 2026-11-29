@@ -53,6 +53,26 @@
           "locator": "PDF page 6 (list page 5 of 41), United States Representative District 10 (party preference)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Concord",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "MARK DESAULNIER, Democrat, of Concord, CA; born in Lowell, MA, March 31, 1952;",
+          "locator": "California, Representatives, Tenth District, page 24 (PDF page 35)"
+        },
+        {
+          "source": "src:clerk-house-gov-7661b5b2a6",
+          "quote": "Hometown: Concord",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:desaulnier-house-gov-08a5fdf234",
+          "quote": "Congressman DeSaulnier lives in Concord where he raised his two sons, Tristan and Tucker.",
+          "locator": "Biography, last paragraph"
+        }
+      ]
     }
   },
   "ids": [],
