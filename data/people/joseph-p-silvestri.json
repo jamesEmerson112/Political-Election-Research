@@ -228,10 +228,56 @@
           "locator": "Home page, header"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "current residence: the biography says only that he moved to Las Vegas in 1997; the issues page says 'As your Assemblyman for District 3 in Las Vegas'; the only address is a campaign mailing address (suite number), not a residence",
+          "where": "silvestri4silverstate.com home, /issues, /events and /support (campaign site, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Silvestri: 'moved to Las Vegas in 1997'; no current residence",
+          "where": "The Nevada Independent 2026 voter guide, Clark State Assembly page (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Silvestri: name, party and district only; no city of residence",
+          "where": "Clark County Election Department candidate lists (Contests-Candidates-All-26.pdf, Notice of General Election) and Nevada LCB 2026 General Election candidates list (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no residence stated",
+          "where": "iVoterGuide candidate page, State Assembly Dist. 3 (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Silvestri named as a candidate only",
+          "where": "Las Vegas Sun 2026-10-14 legislature endorsements and Las Vegas Weekly 2026-10-15 endorsements (opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2012 Libertarian congressional run; no residence stated",
+          "where": "Las Vegas Review-Journal 2012 voter guide, 4th Congressional District (earlier cached copy)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "no article about the candidate",
+          "where": "Nevada Current site search ('Silvestri', opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "blocked from the research environment (bot check)",
+          "where": "nvsos.gov (declaration of candidacy)"
+        }
+      ]
     }
   },
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
