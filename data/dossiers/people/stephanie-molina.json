@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:stephanie-molina",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Stephanie Molina\" Nevada ethics OR complaint OR controversy OR criticized OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Stephanie Molina\" Nevada regent OR \"Nevada State University\" OR UNLV",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina criticism, controversy, complaint, conflict of interest",
+        "where": "The Nevada Independent 2026 voter guide and 2026-09-22 regent survey (notes generally that NSHE employees serving as regents has been questioned as a possible conflict of interest; Molina said she would recuse on certain votes; no complaint or finding about her)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina criticism, controversy, complaint",
+        "where": "Nevada Current 2026-04-10 and 2026-09-25 District 5 articles"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Molina court records, ethics",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com, HTTP 403) and Nevada courts (nvcourts.gov, HTTP 403): blocked from this session"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
