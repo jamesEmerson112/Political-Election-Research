@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jared-huffman--us-113-hr-1411--sponsored--2013-04-09",
+  "type": "legislative_action",
+  "person": "person:jared-huffman",
+  "action": "sponsored",
+  "bill": "us-113-hr-1411",
+  "cycle": 2014,
+  "date": "2013-04-09",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-44c511cf9c",
+      "quote": "<sponsors> <item> <bioguideId>H001068</bioguideId> <fullName>Rep. Huffman, Jared [D-CA-2]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-44c511cf9c",
+      "quote": "<introducedDate>2013-04-09</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:huffman-house-gov-4795995bb9",
+      "quote": "During his first term in Congress, the House of Representatives unanimously passed Congressman Huffman's first bill as a U.S. Congressman to expand the California Coastal National Monument to include the Point Arena-Stornetta Public Lands"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

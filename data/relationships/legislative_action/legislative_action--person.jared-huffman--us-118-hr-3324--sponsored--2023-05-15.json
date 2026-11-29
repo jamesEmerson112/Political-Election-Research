@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jared-huffman--us-118-hr-3324--sponsored--2023-05-15",
+  "type": "legislative_action",
+  "person": "person:jared-huffman",
+  "action": "sponsored",
+  "bill": "us-118-hr-3324",
+  "cycle": 2024,
+  "date": "2023-05-15",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-c93db07049",
+      "quote": "<sponsors> <item> <bioguideId>H001068</bioguideId> <fullName>Rep. Huffman, Jared [D-CA-2]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-c93db07049",
+      "quote": "<introducedDate>2023-05-15</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

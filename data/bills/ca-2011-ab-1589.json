@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-1589",
+  "status": {
+    "value": "enacted",
+    "as_of": "2012-09-25",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "1589 533 Huffman . . . . . . . . . . . . State parks: sustainability and protection. . . . . . . . . . . . . . . . . . . . . Sep. 25, 2012",
+        "locator": "PDF page 1777, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Sep. 25—Chaptered by Secretary of State − Chapter 533, Statutes of 2012.",
+        "locator": "PDF page 1039, history of A.B. No. 1589"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "State parks: sustainability and protection",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "1589 533 Huffman . . . . . . . . . . . . State parks: sustainability and protection. . . . . . . . . . . . . . . . . . . . . Sep. 25, 2012",
+        "locator": "PDF page 1777, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

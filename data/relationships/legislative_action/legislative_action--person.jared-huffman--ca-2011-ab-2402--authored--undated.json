@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jared-huffman--ca-2011-ab-2402--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jared-huffman",
+  "action": "authored",
+  "bill": "ca-2011-ab-2402",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 2402—Huffman.",
+      "locator": "PDF page 1462, history of A.B. No. 2402"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "2402 559 Huffman . . . . . . . . . . . . Department of Fish and Game: Fish and Game Commission. . . . . . Sep. 25, 2012",
+      "locator": "PDF page 1784, table of Assembly bills approved by Governor and chaptered—2012 (Author column)"
+    },
+    {
+      "source": "src:huffman-house-gov-4795995bb9",
+      "quote": "Department of Fish and Wildlife (AB 2402)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

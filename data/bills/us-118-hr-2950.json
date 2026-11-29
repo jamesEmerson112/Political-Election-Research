@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-2950",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-12-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bde905791b",
+        "quote": "<actionDate>2024-12-11</actionDate> <text>Became Public Law No: 118-138.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To authorize the Secretary of the Interior, through the Coastal Program of the United States Fish and Wildlife Service, to work with willing partners and provide support to efforts to assess, protect, restore, and enhance important coastal landscapes that provide fish and wildlife habitat on which certain Federal trust species depend, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bde905791b",
+        "quote": "<title>To authorize the Secretary of the Interior, through the Coastal Program of the United States Fish and Wildlife Service, to work with willing partners and provide support to efforts to assess, protect, restore, and enhance important coastal landscapes that provide fish and wildlife habitat on which certain Federal trust species depend, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Coastal Habitat Conservation Act of 2023",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bde905791b",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Coastal Habitat Conservation Act of 2023</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

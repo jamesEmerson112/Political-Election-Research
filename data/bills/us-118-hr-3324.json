@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-118-hr-3324",
+  "status": {
+    "value": "enacted",
+    "as_of": "2024-12-23",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c93db07049",
+        "quote": "<actionDate>2024-12-23</actionDate> <text>Became Public Law No: 118-166.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "Extends through FY2029 the authority of the Department of Agriculture to collect and spend fees for a marina in the Shasta-Trinity National Forest in California (CRS summary).",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c93db07049",
+        "quote": "This act extends through FY2029 the authority of the Department of Agriculture to collect and spend fees for a marina in the Shasta-Trinity National Forest in California.",
+        "locator": "summaries, Public Law version (2024-12-23)"
+      }
+    ]
+  },
+  "title": {
+    "value": "To extend the authority to collect Shasta-Trinity Marina fees through fiscal year 2029.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-c93db07049",
+        "quote": "<titleTypeCode>45</titleTypeCode> <title>To extend the authority to collect Shasta-Trinity Marina fees through fiscal year 2029.</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

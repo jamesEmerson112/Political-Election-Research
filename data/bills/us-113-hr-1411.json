@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-113-hr-1411",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2013-07-23",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-44c511cf9c",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.(text: CR H4833-4834)</text>",
+        "locator": "actions, 2013-07-22"
+      },
+      {
+        "source": "src:govinfo-gov-44c511cf9c",
+        "quote": "<text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>",
+        "locator": "actions, 2013-07-23 (last action on this bill in the 113th Congress)"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To include the Point Arena-Stornetta Public Lands in the California Coastal National Monument as a part of the National Landscape Conservation System, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-44c511cf9c",
+        "quote": "<title>To include the Point Arena-Stornetta Public Lands in the California Coastal National Monument as a part of the National Landscape Conservation System, and for other purposes.</title>",
+        "locator": "titles (official title)"
+      }
+    ]
+  },
+  "title": {
+    "value": "California Coastal National Monument Expansion Act of 2013",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-44c511cf9c",
+        "quote": "<titleType>Display Title</titleType> <title>California Coastal National Monument Expansion Act of 2013</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

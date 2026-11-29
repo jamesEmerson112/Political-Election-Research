@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jared-huffman--us-118-hr-2950--sponsored--2023-04-27",
+  "type": "legislative_action",
+  "person": "person:jared-huffman",
+  "action": "sponsored",
+  "bill": "us-118-hr-2950",
+  "cycle": 2024,
+  "date": "2023-04-27",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-bde905791b",
+      "quote": "<sponsors> <item> <bioguideId>H001068</bioguideId> <fullName>Rep. Huffman, Jared [D-CA-2]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-bde905791b",
+      "quote": "<introducedDate>2023-04-27</introducedDate>",
+      "locator": "bill"
+    },
+    {
+      "source": "src:huffman-house-gov-651c53ecca",
+      "quote": "Representatives Jared Huffman (D-CA-02) and Jennifer González-Colón (R-PR-00) and U.S. Senators Ben Cardin (D-Md.) and Lindsey Graham (R-S.C.) introduced this bipartisan, bicameral legislation in May 2023."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "His office's release names Rep. Jennifer González-Colón as the House co-lead."
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-2402",
+  "status": {
+    "value": "enacted",
+    "as_of": "2012-09-25",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "2402 559 Huffman . . . . . . . . . . . . Department of Fish and Game: Fish and Game Commission. . . . . . Sep. 25, 2012",
+        "locator": "PDF page 1784, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      },
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Sep. 25—Chaptered by Secretary of State − Chapter 559, Statutes of 2012.",
+        "locator": "PDF page 1462, history of A.B. No. 2402"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "title": {
+    "value": "Department of Fish and Game: Fish and Game Commission",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "2402 559 Huffman . . . . . . . . . . . . Department of Fish and Game: Fish and Game Commission. . . . . . Sep. 25, 2012",
+        "locator": "PDF page 1784, table of Assembly bills approved by Governor and chaptered (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

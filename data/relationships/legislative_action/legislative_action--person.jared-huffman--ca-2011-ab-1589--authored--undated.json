@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jared-huffman--ca-2011-ab-1589--authored--undated",
+  "type": "legislative_action",
+  "person": "person:jared-huffman",
+  "action": "authored",
+  "bill": "ca-2011-ab-1589",
+  "cycle": 2012,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 1589—Huffman, Chesbro, Dickinson, Gatto, and Jeffries",
+      "locator": "PDF page 1038, history of A.B. No. 1589 (authors; Huffman named first)"
+    },
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "1589 533 Huffman . . . . . . . . . . . . State parks: sustainability and protection. . . . . . . . . . . . . . . . . . . . . Sep. 25, 2012",
+      "locator": "PDF page 1777, table of Assembly bills approved by Governor and chaptered—2012 (Author column)"
+    },
+    {
+      "source": "src:huffman-house-gov-4795995bb9",
+      "quote": "reforms that improve California's State Parks system (AB 1589)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The history lists Huffman, Chesbro, Dickinson, Gatto and Jeffries as authors, with Huffman named first."
+}
