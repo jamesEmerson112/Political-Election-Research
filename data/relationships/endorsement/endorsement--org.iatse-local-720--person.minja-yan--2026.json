@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.iatse-local-720--person.minja-yan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:minja-yan",
+  "endorser": "org:iatse-local-720",
+  "citations": [
+    {
+      "source": "src:voteminja-com-b461cf4828",
+      "quote": "IATSE Local 720",
+      "locator": "Endorsements"
+    },
+    {
+      "source": "src:thenevadaindependent-com-183c41e069",
+      "quote": "International Alliance of Theatrical Stage Employees Local 720"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-state-afl-cio--person.minja-yan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:minja-yan",
+  "endorser": "org:nevada-state-afl-cio",
+  "citations": [
+    {
+      "source": "src:media-linkedunion-com-de46d00e37",
+      "quote": "District F: Minja Yan",
+      "locator": "2026 Primary Election Endorsements, Clark County Commission"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Listed in the Nevada State AFL-CIO 2026 Primary Election Endorsements (Clark County Commission)."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-teamsters--person.minja-yan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:minja-yan",
+  "endorser": "org:nevada-teamsters",
+  "citations": [
+    {
+      "source": "src:voteminja-com-b461cf4828",
+      "quote": "Teamsters Nevada",
+      "locator": "Endorsements"
+    },
+    {
+      "source": "src:nevadacurrent-com-bf8f2ca530",
+      "quote": "Yan is endorsed by SEIU Local 1107, Teamsters Nevada, Make The Road Action Nevada, and the Sierra Club Toiyabe Chapter."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
