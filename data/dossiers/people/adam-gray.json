@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:adam-gray",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Adam Gray Campus Parkway Marvulli",
+        "where": "CalMatters, \"Republicans are spending millions to oust a Democrat who won by 187 votes. Should he worry?\" (Oct. 2026): reports a Congressional Leadership Fund advertisement's allegation about a contract awarded to a construction company in which Gray holds a minority stake, and his House financial disclosures; no second independent publisher or official finding located, so not recorded"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Marvulli",
+        "where": "CalMatters WordPress search API (calmatters.org/wp-json/wp/v2/posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Marvulli",
+        "where": "Stocktonia WordPress search API (stocktonia.org/wp-json/wp/v2/posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gray ethics, complaint, investigation, lawsuit",
+        "where": "Stocktonia (Oct. 22 and Oct. 23, 2026), Turlock Journal (Dec. 2025), FOX40 and Stocktonia (May 30, 2026) race coverage"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "response, statement",
+        "where": "gray.house.gov press releases and adamgrayforcongress.com news page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Gray financial disclosure",
+        "where": "House Clerk financial disclosure reports (disclosures-clerk.house.gov): Gray's report not located (the search form and annual index zip cannot be read with the research fetcher)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
