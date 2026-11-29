@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-4",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 4",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:eric-jones",
+      "ballot_designation": "Businessman/Nonprofit Executive",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 4\nEric Jones Democratic\nBusinessman/Nonprofit Executive",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 4"
+        },
+        {
+          "source": "src:clerk-house-gov-035db87f08",
+          "quote": "California (CA) – 4th, Democrat",
+          "locator": "Member profile header: the current holder of California's 4th district seat is Mike Thompson, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:mike-thompson",
+      "ballot_designation": "Member of Congress",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 4\nEric Jones Democratic\nBusinessman/Nonprofit Executive\nMike Thompson Democratic\nMember of Congress",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 4"
+        },
+        {
+          "source": "src:clerk-house-gov-035db87f08",
+          "quote": "California (CA) – 4th, Democrat",
+          "locator": "Member profile header for Mike Thompson"
+        }
+      ]
+    }
+  ],
+  "district": 4,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
