@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.eleni-kounalakis--org.gary-mc-coy-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:eleni-kounalakis",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:gary-mc-coy-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-1b0875fe3e",
+      "locator": "Form 460 Schedule A, transaction IDT1014 (2026-10-13, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"Eleni Kounalakis\", occupation \"Public Official\", employer \"State of California\"."
+}

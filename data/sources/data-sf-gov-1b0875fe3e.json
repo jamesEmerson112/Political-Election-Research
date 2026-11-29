@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-1b0875fe3e",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1484080",
+    "filing_id": "217703982",
+    "form": "460",
+    "period": {
+      "end": "2026-10-17",
+      "start": "2026-09-20"
+    },
+    "system": "other"
+  },
+  "published": "2026-10-22",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Gary Mc Coy for Supervisor 2026, 2026-09-20 to 2026-10-17 (FiledOriginal, filing 217703982)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=217703982&$limit=1000",
+  "notes": "Itemized transactions of this filing as published by the San Francisco Ethics Commission on DataSF; filer_nid 214783692."
+}
