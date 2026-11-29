@@ -70,6 +70,42 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Trustee, Huntington Beach City School District Board of Trustees (Trustee Area 1)",
+          "current": true,
+          "end": "2028-12",
+          "first_elected": "2024-11-05",
+          "jurisdiction": "Huntington Beach City School District",
+          "citations": [
+            {
+              "source": "src:hbcsd-us-81c788aba3",
+              "quote": "Mr. Brian Burley was elected to serve on the Board of Trustees on November 5, 2024. His term ends in December of 2028.",
+              "locator": "Board of Trustees page, Brian Burley | Member (Trustee Area - 1) biography"
+            },
+            {
+              "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+              "quote": "Brian Burley Republican\nTrustee, Huntington Beach City School District",
+              "locator": "PDF page 12 (Page 11 of 41), United States Representative District 42; ballot designation"
+            }
+          ]
+        },
+        {
+          "office": "Elected member, Orange County Central Committee (listed by the campaign as a past position; dates not stated)",
+          "current": false,
+          "jurisdiction": "Orange County",
+          "citations": [
+            {
+              "source": "src:burley4congress-com-f875e962ab",
+              "quote": "Elected Member to the Orange Country Central Committee",
+              "locator": "Bio page, Quick Bio, under \"Past Positions\""
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
