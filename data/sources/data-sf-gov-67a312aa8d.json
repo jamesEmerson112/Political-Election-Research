@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-67a312aa8d",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "1483651",
+    "filing_id": "216871893",
+    "form": "460",
+    "period": {
+      "end": "2026-04-18",
+      "start": "2026-01-01"
+    },
+    "system": "other"
+  },
+  "published": "2026-06-09",
+  "publisher": "San Francisco Ethics Commission (Campaign Finance - Transactions, DataSF pitq-e56w)",
+  "title": "Form 460, Kim for School Board 2026, 2026-01-01 to 2026-04-18 (FiledOriginal, filing 216871893)",
+  "url": "https://data.sf.gov/resource/pitq-e56w.json?filing_id_number=216871893&$limit=1000",
+  "notes": "Itemized transactions of this campaign statement as published by the San Francisco Ethics Commission on DataSF; filer_nid 214769397."
+}

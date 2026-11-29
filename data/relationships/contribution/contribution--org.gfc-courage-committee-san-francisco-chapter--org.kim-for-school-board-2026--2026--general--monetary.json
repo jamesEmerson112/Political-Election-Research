@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.gfc-courage-committee-san-francisco-chapter--org.kim-for-school-board-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:gfc-courage-committee-san-francisco-chapter",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:kim-for-school-board-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-67a312aa8d",
+      "locator": "Form 460 Schedule A: transaction INC18 (2026-01-05, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
