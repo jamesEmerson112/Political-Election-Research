@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:janine-hansen",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "public office held, enacted measures, programs or budgets",
+        "where": "janinehansen.com home and BIOGRAPHY (resume) pages: citizen lobbyist and party posts, no public office"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Janine Hansen",
+        "where": "The Nevada Independent 2026 voter guide (Lieutenant Governor entry: 'conservative activist and lobbyist, and perennial candidate')"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Hansen",
+        "where": "iapn.org (Independent American Party of Nevada home page and October 5, 2026 release: State Chairman, candidate for Lt. Governor)"
+      }
+    ]
+  }
+}
