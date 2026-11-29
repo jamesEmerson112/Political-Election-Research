@@ -67,6 +67,27 @@
           "where": "The Nevada Independent article search (wp-json API), Nevada Current and KNPR site searches: no legislative office reported"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-4|legislation|person:william-johnson",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "\"William Johnson\"",
+          "where": "The Nevada Independent article search (wp-json API), Nevada Current and KNPR site searches: no article on this candidate"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "legislator roster",
+          "where": "Nevada Legislature NELIS legislator lists, 83rd (2025) and 79th (2017) sessions (leg.state.nv.us): name not listed"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Nevada 2026 House candidates",
+          "where": "FEC House candidate list for Nevada, 2026: not listed"
+        }
+      ]
     }
   ],
   "measures": [],
