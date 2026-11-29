@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-college-republicans--person.stephanie-m-vargas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:stephanie-m-vargas",
+  "endorser": "org:california-college-republicans",
+  "citations": [
+    {
+      "source": "src:cacollegegop-org-86a1f96868",
+      "quote": "District 33: Stephanie M. Vargas",
+      "locator": "CA Statewide Voter Guide, U.S. Congress Races, U.S. House of Representatives"
+    },
+    {
+      "source": "src:stephanievargas4congress-com-b2c063692c",
+      "quote": "Stephanie Vargas Endorsed by California College Republicans Voter Guide!",
+      "locator": "Home page, Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-bernardino-county-republican-party--person.stephanie-m-vargas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:stephanie-m-vargas",
+  "endorser": "org:san-bernardino-county-republican-party",
+  "citations": [
+    {
+      "source": "src:stephanievargas4congress-com-93ef64a1c7",
+      "quote": "Stephanie Vargas Endorsed by the San Bernardino County Republican Party!",
+      "locator": "Endorsements page"
+    },
+    {
+      "source": "src:stephanievargas4congress-com-b2c063692c",
+      "quote": "Stephanie Vargas Endorsed by the San Bernardino County Republican Party!",
+      "locator": "Home page, Endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
