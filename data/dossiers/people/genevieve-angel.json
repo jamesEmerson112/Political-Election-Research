@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:genevieve-angel",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Genevieve Angel\" Lakewood nurse practitioner lawsuit OR complaint OR controversy OR license: no matter reported (directory pages only)",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no controversy, complaint or legal matter reported",
+        "where": "Asian Journal, 2026-10-30 profile of the candidate (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no statement about a dispute or complaint",
+        "where": "angelforcongress.com home, Meet Genevieve and Priorities pages (campaign site, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "no enforcement or administrative matter referenced",
+        "where": "FEC candidate filings already on record (Form 2, docquery.fec.gov)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (403) from the research environment",
+        "where": "ballotpedia.org"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "a second web search (congressional candidate criticism, ethics) could not run: the session's web-search budget was used up",
+        "where": "web search"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
