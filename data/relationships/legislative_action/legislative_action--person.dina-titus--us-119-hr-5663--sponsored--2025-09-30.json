@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.dina-titus--us-119-hr-5663--sponsored--2025-09-30",
+  "type": "legislative_action",
+  "person": "person:dina-titus",
+  "action": "sponsored",
+  "bill": "us-119-hr-5663",
+  "cycle": 2026,
+  "date": "2025-09-30",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-a3275b3fad",
+      "quote": "<sponsors> <item> <bioguideId>T000468</bioguideId> <fullName>Rep. Titus, Dina [D-NV-1]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-a3275b3fad",
+      "quote": "<actionDate>2025-09-30</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

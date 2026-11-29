@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-9496",
+  "status": {
+    "value": "passed_legislature",
+    "as_of": "2026-10-14",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2399b66182",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions, 2026-09-15"
+      },
+      {
+        "source": "src:govinfo-gov-2399b66182",
+        "quote": "<text>Passed Senate without amendment by Unanimous Consent. (consideration: CR S5238-5239)</text>",
+        "locator": "actions, 2026-09-30"
+      },
+      {
+        "source": "src:govinfo-gov-2399b66182",
+        "quote": "<latestAction> <actionDate>2026-10-14</actionDate> <text>Message on Senate action sent to the House.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Internal Revenue Code of 1986 to postpone tax deadlines and reimburse paid late fees for United States nationals who are unlawfully or wrongfully detained or held hostage abroad, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2399b66182",
+        "quote": "<title>To amend the Internal Revenue Code of 1986 to postpone tax deadlines and reimburse paid late fees for United States nationals who are unlawfully or wrongfully detained or held hostage abroad, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "End Tax Penalties on American Hostages Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2399b66182",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>End Tax Penalties on American Hostages Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

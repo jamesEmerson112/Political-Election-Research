@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-972",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-05-19",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7ff619bae9",
+        "quote": "<actionDate>2026-05-19</actionDate> <text>Became Public Law No: 119-91.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To amend the Sloan Canyon National Conservation Area Act to adjust the boundary of the Sloan Canyon National Conservation Area, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7ff619bae9",
+        "quote": "<title>To amend the Sloan Canyon National Conservation Area Act to adjust the boundary of the Sloan Canyon National Conservation Area, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Sloan Canyon Conservation and Lateral Pipeline Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-7ff619bae9",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Sloan Canyon Conservation and Lateral Pipeline Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.dina-titus--us-119-hr-9496--cosponsored--2026-06-29",
+  "type": "legislative_action",
+  "person": "person:dina-titus",
+  "action": "cosponsored",
+  "bill": "us-119-hr-9496",
+  "cycle": 2026,
+  "date": "2026-06-29",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-2399b66182",
+      "quote": "<fullName>Rep. Titus, Dina [D-NV-1]</fullName> <firstName>Dina</firstName> <lastName>Titus</lastName> <party>D</party> <state>NV</state> <district>1</district> <sponsorshipDate>2026-06-29</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-2399b66182",
+      "quote": "<fullName>Rep. Tenney, Claudia [R-NY-24]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The official bill status lists Rep. Claudia Tenney as sponsor and Titus as an original cosponsor."
+}

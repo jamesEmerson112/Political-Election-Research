@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1",
+  "status": {
+    "value": "enacted",
+    "as_of": "2025-07-04",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bace32833d",
+        "quote": "<actionDate>2025-07-04</actionDate> <text>Became Public Law No: 119-21.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bace32833d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "One Big Beautiful Bill Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-bace32833d",
+        "quote": "<titleType>Popular Titles</titleType> <titleTypeCode>30</titleTypeCode> <title>One Big Beautiful Bill Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

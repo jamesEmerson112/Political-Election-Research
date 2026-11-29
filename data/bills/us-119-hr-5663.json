@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-5663",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-03-25",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a3275b3fad",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>",
+        "locator": "actions, 2026-03-24"
+      },
+      {
+        "source": "src:govinfo-gov-a3275b3fad",
+        "quote": "<latestAction> <actionDate>2026-03-25</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "transportation",
+  "summary": {
+    "value": "To modify the termination of the aviation consumer protection advisory committee, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a3275b3fad",
+        "quote": "<title>To modify the termination of the aviation consumer protection advisory committee, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "ACPAC Modernization Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a3275b3fad",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>ACPAC Modernization Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
