@@ -39,6 +39,41 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2018-11-06",
+          "jurisdiction": "California's 49th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2019",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election his-\ntory: elected to the 116th Congress on November 6, 2018",
+              "locator": "PDF page 50 (directory page 39), California, Forty-ninth District, Mike Levin biography (continued)"
+            },
+            {
+              "source": "src:clerk-house-gov-101dd1dbbd",
+              "quote": "California (CA) – 49th, Democrat",
+              "locator": "Member profile header for Mike Levin"
+            },
+            {
+              "source": "src:levin-house-gov-9dd1311bbf",
+              "quote": "Currently serving his fourth term in the House of Representatives",
+              "locator": "About page, member biography"
+            },
+            {
+              "source": "src:thecoastnews-com-9eee68b759",
+              "quote": "Levin has represented the 49th District since 2019.",
+              "locator": "Article body, 49th District section"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
