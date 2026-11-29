@@ -1,6 +1,57 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lynette-warren",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "KNPR site search (www.knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search): HTTP 410, not readable"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "Las Vegas Review-Journal (www.reviewjournal.com): host blocked (HTTP 403) from this environment, not searched"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "The Nevada Independent, 2026-05-16 'Assessor, recorder, public administrator: Who's running in Clark County down-ballot races?', 2026-09-19 'These small Clark County offices do important things. Here's who's running for them.' and its 2026 Clark County voter guide (County Assessor section)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren",
+        "where": "Clark County Legistar Web API, matters whose title contains the name (webapi.legistar.com/v1/clark/matters): no matters returned"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Lynette Warren platform",
+        "where": "The Nevada Independent, 2026-09-19: reports Warren did not respond to an interview request; its 2026 Clark County voter guide lists her name and party with no description"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign website",
+        "where": "lpnevada.org (Libertarian Party of Nevada): HTTP 403 Cloudflare challenge, not readable; lynettewarren.com redirects to lwarren.lenderama.com, which could not be loaded; warrenforassessor.com unreachable"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
