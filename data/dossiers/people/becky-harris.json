@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:becky-harris",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Becky Harris: result list read; no article on an ethics, legal, audit or conduct matter involving the candidate",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=Becky+Harris, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Becky Harris: no controversy, complaint, lawsuit, ethics finding or fine reported",
+        "where": "The Nevada Independent District F articles (2026-07-29 and 2026-09-25), KTNV (2026-09-11) and Nevada Current (2025-11-04 and 2026-10-09) District F articles (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Becky Harris: the Independent and KNPR search pages return no result list as text; the Sun search returned HTTP 410; www.reviewjournal.com is blocked (403) from this session",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=), KNPR site search (knpr.org/search) and Las Vegas Sun search (lasvegassun.com/search)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "reports, as background, her 2001 legislative testimony for the Coalition for the Protection of Marriage (one publisher, no official record opened) and her replacement as Gaming Control Board chair by the incoming governor; neither is reported as a finding against her, so neither is recorded",
+        "where": "Nevada Current, 2025-11-04 and 'Sisolak ousts Harris' (2019-01-09, search result summary)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [
