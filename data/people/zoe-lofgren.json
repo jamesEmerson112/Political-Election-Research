@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "zoe-lofgren",
+  "name": "Zoe Lofgren",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H4CA16049",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "Q218217",
+      "system": "wikidata"
+    }
+  ],
+  "links": {
+    "official_site": "https://lofgren.house.gov/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
