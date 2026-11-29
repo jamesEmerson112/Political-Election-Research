@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-37",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 37",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:sydney-kamlager-dove",
+      "ballot_designation": "U.S. Representative, 37th District",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 37\nSydney Kamlager-Dove Democratic\nU.S. Representative, 37th District",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 37"
+        },
+        {
+          "source": "src:clerk-house-gov-59e9cbcb37",
+          "quote": "California (CA) – 37th, Democrat",
+          "locator": "Member profile header for Sydney Kamlager-Dove"
+        }
+      ]
+    },
+    {
+      "person": "person:samantha-mota",
+      "ballot_designation": "Community Advocate",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Samantha Mota Democratic\nCommunity Advocate",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 37"
+        },
+        {
+          "source": "src:clerk-house-gov-59e9cbcb37",
+          "quote": "California (CA) – 37th, Democrat",
+          "locator": "Member profile header: the current holder of California's 37th district seat is Sydney Kamlager-Dove, another person"
+        }
+      ]
+    }
+  ],
+  "district": 37,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
