@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:joseph-p-silvestri",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Joe Silvestri\" OR \"Joseph Silvestri\" Las Vegas ethics complaint OR lawsuit OR criticized OR investigation",
+        "where": "web search (The Nevada Independent, Nevada Current, Las Vegas Sun, KNPR, Las Vegas Review-Journal results)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Joe Silvestri\" OR \"Joseph Silvestri\" Las Vegas site:nevadacurrent.com OR site:lasvegassun.com OR site:knpr.org 2026",
+        "where": "web search restricted to Nevada Current, Las Vegas Sun and KNPR"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Silvestri",
+        "where": "The Nevada Independent 2026 voter guide, Clark State Assembly page (District 3 entries)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Silvestri",
+        "where": "Las Vegas Review-Journal articles: www.reviewjournal.com answers 403 to the research environment, so only search-result titles were seen"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Silvestri",
+        "where": "Nevada Commission on Ethics and court records: not searched online (no reachable search portal in the research environment); no official record surfaced in the searches above"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
