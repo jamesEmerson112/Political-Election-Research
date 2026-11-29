@@ -1,6 +1,84 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:joseph-lombardo",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "ethics-case-over-sheriff-uniform-and-badge-in-2022-campaign",
+        "date": "2023-07-25",
+        "resolution": {
+          "date": "2025-09",
+          "summary": "In September 2025 the commission approved, 5-3, a stipulated agreement treating the conduct as one non-willful violation, with a $5,000 payment to the state general fund and no censure, ending the court appeals, The Nevada Independent and KTNV reported.",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-72a26131a6",
+              "quote": "The proposed agreement was approved by the eight-member body charged with enforcing Nevada's ethics laws on a vote of 5-3."
+            },
+            {
+              "source": "src:thenevadaindependent-com-72a26131a6",
+              "quote": "an opportunity arose to resolve this matter with no finding of a willful violation, no public censure, and a modest $5,000 payment to Nevada's general fund"
+            },
+            {
+              "source": "src:ktnv-com-66c3161d68",
+              "quote": "Under the proposed agreement, Lombardo's conduct in the election will be considered as a single, \"non-willful\" violation of the state ethics law. The governor will also pay $5,000 to the state general fund to settle the case within 90 days."
+            }
+          ]
+        },
+        "response": {
+          "date": "2025-09",
+          "summary": "His law firm said in July 2023 it was disappointed in parts of the ruling and was considering its options; after the 2025 settlement his attorneys said the case was politically motivated and should never have been brought.",
+          "citations": [
+            {
+              "source": "src:lasvegassun-com-c8f7db51ba",
+              "quote": "Although we’re gratified that the Commission did not impose the $1.6M+ fine sought by the Executive Director, we’re disappointed in certain aspects of the Commission’s ruling and are in the process of considering all options."
+            },
+            {
+              "source": "src:thenevadaindependent-com-72a26131a6",
+              "quote": "In a statement released after the commission voted on the agreement, attorneys representing Lombardo maintained that the case was politically motivated and should never have been brought, but said they were grateful it was resolved."
+            }
+          ]
+        },
+        "summary": "The Nevada Commission on Ethics, acting on complaints filed in 2021, voted 4-2 in July 2023 to censure Lombardo and fine him $20,000, finding willful violations of state ethics law in his 2022 campaign's use of images of him in his Clark County sheriff's uniform and badge, the Las Vegas Sun and KTNV reported. The commission's executive director had recommended a $1.67 million fine. Lombardo challenged the ruling in court, KTNV reported.",
+        "title": "Ethics case over use of sheriff's uniform and badge in the 2022 campaign",
+        "citations": [
+          {
+            "source": "src:lasvegassun-com-c8f7db51ba",
+            "quote": "The Nevada Ethics Commission fined Gov. Joe Lombardo $20,000 and censured him Tuesday after the panel determined his gubernatorial campaign “willfully” engaged in numerous ethics violations stemming from the use of his badge and uniform as then-Clark County sheriff."
+          },
+          {
+            "source": "src:lasvegassun-com-c8f7db51ba",
+            "quote": "Each of those 34 social media posts violated two provisions of state law, or 68 violations in total, which left Armstrong to recommend that the commission order Lombardo to pay a record $1.67 million civil fine, be censured by the body and be compelled to establish an ethics officer within the office of the governor."
+          },
+          {
+            "source": "src:ktnv-com-66c3161d68",
+            "quote": "After a July 2023 hearing, the commission voted 4-2 to charge Lombardo with four willful violations of the law, and imposed a fine of $20,000 along with a public censure."
+          },
+          {
+            "source": "src:ktnv-com-66c3161d68",
+            "quote": "Lombardo appealed to the Carson City District Court, where the ethics commission moved to dismiss the case on technical grounds. The court agreed, but Lombardo appealed to the Nevada Supreme Court, which overturned the dismissal and restored the case."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Joe Lombardo controversy OR ethics OR lawsuit OR arrest OR investigation",
+        "where": "thenevadaindependent.com, lasvegassun.com, knpr.org, ktnv.com (via web search and the articles opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Aaron Ford OR Lombardo OR \"Danielle Ford\" controversy ethics",
+        "where": "nevadacurrent.com (web search restricted to the site)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Joe Lombardo Nevada Commission on Ethics opinion OR court case",
+        "where": "web search (ethics.nv.gov not opened; nvcourts.gov and www.reviewjournal.com blocked here)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
