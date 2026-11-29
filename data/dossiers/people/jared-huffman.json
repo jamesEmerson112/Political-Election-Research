@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jared-huffman",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Jared Huffman\" ethics complaint OR investigation OR controversy OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Huffman: no article reporting an ethics, legal or conduct matter",
+        "where": "Shasta Scout site search (shastascout.org/?s=Huffman, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Huffman: the search page returned no result text",
+        "where": "CalMatters site search (calmatters.org/?s=Huffman, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Huffman: no controversy reported",
+        "where": "Shasta Scout 2026-04-03 forum report, ijpr.org 2026-04-03 debate report, localnewsmatters.org 2026-06-04 article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Huffman: no committee report, statement or press release listed",
+        "where": "House Committee on Ethics site search (ethics.house.gov/?s=Huffman, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: hosts return 403",
+        "where": "ballotpedia.org, congress.gov"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
