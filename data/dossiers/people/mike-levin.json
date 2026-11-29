@@ -1,6 +1,108 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mike-levin",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ban-stock-trading-in-congress",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Lists ethics reform starting with a ban on stock trading in Congress as step 1 of his campaign's Ten Big Steps.",
+        "title": "Ban stock trading by members of Congress",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "We need ethics reform, and it starts with banning stock trading in Congress – because this job is about public service, not a payday.",
+            "locator": "Ten Big Steps, 1. Clean Up Washington"
+          }
+        ]
+      },
+      {
+        "id": "clean-energy-grid-desalination-water-recycling",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "Proposes investing in clean energy to lower utility bills, modernizing the electric grid, and expanding desalination and water recycling to address droughts.",
+        "title": "Invest in clean energy, modernize the grid, expand desalination and water recycling",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "We must invest in clean energy to lower utility bills, modernize our outdated grid, and expand desalination and water recycling to deal with droughts before they become crises.",
+            "locator": "Ten Big Steps, 2. Make Energy and Water Affordable"
+          }
+        ]
+      },
+      {
+        "id": "build-affordable-homes-and-fix-insurance-market",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "Proposes building more homes people can afford and fixing the home insurance market, especially in California.",
+        "title": "Build more affordable homes and fix the insurance market",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "We need to build more homes that people can afford and fix the insurance market, especially in California.",
+            "locator": "Ten Big Steps, 3. Restore the American Dream of Homeownership"
+          }
+        ]
+      },
+      {
+        "id": "social-security-2100-act",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "Names the Social Security 2100 Act, which his page says would keep the system strong for decades by ensuring \"those at the very top pay their fair share of payroll taxes.\"",
+        "title": "Social Security 2100 Act",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "The Social Security 2100 Act would allow for the system to remain strong through the next several decades by ensuring those at the very top pay their fair share of payroll taxes.",
+            "locator": "Ten Big Steps, 6. Protect Social Security"
+          }
+        ]
+      },
+      {
+        "id": "va-staffing-facilities-and-accountability",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "Proposes hiring more VA staff, fully modernizing VA facilities and holding VA leadership accountable when service falls short.",
+        "title": "Hire more VA staff, modernize VA facilities, hold VA leadership accountable",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "Our veterans should have the best health care in the world – that means hiring more staff, fully modernizing facilities, and holding leadership accountable when service falls short.",
+            "locator": "Ten Big Steps, 8. Make the VA World-Class"
+          }
+        ]
+      },
+      {
+        "id": "zero-interest-federal-student-loans",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Proposes that Congress set the interest rate on all federal student loans at zero.",
+        "title": "Set the interest rate on federal student loans at zero",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "Congress should set the interest rate on all federal student loans at zero.",
+            "locator": "Ten Big Steps, 9. End the Student Debt Trap"
+          }
+        ]
+      },
+      {
+        "id": "raise-federal-minimum-wage",
+        "as_of": "2026-11-29",
+        "summary": "Lists raising the federal minimum wage as step 10; the page names no amount.",
+        "title": "Raise the federal minimum wage",
+        "citations": [
+          {
+            "source": "src:mikelevin-org-2dde3b4173",
+            "quote": "10. Raise the Federal Minimum Wage\nIf you work full time in America, you shouldn’t live in poverty.",
+            "locator": "Ten Big Steps, 10. Raise the Federal Minimum Wage"
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
