@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "peter-sundin-soule",
+  "name": "Peter Sundin Soulé",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H6CA16176",
+      "system": "fec_candidate"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.souleforcongress.com/"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
