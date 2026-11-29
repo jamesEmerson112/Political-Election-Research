@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:cody-k-whipple",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "federal-land-to-counties",
+        "as_of": "2026-10-11",
+        "summary": "Says he wants all federal land in Nevada returned to the counties, according to The Nevada Independent.",
+        "title": "Return federal land in Nevada to the counties",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e5a9b6fe58",
+            "quote": "\"I want to see all the federal land come back to the counties,\" he says of a state where more than 80 percent of the land is federally owned. \"I think it's well overdue.\""
+          }
+        ]
+      },
+      {
+        "id": "us-93-safety-improvements",
+        "as_of": "2026-10-11",
+        "issue": "transportation",
+        "summary": "Would seek safety improvements to Route 93 and would like to find a way to pay the volunteers who often staff rural ambulances, according to The Nevada Independent.",
+        "title": "Safety improvements on U.S. Route 93",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e5a9b6fe58",
+            "quote": "He would seek safety improvements to Route 93, the busy two-lane highway that sees regular fatal traffic accidents. As it stands, there's often no cell service to call for help after a crash, and ambulances are often staffed by volunteers. He'd like to find a way to pay them."
+          }
+        ]
+      },
+      {
+        "id": "nuclear-recycling-yucca-mountain",
+        "as_of": "2026-10-11",
+        "issue": "energy",
+        "summary": "Proposes nuclear recycling at Yucca Mountain rather than storing waste there, according to The Nevada Independent.",
+        "title": "Nuclear fuel recycling at Yucca Mountain",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e5a9b6fe58",
+            "quote": "There would be recreational vehicle lots to house short-term residents and, breaking from generations of Nevada political consensus, nuclear recycling at Yucca Mountain."
+          },
+          {
+            "source": "src:thenevadaindependent-com-e5a9b6fe58",
+            "quote": "\"Research it, develop it, make jobs and careers out of it,\" he says."
+          },
+          {
+            "source": "src:thenevadaindependent-com-6ed5f669fb",
+            "quote": "Asked by The Indy if he is pro-storing waste at Yucca Mountain, Whipple said, \"No, I'm for recycling.\""
+          }
+        ]
+      },
+      {
+        "id": "redirect-15-percent-of-medicaid",
+        "as_of": "2026-09-08",
+        "issue": "healthcare",
+        "summary": "Wrote that it would be worthwhile to divert 15% of the Medicaid budget away from healthy, single, working-aged men toward other safety-net needs; his campaign said he meant groups such as low-income children, the elderly, pregnant women and people with disabilities.",
+        "title": "Redirect 15% of Medicaid spending to other safety-net needs",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-23f7fa1cab",
+            "quote": "but thinks it would be worthwhile to \"divert 15% of the Medicaid budget away from healthy, single, working-aged men\" to \"channel it toward more urgent safety-net needs.\" His campaign clarified that he was referring to vulnerable populations such as low-income children, the elderly, pregnant women and people with disabilities.",
+            "locator": "Question 6, Affordable Care Act subsidies"
+          }
+        ]
+      },
+      {
+        "id": "no-tax-on-tips-and-overtime",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "Proposes eliminating taxes on tips and defending overtime pay for tipped workers.",
+        "title": "No tax on tips; defend overtime pay",
+        "citations": [
+          {
+            "source": "src:codyk4congress-com-d4456c9e15",
+            "quote": "No Tax on Tips & Protect Working Families\n\nProtect tipped workers by eliminating taxes on tips and defending overtime pay.",
+            "locator": "Issues"
+          }
+        ]
+      },
+      {
+        "id": "prioritize-american-beef",
+        "as_of": "2026-08-27",
+        "summary": "Urged the federal government to prioritize American ranchers over foreign beef imports, proposing heifer retention to rebuild herds and raising yearlings from Canada and Mexico on American soil for processing by American packers.",
+        "title": "Prioritize American beef over imports",
+        "citations": [
+          {
+            "source": "src:codyk4congress-com-f8cb4e171f",
+            "quote": "released the following statement today urging the federal government to prioritize American ranchers and cattle producers over foreign beef imports."
+          },
+          {
+            "source": "src:codyk4congress-com-f8cb4e171f",
+            "quote": "“We need to focus on smart alternatives, like heifer retention to rebuild our herds, or crossing yearlings from Canada and Mexico to be raised on American soil and processed by American packers."
+          }
+        ]
+      }
+    ]
+  }
+}
