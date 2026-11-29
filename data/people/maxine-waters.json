@@ -3,6 +3,23 @@
   "id": "maxine-waters",
   "name": "Maxine Waters",
   "aliases": [],
+  "candidate_profile": {
+    "birth_date": {
+      "value": "1938-08-15",
+      "citations": [
+        {
+          "source": "src:history-house-gov-46e31d7ab4",
+          "quote": "WATERS, Maxine, a Representative from California; born Maxine (Moore) Carr, in St. Louis, Mo., August 15, 1938;",
+          "locator": "Concise Biography"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "MAXINE WATERS, Democrat, of Los Angeles, CA; born in St. Louis, MO, August 15,\n1938;",
+          "locator": "California, Representatives, Forty-third District, page 36 (PDF page 47)"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA23011",
@@ -13,5 +30,5 @@
     "official_site": "https://waters.house.gov"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
