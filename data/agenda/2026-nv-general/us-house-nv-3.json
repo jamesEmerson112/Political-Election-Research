@@ -78,6 +78,37 @@
           "where": "martyforcongress.vote: connection refused through the research proxy on 2026-11-28 (not reachable)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-3|committee|person:jon-kamerath",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "Kamerath: candidate KAMERATH, JON, House NV-03, Independent American Party, ID H4NV03241, with no principal committee listed; 0 committee results",
+          "where": "FEC candidate and committee search (https://www.fec.gov/data/search/?search=Kamerath)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2025-2026 financial summary: \"We don't have KAMERATH, JON for 2025–2026.\"; no committees listed",
+          "where": "FEC candidate overview H4NV03241 (https://www.fec.gov/data/candidate/H4NV03241/?cycle=2026&election_full=true)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Statements of candidacy (Form 2) and other documents: no data available",
+          "where": "FEC candidate filings tab H4NV03241, cycles 2026 and 2024 (https://www.fec.gov/data/candidate/H4NV03241/?tab=filings)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "KAMERATH, JON: receipts $0.00, disbursements $0.00",
+          "where": "FEC candidates for House, NV district 03, 2026 (https://www.fec.gov/data/candidates/house/?election_year=2026&state=NV&district=03)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "H4NV03241: HTTP 403, not readable here",
+          "where": "FEC docquery candidate image index (https://docquery.fec.gov/cgi-bin/fecimg/?H4NV03241)"
+        }
+      ]
     }
   ],
   "measures": [],
