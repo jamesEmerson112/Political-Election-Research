@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.moms-for-liberty-clark-county-chapter--person.david-gomez--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:david-gomez",
+  "endorser": "org:moms-for-liberty-clark-county-chapter",
+  "citations": [
+    {
+      "source": "src:nevadacurrent-com-bc20fd52bf",
+      "quote": "Gomez has been endorsed by the Nevada Veterans Association, the Nevada Young Republicans, and Moms for Liberty."
+    },
+    {
+      "source": "src:thenevadaindependent-com-2cfe41869c",
+      "quote": "Gomez's supporters included Nevada Veterans Association, the Nevada Young Republicans and the Moms for Liberty Clark County chapter.",
+      "locator": "District D"
+    },
+    {
+      "source": "src:ivoterguide-com-afed4aec07",
+      "quote": "Moms for Liberty Clark County Chapter",
+      "locator": "Endorsements, Conservative"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
