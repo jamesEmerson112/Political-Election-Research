@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.susie-lee-for-congress--person.susie-lee--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-3",
+  "subject": "person:susie-lee",
+  "committee": "org:susie-lee-for-congress",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:fec-gov-d319ad7f76",
+      "quote": "ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00655613 REGISTRATION DATE: SEPTEMBER 15, 2017",
+      "locator": "FEC committee profile header"
+    },
+    {
+      "source": "src:fec-gov-d319ad7f76",
+      "quote": "LEE, SUSIE Authorizing candidate",
+      "locator": "FEC committee profile, authorizing candidate"
+    },
+    {
+      "source": "src:docquery-fec-gov-4bc3a45ccf",
+      "quote": "Susie Lee for Congress 5130 S Fort Apache Rd",
+      "locator": "Form 2 (FEC-1932049), page 1, line 7 (Designation of Principal Campaign Committee)"
+    },
+    {
+      "source": "src:docquery-fec-gov-4bc3a45ccf",
+      "quote": "2026 NV 03 House DEMOCRATIC PARTY",
+      "locator": "Form 2 (FEC-1932049), page 1, lines 4-6 (year of election, state and district, office, party)"
+    },
+    {
+      "source": "src:docquery-fec-gov-88670f3c3b",
+      "quote": "Lee, Susie, , , NV DEM 03",
+      "locator": "Form 1 (FEC-1932048), page 2, line 6 (candidate, state, party, district)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
