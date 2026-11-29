@@ -46,5 +46,39 @@
   "district": 26,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:jacqui-irwin",
+        "votes": 178908
+      },
+      {
+        "person": "person:sam-gallucci",
+        "votes": 102880
+      }
+    ],
+    "winners": [
+      "person:jacqui-irwin"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-b4be9e88b8",
+        "quote": "\"Reporting\": \"100% (1,087 of 1,087) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-b4be9e88b8",
+        "quote": "\"Name\": \"Jacqui Irwin\", \"Party\": \"Dem\", \"Votes\": \"178,908\", \"Percent\": \"63.5\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-b4be9e88b8",
+        "quote": "\"Name\": \"Sam Gallucci\", \"Party\": \"Rep\", \"Votes\": \"102,880\", \"Percent\": \"36.5\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
