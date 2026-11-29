@@ -52,6 +52,35 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2012-11-06",
+          "jurisdiction": "California (7th District in the October 2022 Congressional Directory; 6th District in the current Clerk profile)",
+          "office_ref": "office:us-representative-california",
+          "start": "2013",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "Congressman Ami Bera, M.D. has represented Sacramento County in the U.S. House of Representatives since 2013."
+            },
+            {
+              "source": "src:govinfo-gov-f5e5a65e18",
+              "quote": "elected to \nthe 113th Congress on November 6, 2012; reelected to each succeeding",
+              "locator": "Pages 24-25, member entry (directory page for California, 7th District)"
+            },
+            {
+              "source": "src:clerk-house-gov-7b4e651021",
+              "quote": "California (CA) – 6th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
