@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-francisco-republican-county-central-committee--person.philip-louis-wing--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:philip-louis-wing",
+  "endorser": "org:san-francisco-republican-county-central-committee",
+  "citations": [
+    {
+      "source": "src:sfgop-org-5560137f4e",
+      "quote": "State Assembly, District 19 — Endorsed: Philip Wing",
+      "locator": "Candidates"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

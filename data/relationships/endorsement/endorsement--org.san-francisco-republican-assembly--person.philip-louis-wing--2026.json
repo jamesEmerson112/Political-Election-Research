@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.san-francisco-republican-assembly--person.philip-louis-wing--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:philip-louis-wing",
+  "endorser": "org:san-francisco-republican-assembly",
+  "citations": [
+    {
+      "source": "src:sfragop-org-4a9c759199",
+      "quote": "State Assembly, District 19\tPhilip Louis Wing",
+      "locator": "State & federal candidates table (SFRA recommendation)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

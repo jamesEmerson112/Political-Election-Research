@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-college-republicans--person.philip-louis-wing--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:philip-louis-wing",
+  "endorser": "org:california-college-republicans",
+  "citations": [
+    {
+      "source": "src:cacollegegop-org-496cb9098e",
+      "quote": "Assembly\n\nDistrict 19: Phillip Louis Wing",
+      "locator": "San Mateo County Voter Guide, Legislative Candidate Races"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The guide spells the name \"Phillip Louis Wing\"."
+}
