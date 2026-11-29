@@ -47,6 +47,37 @@
           "where": "kamerathforcongress.com: connection refused through the research proxy (not reachable)"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/us-house-nv-3|legislation|person:marty-odonnell",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "O'Donnell",
+          "where": "Nevada Legislature member lists, current Assembly and Senate (www.leg.state.nv.us): not listed; the former-member pages returned HTTP 500"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "elected office",
+          "where": "Nevada Current, \"Who is Marty O'Donnell?\", August 13, 2026 (states \"O'Donnell has never held elected office\")"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "political career, bills",
+          "where": "The Nevada Independent, October 18, 2026 candidate profile: composer and businessman; 2024 primary candidate; no office held or bill named"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "offices held",
+          "where": "person record offices_held (campaign About Marty page and The Nevada Independent profile, 2026-11-04): empty"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "campaign site",
+          "where": "martyforcongress.vote: connection refused through the research proxy on 2026-11-28 (not reachable)"
+        }
+      ]
     }
   ],
   "measures": [],
