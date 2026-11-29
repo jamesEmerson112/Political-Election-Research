@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sydney-kamlager-dove",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Kamlager",
+        "where": "FEC legal search, closed Matters Under Review (fec.gov/data/legal/search/enforcement): 0 results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Kamlager-Dove",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts, 21 posts 2018-2025): coverage of her bills, the 2019 Inglewood arena dispute with the Air Resources Board and her commentary; no documented matter about her own conduct"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign statements",
+        "where": "kamlager-dove.house.gov press release list: no response to any reported matter"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics or enforcement records",
+        "where": "cal-access.sos.ca.gov and www.sos.ca.gov (bot check), ballotpedia.org and www.congress.gov (HTTP 403): not reachable; web search unavailable (search budget used up)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
