@@ -1,0 +1,236 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:andy-matthews",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "nevada-open-finance-portal",
+        "kind": "program",
+        "date": "2024",
+        "summary": "Launched the Nevada Open Finance Portal (checkbook.nv.gov), a state website of checkbook, budget, payroll and pension data, in early 2024, about a year after taking office as Controller; no measured outcome is recorded as of 2026-11-28.",
+        "title": "Nevada Open Finance Portal",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-e95ea9d1fb",
+            "quote": "That website, called the Nevada Open Finance Portal, launched about a year after he took office."
+          },
+          {
+            "source": "src:checkbook-nv-gov-24e5704fea",
+            "quote": "To increase transparency and accountability in government by providing accurate, current and easy-to-navigate information on state spending in Nevada.",
+            "locator": "Frequently Asked Questions: What is the purpose of this website?"
+          },
+          {
+            "source": "src:andyfornevada-com-b93aa242a1",
+            "quote": "Launched the Nevada Open Finance Portal, located at https://checkbook.nv.gov/, which provides Nevada taxpayers with unprecedented access to information on state spending, including detailed, up-to-date data on the state’s checkbook, budget, payroll and pension disbursements.",
+            "locator": "campaign priorities page (the candidate's own description)"
+          },
+          {
+            "source": "src:andyfornevada-com-d898a71e7f",
+            "quote": "in early 2024, he announced the launch of the Nevada Open Finance Portal"
+          }
+        ]
+      },
+      {
+        "id": "2025-ab-33-office-of-the-inspector-general",
+        "kind": "legislation",
+        "date": "2025-04-12",
+        "summary": "Requested AB 33 (2025), introduced by the Assembly Committee on Government Affairs on behalf of the State Controller, to create a Nevada Office of the Inspector General within the Controller's office; no further action was allowed after April 12, 2025 under Joint Standing Rule No. 14.3.1.",
+        "title": "2025 AB 33: Nevada Office of the Inspector General",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-07ced0a6ea",
+            "quote": "ASSEMBLY BILL NO. 33–COMMITTEE ON GOVERNMENT AFFAIRS (ON BEHALF OF THE STATE CONTROLLER) PREFILED NOVEMBER 15, 2024",
+            "locator": "PDF page 1"
+          },
+          {
+            "source": "src:leg-state-nv-us-07ced0a6ea",
+            "quote": "AN ACT relating to governmental administration; creating the Nevada Office of the Inspector General and the position of Inspector General;",
+            "locator": "PDF page 1, title"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "A.B. 33—Committee on Government Affairs Summary—Creates the Nevada Office of the Inspector General. (BDR 18-435)",
+            "locator": "PDF page 30"
+          },
+          {
+            "source": "src:leg-state-nv-us-0bd5642f0a",
+            "quote": "Apr. 12—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 31, A.B. 33 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-134-elections",
+        "kind": "legislation",
+        "date": "2021-04-10",
+        "summary": "Introduced AB 134 (2021), listed first of its 15 Assembly and 2 Senate sponsors, to revise provisions relating to elections; it was referred to the Committee on Legislative Operations and Elections, and no further action was allowed after April 10, 2021 under Joint Standing Rule No. 14.3.1.",
+        "title": "2021 AB 134: elections",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 134—Assemblymen Matthews, Dickman, Hafen, Wheeler, Titus, Black, Ellison, Hansen, Kasama, Krasner, Leavitt, McArthur, O’Neill, Roberts and Tolles; Senators Buck and Hammond Summary—Revises provisions relating to elections. (BDR 24-801)",
+            "locator": "PDF page 73"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Feb. 15—Read first time. Referred to Committee on Legislative Operations and Elections.",
+            "locator": "PDF page 73, A.B. 134 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 10—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 73, A.B. 134 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-183-collective-bargaining",
+        "kind": "legislation",
+        "date": "2021-04-10",
+        "summary": "Introduced AB 183 (2021), listed first of its 15 Assembly and 2 Senate sponsors, to revise provisions governing collective bargaining; it was referred to the Committee on Government Affairs, and no further action was allowed after April 10, 2021 under Joint Standing Rule No. 14.3.1.",
+        "title": "2021 AB 183: collective bargaining",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 183—Assemblymen Matthews, Titus, Dickman, Ellison, Black, Hafen, Hansen, Kasama, Krasner, Leavitt, McArthur, O’Neill, Roberts, Tolles and Wheeler; Senators Hardy and Pickard Summary—Revises provisions governing collective bargaining. (BDR 23-803)",
+            "locator": "PDF page 91"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Feb. 26—Read first time. Referred to Committee on Government Affairs. To printer.",
+            "locator": "PDF page 91, A.B. 183 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 10—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 91, A.B. 183 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-199-charter-agencies",
+        "kind": "legislation",
+        "date": "2021-04-10",
+        "summary": "Introduced AB 199 (2021), listed first of its 9 Assembly and 2 Senate sponsors, to provide for the designation and operation of charter agencies; it was referred to the Committee on Government Affairs, and no further action was allowed after April 10, 2021 under Joint Standing Rule No. 14.3.1.",
+        "title": "2021 AB 199: charter agencies",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 199—Assemblymen Matthews, Black, Dickman, Wheeler, Ellison, Hafen, Hansen, Kasama and McArthur; Senators Buck and Hansen Summary—Provides for the designation and operation of charter agencies. (BDR 18-804)",
+            "locator": "PDF page 99"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Mar. 4—Read first time. Referred to Committee on Government Affairs. To printer.",
+            "locator": "PDF page 99, A.B. 199 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 10—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 99, A.B. 199 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-239-federal-immigration-law-enforcement",
+        "kind": "legislation",
+        "date": "2021-04-10",
+        "summary": "Introduced AB 239 (2021), listed first of its 11 Assembly sponsors, to establish provisions relating to the enforcement of federal immigration laws; it was referred to the Committee on Government Affairs, and no further action was allowed after April 10, 2021 under Joint Standing Rule No. 14.3.1.",
+        "title": "2021 AB 239: enforcement of federal immigration laws",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 239—Matthews, Titus, Wheeler, Dickman, Ellison, Black, Hansen, Krasner, Leavitt, McArthur and O’Neill Summary—Establishes provisions relating to the enforcement of federal immigration laws. (BDR 14-802)",
+            "locator": "PDF page 115"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Mar. 11—Read first time. Referred to Committee on Government Affairs.",
+            "locator": "PDF page 115, A.B. 239 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 10—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 115, A.B. 239 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-276-public-records",
+        "kind": "legislation",
+        "date": "2021-04-10",
+        "summary": "Introduced AB 276 (2021), listed first of its 8 Assembly sponsors, to make changes to provisions governing public records; it was referred to the Committee on Government Affairs, and no further action was allowed after April 10, 2021 under Joint Standing Rule No. 14.3.1.",
+        "title": "2021 AB 276: public records",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 276—Matthews, Wheeler, Dickman, Black, Kasama, Leavitt, McArthur and Titus Summary—Makes changes to provisions governing public records. (BDR 19-884)",
+            "locator": "PDF page 128"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Mar. 15—Read first time. Referred to Committee on Government Affairs.",
+            "locator": "PDF page 128, A.B. 276 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 10—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+            "locator": "PDF page 128, A.B. 276 history"
+          }
+        ]
+      },
+      {
+        "id": "2021-ab-340-interim-study-of-regulations",
+        "kind": "legislation",
+        "date": "2021-06-01",
+        "summary": "Introduced AB 340 (2021) as its sole sponsor, directing an interim study of the economic impact of administrative regulations; the Committee on Government Affairs recommended it as amended on April 19, 2021, it was re-referred to Ways and Means, and no further action was taken by June 1, 2021.",
+        "title": "2021 AB 340: interim study of the economic impact of regulations",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "A.B. 340—Matthews Summary—Directs the Legislative Commission to appoint a committee to conduct an interim study related to the economic impact of administrative regulations. (BDR S-929)",
+            "locator": "PDF page 150"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 19—From committee: Amend, and do pass as amended. Placed on Second Reading File. Read second time. Amended. (Amend. No. 361.) Rereferred to Committee on Ways and Means.",
+            "locator": "PDF page 150, A.B. 340 history"
+          },
+          {
+            "source": "src:leg-state-nv-us-010db91ea9",
+            "quote": "Apr. 21—From printer. To engrossment. Engrossed. First reprint. To committee. Jun. 1—(No further action taken.)",
+            "locator": "PDF page 150, A.B. 340 history"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Matthews (bills listed first among sponsors, 2021)",
+        "where": "Nevada Legislature, Assembly History, Eighty-First Session, 2021 (final): A.B. 134, 183, 199, 239, 276 and 340; none enacted"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "State Controller, Inspector General",
+        "where": "Nevada Legislature, Assembly History, Eighty-Third Session, 2025 (final) and A.B. 33 bill text"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Controller",
+        "where": "Nevada Legislature, Assembly History, Eighty-Second Session, 2023 (final): no bill on behalf of the State Controller found by this search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Open Finance Portal, financial reports",
+        "where": "controller.nv.gov home and Annual Comprehensive Financial Report pages; checkbook.nv.gov; controller.nv.gov press-release pages return 404"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "record as Controller",
+        "where": "andyfornevada.com about and priorities pages; The Nevada Independent, Oct. 2, 2026; Nevada Current, Sept. 25, 2026"
+      }
+    ]
+  }
+}
