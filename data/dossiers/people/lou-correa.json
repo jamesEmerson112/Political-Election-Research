@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:lou-correa",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Lou Correa (20 most recent articles: legislation, ICE enforcement, local events; no documented controversy about him)",
+        "where": "Voice of OC article search (wp-json posts?search=Lou Correa)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics, investigation, lawsuit, criticism",
+        "where": "Orange County Register, \"In California's 46th Congressional District, Rep. Lou Correa faces David Pan\" (2024-10-21)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "ethics, investigation, lawsuit, criticism",
+        "where": "Orange County Register, John Seiler column on David Pan's campaign (2026-10-19)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Correa",
+        "where": "House Committee on Ethics press releases page (ethics.house.gov/press-releases): no entry naming him"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "statements responding to allegations",
+        "where": "correa.house.gov press releases (listing pages 1-28) and campaign site loucorrea.com news and press pages"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
