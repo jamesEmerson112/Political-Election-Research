@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.republican-party-of-orange-county--person.david-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:david-pan",
+  "endorser": "org:republican-party-of-orange-county",
+  "citations": [
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "OFFICIAL REPUBLICAN VOTER GUIDE",
+      "locator": "guide title"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "CHUONG VO DAVID PAN JENNY RAE LE ROUX",
+      "locator": "Federal Offices: sixth of eight candidate names, which the guide lists in the same order as its district labels (38th, 40th, 41st, 42nd, 45th, 46th, 47th, 49th); the sixth label is United States Congress, 46th District"
+    },
+    {
+      "source": "src:ocgop-org-cc41737dbb",
+      "quote": "United States Congress, 45th District United States Congress, 46th District United States Congress, 47th District",
+      "locator": "Federal Offices: district labels"
+    },
+    {
+      "source": "src:davidpan4congress-com-6d1b1476c1",
+      "quote": "Orange County Republican Party",
+      "locator": "Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

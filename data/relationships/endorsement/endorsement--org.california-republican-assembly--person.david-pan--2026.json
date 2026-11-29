@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-assembly--person.david-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:david-pan",
+  "endorser": "org:california-republican-assembly",
+  "citations": [
+    {
+      "source": "src:cragop-org-8c8d0e895c",
+      "quote": "As the General Election season comes to a close, the California Republican Assembly will keep our endorsed candidates and ballot measures listed on this page for easy reference.",
+      "locator": "page introduction"
+    },
+    {
+      "source": "src:cragop-org-8c8d0e895c",
+      "quote": "David Pan District 46 Candidate",
+      "locator": "U.S. House candidates"
+    },
+    {
+      "source": "src:davidpan4congress-com-6d1b1476c1",
+      "quote": "California Republican Assembly",
+      "locator": "Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

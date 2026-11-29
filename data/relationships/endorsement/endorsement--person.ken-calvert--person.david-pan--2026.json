@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ken-calvert--person.david-pan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-07-10",
+  "endorsee": "person:david-pan",
+  "endorser": "person:ken-calvert",
+  "citations": [
+    {
+      "source": "src:davidpan4congress-com-975e2d7f41",
+      "quote": "On Friday, July 10, 2026, congressional candidate David Pan was endorsed by Congressman Ken Calvert, Chairman of the Defense Appropriations Subcommittee.",
+      "locator": "first paragraph"
+    },
+    {
+      "source": "src:davidpan4congress-com-975e2d7f41",
+      "quote": "I am happy to endorse him for Congress.",
+      "locator": "quote attributed to Ken Calvert"
+    },
+    {
+      "source": "src:davidpan4congress-com-6d1b1476c1",
+      "quote": "Congressman Ken Calvert",
+      "locator": "Federal Officials & California State Officials"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
