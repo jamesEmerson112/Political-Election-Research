@@ -39,6 +39,67 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 40th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 40th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the\n40th District for the 118th Congress on November 8, 2022; reelected to the 119th Congress\non November 5, 2024.",
+              "locator": "PDF page 46 (directory page 35), California, Fortieth District, Young Kim biography"
+            },
+            {
+              "source": "src:clerk-house-gov-2fd091f852",
+              "quote": "California (CA) – 40th, Republican",
+              "locator": "Member profile header for Young Kim"
+            },
+            {
+              "source": "src:youngkim-house-gov-8201860d97",
+              "quote": "Congresswoman Young Kim is proud to represent California’s 40th District",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 39th Congressional District",
+          "current": false,
+          "first_elected": "2020-11-03",
+          "jurisdiction": "California's 39th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 39th District for the 117th Congress on November 3, 2020",
+              "locator": "PDF page 46 (directory page 35), California, Fortieth District, Young Kim biography"
+            },
+            {
+              "source": "src:clerk-house-gov-2fd091f852",
+              "quote": "California (CA) – 40th, Republican",
+              "locator": "Member profile header for Young Kim: she now represents the 40th District"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2016",
+          "office_ref": "office:california-assembly-member",
+          "start": "2014",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2014–16",
+              "locator": "PDF page 46 (directory page 35), California, Fortieth District, Young Kim biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
