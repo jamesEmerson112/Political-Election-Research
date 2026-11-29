@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ken-calvert--person.jim-desmond--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jim-desmond",
+  "endorser": "person:ken-calvert",
+  "citations": [
+    {
+      "source": "src:desmondforcongress-com-e08f35990d",
+      "quote": "Ken Calvert\n\nUnited States Representative - 41st District",
+      "locator": "Endorsements page"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
