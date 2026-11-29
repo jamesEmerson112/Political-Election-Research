@@ -142,6 +142,71 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Mayor of Stockton",
+          "current": false,
+          "first_elected": "2020",
+          "jurisdiction": "Stockton",
+          "start": "2021-01",
+          "citations": [
+            {
+              "source": "src:stocktonia-org-b1b8072e0c",
+              "quote": "Since taking office in January 2021, Stockton Mayor Kevin Lincoln has been faced with and confronted a host of issues",
+              "locator": "Article lead"
+            },
+            {
+              "source": "src:stocktonia-org-b1b8072e0c",
+              "quote": "when I took office in January of 2021",
+              "locator": "Lincoln's answer on running for reelection"
+            },
+            {
+              "source": "src:localnewsmatters-org-a8746b8099",
+              "quote": "Lincoln was elected as Stockton’s mayor in 2020, defeating incumbent mayor Michael Tubbs, a Democrat."
+            },
+            {
+              "source": "src:calmatters-org-c52c5ad5f4",
+              "quote": "Republicans are bullish about their candidate, former Stockton Mayor Kevin Lincoln",
+              "locator": "Article body"
+            },
+            {
+              "source": "src:calmatters-org-c52c5ad5f4",
+              "quote": "He did not seek reelection as mayor and instead in 2024 ran unsuccessfully for Congress against Rep. Josh Harder.",
+              "locator": "Article body"
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "end of the mayoral term: sources disagree, so no end date is recorded",
+          "where": "News: CalMatters 2026-10-16 (\"left office in 2025\"), Turlock Journal (\"mayor of Stockton from 2021 to 2024\"), a Yahoo News article of 2025 (\"from 2022-2024\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "mayoral term dates (says he \"took the oath of office in 2020\"; Stocktonia's 2023 interview, in Lincoln's own words, gives January 2021)",
+          "where": "Campaign site kevinlincolnforcongress.com, Meet Kevin page"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kevin Lincoln term (page now shows the current mayor)",
+          "where": "City of Stockton mayor page stocktonca.gov/government/city_council/mayor.php"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "reference works (leads only, not cited); ballotpedia.org blocked, HTTP 403",
+          "where": "ballotpedia.org and news.ballotpedia.org"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "other elected or appointed public offices (none named)",
+          "where": "Campaign site, Meet Kevin page; FOX40 CA-13 race explainer; CalMatters"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
