@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-96d86c5f9b",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "C00909283",
+    "filing_id": "FEC-2045944",
+    "form": "F3A",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2026-10-01"
+    },
+    "system": "fec"
+  },
+  "published": "2026-11-02",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 3, Pre-General 2026 report, amendment 1, Scott Wiener for Congress (FEC-2045944), electronic filing",
+  "url": "https://docquery.fec.gov/dcdev/posted/2045944.fec"
+}

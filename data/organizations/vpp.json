@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "vpp",
+  "name": "VPP",
+  "aliases": [
+    "Voter Protection Project (VPP)"
+  ],
+  "ids": [
+    {
+      "id": "C00692319",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.american-dental-association-political-action-committee--org.scott-wiener-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:american-dental-association-political-action-committee",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 150000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2023-01-01"
+    }
+  },
+  "recipient": "org:scott-wiener-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-82d5ecc5bc",
+      "locator": "FEC-2045933 Schedule A, line 11c, transaction IA9106 (2026-06-02, $1,500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

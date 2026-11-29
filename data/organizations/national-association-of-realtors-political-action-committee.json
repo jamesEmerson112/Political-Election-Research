@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "national-association-of-realtors-political-action-committee",
+  "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+  "aliases": [
+    "The National Association of Realtors RPAC"
+  ],
+  "ids": [
+    {
+      "id": "C00030718",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

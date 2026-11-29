@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "american-dental-association-political-action-committee",
+  "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+  "aliases": [
+    "American Dental Association PAC"
+  ],
+  "ids": [
+    {
+      "id": "C00000729",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

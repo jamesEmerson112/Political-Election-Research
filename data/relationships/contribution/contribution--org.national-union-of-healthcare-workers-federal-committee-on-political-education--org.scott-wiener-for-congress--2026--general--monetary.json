@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.national-union-of-healthcare-workers-federal-committee-on-political-education--org.scott-wiener-for-congress--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:national-union-of-healthcare-workers-federal-committee-on-political-education",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 830000,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-14",
+      "start": "2023-01-01"
+    }
+  },
+  "recipient": "org:scott-wiener-for-congress",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-2b1b30f215",
+      "locator": "FEC-2045906 Schedule A, line 11c, transaction IA2136 (2025-10-21, $2,000.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-82d5ecc5bc",
+      "locator": "FEC-2045933 Schedule A, line 11c, transaction IA8610 (2026-05-20, $1,300.00)"
+    },
+    {
+      "source": "src:docquery-fec-gov-0211c94160",
+      "locator": "FEC-2045938 Schedule A, line 11c, transaction IA11163 (2026-07-16, $5,000.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
