@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:peter-sundin-soule",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, outcomes, programs, legislation",
+        "where": "Campaign site souleforcongress.com: home, About, Issues and Endorsements pages (the About page lists service on the San Jose Civil Service Commission, 2007-2011, with no documented outcomes)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peter Sundin Soulé",
+        "where": "California Secretary of State certified list of candidates, 2026 general (ballot designation Investor; not an incumbent)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Soule",
+        "where": "Official Congressional Directory, 119th Congress (govinfo.gov) and Assembly Clerk history PDFs cached from clerk.assembly.ca.gov: no legislator of that name"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peter Soule",
+        "where": "Not reachable: www.congress.gov and bioguide.congress.gov (HTTP 403), ballotpedia.org (HTTP 403), www.sos.ca.gov (bot check)"
+      }
+    ]
+  }
+}
