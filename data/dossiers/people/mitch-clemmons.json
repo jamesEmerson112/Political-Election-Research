@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mitch-clemmons",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Mitch Clemmons",
+        "where": "Secretary of State certified list of candidates, General Election November 3, 2026 (ballot designation \"Plumbing Contractor\"; no office held)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "record in office, programs, budgets",
+        "where": "campaign site electmitchclemmons.com home page and WordPress pages listing (biography as plumber and small-business owner; no public office or government program named)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Mitch Clemmons\" congress 41st district; \"Mitch Clemmons\" plumber Republican news",
+        "where": "web search (news): no news coverage of an office held; reference-work leads report a 2022 State Senate District 30 candidacy he did not win"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "legislation",
+        "where": "agenda exhausted entry for the legislation task (no legislative office held)"
+      }
+    ]
+  }
+}
