@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-a432a73f56",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 3706, 113th Congress (Victims of Child Abuse Act Reauthorization Act of 2013)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/113/hr/BILLSTATUS-113hr3706.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

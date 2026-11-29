@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-111-hr-3590",
+  "status": {
+    "value": "enacted",
+    "as_of": "2010-03-23",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8af8605ca8",
+        "quote": "<actionDate>2010-03-23</actionDate> <text>Became Public Law No: 111-148.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "health",
+  "title": {
+    "value": "Patient Protection and Affordable Care Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-8af8605ca8",
+        "quote": "<titleType>Display Title</titleType> <title>Patient Protection and Affordable Care Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

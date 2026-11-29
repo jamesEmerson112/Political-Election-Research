@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-house-gov-9e5c19ea22",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2010-03-21",
+  "publisher": "Office of the Clerk, U.S. House of Representatives",
+  "title": "Roll Call 165, 111th Congress, 2nd Session: H R 3590, On Motion to Concur in Senate Amendments (March 21, 2010)",
+  "url": "https://clerk.house.gov/evs/2010/roll165.xml",
+  "notes": "Official roll call vote XML, read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

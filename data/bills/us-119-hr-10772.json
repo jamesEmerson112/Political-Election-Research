@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-10772",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2026-10-09",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3bbd06e49f",
+        "quote": "<latestAction> <actionDate>2026-10-09</actionDate> <text>Referred to the House Committee on Armed Services.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To evaluate and invest in Ukrainian defense technologies.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3bbd06e49f",
+        "quote": "<title>To evaluate and invest in Ukrainian defense technologies.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Frontline Innovation Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-3bbd06e49f",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Frontline Innovation Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

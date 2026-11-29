@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-house-gov-7b5bd6824d",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2021-11-05",
+  "publisher": "Office of the Clerk, U.S. House of Representatives",
+  "title": "Roll Call 369, 117th Congress, 1st Session: H R 3684, On Motion to Concur in the Senate Amendment (November 5, 2021)",
+  "url": "https://clerk.house.gov/evs/2021/roll369.xml",
+  "notes": "Official roll call vote XML, read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

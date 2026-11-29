@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-costa--us-117-hr-6023--sponsored--2021-11-18",
+  "type": "legislative_action",
+  "person": "person:jim-costa",
+  "action": "sponsored",
+  "bill": "us-117-hr-6023",
+  "cycle": 2026,
+  "date": "2021-11-18",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-7137ef0bc6",
+      "quote": "<sponsors> <item> <bioguideId>C001059</bioguideId> <fullName>Rep. Costa, Jim [D-CA-16]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-7137ef0bc6",
+      "quote": "<actionDate>2021-11-18</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:costa-house-gov-1a51c915ce",
+      "quote": "H.R.6023- Multinational Species Conservation Funds Semipostal Stamp Reauthorization Act",
+      "locator": "Bills Introduced that Have Become Law"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

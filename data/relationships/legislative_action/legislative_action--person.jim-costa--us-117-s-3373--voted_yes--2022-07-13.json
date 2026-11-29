@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-costa--us-117-s-3373--voted_yes--2022-07-13",
+  "type": "legislative_action",
+  "person": "person:jim-costa",
+  "action": "voted_yes",
+  "bill": "us-117-s-3373",
+  "cycle": 2026,
+  "date": "2022-07-13",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-b04b25f090",
+      "quote": "<rollcall-num>309</rollcall-num> <legis-num>S 3373</legis-num> <vote-question>On Passage</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-b04b25f090",
+      "quote": "<legislator name-id=\"C001059\" sort-field=\"Costa\" unaccented-name=\"Costa\" party=\"D\" state=\"CA\" role=\"legislator\">Costa</legislator> <vote>Yea</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "House passage vote (Roll Call 309); the Senate then agreed to the House amendment on 2022-08-02 and the bill became Public Law 117-168."
+}

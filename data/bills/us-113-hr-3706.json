@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-113-hr-3706",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2014-01-27",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a432a73f56",
+        "quote": "<latestAction> <actionDate>2014-01-27</actionDate> <text>Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.</text>",
+        "locator": "latestAction"
+      },
+      {
+        "source": "src:govinfo-gov-a432a73f56",
+        "quote": "<title>Victims of Child Abuse Act Reauthorization Act of 2013</title> <congress>113</congress> <number>1799</number> <type>S</type> <latestAction> <actionDate>2014-08-08</actionDate> <text>Became Public Law No: 113-163.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+        "locator": "relatedBills (identical Senate bill S. 1799)"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To reauthorize subtitle A of the Victims of Child Abuse Act of 1990.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a432a73f56",
+        "quote": "<title>To reauthorize subtitle A of the Victims of Child Abuse Act of 1990.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Victims of Child Abuse Act Reauthorization Act of 2013",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-a432a73f56",
+        "quote": "<titleType>Display Title</titleType> <title>Victims of Child Abuse Act Reauthorization Act of 2013</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

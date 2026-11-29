@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-costa--us-111-hr-3590--voted_yes--2010-03-21",
+  "type": "legislative_action",
+  "person": "person:jim-costa",
+  "action": "voted_yes",
+  "bill": "us-111-hr-3590",
+  "cycle": 2026,
+  "date": "2010-03-21",
+  "citations": [
+    {
+      "source": "src:clerk-house-gov-9e5c19ea22",
+      "quote": "<rollcall-num>165</rollcall-num> <legis-num>H R 3590</legis-num> <vote-question>On Motion to Concur in Senate Amendments</vote-question>",
+      "locator": "vote-metadata"
+    },
+    {
+      "source": "src:clerk-house-gov-9e5c19ea22",
+      "quote": "<legislator name-id=\"C001059\" sort-field=\"Costa\" unaccented-name=\"Costa\" party=\"D\" state=\"CA\" role=\"legislator\">Costa</legislator> <vote>Aye</vote>",
+      "locator": "vote-data"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Final House vote (Roll Call 165, motion to concur in the Senate amendments), which sent the bill to the President."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-costa--us-113-hr-3706--cosponsored--2013-12-11",
+  "type": "legislative_action",
+  "person": "person:jim-costa",
+  "action": "cosponsored",
+  "bill": "us-113-hr-3706",
+  "cycle": 2026,
+  "date": "2013-12-11",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-a432a73f56",
+      "quote": "<bioguideId>C001059</bioguideId> <fullName>Rep. Costa, Jim [D-CA-16]</fullName> <firstName>Jim</firstName> <lastName>Costa</lastName> <party>D</party> <state>CA</state> <district>16</district> <sponsorshipDate>2013-12-11</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-a432a73f56",
+      "quote": "<fullName>Rep. Poe, Ted [R-TX-2]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The bill status record names Rep. Ted Poe as sponsor and Costa as an original cosponsor; Costa's office press release of 2014-07-29 says he introduced it. The identical Senate bill S. 1799 became Public Law 113-163 on 2014-08-08."
+}

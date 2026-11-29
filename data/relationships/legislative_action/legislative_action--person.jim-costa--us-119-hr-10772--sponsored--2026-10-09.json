@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-costa--us-119-hr-10772--sponsored--2026-10-09",
+  "type": "legislative_action",
+  "person": "person:jim-costa",
+  "action": "sponsored",
+  "bill": "us-119-hr-10772",
+  "cycle": 2026,
+  "date": "2026-10-09",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-3bbd06e49f",
+      "quote": "<sponsors> <item> <bioguideId>C001059</bioguideId> <fullName>Rep. Costa, Jim [D-CA-21]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-3bbd06e49f",
+      "quote": "<actionDate>2026-10-09</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    },
+    {
+      "source": "src:costa-house-gov-61e7f78581",
+      "quote": "introduced the bipartisan H.R. 10772 Frontline Innovation Act",
+      "locator": "Press release dated October 16, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-9043",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2022-11-01",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2be6aba885",
+        "quote": "<latestAction> <actionDate>2022-11-01</actionDate> <text>Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.</text>",
+        "locator": "latestAction"
+      },
+      {
+        "source": "src:govinfo-gov-2be6aba885",
+        "quote": "<title>Respect for Child Survivors Act</title> <congress>117</congress> <number>4926</number> <type>S</type> <latestAction> <actionDate>2023-01-05</actionDate> <text>Became Public Law No: 117-354.</text> </latestAction> <relationshipDetails> <item> <type>Identical bill</type>",
+        "locator": "relatedBills (identical Senate bill S. 4926)"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To amend chapter 33 of title 28, United States Code, to require appropriate use of multidisciplinary teams for investigations of child sexual exploitation or abuse, the production of child sexual abuse material, or child trafficking conducted by the Federal Bureau of Investigation.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2be6aba885",
+        "quote": "<title>To amend chapter 33 of title 28, United States Code, to require appropriate use of multidisciplinary teams for investigations of child sexual exploitation or abuse, the production of child sexual abuse material, or child trafficking conducted by the Federal Bureau of Investigation.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Respect for Child Survivors Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-2be6aba885",
+        "quote": "<titleType>Display Title</titleType> <title>Respect for Child Survivors Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
