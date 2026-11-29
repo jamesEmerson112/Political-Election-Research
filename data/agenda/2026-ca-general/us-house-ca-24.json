@@ -43,6 +43,52 @@
           "where": "clerk.house.gov member profile for the 24th district seat (held by Salud O. Carbajal)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-24|endorsements|person:bob-smith",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements page",
+          "where": "bobsmithforcongress.com/endorsements/ (HTTP 404), /news/ (HTTP 404), home page, /about/, /issues/, /the-choice/, /get-involved/ (no endorsement list)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsements, endorsed",
+          "where": "bobsmithforcongress.com June 6, 2026 primary-results release PDF and SB Current op-ed repost \"Part 2: What About Bob Smith?\" (no endorsements named)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 24",
+          "where": "cagop.org/endorsements/ (2026 CRP Endorsements, U.S. House list: no CD 24 entry)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 general endorsements, 24th District",
+          "where": "venturagop.org/2026primaryelection (lists only 2024 General Election endorsements) and venturagop.org/2026-general-election (HTTP 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "San Luis Obispo County Republican Party sites slogop.com/endorsements and slogop.org (HTTP 502), slocountygop.com (no response)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Santa Barbara County Republican Party slate",
+          "where": "sbcrp.org voter guide PDFs (South County guide: Bob Smith, recorded; federal guide: \"Retired Commander Bob Smith\")"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Bob Smith\" endorsed, McClintock, county Republican committees",
+          "where": "web search (leads only: iVoterGuide candidate profile lists Ventura County GOP, San Luis Obispo County GOP, California Republican Party, Tom McClintock and others as reported by the candidate; no endorser announcement or campaign page found for them)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsement",
+          "where": "KEYT 2025-04-14 announcement article (says Smith would seek the Santa Barbara County Republican Party's endorsement on April 16, 2025)"
+        }
+      ]
     }
   ],
   "measures": [],
