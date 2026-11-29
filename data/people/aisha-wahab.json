@@ -21,6 +21,136 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 14th Congressional District",
+          "current": true,
+          "jurisdiction": "California's 14th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2026-09-02",
+          "citations": [
+            {
+              "source": "src:clerk-house-gov-6f44dbfc1a",
+              "quote": "California (CA) – 14th, Democrat",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:clerk-house-gov-6f44dbfc1a",
+              "quote": "Oath of Office: Sep. 02, 2026",
+              "locator": "Member profile header"
+            },
+            {
+              "source": "src:localnewsmatters-org-3662459eab",
+              "quote": "Wahab was sworn in Wednesday after beating BART Board Director Melissa Hernandez in a special election Aug. 18 to replace Erik Swalwell as California’s Congressional District 14 representative for the rest of his term this year."
+            }
+          ]
+        },
+        {
+          "office": "California State Senator, District 10 (Assistant Majority Leader)",
+          "current": false,
+          "first_elected": "2022",
+          "jurisdiction": "California Senate District 10",
+          "office_ref": "office:california-state-senator",
+          "citations": [
+            {
+              "source": "src:womenscaucus-legislature-ca-gov-30b40e43bc",
+              "quote": "House/District\nSenate District - #10",
+              "locator": "Member listing"
+            },
+            {
+              "source": "src:womenscaucus-legislature-ca-gov-30b40e43bc",
+              "quote": "First Year Elected\n2022",
+              "locator": "Member listing"
+            },
+            {
+              "source": "src:womenscaucus-legislature-ca-gov-30b40e43bc",
+              "quote": "Leadership\nAssistant Majority Leader",
+              "locator": "Member listing"
+            },
+            {
+              "source": "src:localnewsmatters-org-3662459eab",
+              "quote": "Now that former California state senator Aisha Wahab, D-Hayward, is officially a member of Congress, her state office will remain empty until after the November general election."
+            },
+            {
+              "source": "src:senate-ca-gov-7dee00aac5",
+              "quote": "Member Vacant\nDistrict 10",
+              "locator": "Senators roster (text cached 2026-11-03)"
+            }
+          ]
+        },
+        {
+          "office": "Member, Hayward City Council",
+          "current": false,
+          "first_elected": "2018-11",
+          "jurisdiction": "City of Hayward",
+          "start": "2019-01",
+          "citations": [
+            {
+              "source": "src:hayward-ca-gov-b9ef521953",
+              "quote": "Councilmember Aisha Wahab was elected to the Hayward City Council in November 2018."
+            },
+            {
+              "source": "src:prismreports-org-6306fc7786",
+              "quote": "She has been making national headlines since taking her seat in January 2019, and has advocated for some major progressive changes in Hayward, including more affordable housing and an accelerated increase in the minimum wage."
+            },
+            {
+              "source": "src:aishawahab-com-f6e488b336",
+              "quote": "In 2018, Aisha made history by becoming the first Afghan American woman elected to public office in the United States, serving on the Hayward City Council and later as Mayor Pro Tempore."
+            }
+          ]
+        },
+        {
+          "office": "Mayor Pro Tempore, Hayward City Council",
+          "current": false,
+          "jurisdiction": "City of Hayward",
+          "start": "2020-12-15",
+          "citations": [
+            {
+              "source": "src:hayward-ca-gov-9556be2eeb",
+              "quote": "On Tuesday, December 15, 2020, the Hayward City Council reorganized as follows:",
+              "locator": "Page 1"
+            },
+            {
+              "source": "src:hayward-ca-gov-9556be2eeb",
+              "quote": "MAYOR PRO TEM Aisha Wahab",
+              "locator": "Page 1"
+            }
+          ]
+        },
+        {
+          "office": "Chair, Alameda County Human Relations Commission",
+          "current": false,
+          "jurisdiction": "Alameda County",
+          "citations": [
+            {
+              "source": "src:aishawahab-com-f6e488b336",
+              "quote": "During this time, Aisha also served as Chair of the Alameda County Human Relations Commission, a Public Health Commissioner, and a nonprofit board member of Abode Services, Tri-City Volunteers, and the Afghan Coalition."
+            },
+            {
+              "source": "src:lusk-usc-edu-75f7206fc6",
+              "quote": "A strong advocate of community service, Aisha has served as Alameda County’s Chair of the Human Relations Commission, a non-profit board member of the Afghan Coalition, Abode Services, and Tri-City Volunteers."
+            }
+          ]
+        },
+        {
+          "office": "Member, Alameda County Public Health Commission",
+          "current": false,
+          "jurisdiction": "Alameda County",
+          "citations": [
+            {
+              "source": "src:aishawahab-com-f6e488b336",
+              "quote": "During this time, Aisha also served as Chair of the Alameda County Human Relations Commission, a Public Health Commissioner, and a nonprofit board member of Abode Services, Tri-City Volunteers, and the Afghan Coalition."
+            },
+            {
+              "source": "src:blogs-sjsu-edu-2910015824",
+              "quote": "Between serving on the Human Relations Commission, the Alameda County Public Health Commission, the Afghan Coalition, Abode Services, Tri-City Volunteers, and helping organize San Jose’s 2017 Women’s March, Wahab decided to run for Hayward City Council."
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
