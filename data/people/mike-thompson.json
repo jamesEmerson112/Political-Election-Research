@@ -29,6 +29,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "California State University, Chico",
+          "year": 1982,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., Chico State University, Chico, CA, 1982;",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography"
+            },
+            {
+              "source": "src:mikethompson-house-gov-2510543e74",
+              "quote": "He attended Napa Valley Community College and graduated from California State University, Chico",
+              "locator": "Biography page, fourth paragraph"
+            }
+          ]
+        },
+        {
+          "degree": "M.A. (Master's degree in Public Administration)",
+          "institution": "California State University, Chico",
+          "year": 1996,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.A., Chico State University,\nChico, CA, 1996",
+              "locator": "PDF page 33 (directory page 22), California, Fourth District, Mike Thompson biography"
+            },
+            {
+              "source": "src:mikethompson-house-gov-2510543e74",
+              "quote": "later earned a Master’s degree in Public Administration, also from CSU Chico",
+              "locator": "Biography page, fourth paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Member of Congress",
       "citations": [
