@@ -51,5 +51,39 @@
   "district": 41,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:linda-sanchez",
+        "votes": 171380
+      },
+      {
+        "person": "person:mitch-clemmons",
+        "votes": 82171
+      }
+    ],
+    "winners": [
+      "person:linda-sanchez"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-35eb05a32b",
+        "quote": "\"Reporting\": \"100% (281 of 281) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-35eb05a32b",
+        "quote": "\"Name\": \"Linda Sánchez\", \"Party\": \"Dem\", \"Votes\": \"171,380\", \"Percent\": \"67.6\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-35eb05a32b",
+        "quote": "\"Name\": \"Mitch Clemmons\", \"Party\": \"Rep\", \"Votes\": \"82,171\", \"Percent\": \"32.4\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
