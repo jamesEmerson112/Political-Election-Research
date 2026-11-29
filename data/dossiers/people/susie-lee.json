@@ -1,6 +1,95 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:susie-lee",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "ppp-loans-to-her-husbands-casino-company-and-an-ethics-complaint-2020",
+        "date": "2020-06",
+        "response": {
+          "summary": "Lee's spokespeople said she had no influence over Full House's loan application or its approval, while confirming she was notified of both, and said she \"took the right vote\"; in a July 2020 interview Lee denied a conflict of interest, saying, \"I was doing my job.\"",
+          "citations": [
+            {
+              "source": "src:thenevadaindependent-com-54df7ffd44",
+              "quote": "Lee denied any involvement in the loans, telling The Daily Beast through a spokesperson that \"she had no influence\" over either the decision to file an application with the SBA nor the ultimate approval of that application."
+            },
+            {
+              "source": "src:thenevadaindependent-com-54df7ffd44",
+              "quote": "A spokesperson later clarified that she was, however, notified of both the application and its eventual approval."
+            },
+            {
+              "source": "src:thenevadaindependent-com-54df7ffd44",
+              "quote": "\"She took the right vote, advocated for the right policies for her district, and is demanding total transparency for all coronavirus programs,\" the spokesperson said."
+            },
+            {
+              "source": "src:lasvegassun-com-e33eb87ea1",
+              "quote": "She had no influence over the application or any aspect of Full House’s business or decision making, spokesperson Jesus Espinoza said."
+            },
+            {
+              "source": "src:thenevadaindependent-com-1960f0b20e",
+              "quote": "\"[A] conflict of interest would be putting my personal interests above the interests of my constituents,\" Lee said."
+            },
+            {
+              "source": "src:thenevadaindependent-com-1960f0b20e",
+              "quote": "so when the interest of your constituents coincides with your interest — I was doing my job.\""
+            }
+          ]
+        },
+        "summary": "The Daily Beast reported on June 8, 2020, that Lee had asked federal agencies to let gaming businesses into the Paycheck Protection Program and that, two weeks after the change took effect, her husband's casino company received government-backed loans. The Nevada Independent reported that the company, Full House Resorts, run by her husband Dan Lee, received $5.6 million across two PPP loans, and that the Foundation for Accountability and Civic Trust, which it described as a conservative-leaning ethics watchdog, filed a formal complaint against her with the Office of Congressional Ethics. The Associated Press reported that members of Congress and their families are not barred from PPP loans and that there is no evidence they received special treatment.",
+        "title": "PPP loans to her husband's casino company and an ethics complaint (2020)",
+        "citations": [
+          {
+            "source": "src:thedailybeast-com-b5a2aa3159",
+            "quote": "This past April, a freshman Nevada congresswoman lobbied the federal government to expand coronavirus aid to her state’s gaming industry. Two weeks after the change went into effect, her husband’s casino company received millions of dollars in government-backed loans."
+          },
+          {
+            "source": "src:thenevadaindependent-com-54df7ffd44",
+            "quote": "But a report last week from The Daily Beast found the company run by Lee's husband, Dan, Full House Resorts, received $5.6 million across two PPP loans roughly two weeks after the SBA made the change."
+          },
+          {
+            "source": "src:thenevadaindependent-com-54df7ffd44",
+            "quote": "Those criticisms solidified Friday with the announcement from a conservative-leaning ethics watchdog, the Foundation for Accountability and Civic Trust, that it filed a formal complaint against Lee with the Office of Congressional Ethics."
+          },
+          {
+            "source": "src:lasvegassun-com-e33eb87ea1",
+            "quote": "Full House Resorts, a Las Vegas-based casino company led by Lee's husband, Daniel, got two loans totaling $5.6 million, according to the Securities and Exchange Commission."
+          },
+          {
+            "source": "src:lasvegassun-com-e33eb87ea1",
+            "quote": "Members of Congress and their families are not barred from receiving loans under the PPP, and there is no evidence they received special treatment."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Susie Lee PPP Full House Resorts",
+        "where": "The Nevada Independent (June 16 and July 9, 2020 articles), The Daily Beast (June 8, 2020; paywalled after the opening paragraphs), Las Vegas Sun (Associated Press, July 7, 2020)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Susie Lee",
+        "where": "House Committee on Ethics site search (ethics.house.gov/?s=Susie+Lee): \"nothing matched your search terms\"; no committee report or statement on her found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lee",
+        "where": "Office of Congressional Conduct (formerly the Office of Congressional Ethics; oce.house.gov redirects to conduct.house.gov): home page and site search show no referral naming her; the investigations-table and report URLs tried returned 404"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Full House Resorts\"",
+        "where": "Nevada Current site search: no article on the loans"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "resolution of the complaint",
+        "where": "same outlets: no report of an Office of Congressional Ethics or House Ethics Committee finding; www.reviewjournal.com and www.congress.gov are blocked here (403)"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
