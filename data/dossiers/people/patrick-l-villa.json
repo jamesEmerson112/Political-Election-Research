@@ -47,6 +47,111 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "audit-nshe-to-cut-redundancies-and-wasteful-costs-before-raising-tuition",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Villa's campaign site lists fixing redundancies and removing wasteful costs in the system so that tuition hikes are a last resort; Nevada Current reported that he said Nevada universities need an audit to cut wasteful spending.",
+        "title": "Audit NSHE to cut redundancies and wasteful costs before raising tuition",
+        "citations": [
+          {
+            "source": "src:villafornevada-com-0033b1857d",
+            "quote": "Fix redundancies and remove any wasteful costs within the system so that tuition hikes are a last resort.",
+            "locator": "home page, Goals & Prime Concerns"
+          },
+          {
+            "source": "src:nevadacurrent-com-2b8709d042",
+            "quote": "Villa sees a lot of “redundancy” in NSHE, adding that Nevada universities need an audit in order to cut wasteful spending and bloat as the board faces budgeting woes that led to tuition increases."
+          },
+          {
+            "source": "src:nevadacurrent-com-046ec96ff0",
+            "quote": "In the meantime, NSHE could do more to deal with revenue gaps by tackling budget redundancies and audit wasteful spending, he said."
+          }
+        ]
+      },
+      {
+        "id": "give-the-board-multiple-options-on-each-vote",
+        "as_of": "2026-11-29",
+        "issue": "government",
+        "summary": "Villa's campaign site lists having multiple options available for each Board of Regents vote; in The Nevada Independent's survey he said the board should have asked for multiple options on the tuition increase, one of them the full raise.",
+        "title": "Give the board multiple options on each vote",
+        "citations": [
+          {
+            "source": "src:villafornevada-com-0033b1857d",
+            "quote": "Force this Board to be accountable by having multiple options available for each vote.",
+            "locator": "home page, Goals & Prime Concerns"
+          },
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "The Board should have asked for multiple options with one of them being the full tuition raise.",
+            "locator": "candidate survey, tuition increase statement"
+          }
+        ]
+      },
+      {
+        "id": "put-some-university-projects-on-hold-until-funding-catches-up",
+        "as_of": "2026-11-29",
+        "issue": "education",
+        "summary": "Nevada Current reported that Villa said some university projects might need to be put on hold until funding catches up, to help with budgeting issues.",
+        "title": "Consider putting some university projects on hold until funding catches up",
+        "citations": [
+          {
+            "source": "src:nevadacurrent-com-2b8709d042",
+            "quote": "In order to help with budgeting issues, Villa said, some university projects might need to be put on hold until funding catches up."
+          }
+        ]
+      },
+      {
+        "id": "seek-an-alternative-health-insurance-plan-for-nshe-employees",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "In The Nevada Independent's survey, Villa answered mostly yes that the board should look for an alternative insurance plan for NSHE faculty and staff if state worker premiums keep rising and benefits keep falling, saying alternative options must exist that can be negotiated for all workers.",
+        "title": "Explore an alternative health insurance plan for NSHE faculty and staff",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "If the state worker health insurance program continues raising healthcare premiums and cutting benefits, the Board of Regents should look for an alternative insurance plan to bring down costs and provide better coverage for Nevada System of Higher Education faculty and staff.",
+            "locator": "survey statement on health insurance"
+          },
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "With the size of NSHE, there really must be alternative options that can be negotiated for all workers.",
+            "locator": "candidate survey, health insurance statement"
+          },
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "He answered mostly yes on whether the Board of Regents should explore alternative healthcare plans.",
+            "locator": "correction note at the end of the article"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Goals & Prime Concerns",
+        "where": "villafornevada.com home page: two goals with a stated mechanism are recorded (cutting redundancies and wasteful costs, multiple options for each vote); the other five are general aims without a specific proposal and are not recorded: 'Improve Safety and Security at all of Nevada's Institutions of Higher Learning', 'Make meetings more efficient with an infusion of logic and common sense', 'Protect women's athletics', 'Push the quality our colleges and universities to a new level' and 'Preserve Academic Freedom, above all'"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "women's sports",
+        "where": "iVoterGuide questionnaire (Equality answer): a stance on eligibility for women's teams, not a proposal for board action; not recorded as a promise"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Villa proposals",
+        "where": "Nevada Current, 2026-04-16 and 2026-09-22 race previews; The Nevada Independent, 2026-09-22 Board of Regents survey (collective bargaining and DEI committee answers are views on past board decisions, not proposals; not recorded)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked hosts",
+        "where": "nvsos.gov and silverstateelection.nv.gov (bot check) not tried"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
