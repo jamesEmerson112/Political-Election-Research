@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.donald-trump--person.stavros-anthony--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-04-14",
+  "endorsee": "person:stavros-anthony",
+  "endorser": "person:donald-trump",
+  "citations": [
+    {
+      "source": "src:fox5vegas-com-bad13091cc",
+      "quote": "RENO, Nev. (KOLO) - President Donald Trump has endorsed Stavros Anthony in his bid for Lt. Governor of the state of Nevada."
+    },
+    {
+      "source": "src:fox5vegas-com-bad13091cc",
+      "quote": "In a post to his Truth Social account, Trump called Anthony a highly respected police officer and councilman."
+    },
+    {
+      "source": "src:thenevadaindependent-com-42dac61fbc",
+      "quote": "Gov. Joe Lombardo Las Vegas Police Protective Association President Donald Trump RECOMMENDED READING Indy story on NV lieutenant governor's race policy comparisons",
+      "locator": "Lieutenant Governor, Stavros Anthony entry, ENDORSEMENTS list"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Announced in a Truth Social post (not reachable from the research environment); cited to news coverage of it."
+}
