@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:richard-pan",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Richard Pan",
+        "where": "FEC enforcement search (fec.gov/data/legal/search/enforcement, query \"Richard Pan\"): no matter naming him as a respondent on the first results page (the full-text results match other people named Richard)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Richard Pan FPPC",
+        "where": "FPPC enforcement records found by web search (fppc.ca.gov): the only result is a 2021 stipulation against Recall Pan, a committee formed to recall him, not a matter against him (the FPPC page returned 404 from the research environment)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Richard Pan FPPC OR ethics OR controversy state senator Sacramento",
+        "where": "Web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Richard Pan",
+        "where": "Kevin Kiley for Congress campaign pages about Pan (electkevinkiley.com): opposing-campaign material, not an independent publisher or official record, so not used"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
