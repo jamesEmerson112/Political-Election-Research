@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:larry-thompson",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "no-taxes-on-social-security-tips-and-overtime",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign issues page says taxes should be lowered, some eliminated, with no taxes on Social Security, tips or overtime.",
+        "title": "No taxes on Social Security, tips and overtime",
+        "citations": [
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "Lower them all, and eliminate some. No taxes on Social Security and no taxes on tips and overtime."
+          }
+        ]
+      },
+      {
+        "id": "eliminate-property-taxes",
+        "as_of": "2026-10-05",
+        "issue": "housing",
+        "summary": "Told the Los Angeles Daily News questionnaire that, to make housing more affordable, he would work to eliminate property taxes.",
+        "title": "Eliminate property taxes",
+        "citations": [
+          {
+            "source": "src:dailynews-com-a2d831fef2",
+            "quote": "I would fight to eliminate property taxes. It would definitely reduce the cost of owning a home."
+          }
+        ]
+      },
+      {
+        "id": "reduce-the-national-debt-ten-percent-a-year",
+        "as_of": "2026-11-29",
+        "summary": "His campaign issues page says to stop printing money and reduce the national debt by a minimum of 10 percent each year until it is paid off.",
+        "title": "Reduce the national debt by at least 10 percent a year",
+        "citations": [
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "Stop printing money and lower the National Debt by a \"minimum\" of 10% each year until it's paid off."
+          }
+        ]
+      },
+      {
+        "id": "close-the-border-and-deport-people-here-illegally",
+        "as_of": "2026-10-05",
+        "issue": "immigration",
+        "summary": "His campaign issues page and questionnaire answer say the border should be closed except to those who apply legally, and that anyone residing in the United States illegally should be deported.",
+        "title": "Close the border except to legal applicants and deport people here illegally",
+        "citations": [
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "BORDER: Keep the damn thing closed. Deport those who are here illegally, and govern by the existing, long-standing immigration laws of our land."
+          },
+          {
+            "source": "src:dailynews-com-a2d831fef2",
+            "quote": "Our borders should be closed to everyone except those who apply legally. Anyone residing in the United States illegally should be deported."
+          }
+        ]
+      },
+      {
+        "id": "house-and-treat-homeless-people-in-existing-facilities",
+        "as_of": "2026-11-29",
+        "issue": "homelessness",
+        "summary": "His campaign issues page proposes housing and treating homeless people in existing closed mental institutions, drug addiction facilities and veteran homes, and asking religious organizations to co-sponsor the effort.",
+        "title": "House and treat homeless people in existing institutions",
+        "citations": [
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "House and treat them in our existing, closed, mental institutions, drug addiction facilities, and veteran homes. Strongly suggest to all religious organizations to co-sponsor our Good Samaritan efforts."
+          }
+        ]
+      },
+      {
+        "id": "tax-incentives-for-film-and-music-production",
+        "as_of": "2026-11-29",
+        "issue": "taxes",
+        "summary": "His campaign issues page calls for tax incentives so film productions do not leave California, and for incentivizing music and film production in the state.",
+        "title": "Tax incentives to keep film and music production in California",
+        "citations": [
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "TAX INCENTIVES TO OUR ENTERTAINMENT INDUSTRY:"
+          },
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "We need to be more competitive. Stop film productions from going to another State...OR COUNTRY."
+          },
+          {
+            "source": "src:larrythompsonforcongress-com-a551dc9995",
+            "quote": "Protect our Hollywood Legacy and incentivize our Music and Film Production in California."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues page",
+        "where": "larrythompsonforcongress.com/issues and home page (opened); the \"32-Point Political Vision\" page linked from the home page could not be located"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the office",
+        "where": "Los Angeles Daily News 2026 candidate questionnaire (2026-10-05, opened)"
+      }
+    ]
+  },
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held",
+        "where": "Los Angeles Daily News 2026 candidate questionnaire (2026-10-05): \"Other political positions held: None\""
+      },
+      {
+        "date": "2026-11-29",
+        "query": "public office, government programs, legislation",
+        "where": "larrythompsonforcongress.com/about_larry and /issues (campaign biography and statement; no public office held, so no official outcomes to record)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Larry Thompson",
+        "where": "calmatters.org (site search and posts API search): primary coverage only, no government record"
+      }
+    ]
+  }
+}
