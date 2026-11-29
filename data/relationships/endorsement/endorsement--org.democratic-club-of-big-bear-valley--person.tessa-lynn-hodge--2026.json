@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democratic-club-of-big-bear-valley--person.tessa-lynn-hodge--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tessa-lynn-hodge",
+  "endorser": "org:democratic-club-of-big-bear-valley",
+  "citations": [
+    {
+      "source": "src:tessaforca-com-ebbcf8a80a",
+      "quote": "San Bernardino County Young Democrats\n\nDemocratic Club of Big Bear Valley\n\nDemocrats of the Morongo Basin",
+      "locator": "Organizations list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

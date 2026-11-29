@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.tessa-lynn-hodge--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tessa-lynn-hodge",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 23 - Tessa Lynn Hodge",
+      "locator": "U.S. Congress"
+    },
+    {
+      "source": "src:tessaforca-com-ebbcf8a80a",
+      "quote": "Equality California\n\nCalifornia Democratic Party",
+      "locator": "Organizations list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

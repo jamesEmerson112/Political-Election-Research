@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.equality-california--person.tessa-lynn-hodge--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tessa-lynn-hodge",
+  "endorser": "org:equality-california",
+  "citations": [
+    {
+      "source": "src:tessaforca-com-ebbcf8a80a",
+      "quote": "National Security Leaders of America\n\nEquality California",
+      "locator": "Organizations list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

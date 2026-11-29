@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democrats-of-the-morongo-basin--person.tessa-lynn-hodge--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:tessa-lynn-hodge",
+  "endorser": "org:democrats-of-the-morongo-basin",
+  "citations": [
+    {
+      "source": "src:tessaforca-com-ebbcf8a80a",
+      "quote": "Democratic Club of Big Bear Valley\n\nDemocrats of the Morongo Basin",
+      "locator": "Organizations list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
