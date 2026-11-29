@@ -256,10 +256,46 @@
           "where": "Nevada Secretary of State candidate filings (nvsos.gov) and Nevada courts site (nvcourts.gov)"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "city of residence: the About page says 'Kristine Brewer has lived in Las Vegas since 1973.' It does not say whether that means the City of Las Vegas or the Las Vegas valley; the site gives no address",
+          "where": "Campaign website https://www.kristinebrewer4judge.com/ (home, /about)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "city of residence: Review-Journal stories call her 'Henderson attorney Kristine Brewer' and 'The Henderson-based attorney'; these describe where she practices, not where she lives, and conflict with the campaign site's 'Las Vegas'",
+          "where": "Las Vegas Review-Journal (cached pages; the host answers 403 today): 'Voters to decide fate of Family Court seat after primary leader Kristine Brewer denied judicial appointment' and the election-night Family Court story, via reviewjournal.com/wp-json/wp/v2/posts?search=Kristine Brewer"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Brewer, Kristine: the directory lists only a business address (Leavitt Family Law Group, Henderson, NV), not a residence",
+          "where": "State Bar of Nevada member directory, https://nvbar.org/for-the-public/find-a-lawyer/?usearch=Brewer"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kristine Brewer: the lists print only name and 'NP'; no address",
+          "where": "Clark County Election Department, Notice of General Election (Notice-Gen-Election-26G.pdf, Department S)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kristine Brewer residence, lives in",
+          "where": "The Nevada Independent: 2026 voter guide family-court-eighth-district and clark-county pages, and 'Election 2026: Two incumbent Clark County judges are defeated'"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate declaration of candidacy (residence address): hosts blocked from this session (bot check / 403), not readable",
+          "where": "Nevada Secretary of State (nvsos.gov, silverstateelection.nv.gov) and Nevada courts (nvcourts.gov)"
+        }
+      ]
     }
   },
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
