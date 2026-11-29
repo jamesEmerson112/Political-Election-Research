@@ -43,6 +43,26 @@
           "locator": "PDF page 13 (list page 12 of 41), United States Representative District 45 (ballot designation: the candidate's self-description)"
         }
       ]
+    },
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Derek Tran Democratic",
+          "locator": "PDF page 13 (list page 12 of 41), United States Representative District 45 (party preference)"
+        },
+        {
+          "source": "src:clerk-house-gov-df1c97a16b",
+          "quote": "California (CA) – 45th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "DEREK TRAN, Democrat, of Cypress, CA;",
+          "locator": "California, Representatives, Forty-fifth District, page 37 (PDF page 48)"
+        }
+      ]
     }
   },
   "ids": [],
