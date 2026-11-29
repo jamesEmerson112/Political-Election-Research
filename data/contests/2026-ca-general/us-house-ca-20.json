@@ -46,5 +46,39 @@
   "district": 20,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:vince-fong",
+        "votes": 154387
+      },
+      {
+        "person": "person:sandra-van-scotter",
+        "votes": 98618
+      }
+    ],
+    "winners": [
+      "person:vince-fong"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-2e6f44691f",
+        "quote": "\"Reporting\": \"100% (764 of 764) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2e6f44691f",
+        "quote": "\"Name\": \"Sandra Van Scotter\", \"Party\": \"Dem\", \"Votes\": \"98,618\", \"Percent\": \"39.0\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-2e6f44691f",
+        "quote": "\"Name\": \"Vince Fong\", \"Party\": \"Rep\", \"Votes\": \"154,387\", \"Percent\": \"61.0\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
