@@ -1,6 +1,128 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:sandra-jauregui",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "establish-pact-office",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Jauregui's July 2026 public safety platform, as published by GIFFORDS, proposes a PACT Office that would work with law enforcement to enforce laws, educate the public and stop convicted criminals, domestic abusers and terrorists from gaining access to weapons.",
+        "title": "Establish a Preventing Abuse, Crime, and Terrorism (PACT) Office",
+        "citations": [
+          {
+            "source": "src:giffords-org-6820ca3e1b",
+            "quote": "Establish a Preventing Abuse, Crime, and Terrorism Office, or the PACT Office, which will work with law enforcement to enforce laws, educate the public, and to stop convicted criminals, domestic abusers, and terrorists from gaining access to deadly weapons."
+          },
+          {
+            "source": "src:thenevadaindependent-com-b2d3d84d47",
+            "quote": "she announced last month that if elected, she would create a new office, dubbed the \"PACT Office,\" dedicated to the cause."
+          }
+        ]
+      },
+      {
+        "id": "reform-state-firearm-dealer-licensing",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Jauregui's platform proposes state-level firearm dealer licensing rules so that dealers hire employees who pass background checks, meet minimum age requirements and are trained in security procedures such as locking up products at closing.",
+        "title": "Reform firearm dealer licensing at the state level",
+        "citations": [
+          {
+            "source": "src:giffords-org-6820ca3e1b",
+            "quote": "Reform firearm dealer licensing at the state level to ensure dealers are hiring employees that pass background checks, meet minimum age requirements and are trained to follow standard security procedures, like requiring products to be locked up at closing."
+          },
+          {
+            "source": "src:thenevadaindependent-com-b2d3d84d47",
+            "quote": "She also said she would work on reforming firearm dealer licensing and hopes to implement background checks and age requirements before someone is hired as a dealer."
+          }
+        ]
+      },
+      {
+        "id": "state-firearm-purchases-from-dealers-with-clean-compliance-records",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Jauregui's platform proposes that Nevada tax dollars buy firearms and equipment only from gun dealers with clean compliance records.",
+        "title": "Limit state firearm purchases to dealers with clean compliance records",
+        "citations": [
+          {
+            "source": "src:giffords-org-6820ca3e1b",
+            "quote": "Ensure Nevada tax dollars will only buy firearms and equipment from gun dealers who are good corporate citizens with clean compliance records."
+          }
+        ]
+      },
+      {
+        "id": "reintroduce-bill-to-end-corporate-homeownership",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Jauregui told FOX5 in October 2026 that she hopes to reintroduce in the 2027 session policies that passed in 2023 and 2025 but were vetoed, including a bill to end corporate homeownership.",
+        "title": "Reintroduce the vetoed bill to end corporate homeownership",
+        "citations": [
+          {
+            "source": "src:fox5vegas-com-272220e9b2",
+            "quote": "Jauregui said she hopes to reintroduce policies in the 2027 legislative session that passed in 2023 and 2025 but were vetoed by the governor, including a bill to end corporate homeownership."
+          }
+        ]
+      },
+      {
+        "id": "increase-tourism-marketing-in-canada",
+        "as_of": "2026-10-23",
+        "summary": "Jauregui told FOX5 in October 2026 that she would respond to the tourism downturn by increasing marketing spending in Canada.",
+        "title": "Increase tourism marketing spending in Canada",
+        "citations": [
+          {
+            "source": "src:fox5vegas-com-272220e9b2",
+            "quote": "Jauregui said she would respond to the downturn by increasing marketing spending in Canada and said Nevada should communicate that it does not agree with federal policies affecting Canadian visitors."
+          }
+        ]
+      },
+      {
+        "id": "promote-tourism-in-other-parts-of-nevada",
+        "as_of": "2026-11-28",
+        "summary": "Jauregui told The Nevada Independent she wants public-private partnerships with resorts to get people out to \"other parts of Nevada,\" such as Great Basin National Park or the Cowboy Poetry gathering in Elko, and told the Nevada Current she aims to expand tourism beyond the Strip, downtown Reno and Lake Tahoe, including more promotion of eco-tourism such as Nevada's dark skies week.",
+        "title": "Promote tourism in other parts of Nevada, including eco-tourism",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-b2d3d84d47",
+            "quote": "Jauregui wants to work on private-public partnerships with resorts to get people out to \"other parts of Nevada,\" such as Great Basin National Park or the Cowboy Poetry gathering in Elko."
+          },
+          {
+            "source": "src:nevadacurrent-com-ea8a891d1c",
+            "quote": "Jauregui said she aims to expand tourism beyond the Strip, downtown Reno, and Lake Tahoe. That work would include doing more to promote eco-tourism in the state, including Nevada’s dark skies week, Jauregui said."
+          }
+        ]
+      },
+      {
+        "id": "data-center-requirements",
+        "as_of": "2026-11-28",
+        "issue": "energy",
+        "summary": "Jauregui told FOX5 she supports requirements for data centers including no tax abatements, paying for their own energy and infrastructure, reclaimed water with full recycling, community input on site selection and union labor, set statewide.",
+        "title": "Requirements for data centers",
+        "citations": [
+          {
+            "source": "src:fox5vegas-com-272220e9b2",
+            "quote": "She said she supports requirements including no tax abatements for data centers, requiring data centers to pay for their own energy and infrastructure, requiring use of reclaimed water with full water recycling, community input on site selection, and use of union labor."
+          },
+          {
+            "source": "src:fox5vegas-com-272220e9b2",
+            "quote": "Jauregui said she expects data center legislation to be introduced in the next legislative session and said she supports statewide leadership on the issue rather than separate policies by county or city."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "campaign platform",
+        "where": "sandrafornevada.com (home and /endorsements/): HTTP 522, not reachable"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals for lieutenant governor re-read",
+        "where": "GIFFORDS platform release (July 2026); FOX5 'Got a Minute?' interview (2026-10-23); The Nevada Independent issues story (2026-08-21); Nevada Current (2026-10-02)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
