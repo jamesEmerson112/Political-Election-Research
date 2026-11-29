@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:carrie-ann-buck",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "sb-255-2023-services-for-diseases-that-predominantly-affect-children",
+        "kind": "legislation",
+        "date": "2023-04-15",
+        "summary": "Sponsored S.B. 255 alone in the 2023 session, which the Senate History summarizes as making changes relating to services for the treatment of diseases that predominantly affect children; it was referred to the Committee on Health and Human Services and, under Joint Standing Rule No. 14.3.1, no further action was allowed after April 15, 2023.",
+        "title": "S.B. 255 (2023): services for treating diseases that predominantly affect children",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "S.B. 255—Buck, Mar. 13.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          },
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "Summary—Makes various changes relating to services provided for the treatment of diseases that predominantly affect children.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          },
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "Mar. 13—Read first time. Referred to Committee on Health and Human Services.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          },
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "Mar. 14—From printer. To committee. Apr. 15—(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.) S.B. 256—Buck, Mar. 13.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          }
+        ]
+      },
+      {
+        "id": "sb-256-2023-charter-school-facilities-account",
+        "kind": "legislation",
+        "date": "2023-06-06",
+        "summary": "Sponsored S.B. 256 alone in the 2023 session to create the Charter School Facilities Account in the State General Fund for facilities of certain charter schools; it was referred to the Committee on Finance, received a notice of exemption on March 30, 2023, and the Senate History records no further action taken as of June 6, 2023.",
+        "title": "S.B. 256 (2023): Charter School Facilities Account",
+        "citations": [
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "S.B. 256—Buck, Mar. 13.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          },
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "Summary—Creates the Charter School Facilities Account in the State General Fund for the funding of facilities of certain charter schools.",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          },
+          {
+            "source": "src:leg-state-nv-us-ef08a1b8e6",
+            "quote": "Mar. 13—Read first time. Referred to Committee on Finance. To printer. Mar. 14—From printer. To committee. Mar. 30—Notice of exemption. Jun. 6—(No further action taken.)",
+            "locator": "Senate History, Eighty-second Session, 2023, page 106"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Buck as sponsor: her bills sponsored alone (S.B. 79, 84, 93, 122, 154, 206, 255, 256, 295) show no enactment; two recorded here",
+        "where": "Nevada Legislature, Senate History, Eighty-second Session, 2023, Final Volume (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "bills tab loads by script and holds no text here; 2021 and 2025 session histories not opened",
+        "where": "Nevada Legislature member page, Senate District 5 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "enacted bills or programs: both report that none of the bills she sponsored as primary sponsor passed in the 2021, 2023 and 2025 sessions (news reports, not recorded as outcomes)",
+        "where": "The Nevada Independent, 2025-08-05 and 2026-09-27; Nevada Current, 2026-07-29 (opened)"
+      }
+    ]
+  }
+}
