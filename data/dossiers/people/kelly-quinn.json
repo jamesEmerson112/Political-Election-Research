@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:kelly-quinn",
+  "track_record": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Quinn (sponsored bills, 79th 2017 to 83rd 2025 sessions)",
+        "where": "Nevada Legislature NELIS 'Sponsored By' lists of Assembly members and Senators: no member named Quinn"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "track record, accomplishments, programs",
+        "where": "Campaign site quinnfornv.com (About, Issues, Endorsements): describes jobs in EMS, firefighting, corrections and emergency services regulation and work as a citizen lobbyist; names no enacted law, program or budget he carried out"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Kelly Quinn record",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide (no office held; third run for the seat)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\"",
+        "where": "Nevada Current site search (two results, a 2024 Assembly overview and a 2026 voter story; no government record of an outcome he is credited with)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "www.reviewjournal.com (403) and nvsos.gov (bot check) could not be read from this session"
+      }
+    ]
+  }
+}
