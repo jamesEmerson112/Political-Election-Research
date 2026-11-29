@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "docquery-fec-gov-b1b7dd602a",
+  "kind": "campaign_finance_filing",
+  "accessed": "2026-11-29",
+  "filing": {
+    "filer_id": "H4CA09093",
+    "filing_id": "202511189792657542",
+    "form": "F2",
+    "system": "fec"
+  },
+  "published": "2025-11-18",
+  "publisher": "Federal Election Commission",
+  "title": "FEC Form 2, Statement of Candidacy, Kevin J. Lincoln II (H4CA09093), image 202511189792657542",
+  "url": "https://docquery.fec.gov/pdf/542/202511189792657542/202511189792657542.pdf",
+  "notes": "Amended statement of candidacy (F2A, to update the district number to CA 13), dated 11/18/2025; opened with tools/research/fetch-text.mjs on 2026-11-29. Only the city of the candidate address is used. Not archived: web.archive.org was unreachable from the research environment."
+}
