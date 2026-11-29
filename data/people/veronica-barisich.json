@@ -65,6 +65,57 @@
         }
       ]
     },
+    "birthplace": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "Campaign website judgebarisich.com (home and About pages): education in Michigan stated, no place of birth or stated origin"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "Eighth Judicial District Court Department V biography (clarkcountycourts.us/departments/judicial/civil-criminal-divison/department-v/): schools and work, no place of birth"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "The Nevada Independent 2026 general and primary judicial guides, Department 5 (thenevadaindependent.com/elections/2026/.../judicial/1219)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "Las Vegas Review-Journal 2026 voter guide and Department 5 articles (2026 and 2020), cached copies; reviewjournal.com now answers 403"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Barisich",
+          "where": "Nevada Current site search (nevadacurrent.com/?s=Barisich) and its Oct. 7, 2026 and Oct. 5, 2020 Department 5 articles"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Barisich",
+          "where": "The Nevada Independent site search (thenevadaindependent.com/?s=Barisich)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "KLAS Oct. 22, 2026 profile via Yahoo News: mentions her father on a city planning commission 'back in Michigan' when she was 8, but names no place of birth"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born, native, grew up, raised, hometown",
+          "where": "Our Nevada Judges judge page (ournevadajudges.com/judges/veronica-sisinger-barisich)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Barisich",
+          "where": "Nevada Secretary of State (nvsos.gov) and nvcourts.gov: blocked, could not be read"
+        }
+      ]
+    },
     "career": {
       "as_of": "2026-11-09",
       "items": [
@@ -282,5 +333,5 @@
   "ids": [],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
