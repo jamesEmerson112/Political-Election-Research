@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.keystone-corporation--person.lisa-cole--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:lisa-cole",
+  "endorser": "org:keystone-corporation",
+  "citations": [
+    {
+      "source": "src:lisacolefornevada-com-0c9a40c74d",
+      "quote": "On behalf of the Keystone Corporation Board of Directors, I am pleased to inform you that Keystone Corporation has voted to formally endorse your candidacy for Nevada State Assembly, District 4 in the 2026 general election."
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Cited to the endorsement letter as posted on the candidate's site; no Keystone Corporation announcement was readable."
+}

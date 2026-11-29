@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-education-association--person.lisa-cole--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:lisa-cole",
+  "endorser": "org:clark-county-education-association",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-241dc78c98",
+      "quote": "ENDORSEMENTS Clark County Education Association",
+      "locator": "State Assembly, District 4: Lisa Cole"
+    },
+    {
+      "source": "src:thenevadaindependent-com-56f3fe7dbb",
+      "quote": "In the primary, Cole garnered the endorsements of the Clark County Education Association, the Culinary Union and other notable political entities.",
+      "locator": "Assembly District 4 - Lean Republican"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "No CCEA announcement was readable from the research environment, so the endorsement is cited to news reporting."
+}

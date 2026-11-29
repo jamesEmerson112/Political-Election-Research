@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.vegas-chamber--person.lisa-cole--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-08-21",
+  "endorsee": "person:lisa-cole",
+  "endorser": "org:vegas-chamber",
+  "citations": [
+    {
+      "source": "src:vegaschamber-com-be1c274fea",
+      "quote": "Below is the complete list of candidates endorsed by the Vegas Chamber for the 2026 General Election.",
+      "locator": "Endorsement list introduction"
+    },
+    {
+      "source": "src:vegaschamber-com-be1c274fea",
+      "quote": "District 4: Lisa Cole (R)",
+      "locator": "Nevada State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-28"
+}
