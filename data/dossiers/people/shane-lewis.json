@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:shane-lewis",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Lewis: no article reporting an ethics, legal or conduct matter",
+        "where": "CalMatters site search via its WordPress API (calmatters.org/wp-json/wp/v2/posts?search=...), results opened"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lewis: no article reporting an ethics, legal or conduct matter",
+        "where": "BenitoLink site search via its WordPress API (benitolink.com/wp-json/wp/v2/posts?search=...), including the 2026 primary and general election Q&As"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lewis: no controversy reported (article covers the district, the candidates and cash on hand)",
+        "where": "ABC30 (KFSN), 2026-10-31 article on the 18th District race (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lewis: no controversy reported",
+        "where": "San Francisco Chronicle 2026 Bay Area voter guide, U.S. House District 18 entry (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"Shane Lewis\": 0 enforcement cases",
+        "where": "FEC legal search, MURs (www.fec.gov/data/legal/search/enforcement/?search=%22Shane%20Lewis%22, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "House Committee on Ethics covers sitting members only; congress.gov (403) could not be searched; web search was unavailable in this session",
+        "where": "other official records"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
