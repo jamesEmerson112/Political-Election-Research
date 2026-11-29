@@ -58,6 +58,26 @@
           "locator": "PDF page 36 (directory page 25), California, Thirteenth District, Adam Gray biography"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Merced",
+      "citations": [
+        {
+          "source": "src:gray-house-gov-a34c170f36",
+          "quote": "Adam lives in Merced, California, where he was born and raised, and is an educator at UC Merced.",
+          "locator": "About page, member biography"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "ADAM GRAY, Democrat, of Merced, CA",
+          "locator": "PDF page 36 (directory page 25), California, Thirteenth District, Adam Gray biography"
+        },
+        {
+          "source": "src:clerk-house-gov-19e6f62812",
+          "quote": "Hometown: Merced",
+          "locator": "Member profile header for Adam Gray"
+        }
+      ]
     }
   },
   "ids": [],
