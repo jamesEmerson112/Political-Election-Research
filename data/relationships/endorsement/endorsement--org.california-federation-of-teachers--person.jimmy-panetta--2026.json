@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-teachers--person.jimmy-panetta--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jimmy-panetta",
+  "endorser": "org:california-federation-of-teachers",
+  "citations": [
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "CD 19 Jimmy Panetta*",
+      "locator": "p. 2, U.S. House"
+    },
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "* Incumbent",
+      "locator": "p. 2, legend"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
