@@ -43,6 +43,47 @@
           "where": "Secretary of State certified list of candidates, November 3, 2026 General Election, U.S. Representative District 46 (ballot designation \"Professor\")"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-46|endorsements|person:lou-correa",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements page (lists organizations under a text that speaks of a 16-year career, from the 2016 campaign; no 2026 date on the page)",
+          "where": "Campaign site loucorrea.com/endorsements"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsement announcements (latest items dated 2016)",
+          "where": "Campaign site loucorrea.com/news and loucorrea.com/press"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CA 46",
+          "where": "California Democratic Party 2026 General Election Endorsements PDF (found: Lou Correa)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "CD 46",
+          "where": "California Federation of Labor Unions 2026 COPE Endorsements PDF (found: Lou Correa)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "46th congressional district endorsement",
+          "where": "Orange County Register opinion endorsements page (2026 congressional endorsements listed for the 42nd, 45th and 49th districts only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 endorsements",
+          "where": "Equality California (eqca.org/our-endorsements: list not in the page text), California Teachers Association (cta.org/endorsements: 2022 recommendations only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "2026 endorsements pages (not found or refused)",
+          "where": "Democratic Party of Orange County (ocdemocrats.org, HTTP 502), Orange County Labor Federation (oclabor.org, HTTP 404), BOLD PAC (boldpac.com, HTTP 404), Planned Parenthood Action Fund California (ppactionca.org, HTTP 526), Sierra Club California (HTTP 404), California Federation of Teachers (HTTP 404), California Professional Firefighters (HTTP 404)"
+        }
+      ]
     }
   ],
   "measures": [],
