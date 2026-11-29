@@ -3,6 +3,108 @@
   "id": "hilda-solis",
   "name": "Hilda Solis",
   "aliases": [],
+  "candidate_profile": {
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Los Angeles County Supervisor, First District",
+          "current": true,
+          "jurisdiction": "Los Angeles County",
+          "start": "2014-12-01",
+          "citations": [
+            {
+              "source": "src:boardagendas-metro-net-8075cf670f",
+              "quote": "Supervisor Hilda L. Solis was sworn in as Los Angeles County Supervisor for the First District of Los Angeles County on December 1, 2014."
+            },
+            {
+              "source": "src:hildalsolis-org-1abf25962c",
+              "quote": "Hilda L. Solis is the Los Angeles County Supervisor who represents the residents of the First District."
+            }
+          ]
+        },
+        {
+          "office": "United States Secretary of Labor",
+          "end": "2013-01-22",
+          "jurisdiction": "United States",
+          "start": "2009-02-24",
+          "citations": [
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "Tenure: February 24, 2009 to January 22, 2013"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 32nd Congressional District",
+          "end": "2009",
+          "first_elected": "2000-11-07",
+          "jurisdiction": "California",
+          "office_ref": "office:us-representative-california",
+          "start": "2001",
+          "citations": [
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "Prior to confirmation as Secretary of Labor, Secretary Solis represented the 32nd Congressional District in California, a position she held from 2001 - 2009."
+            },
+            {
+              "source": "src:govinfo-gov-a5b124620a",
+              "quote": "elected to the 107th Congress on November 7, 2000; reelected to each succeeding Congress.",
+              "locator": "Congressional Directory, 110th Congress, page 33"
+            }
+          ]
+        },
+        {
+          "office": "California State Senator",
+          "end": "2000",
+          "first_elected": "1994",
+          "jurisdiction": "California",
+          "office_ref": "office:california-state-senator",
+          "start": "1994",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-a5b124620a",
+              "quote": "California State Senate, 1994-2000",
+              "locator": "Congressional Directory, 110th Congress, page 33"
+            },
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "in 1994 made history by becoming the first Latina elected to the California State Senate"
+            }
+          ]
+        },
+        {
+          "office": "Member of the California State Assembly",
+          "end": "1994",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "1992",
+          "citations": [
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "She served in the California State Assembly from 1992 to 1994"
+            },
+            {
+              "source": "src:govinfo-gov-a5b124620a",
+              "quote": "California State Assembly, 1992-94",
+              "locator": "Congressional Directory, 110th Congress, page 33"
+            }
+          ]
+        },
+        {
+          "office": "Member, Rio Hondo Community College Board of Trustees",
+          "first_elected": "1985",
+          "jurisdiction": "Rio Hondo Community College District",
+          "citations": [
+            {
+              "source": "src:dol-gov-12b93bb3d6",
+              "quote": "Solis was first elected to public office in 1985 as a member of the Rio Hondo Community College Board of Trustees."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H6CA38139",
@@ -13,5 +115,5 @@
     "campaign_site": "https://www.hildasolis.com"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
