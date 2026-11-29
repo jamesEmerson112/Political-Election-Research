@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.north-coast-states-regional-council-of-carpenters-power-pac--org.tim-tung-for-school-board-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:north-coast-states-regional-council-of-carpenters-power-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-01-01"
+    }
+  },
+  "recipient": "org:tim-tung-for-school-board-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-e75a09ac8d",
+      "locator": "Form 460 Schedule A: transaction INC119 (2026-10-15, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Name as filed: \"NORTH COAST STATES REGIONAL COUNCIL OF CARPENTERS POWER PAC\"."
+}
