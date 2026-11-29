@@ -43,6 +43,42 @@
           "where": "note"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "task": "2026-ca-general/sf-supervisor-district-6|independent_expenditures|person:alex-behrend",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "rows whose candidate name field names Behrend (Form 496, 465, 460 Schedule D, 461): none",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), all rows (data.sf.gov/resource/pitq-e56w.json?$where=upper(candidate_last_name) like '%BEHREND%')"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Form 496 candidates in 2026: district 6 rows name only MATT DORSEY; no row names Alex Behrend",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), Form 496 rows filed since 2026-01-01, grouped by candidate name, district and office"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Behrend, filed since 2026-01-01: only rows of his own committee (Alex Behrend for All - Supervisor 2026, FPPC 1493283); Behrend, all years, other filers: only contribution and payment rows from 2012-2024, no independent expenditure",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), full-text search"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "no Form 465 rows are published for 2026; Form 496 and Schedule D rows checked as above",
+          "where": "DataSF Campaign Finance - Transactions (pitq-e56w), form types filed since 2026-01-01"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "not searched: both hosts refuse automated requests (HTTP 403)",
+          "where": "sfelections.org and public.netfile.com"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "No independent expenditure supporting or opposing Alex Behrend was reported to the San Francisco Ethics Commission in 2026 through the 2026-10-28 finance cutoff",
+          "where": "note"
+        }
+      ]
     }
   ],
   "measures": [],
