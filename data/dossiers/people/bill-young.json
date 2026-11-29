@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:bill-young",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "two results, both about the former Clark County sheriff of the same name (The Nevada Independent, June 10, 2026, says the candidate is not that person)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=\"Bill Young\" recorder, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bill Young: the search page returned no results list (home page content only)",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=..., opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bill Young: criticism, lawsuit, ethics complaint, fine, investigation",
+        "where": "The Nevada Independent recorder-race coverage: 'Assessor, recorder, public administrator' (May 16, 2026), primary results (June 10, 2026), 'These small Clark County offices' (Sept. 19, 2026), 2026 general Clark County voter guide (opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bill Young: criticism or controversy",
+        "where": "Las Vegas Review-Journal 2026 general-election endorsements editorial (copy cached by fetch-text; reviewjournal.com now returns 403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "not searchable: HTTP 410",
+        "where": "Las Vegas Sun search (lasvegassun.com/search/?q=...)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Bill Young: no results rendered (Google-powered search)",
+        "where": "KNPR site search (www.knpr.org/search?q=..., opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "statements responding to any criticism: none",
+        "where": "Campaign site billyoung4clarkcountynvrecorder.com (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
