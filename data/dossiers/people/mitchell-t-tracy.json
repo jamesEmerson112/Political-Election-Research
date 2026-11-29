@@ -1,6 +1,61 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:mitchell-t-tracy",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "audit-county-government-for-fraud-abuse-and-waste",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Tracy's campaign website says he will audit Clark County government for fraud, abuse and waste; the Nevada Independent reported that he said he would do so if elected.",
+        "title": "Audit Clark County government for fraud, abuse and waste",
+        "citations": [
+          {
+            "source": "src:mitchelltracy-com-438a23d511",
+            "quote": "I WILL AUDIT CLARK COUNTY GOVERNMENT FOR FRAUD, ABUSE, AND WASTE.",
+            "locator": "home page banner"
+          },
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "If elected, he said he will audit the government for \"fraud, abuse and waste.\"",
+            "locator": "Treasurer section"
+          }
+        ]
+      },
+      {
+        "id": "reduce-credit-and-debit-card-fees",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Tracy's campaign website lists reducing credit and debit card fees; it does not say which fees or how.",
+        "title": "Reduce credit and debit card fees",
+        "citations": [
+          {
+            "source": "src:mitchelltracy-com-438a23d511",
+            "quote": "REDUCE CREDIT & DEBIT CARD FEES.",
+            "locator": "home page banner"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "platform, priorities, if elected",
+        "where": "mitchelltracy.com campaign site (opened; recorded above)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mitchell Tracy",
+        "where": "Nevada Independent 2026-09-19 Clark County offices article (opened; recorded above) and 2026 voter guide (opened: values statements only)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "nvsos.gov, silverstateelection.nv.gov (bot check), www.reviewjournal.com (403; its 2026 voter guide candidate profiles could not be opened) and web.archive.org (timeout) not reachable from this session"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
