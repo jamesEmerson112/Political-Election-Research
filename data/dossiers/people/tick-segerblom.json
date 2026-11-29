@@ -1,6 +1,100 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:tick-segerblom",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "sales-tax-for-clark-county-schools",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "His campaign issues page says he has proposed a one-percent sales tax to raise $400 million for Clark County public schools, and that marijuana revenues go to schools.",
+        "title": "One-percent sales tax for Clark County public schools",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "That's why I’ve proposed that marijuana revenues go to our schools, and it's why I have proposed a one-percent sales tax to raise $400 million for Clark County public schools."
+          }
+        ]
+      },
+      {
+        "id": "neighborhood-service-agency",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "Says a Neighborhood Service Agency should be established as a one-stop office for road maintenance, street cleaning and other neighborhood issues.",
+        "title": "Neighborhood Service Agency",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "Finally, we need to establish a hardworking and dedicated Neighborhood Service Agency, a government agency that will work to ensure our roads are maintained, our streets are clean, and our residents have a one-stop shop for neighborhood issues."
+          }
+        ]
+      },
+      {
+        "id": "las-vegas-art-museum-and-parks",
+        "as_of": "2026-11-28",
+        "summary": "Says Clark County should invest in parks and establish a Las Vegas Art Museum and other cultural amenities.",
+        "title": "Las Vegas Art Museum and parks",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "We need to invest in attractive parks and establish a Las Vegas Art Museum."
+          }
+        ]
+      },
+      {
+        "id": "monorail-to-airport-and-more-transit",
+        "as_of": "2026-11-28",
+        "issue": "transportation",
+        "summary": "Says the Monorail should connect to the airport and extend to Mandalay Bay, that bus service should be improved, and that road-work \"orange cones\" should be restricted.",
+        "title": "Monorail to the airport and Mandalay Bay; more public transit",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "For years, people have been saying we need to connect the Monorail to the airport, and I agree! Beyond that, the Monorail needs to go to Mandalay Bay to alleviate the new stadium traffic."
+          },
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "We also need more public transit, including improved bus service so that just getting to and from work is not a two-hour ordeal."
+          },
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "We also need to restrict the dreaded “orange cones” that literally cover every street in our valley."
+          }
+        ]
+      },
+      {
+        "id": "smaller-units-and-accessory-units",
+        "as_of": "2026-11-28",
+        "issue": "housing",
+        "summary": "Says developers should be allowed to build cheaper, smaller units and \"mother-in-law\" units on existing lots, and that veteran and senior group homes should be subsidized.",
+        "title": "Smaller housing units, \"mother-in-law\" units and subsidized group homes",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "We need more comprehensive planning, and we need to allow developers to build cheaper, smaller units, permit “mother-in-law unit” on existing lots, and subsidize veteran and senior group homes."
+          }
+        ]
+      },
+      {
+        "id": "more-police-officers-and-community-patrols",
+        "as_of": "2026-11-28",
+        "issue": "public-safety",
+        "summary": "Says he will work with the Las Vegas Metropolitan Police Department to hire more officers and increase regular community patrols.",
+        "title": "More police officers and community patrols",
+        "citations": [
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "My goal is to strengthen bonds between our communities and the police department by increasing regular community patrols to relieve tension in our neighborhoods."
+          },
+          {
+            "source": "src:tick4nevada-com-4f055476f9",
+            "quote": "Everyone deserves to feel safe anywhere in Las Vegas, and that is what I will strive to accomplish by working with the Las Vegas Metropolitan Police Department to hire more officers, improve community connections, and ensure everyone feels secure reaching out to the police."
+          }
+        ]
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
