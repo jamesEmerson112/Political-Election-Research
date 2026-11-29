@@ -1,6 +1,61 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:steven-t-borella",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "text-alerts-for-recording-notifications",
+        "as_of": "2026-11-28",
+        "issue": "technology",
+        "summary": "The Libertarian Party's candidate biography says Borella's campaign is working to expand the Recorder's recording notification services to include text alerts, so residents are notified faster when documents are recorded under their name or property.",
+        "title": "Text alerts for recording notifications",
+        "citations": [
+          {
+            "source": "src:lp-org-f049055472",
+            "quote": "His campaign is focused on making the Recorder’s Office easier for everyday residents to use, expanding public awareness of recording notification services, and working to expand those notifications to include text alerts so residents can be notified faster when documents are recorded under their name or property.",
+            "locator": "Candidate Bio"
+          }
+        ]
+      },
+      {
+        "id": "public-awareness-of-recorder-services",
+        "as_of": "2026-11-28",
+        "issue": "government",
+        "summary": "The Libertarian Party's candidate biography says Borella's campaign focuses on expanding public awareness of recording notification services; The Nevada Independent reported (Sept. 19, 2026) that he wants to improve community outreach because many people are not aware of the office's services.",
+        "title": "Public awareness of the Recorder's services and notifications",
+        "citations": [
+          {
+            "source": "src:lp-org-f049055472",
+            "quote": "His campaign is focused on making the Recorder’s Office easier for everyday residents to use, expanding public awareness of recording notification services, and working to expand those notifications to include text alerts so residents can be notified faster when documents are recorded under their name or property.",
+            "locator": "Candidate Bio"
+          },
+          {
+            "source": "src:thenevadaindependent-com-b73a363833",
+            "quote": "Most importantly, he said he wants to modernize the office and improve community outreach because many people aren't aware of the services that the recorder's office offers.",
+            "locator": "Recorder section"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals: lists property rights, digital efficiency, privacy protections and transparency as general priorities, with no specific proposal",
+        "where": "Campaign site stevenborellaforclarkcountyrecorder.com (home page, opened; Contact page has no text)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Borella proposals",
+        "where": "Libertarian Party candidate page lp.org/candidate/steven-borella (Candidate Bio, opened)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Borella proposals",
+        "where": "The Nevada Independent: 'These small Clark County offices' (Sept. 19, 2026) and 2026 general Clark County voter guide (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
