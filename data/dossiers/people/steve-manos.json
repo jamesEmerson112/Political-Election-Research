@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:steve-manos",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "record / results / ordinance / budget",
+        "where": "https://www.manosforcongress.com (campaign site: Steve's resume and Steve's Record sections): describes city-level results in general terms but names no specific enacted ordinance, program or adopted budget with a date"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Manos council actions",
+        "where": "https://www.lake-elsinore.org/204/Agendas-Minutes (City of Lake Elsinore agendas and minutes): no searchable index of council actions by member in the page text"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Lake Elsinore legislation",
+        "where": "https://lake-elsinore.legistar.com/Legislation.aspx and webapi.legistar.com/v1/lake-elsinore: not set up for Lake Elsinore"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Steve Manos Lake Elsinore mayor council ordinance adopted",
+        "where": "Web search for documented outcomes of his council and mayoral terms"
+      }
+    ]
+  }
+}
