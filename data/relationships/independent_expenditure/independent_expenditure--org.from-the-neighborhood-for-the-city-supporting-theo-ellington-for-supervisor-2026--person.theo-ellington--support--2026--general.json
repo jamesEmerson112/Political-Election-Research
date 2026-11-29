@@ -1,0 +1,186 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.from-the-neighborhood-for-the-city-supporting-theo-ellington-for-supervisor-2026--person.theo-ellington--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 24055374,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:from-the-neighborhood-for-the-city-supporting-theo-ellington-for-supervisor-2026",
+  "target": "person:theo-ellington",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-c806323701",
+      "locator": "Form 460 Schedule D, transaction PDT1 (2026-09-16, $4,620.50, WEBSITE - NEWWORLD INC., DESIGN SERVICES, $2500; EMC RESEARCH, INC., POLLING, $37.50; HEIDI L. SIECK LLC., CONSULTING, $2083)"
+    },
+    {
+      "source": "src:data-sf-gov-c806323701",
+      "locator": "Form 460 Schedule D, transaction PDT2 (2026-09-16, $4,620.50, FACEBOOK PAGE - NEWWORLD INC., DESIGN SERVICES, $2500; EMC RESEARCH, INC., POLLING, $37.50; HEIDI L. SIECK LLC., CONSULTING, $2083)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT14 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT15 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT16 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT17 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT18 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT19 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT20 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT21 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT22 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT23 (2026-09-30, $6,847.05, FACEBOOK VIDEOS - NEWWORLD INC., DESIGN SERVICES, $900; EMC RESEARCH, INC., POLLING, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT3 (2026-09-30, $4,620.50, YOUTUBE PAGE - NEWWORLD INC., DESIGN SERVICES, $2500; EMC RESEARCH, INC., POLLING, $37.50; HEIDI L. SIECK LLC., CONSULTING, $2083)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT6 (2026-10-01, $4,153.00, PRINT AD - GAZETTEER, INC., PUBLICATION; $1800; NEWWORLD INC., DESIGN SERVICES, $270; HEIDI L. SIECK LLC., CONSULTING, $2083)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT24 (2026-10-04, $4,643.00, PRINT AD - WIND NEWSPAPER, PUBLICATION; $2290; NEWWORLD INC., DESIGN SERVICES, $270; HEIDI L. SIECK LLC., CONSULTING, $2083)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT25 (2026-10-05, $8,852.73, PRINT AD - WORLD JOURNAL SF, LLC, PUBLICATION; $7880.40; NEWWORLD INC., DESIGN SERVICES, $270; HEIDI L. SIECK LLC., CONSULTING, $694.33)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT26 (2026-10-05, $1,279.33, DIGITAL AD - WORLD JOURNAL SF, LLC, PUBLICATION; $315; NEWWORLD INC., DESIGN SERVICES, $270; HEIDI L. SIECK LLC., CONSULTING, $694.33)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT9 (2026-10-05, $5,164.33, PRINT AD - SING TAO DAILY, PUBLICATION; $4200; NEWWORLD INC., DESIGN SERVICES, $270; HEIDI L. SIECK LLC., CONSULTING, $694.33)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT11 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT12 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT13 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT14 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT15 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT16 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT17 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT18 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT19 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT20 (2026-10-07, $7,500.00, FACEBOOK VIDEOS - NEWWORLD, INC., MEDIA BOOST, $7500)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT30 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT31 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT32 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT33 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT34 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction EDT35 (2026-10-13, $5,947.05, YOUTUBE VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30; THEM APPLES FILMS LLC, $5000, MEDIA PRODUCTION)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT22 (2026-10-14, $4,000.00, YOUTUBE VIDEOS - NEWWORLD, INC., MEDIA BOOST, $4000)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT23 (2026-10-14, $4,000.00, YOUTUBE VIDEOS - NEWWORLD, INC., MEDIA BOOST, $4000)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT24 (2026-10-14, $4,000.00, YOUTUBE VIDEOS - NEWWORLD, INC., MEDIA BOOST, $4000)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT25 (2026-10-14, $4,000.00, YOUTUBE VIDEOS - NEWWORLD, INC., MEDIA BOOST, $4000)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT26 (2026-10-14, $4,000.00, YOUTUBE VIDEOS - NEWWORLD, INC., MEDIA BOOST, $4000)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT30 (2026-10-16, $947.05, INSTAGRAM VIDEOS - NEWWORLD INC., DESIGN SERVICES, $738.75; HEIDI L. SIECK LLC., CONSULTING, $208.30)"
+    },
+    {
+      "source": "src:data-sf-gov-70ba3031d6",
+      "locator": "Form 460 Schedule D, transaction PDT31 (2026-10-16, $2,500.00, INSTAGRAM VIDEOS - NEWWORLD INC., INFLUENCER CONTENT, $2500)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the 41 independent expenditures (transaction code IND) itemized on Schedule D of the spender's Form 460 reports for periods ending on or before the 2026-10-28 finance cutoff, as published on DataSF. The Form 496 late reports for the same spending are not added."
+}

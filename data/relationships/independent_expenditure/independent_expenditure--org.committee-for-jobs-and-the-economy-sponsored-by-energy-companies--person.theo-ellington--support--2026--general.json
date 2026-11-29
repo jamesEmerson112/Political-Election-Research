@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.committee-for-jobs-and-the-economy-sponsored-by-energy-companies--person.theo-ellington--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 2784186,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:committee-for-jobs-and-the-economy-sponsored-by-energy-companies",
+  "target": "person:theo-ellington",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-c7a0ec97aa",
+      "locator": "Form 496, transaction EDT91 (2026-10-12, $27,841.86, WEB)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the 1 Form 496 expenditures with an expenditure date on or before the 2026-10-28 finance cutoff, as published on DataSF (latest version of each filing). No Form 460 Schedule D rows from this spender naming the candidate are published on DataSF, so the Form 496 late reports are used. Zero-dollar rows that refer to costs disclosed earlier are not cited."
+}

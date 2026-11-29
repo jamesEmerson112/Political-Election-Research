@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "independent_expenditure--org.california-alliance-of-family-owned-businesses-pac--person.theo-ellington--support--2026--general",
+  "type": "independent_expenditure",
+  "cycle": 2026,
+  "election_designation": "general",
+  "money": {
+    "amount_cents": 19013710,
+    "basis": "aggregated_by_project",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "side": "support",
+  "spender": "org:california-alliance-of-family-owned-businesses-pac",
+  "target": "person:theo-ellington",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-523165bb2b",
+      "locator": "Form 496, transaction EDT81 (2026-10-05, $2,624.47, WALK PIECE)"
+    },
+    {
+      "source": "src:data-sf-gov-523165bb2b",
+      "locator": "Form 496, transaction PDT245 (2026-10-05, $25,441.00, CANVASSING PROGRAM)"
+    },
+    {
+      "source": "src:data-sf-gov-70e076837a",
+      "locator": "Form 496, transaction EDT105 (2026-10-07, $11,714.87, MAILER)"
+    },
+    {
+      "source": "src:data-sf-gov-9c3b44328b",
+      "locator": "Form 496, transaction EDT118 (2026-10-09, $431.25, WEBSITE)"
+    },
+    {
+      "source": "src:data-sf-gov-9c3b44328b",
+      "locator": "Form 496, transaction EDT119 (2026-10-09, $21,176.34, DIGITAL ADS)"
+    },
+    {
+      "source": "src:data-sf-gov-9c3b44328b",
+      "locator": "Form 496, transaction EDT139 (2026-10-09, $10,851.00, PRODUCTION FOR DIGITAL ADS)"
+    },
+    {
+      "source": "src:data-sf-gov-2dc736e115",
+      "locator": "Form 496, transaction EDT137 (2026-10-12, $567.59, T-SHIRTS)"
+    },
+    {
+      "source": "src:data-sf-gov-2dc736e115",
+      "locator": "Form 496, transaction EDT138 (2026-10-13, $5,615.35, MAILER)"
+    },
+    {
+      "source": "src:data-sf-gov-a1f7695e46",
+      "locator": "Form 496, transaction EDT140 (2026-10-14, $21,176.33, DIGITAL ADS)"
+    },
+    {
+      "source": "src:data-sf-gov-a1f7695e46",
+      "locator": "Form 496, transaction EDT141 (2026-10-14, $11,714.87, MAILER)"
+    },
+    {
+      "source": "src:data-sf-gov-ba0a236b47",
+      "locator": "Form 496, transaction EDT152 (2026-10-16, $2,484.29, TEXT MESSAGE PROGRAM)"
+    },
+    {
+      "source": "src:data-sf-gov-ba0a236b47",
+      "locator": "Form 496, transaction EDT153 (2026-10-17, $21,176.33, DIGITAL ADS)"
+    },
+    {
+      "source": "src:data-sf-gov-4bda81bca3",
+      "locator": "Form 496, transaction EDT164 (2026-10-21, $25,441.00, MAILER)"
+    },
+    {
+      "source": "src:data-sf-gov-9045b804a8",
+      "locator": "Form 496, transaction EDT167 (2026-10-22, $11,412.00, NEWSPAPER AD)"
+    },
+    {
+      "source": "src:data-sf-gov-06c08d085e",
+      "locator": "Form 496, transaction EDT180 (2026-10-27, $11,714.87, MAILER)"
+    },
+    {
+      "source": "src:data-sf-gov-06c08d085e",
+      "locator": "Form 496, transaction EDT181 (2026-10-27, $6,595.54, MAILER)"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "Sum of the 16 Form 496 expenditures with an expenditure date on or before the 2026-10-28 finance cutoff, as published on DataSF (latest version of each filing). No Form 460 Schedule D rows from this spender naming the candidate are published on DataSF, so the Form 496 late reports are used. Zero-dollar rows that refer to costs disclosed earlier are not cited."
+}
