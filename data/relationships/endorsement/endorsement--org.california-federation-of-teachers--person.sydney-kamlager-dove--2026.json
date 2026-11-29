@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-teachers--person.sydney-kamlager-dove--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sydney-kamlager-dove",
+  "endorser": "org:california-federation-of-teachers",
+  "citations": [
+    {
+      "source": "src:cft-org-a50c9ed002",
+      "quote": "CD 37 Sydney Kamlager-Dove",
+      "locator": "Page 2, U.S. HOUSE"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

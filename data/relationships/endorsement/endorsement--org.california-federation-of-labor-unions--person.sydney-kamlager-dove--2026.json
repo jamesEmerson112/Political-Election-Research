@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-federation-of-labor-unions--person.sydney-kamlager-dove--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:sydney-kamlager-dove",
+  "endorser": "org:california-federation-of-labor-unions",
+  "citations": [
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "Oakland, August 4, 2026",
+      "locator": "p. 1, heading"
+    },
+    {
+      "source": "src:calaborfed-org-c5b903031b",
+      "quote": "37 Sydney Kamlager (D)",
+      "locator": "p. 2, United States Representatives in Congress (District, Candidate)"
+    },
+    {
+      "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+      "quote": "United States Representative District 37\nSydney Kamlager-Dove Democratic",
+      "locator": "PDF page 11 (list page 10 of 41), United States Representative District 37"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The list names the District 37 candidate as \"Sydney Kamlager\"; the Secretary of State's certified list shows Sydney Kamlager-Dove as the District 37 candidate of that first name."
+}
