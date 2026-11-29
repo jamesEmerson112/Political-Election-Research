@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-congress-of-republicans--person.ritesh-tandon--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ritesh-tandon",
+  "endorser": "org:california-congress-of-republicans",
+  "citations": [
+    {
+      "source": "src:ccr-gop-com-19005a18fc",
+      "quote": "17 Ritesh Tandon",
+      "locator": "CCR Endorsements 2026, U.S. Congress list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-party--person.ritesh-tandon--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ritesh-tandon",
+  "endorser": "org:california-republican-party",
+  "citations": [
+    {
+      "source": "src:cagop-org-2ab566d531",
+      "quote": "CD 17: RITESH TANDON",
+      "locator": "2026 CRP Endorsements, U.S. House"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
