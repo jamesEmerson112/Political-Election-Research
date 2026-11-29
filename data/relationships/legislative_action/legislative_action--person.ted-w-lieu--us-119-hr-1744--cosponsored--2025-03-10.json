@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ted-w-lieu--us-119-hr-1744--cosponsored--2025-03-10",
+  "type": "legislative_action",
+  "person": "person:ted-w-lieu",
+  "action": "cosponsored",
+  "bill": "us-119-hr-1744",
+  "cycle": 2026,
+  "date": "2025-03-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-88aedad838",
+      "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-03-10</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-88aedad838",
+      "quote": "<sponsors> <item> <bioguideId>S000522</bioguideId> <fullName>Rep. Smith, Christopher H. [R-NJ-4]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cosponsor (sponsor: Rep. Smith, Christopher H. [R-NJ-4]); the bill became Public Law 119-137 on 2026-11-03."
+}

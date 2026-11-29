@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-ed88b379ea",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 5936, 114th Congress (West Los Angeles Leasing Act of 2016)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/114/hr/BILLSTATUS-114hr5936.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles, CRS summaries) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text (whitespace normalized). Not archived: web.archive.org was unreachable from the research environment."
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-88aedad838",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 1744, 119th Congress (United States Commission on International Religious Freedom Reauthorization Act of 2026)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1744.xml",
+  "notes": "Official bill status data (sponsor, cosponsors, actions, titles, CRS summaries) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text (whitespace normalized). Not archived: web.archive.org was unreachable from the research environment."
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1744",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-11-03",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-88aedad838",
+        "quote": "<actionDate>2026-11-03</actionDate> <text>Became Public Law No: 119-137.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "civil_rights",
+  "summary": {
+    "value": "To extend and authorize annual appropriations for the United States Commission on International Religious Freedom through fiscal year 2026.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-88aedad838",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To extend and authorize annual appropriations for the United States Commission on International Religious Freedom through fiscal year 2026.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "United States Commission on International Religious Freedom Reauthorization Act of 2026",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-88aedad838",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>United States Commission on International Religious Freedom Reauthorization Act of 2026</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-114-hr-5936",
+  "status": {
+    "value": "enacted",
+    "as_of": "2016-09-29",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ed88b379ea",
+        "quote": "<actionDate>2016-09-29</actionDate> <text>Became Public Law No: 114-226.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "housing",
+  "summary": {
+    "value": "To amend title 38, United States Code, to authorize the Secretary of Veterans Affairs to enter into agreements with certain health care providers to furnish health care to veterans, to authorize the Secretary to enter into certain leases at the Department of Veterans Affairs West Los Angeles Campus in Los Angeles, California, to make certain improvements to the enhanced-use lease authority of the Department, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ed88b379ea",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend title 38, United States Code, to authorize the Secretary of Veterans Affairs to enter into agreements with certain health care providers to furnish health care to veterans, to authorize the Secretary to enter into certain leases at the Department of Veterans Affairs West Los Angeles Campus in Los Angeles, California, to make certain improvements to the enhanced-use lease authority of the Department, and for other purposes.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "West Los Angeles Leasing Act of 2016",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ed88b379ea",
+        "quote": "<titleType>Display Title</titleType> <title>West Los Angeles Leasing Act of 2016</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

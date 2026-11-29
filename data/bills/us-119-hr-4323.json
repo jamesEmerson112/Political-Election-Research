@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4323",
+  "status": {
+    "value": "enacted",
+    "as_of": "2026-01-23",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6ad438bb55",
+        "quote": "<actionDate>2026-01-23</actionDate> <text>Became Public Law No: 119-73.</text>",
+        "locator": "actions"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "summary": {
+    "value": "To provide for the vacating of certain convictions and expungement of certain arrests of victims of human trafficking.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6ad438bb55",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To provide for the vacating of certain convictions and expungement of certain arrests of victims of human trafficking.</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "title": {
+    "value": "Trafficking Survivors Relief Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6ad438bb55",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Trafficking Survivors Relief Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ted-w-lieu--us-119-hr-4323--cosponsored--2025-07-14",
+  "type": "legislative_action",
+  "person": "person:ted-w-lieu",
+  "action": "cosponsored",
+  "bill": "us-119-hr-4323",
+  "cycle": 2026,
+  "date": "2025-07-14",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-6ad438bb55",
+      "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-07-14</sponsorshipDate> <isOriginalCosponsor>False</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-6ad438bb55",
+      "quote": "<sponsors> <item> <bioguideId>F000478</bioguideId> <fullName>Rep. Fry, Russell [R-SC-7]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Cosponsor (sponsor: Rep. Fry, Russell [R-SC-7]); the bill became Public Law 119-73 on 2026-01-23."
+}

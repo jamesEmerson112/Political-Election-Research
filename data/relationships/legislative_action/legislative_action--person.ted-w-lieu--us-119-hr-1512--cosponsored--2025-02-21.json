@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ted-w-lieu--us-119-hr-1512--cosponsored--2025-02-21",
+  "type": "legislative_action",
+  "person": "person:ted-w-lieu",
+  "action": "cosponsored",
+  "bill": "us-119-hr-1512",
+  "cycle": 2026,
+  "date": "2025-02-21",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f40256b0fc",
+      "quote": "<item> <bioguideId>L000582</bioguideId> <fullName>Rep. Lieu, Ted [D-CA-36]</fullName> <firstName>Ted</firstName> <lastName>Lieu</lastName> <party>D</party> <state>CA</state> <district>36</district> <sponsorshipDate>2025-02-21</sponsorshipDate> <isOriginalCosponsor>True</isOriginalCosponsor>",
+      "locator": "cosponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f40256b0fc",
+      "quote": "<sponsors> <item> <bioguideId>W000812</bioguideId> <fullName>Rep. Wagner, Ann [R-MO-2]</fullName>",
+      "locator": "sponsors"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Original cosponsor (sponsor: Rep. Wagner, Ann [R-MO-2]); the bill became Public Law 119-45 on 2025-12-02."
+}
