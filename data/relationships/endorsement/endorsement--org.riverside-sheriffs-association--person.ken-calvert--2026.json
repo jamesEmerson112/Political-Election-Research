@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.riverside-sheriffs-association--person.ken-calvert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-04-09",
+  "endorsee": "person:ken-calvert",
+  "endorser": "org:riverside-sheriffs-association",
+  "citations": [
+    {
+      "source": "src:mynewsla-com-3fc15b6edf",
+      "quote": "The Riverside Sheriffs’ Association endorsed Rep. Ken Calvert, R- Corona, in the race for the new 40th District, Calvert’s office announced Thursday.",
+      "locator": "article"
+    },
+    {
+      "source": "src:mynewsla-com-3fc15b6edf",
+      "quote": "“Ken Calvert is a true champion for law enforcement here in Riverside County and in Washington, D.C.,” said Riverside Sheriffs’ Association President Jose Santos.",
+      "locator": "article"
+    },
+    {
+      "source": "src:calvertforcongress-com-7e9e14f234",
+      "quote": "including the Riverside County Republican Party, the California Republican Assembly, Riverside County Sheriff Chad Bianco, Riverside County District Attorney Mike Hestrin, and the Riverside Sheriffs’ Association.",
+      "locator": "campaign release, October 15, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

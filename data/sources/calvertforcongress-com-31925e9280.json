@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "calvertforcongress-com-31925e9280",
+  "kind": "candidate_website",
+  "accessed": "2026-11-29",
+  "publisher": "Calvert for Congress Committee",
+  "title": "NEWS",
+  "url": "https://calvertforcongress.com/news",
+  "notes": "Campaign news index (post titles and first lines), opened 2026-11-29 through tools/research/fetch-text.mjs. The campaign Endorsements page (calvertforcongress.com/endorsements) returned HTTP 502 on three tries. Not archived: web.archive.org was unreachable from the research environment."
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.corona-firefighters-association--person.ken-calvert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-05",
+  "endorsee": "person:ken-calvert",
+  "endorser": "org:corona-firefighters-association",
+  "citations": [
+    {
+      "source": "src:calvertforcongress-com-31925e9280",
+      "quote": "October 5, 2026 Corona Firefighters Association Endorses Ken Calvert for Congress The Corona Firefighters Association announced its endorsement of Congressman Ken Calvert for reelection",
+      "locator": "news index, October 5, 2026 post"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

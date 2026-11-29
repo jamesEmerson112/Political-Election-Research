@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.national-border-patrol-council--person.ken-calvert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-15",
+  "endorsee": "person:ken-calvert",
+  "endorser": "org:national-border-patrol-council",
+  "citations": [
+    {
+      "source": "src:calvertforcongress-com-7e9e14f234",
+      "quote": "Congressman Ken Calvert today announced the endorsement of the National Border Patrol Council (NBPC), the labor union representing approximately 18,000 U.S. Border Patrol agents and support personnel nationwide.",
+      "locator": "campaign release, October 15, 2026"
+    },
+    {
+      "source": "src:calvertforcongress-com-7e9e14f234",
+      "quote": "\"The National Border Patrol Council is proud to endorse Ken Calvert because of his steadfast support for the men and women on the frontlines protecting our borders,” said National Border Patrol Council President Paul Perez.",
+      "locator": "campaign release, October 15, 2026"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

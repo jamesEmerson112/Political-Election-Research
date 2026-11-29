@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-assembly--person.ken-calvert--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:ken-calvert",
+  "endorser": "org:california-republican-assembly",
+  "citations": [
+    {
+      "source": "src:calvertforcongress-com-7e9e14f234",
+      "quote": "including the Riverside County Republican Party, the California Republican Assembly, Riverside County Sheriff Chad Bianco, Riverside County District Attorney Mike Hestrin, and the Riverside Sheriffs’ Association.",
+      "locator": "campaign release, October 15, 2026: endorsers backing Calvert"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
