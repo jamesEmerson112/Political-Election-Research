@@ -1,6 +1,83 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:judy-chu",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "house-ethics-committee-letter-of-reproval-2014",
+        "date": "2014-12-11",
+        "resolution": {
+          "date": "2014-12-11",
+          "summary": "The Committee issued the letter of reproval and stated it would consider the matter closed after publishing the report.",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-8429e02e4e",
+              "quote": "Following the publication of this Report, the Committee will consider this matter closed.",
+              "locator": "V. Conclusion"
+            }
+          ]
+        },
+        "response": {
+          "date": "2014-12-11",
+          "summary": "The Committee's report states that Chu expressed regret for her communications with two of her staff members, during the investigation, about matters the Committee was investigating.",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-8429e02e4e",
+              "quote": "Representative Chu has expressed regret for her inappropriate communications with two of her staff members, during the Committee's investigation, regarding matters the Committee was investigating.",
+              "locator": "I. Introduction"
+            }
+          ]
+        },
+        "summary": "In House Report 113-665 (December 11, 2014), the Committee on Ethics stated that its investigation found Chu's Chief of Staff and Legislative Director directed staff to do campaign-related work using official resources on a sporadic and limited basis, found no evidence Chu was aware of it, and found that Chu took actions that interfered with the Committee's investigation; the Committee issued her a public letter of reproval.",
+        "title": "House Ethics Committee letter of reproval (2014)",
+        "citations": [
+          {
+            "source": "src:govinfo-gov-8429e02e4e",
+            "quote": "This investigation uncovered evidence that Representative Chu's Chief of Staff and Legislative Director directed members of Representative Chu's staff to perform campaign-related work using official resources on a sporadic and limited basis, but did not reveal any evidence that Representative Chu was aware of any improper use of official resources for campaign purposes.",
+            "locator": "I. Introduction"
+          },
+          {
+            "source": "src:govinfo-gov-8429e02e4e",
+            "quote": "However, the Committee did find that Representative Chu took actions that interfered with the Committee's investigation of this matter.",
+            "locator": "I. Introduction"
+          },
+          {
+            "source": "src:govinfo-gov-8429e02e4e",
+            "quote": "For her violations of House Rules, the Committee has issued a public letter of reproval to Representative Chu.",
+            "locator": "I. Introduction"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Judy Chu",
+        "where": "House Committee on Ethics, committee report page for Representative Judy Chu (ethics.house.gov) and House Report 113-665 on govinfo.gov"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Judy Chu: no ethics, legal or conduct matter reported",
+        "where": "CalMatters WordPress search (calmatters.org/wp-json/wp/v2/posts?search=Judy Chu, 10 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Judy Chu: one article (2024-12-23) reports her 2024 Congressional Women of the Year honor for Arcadia Councilwoman Eileen Wang and Chu's statement; a single publisher (it cites the Los Angeles Times, whose article URL could not be found), so not recorded",
+        "where": "HeySoCal.com / Arcadia Weekly WordPress search (heysocal.com/wp-json/wp/v2/posts?search=Judy Chu, 30 most recent posts)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "blocked (HTTP 403); not searched",
+        "where": "ethics.house.gov site search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not available in this session (search budget used up)",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
