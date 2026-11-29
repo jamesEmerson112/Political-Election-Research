@@ -24,6 +24,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "University of California, Santa Barbara",
+          "year": 1986,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., University of California, Santa Barbara, CA, 1986",
+              "locator": "California, Second District, page 21 (PDF page 32)"
+            },
+            {
+              "source": "src:huffman-house-gov-4795995bb9",
+              "quote": "Jared graduated magna cum laude from U.C. Santa Barbara, where he was a three-time NCAA All-American volleyball player."
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Boston College Law School",
+          "year": 1990,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Boston College, Newton, MA, 1990",
+              "locator": "California, Second District, page 21 (PDF page 32)"
+            },
+            {
+              "source": "src:huffman-house-gov-4795995bb9",
+              "quote": "before attending and graduating cum laude from Boston College Law School."
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative",
       "citations": [
