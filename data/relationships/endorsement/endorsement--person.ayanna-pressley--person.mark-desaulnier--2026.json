@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.ayanna-pressley--person.mark-desaulnier--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mark-desaulnier",
+  "endorser": "person:ayanna-pressley",
+  "citations": [
+    {
+      "source": "src:desaulnierforcongress-com-28cdf88ed0",
+      "quote": "Ayanna Pressley, United States Representative (MA",
+      "locator": "Endorsements page, National Leaders (the page omits the closing parenthesis)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.mark-desaulnier--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mark-desaulnier",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-aeb4feb5a7",
+      "quote": "CA 10 - Mark DeSaulnier",
+      "locator": "U.S. Congress"
+    },
+    {
+      "source": "src:desaulnierforcongress-com-28cdf88ed0",
+      "quote": "California Democratic Party",
+      "locator": "Endorsements page, Labor & Progressive Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-schiff--person.mark-desaulnier--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mark-desaulnier",
+  "endorser": "person:adam-schiff",
+  "citations": [
+    {
+      "source": "src:desaulnierforcongress-com-28cdf88ed0",
+      "quote": "Adam Schiff, United States Senator (CA)",
+      "locator": "Endorsements page, National Leaders"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

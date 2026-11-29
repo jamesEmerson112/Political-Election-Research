@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.democratic-party-of-contra-costa-county--person.mark-desaulnier--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mark-desaulnier",
+  "endorser": "org:democratic-party-of-contra-costa-county",
+  "citations": [
+    {
+      "source": "src:desaulnierforcongress-com-28cdf88ed0",
+      "quote": "Democratic Party of Contra Costa County",
+      "locator": "Endorsements page, Labor & Progressive Organizations"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
