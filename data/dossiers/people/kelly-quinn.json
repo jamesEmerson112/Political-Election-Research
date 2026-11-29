@@ -1,6 +1,47 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:kelly-quinn",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\" (all results)",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\"",
+        "where": "KNPR site search (knpr.org/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\" (search page returned no readable results)",
+        "where": "The Nevada Independent site search (thenevadaindependent.com/?s=)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "\"Kelly Quinn\" (search page returned HTTP 410)",
+        "where": "Las Vegas Sun site search (lasvegassun.com/search)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Assembly District 5 candidate entry",
+        "where": "The Nevada Independent 2026 Clark State Assembly voter guide"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked hosts",
+        "where": "www.reviewjournal.com (403), nvsos.gov and silverstateelection.nv.gov (bot check) and nvcourts.gov (403) could not be read from this session"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "campaign site",
+        "where": "quinnfornv.com (home, About, Issues, Endorsements)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
