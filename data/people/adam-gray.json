@@ -44,6 +44,59 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2024-11-05",
+          "jurisdiction": "California's 13th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "start": "2025-01-03",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 119th Congress on November 5, 2024.",
+              "locator": "PDF page 37 (directory page 26), California, Thirteenth District, Adam Gray biography"
+            },
+            {
+              "source": "src:clerk-house-gov-19e6f62812",
+              "quote": "California (CA) – 13th, Democrat",
+              "locator": "Member profile header for Adam Gray"
+            },
+            {
+              "source": "src:clerk-house-gov-19e6f62812",
+              "quote": "Oath of Office: Jan. 03, 2025",
+              "locator": "Member profile header for Adam Gray"
+            },
+            {
+              "source": "src:gray-house-gov-a34c170f36",
+              "quote": "Congressman Adam Gray represents California’s 13th Congressional District",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2022",
+          "office_ref": "office:california-assembly-member",
+          "start": "2012",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2012–\n22",
+              "locator": "PDF page 37 (directory page 26), California, Thirteenth District, Adam Gray biography"
+            },
+            {
+              "source": "src:gray-house-gov-a34c170f36",
+              "quote": "Prior to serving in Congress, Adam spent 10 years representing Merced and Stanislaus Counties in the California State Assembly",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
