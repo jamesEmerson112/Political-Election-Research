@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.transport-workers-union-of-america-political-action-committee--org.dj-brookter-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:transport-workers-union-of-america-political-action-committee",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-10-18"
+    }
+  },
+  "recipient": "org:dj-brookter-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-78b44412cf",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC1160\",\"transaction_last_name\":\"Transport Workers Union of America Political Action Committee (FEC ID#C00008268)\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction INC1160 (2026-10-27, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

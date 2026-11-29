@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/organization.schema.json",
+  "id": "transport-workers-union-of-america-political-action-committee",
+  "name": "Transport Workers Union of America Political Action Committee",
+  "aliases": [
+    "Transport Workers Union of America Political Action Committee (FEC ID#C00008268)"
+  ],
+  "ids": [
+    {
+      "id": "C00008268",
+      "system": "fec_committee"
+    }
+  ],
+  "links": {},
+  "org_type": "general_purpose_pac",
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--org.sign-display-and-allied-crafts-510-pac--org.dj-brookter-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "org:sign-display-and-allied-crafts-510-pac",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2026-09-20"
+    }
+  },
+  "recipient": "org:dj-brookter-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-095c931663",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC1135\",\"transaction_last_name\":\"Sign, Display & Allied Crafts, 510 PAC\",\"transaction_amount_1\":\"500.0\"",
+      "locator": "Form 460 Schedule A, transaction INC1135 (2026-10-13, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

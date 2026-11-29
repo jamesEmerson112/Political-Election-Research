@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.dionjay-dj-brookter--org.dj-brookter-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:dionjay-dj-brookter",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-07-01"
+    }
+  },
+  "recipient": "org:dj-brookter-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sfgov-org-aa1e251325",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC1\",\"transaction_first_name\":\"Dion-Jay\",\"transaction_last_name\":\"Brookter\",\"transaction_amount_1\":\"100.0\"",
+      "locator": "Form 460 Schedule A, transaction INC1 (2025-07-08, $100.00)"
+    },
+    {
+      "source": "src:data-sfgov-org-aa1e251325",
+      "quote": "\"form_type\":\"A\",\"transaction_id\":\"INC45\",\"transaction_first_name\":\"Dion-Jay\",\"transaction_last_name\":\"Brookter\",\"transaction_amount_1\":\"400.0\"",
+      "locator": "Form 460 Schedule A, transaction INC45 (2025-08-22, $400.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The candidate's own contributions to his committee (filed under the name Dion-Jay Brookter)."
+}
