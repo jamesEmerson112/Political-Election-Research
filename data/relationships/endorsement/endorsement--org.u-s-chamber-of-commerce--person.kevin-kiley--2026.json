@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.u-s-chamber-of-commerce--person.kevin-kiley--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-08",
+  "endorsee": "person:kevin-kiley",
+  "endorser": "org:u-s-chamber-of-commerce",
+  "citations": [
+    {
+      "source": "src:uschamber-com-56c988379d",
+      "quote": "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Rep. Kevin Kiley for California’s Sixth Congressional District.",
+      "locator": "Release body, first paragraph"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

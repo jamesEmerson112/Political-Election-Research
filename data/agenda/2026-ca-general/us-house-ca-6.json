@@ -12,6 +12,34 @@
       "name": "Richard Pan"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-6|endorsements|person:kevin-kiley",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements, endorsed by",
+          "where": "Campaign site electkevinkiley.com: home page, /about/, /coalitions/, /news/, /media-resources/, /legislation/ and the page sitemap (page-sitemap.xml lists no endorsements page; /endorsements returns 404)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsement",
+          "where": "House office site kiley.house.gov (home page)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kevin Kiley endorsed independent CA-6 2026 endorsement (found only the U.S. Chamber of Commerce release of 2026-10-08)",
+          "where": "Web search"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Kevin Kiley endorsements",
+          "where": "ballotpedia.org (reference work; HTTP 403 from the research environment)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
