@@ -53,6 +53,16 @@
           "locator": "Page 1, item 4 (party affiliation)"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Los Angeles",
+      "citations": [
+        {
+          "source": "src:docquery-fec-gov-a64af12ed5",
+          "quote": "Mota, Samantha, , ,\nLOS ANGELES 90008",
+          "locator": "Page 1, item 1 (candidate name; city, state and ZIP code)"
+        }
+      ]
     }
   },
   "ids": [
