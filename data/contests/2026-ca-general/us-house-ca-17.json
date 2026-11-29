@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-17",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 17",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:ro-khanna",
+      "ballot_designation": "United States Congressmember",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ro Khanna Democratic\nUnited States Congressmember",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 17"
+        },
+        {
+          "source": "src:clerk-house-gov-ef37b30a76",
+          "quote": "California (CA) – 17th, Democrat",
+          "locator": "Member profile header for Ro Khanna"
+        }
+      ]
+    },
+    {
+      "person": "person:ritesh-tandon",
+      "ballot_designation": "CEO/Entrepreneur/Researcher",
+      "incumbent": false,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Ritesh Tandon Republican\nCEO/Entrepreneur/Researcher",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 17"
+        },
+        {
+          "source": "src:clerk-house-gov-ef37b30a76",
+          "quote": "California (CA) – 17th, Democrat",
+          "locator": "Member profile header: the current holder of California's 17th district seat is Ro Khanna, another person"
+        }
+      ]
+    }
+  ],
+  "district": 17,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
