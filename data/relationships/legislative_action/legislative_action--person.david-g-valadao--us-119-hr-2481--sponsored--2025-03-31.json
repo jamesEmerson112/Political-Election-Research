@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.david-g-valadao--us-119-hr-2481--sponsored--2025-03-31",
+  "type": "legislative_action",
+  "person": "person:david-g-valadao",
+  "action": "sponsored",
+  "bill": "us-119-hr-2481",
+  "cycle": 2026,
+  "date": "2025-03-31",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-ec1ae556cb",
+      "quote": "<sponsors> <item> <bioguideId>V000129</bioguideId> <fullName>Rep. Valadao, David G. [R-CA-22]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-ec1ae556cb",
+      "quote": "<actionDate>2025-03-31</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

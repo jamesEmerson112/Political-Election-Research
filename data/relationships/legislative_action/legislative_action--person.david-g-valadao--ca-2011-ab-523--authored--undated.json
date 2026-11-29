@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.david-g-valadao--ca-2011-ab-523--authored--undated",
+  "type": "legislative_action",
+  "person": "person:david-g-valadao",
+  "action": "authored",
+  "bill": "ca-2011-ab-523",
+  "cycle": 2026,
+  "citations": [
+    {
+      "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+      "quote": "A.B. No. 523—Valadao.",
+      "locator": "PDF page 381, history of A.B. No. 523"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "2011-12 Regular Session; introduced (read first time) February 15, 2011."
+}

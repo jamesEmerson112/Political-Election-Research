@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-523",
+  "status": {
+    "value": "enacted",
+    "as_of": "2012-08-27",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Aug. 27—Approved by the Governor.\nAug. 27—Chaptered by Secretary of State − Chapter 183, Statutes of 2012.",
+        "locator": "PDF page 381, history of A.B. No. 523"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "An act to amend Sections 44272.3 and 44272.4 of the Health and Safety Code, relating to ethanol.",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "An act to amend Sections 44272.3 and 44272.4 of the Health and Safety Code, relating\nto ethanol.",
+        "locator": "PDF page 381, history of A.B. No. 523"
+      }
+    ]
+  },
+  "title": {
+    "value": "Ethanol: Alternative and Renewable Fuel and Vehicle Technology Program",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "523 183 Valadao . . . . . . . . . . . . . Ethanol: Alternative and Renewable Fuel and Vehicle Technology",
+        "locator": "PDF page 1773, table of Assembly bills approved by Governor and chaptered—2012 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

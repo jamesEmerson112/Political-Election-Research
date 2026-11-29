@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-2011-ab-876",
+  "status": {
+    "value": "enacted",
+    "as_of": "2011-07-07",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "Jul. 7—Approved by the Governor.\nJul. 8—Chaptered by Secretary of State − Chapter 73, Statutes of 2011.",
+        "locator": "PDF page 596, history of A.B. No. 876"
+      }
+    ]
+  },
+  "area": "health",
+  "summary": {
+    "value": "An act to amend Section 12305.87 of the Welfare and Institutions Code, relating to in-home supportive services.",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "An act to amend Section 12305.87 of the Welfare and Institutions Code, relating to\nin−home supportive services.",
+        "locator": "PDF page 596, history of A.B. No. 876"
+      }
+    ]
+  },
+  "title": {
+    "value": "In-Home Supportive Services program",
+    "citations": [
+      {
+        "source": "src:clerk-assembly-ca-gov-7ad50a7005",
+        "quote": "876 73 Valadao . . . . . . . . . . . . . In−Home Supportive Services program. . . . . . . . . . . . . . . . . . . . . . Jul. 7, 2011",
+        "locator": "PDF page 1768, table of Assembly bills approved by Governor and chaptered—2011 (bill, chapter, author, subject, date signed)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
