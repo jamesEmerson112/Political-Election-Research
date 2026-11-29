@@ -12,6 +12,39 @@
       "name": "Michael Masuda"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-5|legislation|person:michael-masuda",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "legislature / Assembly / Senate / council / board / elected office",
+          "where": "https://www.votemasuda.com/ and https://www.votemasuda.com/about (campaign site biography: engineer at Johns Hopkins APL, AAAS fellow and Foreign Affairs Officer at the U.S. Department of State; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "office / elected / politician",
+          "where": "Turlock Journal, 2025-08-20 interview and 2026-05-09 debate report (describes himself as an engineer, not a politician; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "office / elected",
+          "where": "myMotherLode.com, 2026-03-02 town hall report"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Masuda",
+          "where": "FEC candidate record H6CA05377 (first candidacy; challenger)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Masuda",
+          "where": "Person record offices_held search log (empty list: no elected or appointed office found)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
