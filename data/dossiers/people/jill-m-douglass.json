@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jill-m-douglass",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "housing-permit-time-limit",
+        "as_of": "2026-08-28",
+        "issue": "housing",
+        "summary": "The Nevada Independent reported that Douglass, citing a housing permitting process she says has stretched from roughly 12 to 36 months, said permitting needs a set time limit.",
+        "title": "Time limit on housing permitting",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-fe8491ae3f",
+            "quote": "Douglass raised affordability concerns too, bringing up a housing permitting process she says has stretched from roughly 12 to 36 months.",
+            "locator": "section \"The issues\", affordability paragraph"
+          },
+          {
+            "source": "src:thenevadaindependent-com-fe8491ae3f",
+            "quote": "\"There has got to be a certain length of time period, and then that's it,\" she said of permitting.",
+            "locator": "section \"The issues\", affordability paragraph"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "platform, proposals (recorded only items naming a specific bill, program or mechanism; general goals and views left out, e.g. school choice, tougher penalties paired with addiction and mental health services, safer streets, lower taxes and attainable housing on the campaign home page, opposition to rent control, and criticism of the inspector general bill not advancing)",
+        "where": "campaign site jilldouglass.com home page (opened) and The Nevada Independent AD37 preview, 2026-08-28 (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "agenda, platform",
+        "where": "jilldouglass.com /agenda/ and /meet-jill/ (HTTP 500 on 2026-11-28 and 2026-11-29)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Douglass proposals",
+        "where": "The Nevada Independent AD37 candidate questionnaire table (Datawrapper F4l52: agree/disagree views, no proposals)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Jill M. Douglass",
+        "where": "Las Vegas Review-Journal 2026 voter guide (experience statement only)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
