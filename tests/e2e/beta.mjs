@@ -598,33 +598,41 @@ async function openAll(p, route) {
 }
 
 {
-  // 9d (U2). The Overview lists contests with research; each group folds the rest behind one "Show N more" row.
-  // The filter still finds every contest.
+  // 9d (U2). The Overview lists contests with research or a result; each group folds the rest behind one "Show N more"
+  // row, which reveals exactly that many; the filter still finds a folded contest. Research and results keep landing, so
+  // the check finds a fold instead of naming one: California first, else Nevada.
   const { c, p } = await sweepPage(1280);
-  const h = await p.evaluate(() => document.documentElement.scrollHeight);
   const hrefs = () => p.locator("a.crow").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  let view = "California";
+  if (!(await p.locator("main .group button.more").count())) {
+    await p.evaluate(() => (location.hash = "overview?view=nv"));
+    await p.waitForSelector(".state-note");
+    view = "Nevada";
+  }
+  const h = await p.evaluate(() => document.documentElement.scrollHeight);
   const before = await hrefs();
-  const house = p.locator(".group", { has: p.locator("h2.g-head", { hasText: "U.S. House" }) }).locator("button.more");
-  const houseLabel = await text(house);
-  await house.click();
-  const after = await hrefs();
-  // The listed part grows as research lands, so compare with the same page fully unfolded rather than a fixed height.
+  const fold = p.locator("main .group button.more").first();
+  const foldLabel = await text(fold);
+  await fold.click();
+  await p.waitForTimeout(200);
+  const revealed = (await hrefs()).filter((x) => !before.includes(x));
   const full = await p.evaluate(async () => {
     for (const b of document.querySelectorAll('button.more[aria-expanded="false"]')) b.click();
     await new Promise((r) => setTimeout(r, 300));
     return document.documentElement.scrollHeight;
   });
-  await p.locator("#contest-filter").fill("CA-27");
+  const target = revealed[0] ?? "";
+  const title = target ? ((await p.locator(`a.crow[href="${target}"] .c-title`).first().textContent()) ?? "").trim() : "";
+  await p.locator("#contest-filter").fill(title);
   await p.waitForTimeout(200);
   const filtered = await hrefs();
   check(
-    "9d. the Overview folds contests not researched yet (under 60% of its unfolded height); Show reveals them; the filter finds them",
-    h < full * 0.6 &&
-      before.includes("#c-2026-ca-general--us-house-ca-11") &&
-      !before.includes("#c-2026-ca-general--us-house-ca-1") &&
-      after.includes("#c-2026-ca-general--us-house-ca-1") &&
-      filtered.includes("#c-2026-ca-general--us-house-ca-27"),
-    `${h}px folded, ${full}px unfolded; "${houseLabel}"`,
+    "9d. the Overview folds contests not researched yet; Show reveals exactly the number it states; the folded page is shorter; the filter finds a folded contest",
+    revealed.length > 0 &&
+      Number(/\d+/.exec(foldLabel)?.[0]) === revealed.length &&
+      h < full &&
+      filtered.includes(target),
+    `${view}: "${foldLabel}" revealed ${revealed.length}; ${h}px folded, ${full}px unfolded; filter "${title}" -> ${filtered.length} rows`,
   );
   await c.close();
 }
