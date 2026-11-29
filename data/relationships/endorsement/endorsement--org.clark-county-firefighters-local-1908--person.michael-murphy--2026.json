@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.clark-county-firefighters-local-1908--person.michael-murphy--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:michael-murphy",
+  "endorser": "org:clark-county-firefighters-local-1908",
+  "citations": [
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "Murphy has been endorsed by Veterans in Politics, the Nevada Peace Officers Association, Clark County Firefighters Local 1908, Armed Forces Chamber of Commerce as well as several other state and local law enforcement groups."
+    },
+    {
+      "source": "src:nevadacurrent-com-cbb4689bb4",
+      "quote": "He is endorsed by more than a dozen law enforcement associations including the Nevada Association of Public Safety Officers, Clark County Firefighters, Juvenile Justice Probation Officers, several veterans organizations, and Ironworkers Local 433."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "No announcement by the endorser found; cited to two news reports."
+}
