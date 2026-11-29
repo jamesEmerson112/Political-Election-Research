@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-democratic-party--person.mike-mcguire--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-mcguire",
+  "endorser": "org:california-democratic-party",
+  "citations": [
+    {
+      "source": "src:cadem-org-a4bfd617b2",
+      "quote": "U.S. Congress\nCA 1 - Mike McGuire",
+      "locator": "PDF page 1, U.S. Congress"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

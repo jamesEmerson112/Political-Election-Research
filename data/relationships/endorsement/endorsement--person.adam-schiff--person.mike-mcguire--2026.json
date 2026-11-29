@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-schiff--person.mike-mcguire--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-mcguire",
+  "endorser": "person:adam-schiff",
+  "citations": [
+    {
+      "source": "src:lostcoastoutpost-com-ef3aec0546",
+      "quote": "McGuire enters the race with major endorsements from some of Northern California’s most influential Democratic leaders — earning the support of Senator Adam Schiff, Speaker Emerita Nancy Pelosi, Congressman Mike Thompson, Congressman Jared Huffman, Congresswoman Lynn Woolsey (ret), and every Democratic County Supervisor in the district.",
+      "locator": "Press release from Mike McGuire for Congress"
+    },
+    {
+      "source": "src:mendovoice-com-ff64c01ab4",
+      "quote": "He enters the race with a string of endorsements from U.S. Sen. Adam Schiff, D-Calif., House Speaker Emerita Nancy Pelosi, D-San Francisco, Rep. Mike Thompson, D-St. Helena, and Rep. Jared Huffman, D-San Rafael, among others."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

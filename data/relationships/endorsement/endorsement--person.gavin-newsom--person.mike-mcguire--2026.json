@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.gavin-newsom--person.mike-mcguire--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:mike-mcguire",
+  "endorser": "person:gavin-newsom",
+  "citations": [
+    {
+      "source": "src:mendovoice-com-46814f9eb3",
+      "quote": "McGuire’s endorsements include the Inland Mendocino Democratic Club, Mendocino County Supervisors John Haschak, Maureen Mulheren and Ted Williams, as well as Gov. Gavin Newsom."
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
