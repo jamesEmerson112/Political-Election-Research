@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-14",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 14",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:melissa-hernandez",
+      "ballot_designation": "Healthcare Services Director",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Melissa Hernandez Democratic\nHealthcare Services Director",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 14"
+        },
+        {
+          "source": "src:clerk-house-gov-6f44dbfc1a",
+          "quote": "California (CA) – 14th, Democrat",
+          "locator": "Member profile header: the current holder of California's 14th district seat is Aisha Wahab, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:aisha-wahab",
+      "ballot_designation": "State Senator",
+      "incumbent": true,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Aisha Wahab Democratic\nState Senator",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 14"
+        },
+        {
+          "source": "src:clerk-house-gov-6f44dbfc1a",
+          "quote": "California (CA) – 14th, Democrat",
+          "locator": "Member profile header for Aisha Wahab"
+        }
+      ]
+    }
+  ],
+  "district": 14,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
