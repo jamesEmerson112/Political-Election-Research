@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/person.schema.json",
+  "id": "mark-takano",
+  "name": "Mark Takano",
+  "aliases": [],
+  "ids": [
+    {
+      "id": "H2CA43245",
+      "system": "fec_candidate"
+    },
+    {
+      "id": "Q399593",
+      "system": "wikidata"
+    }
+  ],
+  "links": {
+    "campaign_site": "https://www.marktakano.com",
+    "official_site": "https://takano.house.gov"
+  },
+  "public_figure": true,
+  "last_verified": "2026-11-28"
+}
