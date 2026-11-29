@@ -1,6 +1,52 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:patrick-l-villa",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Patrick Villa",
+        "where": "Nevada Current site search (nevadacurrent.com/?s=): only the 2026-09-22 race preview; no reported controversy"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "Nevada Current race previews, 2026-04-16 and 2026-09-22: no reported controversy"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "The Nevada Independent: 2026-09-22 Board of Regents issues article and 2026 primary and general voter guides (site search returned no results list)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "Las Vegas Sun editorial endorsements (2026-05-29) and Las Vegas Weekly endorsements (2026-05-21, 2026-10-15): opinion only, no documented matter; lasvegassun.com site search returned HTTP 410"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Patrick Villa",
+        "where": "KNPR site search (knpr.org/search): no result about this candidate"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "Las Vegas Review-Journal 2026 voter guide and endorsement editorial (cached copies; reviewjournal.com returns 403 and was not searched further)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Villa",
+        "where": "NSHE Board of Regents special meeting minutes, 2026-01-23 (official record): no ethics, audit or disciplinary matter"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked or unavailable",
+        "where": "nvsos.gov, nvcourts.gov (court records) and reviewjournal.com were blocked; web search was unavailable this session"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
