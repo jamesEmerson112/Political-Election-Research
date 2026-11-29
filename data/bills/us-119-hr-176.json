@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-176",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-12-02",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b213fc8e5",
+        "quote": "<actionDate>2025-12-01</actionDate> <actionTime>15:55:29</actionTime> <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4926)</text>",
+        "locator": "actions (House passage)"
+      },
+      {
+        "source": "src:govinfo-gov-6b213fc8e5",
+        "quote": "<latestAction> <actionDate>2025-12-02</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on the Judiciary.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To amend the Immigration and Nationality Act with respect to aliens who carried out, participated in, planned, financed, supported, or otherwise facilitated the attacks against Israel.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b213fc8e5",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To amend the Immigration and Nationality Act with respect to aliens who carried out, participated in, planned, financed, supported, or otherwise facilitated the attacks against Israel.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "No Immigration Benefits for Hamas Terrorists Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6b213fc8e5",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>No Immigration Benefits for Hamas Terrorists Act of 2025</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

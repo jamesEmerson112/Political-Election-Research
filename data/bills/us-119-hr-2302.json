@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-2302",
+  "status": {
+    "value": "passed_legislature",
+    "as_of": "2026-11-24",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-897a48be10",
+        "quote": "<actionDate>2026-11-16</actionDate> <text>Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.</text>",
+        "locator": "actions (Senate passage)"
+      },
+      {
+        "source": "src:govinfo-gov-897a48be10",
+        "quote": "<actionDate>2026-11-24</actionDate> <text>Presented to President.</text>",
+        "locator": "actions (presented to the President; no later action as of 2026-11-29)"
+      }
+    ]
+  },
+  "area": "other",
+  "summary": {
+    "value": "To take certain Federal land in the State of California into trust for the benefit of the Shingle Springs Band of Miwok Indians, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-897a48be10",
+        "quote": "<titleType>Official Title as Introduced</titleType> <titleTypeCode>6</titleTypeCode> <title>To take certain Federal land in the State of California into trust for the benefit of the Shingle Springs Band of Miwok Indians, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-897a48be10",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Shingle Springs Band of Miwok Indians Land Transfer Act of 2025</title>",
+        "locator": "titles (display title)"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

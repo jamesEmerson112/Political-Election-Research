@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "clerk-house-gov-5fe2608572",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "published": "2026-09-16",
+  "publisher": "Office of the Clerk, U.S. House of Representatives",
+  "title": "Roll Call 308, 119th Congress, 2nd Session: H R 5334, On Motion to Concur in the Senate Amendments (September 16, 2026)",
+  "url": "https://clerk.house.gov/evs/2026/roll308.xml",
+  "notes": "Official roll call vote XML, read 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

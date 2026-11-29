@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.tom-mcclintock--us-119-hr-7640--sponsored--2026-02-23",
+  "type": "legislative_action",
+  "person": "person:tom-mcclintock",
+  "action": "sponsored",
+  "bill": "us-119-hr-7640",
+  "cycle": 2026,
+  "date": "2026-02-23",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-60d8243e53",
+      "quote": "<sponsors> <item> <bioguideId>M001177</bioguideId> <fullName>Rep. McClintock, Tom [R-CA-5]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-60d8243e53",
+      "quote": "<actionDate>2026-02-23</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
