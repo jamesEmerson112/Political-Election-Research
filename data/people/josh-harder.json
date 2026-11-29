@@ -53,6 +53,26 @@
           "locator": "Member profile header for Josh Harder"
         }
       ]
+    },
+    "residence_city": {
+      "value": "Tracy",
+      "citations": [
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "JOSH HARDER, Democrat, of Tracy, CA",
+          "locator": "PDF page 35 (directory page 24), California, Ninth District, Josh Harder biography"
+        },
+        {
+          "source": "src:clerk-house-gov-617165dc13",
+          "quote": "Hometown: Tracy",
+          "locator": "Member profile header for Josh Harder"
+        },
+        {
+          "source": "src:harder-house-gov-dbcd34b870",
+          "quote": "Josh lives in Tracy with his wife Pam and their daughters, Lillian and Karina.",
+          "locator": "About page, member biography"
+        }
+      ]
     }
   },
   "ids": [
