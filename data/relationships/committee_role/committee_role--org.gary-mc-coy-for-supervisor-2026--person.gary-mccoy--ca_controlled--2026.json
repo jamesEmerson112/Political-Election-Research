@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.gary-mc-coy-for-supervisor-2026--person.gary-mccoy--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-8",
+  "subject": "person:gary-mccoy",
+  "committee": "org:gary-mc-coy-for-supervisor-2026",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-5a82842cd8",
+      "quote": "\"fppc_id\":\"1484080\",\"filer_name\":\"Gary Mc Coy for Supervisor 2026\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1484080"
+    },
+    {
+      "source": "src:data-sf-gov-5a82842cd8",
+      "quote": "\"candidate_name\":\"McCoy, Gary\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1484080"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "quote": "\"transaction_last_name\":\"MC COY FOR SUPERVISOR 2026; GARY\"",
+      "locator": "Form 460 Schedule D, transaction q3hELxkEXoLi"
+    },
+    {
+      "source": "src:data-sf-gov-30a189b7ed",
+      "quote": "\"office_code\":\"CSU\",\"jurisdiction_code\":\"CTY\",\"support_oppose_code\":\"S\",\"candidate_first_name\":\"Gary\",\"candidate_last_name\":\"McCoy\",\"district_number\":\"8\"",
+      "locator": "Form 460 Schedule D, transaction q3hELxkEXoLi"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The candidate's only committee in the Ethics Commission filer list (DataSF 4c8t-ngau, candidate_name 'McCoy, Gary'). It filed Form 460 reports for 2025-01-01 to 2025-12-31, 2026-01-01 to 2026-06-30, 2026-07-01 to 2026-09-19 (amended), 2026-09-20 to 2026-10-17 and 2026-10-18 to 2026-10-28 (DataSF Campaign Finance - Summary Totals, 9ggq-m8hp, fppc_id 1484080). The office and district come from a third party's Form 460 Schedule D row reporting a contribution to this committee (United Educators of San Francisco Candidate PAC: office_code CSU, district 8; the matching Schedule E row gives committee_id 1484080)."
+}
