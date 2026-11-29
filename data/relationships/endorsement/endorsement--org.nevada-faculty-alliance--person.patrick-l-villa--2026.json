@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-faculty-alliance--person.patrick-l-villa--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:patrick-l-villa",
+  "endorser": "org:nevada-faculty-alliance",
+  "citations": [
+    {
+      "source": "src:nevadafacultyalliance-org-5e99b1057d",
+      "quote": "The NFA-PAC is pleased to announce endorsements for Patrick Villa (Regent Distrist 2), Erik Swendseid (Regent District 3), Mo Denis (Regent District 5), Karmen LaShaun Miller (District 8), Peter Reed (District 10)."
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Endorsement by the Nevada Faculty Alliance's political action committee (NFA-PAC)."
+}
