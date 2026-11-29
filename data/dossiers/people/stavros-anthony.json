@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:stavros-anthony",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "codify-sports-participation-policy-in-state-statute",
+        "as_of": "2026-11-28",
+        "summary": "Anthony told FOX5 in October 2026 that, if reelected, he expects bills restricting participation in men's and women's sports to be introduced in the next legislative session and wants the policy codified in state statute.",
+        "title": "Seek a state statute on participation in men's and women's sports",
+        "citations": [
+          {
+            "source": "src:fox5vegas-com-43da8f7907",
+            "quote": "Anthony said two bills to restrict participation in men’s and women’s sports in Nevada were introduced in the last two legislative sessions but were not given a hearing or public comment by the Democratic Party."
+          },
+          {
+            "source": "src:fox5vegas-com-43da8f7907",
+            "quote": "Anthony said if reelected, he expects similar bills to be introduced in the next legislative session and said he wants the policy codified in state statute."
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "proposals for a second term",
+        "where": "stavrosfornevada.com Home, Issues and About pages (general goals: small business, safe streets, tourism, election integrity, low taxes, balanced budgets; no specific proposal)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals for a second term",
+        "where": "The Nevada Independent, 'Where do Nevada lieutenant governor candidates stand on the issues?' (2026-08-21): Anthony did not answer interview requests; record and statements only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals for a second term",
+        "where": "Nevada Current, 'Outgoing assemblymember takes on lieutenant governor' (2026-10-02): record only"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "proposals for a second term",
+        "where": "FOX5 'Got a Minute?' interview (2026-10-22)"
+      }
+    ]
+  }
+}
