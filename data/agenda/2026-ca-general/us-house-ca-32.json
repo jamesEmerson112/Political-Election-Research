@@ -12,6 +12,29 @@
       "name": "Larry Thompson"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-32|legislation|person:larry-thompson",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "offices held",
+          "where": "Los Angeles Daily News 2026 candidate questionnaire (2026-10-05): \"Other political positions held: None\""
+        },
+        {
+          "date": "2026-11-29",
+          "query": "biography, offices held",
+          "where": "larrythompsonforcongress.com/about_larry (campaign biography: entertainment lawyer, talent manager, film producer, Army Reserve JAG Corps 1968-1974; ran for Congress in CA-37 in 2020 and CA-32 in 2024; no legislative office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate statement",
+          "where": "larrythompsonforcongress.com/issues (\"I am not a politician.\"; no legislative office)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
