@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.public-safety-alliance-of-nevada--person.katherine-katie-duncan--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:katherine-katie-duncan",
+  "endorser": "org:public-safety-alliance-of-nevada",
+  "citations": [
+    {
+      "source": "src:ivoterguide-com-a799b33033",
+      "quote": "REPORTED BY CANDIDATE (1) Public Safety Alliance of Nevada",
+      "locator": "Endorsements section"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Reported by the candidate on her iVoterGuide profile; no announcement by the Public Safety Alliance of Nevada was found or read."
+}
