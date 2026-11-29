@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.nevadans-for-steven-horsford--person.steven-a-horsford--principal_campaign--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-nv-general/us-house-nv-4",
+  "subject": "person:steven-a-horsford",
+  "committee": "org:nevadans-for-steven-horsford",
+  "cycle": 2026,
+  "role": "principal_campaign",
+  "citations": [
+    {
+      "source": "src:docquery-fec-gov-dbc452d7ab",
+      "quote": "7. I hereby designate the following named political committee as my Principal Campaign Committee for the",
+      "locator": "Form 2 (FEC-1961313), page 1, line 7 (form label)"
+    },
+    {
+      "source": "src:docquery-fec-gov-dbc452d7ab",
+      "quote": "NEVADANS FOR STEVEN HORSFORD PO BOX 336664 PO Box 336664 Las Vegas NV 89033 NV 2026 NV 04 House DEMOCRATIC PARTY",
+      "locator": "Form 2 (FEC-1961313), page 1, line 7 committee name and address, year of election 2026; lines 4-6 party, office and district"
+    },
+    {
+      "source": "src:fec-gov-88144d838b",
+      "quote": "NEVADANS FOR STEVEN HORSFORD ACTIVE - QUARTERLY HOUSE - PRINCIPAL CAMPAIGN COMMITTEE ID: C00668228",
+      "locator": "Committee profile header"
+    },
+    {
+      "source": "src:fec-gov-88144d838b",
+      "quote": "HORSFORD, STEVEN ALEXZANDER Authorizing candidate",
+      "locator": "Committee profile, About this committee"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
