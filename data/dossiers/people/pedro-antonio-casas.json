@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:pedro-antonio-casas",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "enacted legislation, programs implemented or budgets delivered (none named; the biography describes U.S. Army and psychology positions without documented outcomes)",
+        "where": "casasforcongress.com home, Meet Antonio, Priorities and District 38 pages"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "public office held (none found), so no legislative or budget record exists to search",
+        "where": "person record offices_held research (casasforcongress.com; fec.gov candidate H4CA31212, listed as Challenger)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Casas (no matches)",
+        "where": "clerk.assembly.ca.gov Assembly Final History volumes 2001-02 through 2021-22 (cached PDFs)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not searched: hosts blocked (403) from the research environment; web search was unavailable",
+        "where": "congress.gov, bioguide.congress.gov, leginfo.legislature.ca.gov"
+      }
+    ]
+  }
+}
