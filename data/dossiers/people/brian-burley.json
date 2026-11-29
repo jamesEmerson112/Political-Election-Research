@@ -1,6 +1,27 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:brian-burley",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Brian Burley controversy, lawsuit, complaint or criticism (2023-2026)",
+        "where": "web search: one advocacy blog post (savesurfcityhb.substack.com) urging voters to reject him in 2024, not a news report or official record; no news report or official record found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Burley",
+        "where": "LAist, 'Huntington Beach's MAGA coalition is fracturing over cronyism' (does not mention him)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Brian Burley",
+        "where": "official records: Huntington Beach City School District Board of Trustees page (biography only); no court, ethics or audit record found; www.congress.gov and cal-access.sos.ca.gov not reachable from this environment"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-29",
     "items": [],
