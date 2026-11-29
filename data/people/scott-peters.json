@@ -24,6 +24,45 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A.",
+          "institution": "Duke University",
+          "year": 1980,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., Duke University, Durham, NC, 1980;",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:scottpeters-house-gov-8d7e9dde7c",
+              "quote": "Scott earned his undergraduate degree from Duke University",
+              "locator": "About page, member biography"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "New York University School of Law",
+          "year": 1984,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., New York University School of\nLaw, New York, NY, 1984;",
+              "locator": "PDF page 50 (directory page 39), California, Fiftieth District, Scott H. Peters biography"
+            },
+            {
+              "source": "src:scottpeters-house-gov-8d7e9dde7c",
+              "quote": "before attending New York University School of Law",
+              "locator": "About page, member biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "Member of Congress",
       "citations": [
