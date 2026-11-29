@@ -46,5 +46,39 @@
   "district": 16,
   "level": "federal",
   "office_ref": "office:us-representative-california",
-  "last_verified": "2026-11-28"
+  "result": {
+    "as_of": "2026-11-27",
+    "certified": false,
+    "tallies": [
+      {
+        "person": "person:sam-liccardo",
+        "votes": 219856
+      },
+      {
+        "person": "person:peter-sundin-soule",
+        "votes": 62051
+      }
+    ],
+    "winners": [
+      "person:sam-liccardo"
+    ],
+    "citations": [
+      {
+        "source": "src:api-sos-ca-gov-01518a6399",
+        "quote": "\"Reporting\": \"100% (337 of 337) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"",
+        "locator": "Reporting, ReportingTime"
+      },
+      {
+        "source": "src:api-sos-ca-gov-01518a6399",
+        "quote": "\"Name\": \"Sam Liccardo\", \"Party\": \"Dem\", \"Votes\": \"219,856\", \"Percent\": \"78.0\"",
+        "locator": "candidates[0]"
+      },
+      {
+        "source": "src:api-sos-ca-gov-01518a6399",
+        "quote": "\"Name\": \"Peter Sundin Soulé\", \"Party\": \"Rep\", \"Votes\": \"62,051\", \"Percent\": \"22.0\"",
+        "locator": "candidates[1]"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
 }
