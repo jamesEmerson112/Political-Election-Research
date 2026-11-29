@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.las-vegas-review-journal--person.lynn-marie-goya--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "date": "2026-10-19",
+  "endorsee": "person:lynn-marie-goya",
+  "endorser": "org:las-vegas-review-journal",
+  "citations": [
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "The Las Vegas Review-Journal editorial board has announced its endorsements for Nevada’s November 3, 2026, general election.",
+      "locator": "Introduction"
+    },
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "-County Clerk: Lynn Marie Goya",
+      "locator": "Clark County Government, Clark County offices list"
+    },
+    {
+      "source": "src:reviewjournal-com-c4460777e8",
+      "quote": "“Lynn Marie Goya runs a steady ship and deserves another term.”",
+      "locator": "Clark County Government, Clark County offices list"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
