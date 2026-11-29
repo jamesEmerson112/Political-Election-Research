@@ -3,6 +3,23 @@
   "id": "kevin-kiley",
   "name": "Kevin Kiley",
   "aliases": [],
+  "candidate_profile": {
+    "occupation": {
+      "value": "United States Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Kevin Kiley No Party Preference\nUnited States Representative",
+          "locator": "PDF page 5 (Page 4 of 41), United States Representative District 6; ballot designation (the candidate's self-description)"
+        },
+        {
+          "source": "src:kiley-house-gov-bf6c37a44e",
+          "quote": "First elected in 2022, Congressman Kevin Kiley proudly serves the people of California’s 3rd District.",
+          "locator": "About page, Biography"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H2CA03157",
@@ -11,5 +28,5 @@
   ],
   "links": {},
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
