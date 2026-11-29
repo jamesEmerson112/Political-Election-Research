@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1179",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2025-02-10",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4b6e946d98",
+        "quote": "<latestAction> <actionDate>2025-02-10</actionDate> <text>Referred to the House Committee on Ways and Means.</text> </latestAction>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To exclude from gross income certain relief payments to the victims of the Chiquita Canyon elevated temperature landfill event.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4b6e946d98",
+        "quote": "<title>To exclude from gross income certain relief payments to the victims of the Chiquita Canyon elevated temperature landfill event.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Chiquita Canyon Tax Relief Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-4b6e946d98",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Chiquita Canyon Tax Relief Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

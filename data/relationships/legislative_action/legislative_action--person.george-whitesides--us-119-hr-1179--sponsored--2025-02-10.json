@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.george-whitesides--us-119-hr-1179--sponsored--2025-02-10",
+  "type": "legislative_action",
+  "person": "person:george-whitesides",
+  "action": "sponsored",
+  "bill": "us-119-hr-1179",
+  "cycle": 2026,
+  "date": "2025-02-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-4b6e946d98",
+      "quote": "<sponsors> <item> <bioguideId>W000830</bioguideId> <fullName>Rep. Whitesides, George [D-CA-27]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-4b6e946d98",
+      "quote": "<actionDate>2025-02-10</actionDate> <text>Introduced in House</text>",
+      "locator": "actions"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
