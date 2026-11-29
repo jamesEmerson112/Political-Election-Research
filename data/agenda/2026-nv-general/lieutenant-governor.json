@@ -42,6 +42,47 @@
           "where": "not recorded: the bill reference format (BillRef) has no form for Nevada Legislature bills (only California, U.S. Congress and local legislative files)"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/lieutenant-governor|endorsements|person:janine-hansen",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "janinehansen.com home and BIOGRAPHY pages (the site has only Home, Biography and Contact; no endorsements listed)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "endorsements",
+          "where": "The Nevada Independent 2026 general voter guide, statewide page, Lieutenant Governor entry for Janine Hansen: no ENDORSEMENTS list (entries for other candidates on the page have one)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "party endorsements and recommendations",
+          "where": "iapn.org (Independent American Party of Nevada) home page: October 2026 release lists Hansen among the party's own candidates (its nominee; she is the party's State Chairman) and lists candidates of other parties it recommends; no other endorsement of Hansen"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Janine Hansen\" endorsed OR endorses OR endorsement 2026 lieutenant governor",
+          "where": "web search: results were candidate listings (Ballotpedia, BallotReady, Clark County candidate list); no endorsement of her found"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Janine Hansen",
+          "where": "Nevada Current site search and The Nevada Independent site search (no results for her name): no endorsement reported"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Constitution Party 2026 candidates Nevada Janine Hansen",
+          "where": "web search: the Constitution Party (the IAP's national affiliate) lists her as a party candidate, a nomination listing rather than an endorsement"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "not reachable",
+          "where": "KTVN (2news.com) candidate page and goodparty.org candidate page answered HTTP 429; nvsos.gov (bot check) and www.reviewjournal.com (403) blocked"
+        }
+      ]
     }
   ],
   "measures": [],
