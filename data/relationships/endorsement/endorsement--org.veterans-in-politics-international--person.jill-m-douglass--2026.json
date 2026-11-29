@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.veterans-in-politics-international--person.jill-m-douglass--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jill-m-douglass",
+  "endorser": "org:veterans-in-politics-international",
+  "citations": [
+    {
+      "source": "src:veteransinpolitics-org-0c23eb8acc",
+      "quote": "Endorsed by Veterans In Politics International, Inc. and the Nevada Veterans Association 2026",
+      "locator": "Endorsements 2026 General Election, heading"
+    },
+    {
+      "source": "src:veteransinpolitics-org-0c23eb8acc",
+      "quote": "Jill Douglass\tNon-Judicial\tNevada Assembly, District 37",
+      "locator": "Non-judicial candidates table"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
