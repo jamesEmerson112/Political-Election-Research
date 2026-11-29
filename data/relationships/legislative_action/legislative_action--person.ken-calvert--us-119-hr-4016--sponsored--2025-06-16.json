@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.ken-calvert--us-119-hr-4016--sponsored--2025-06-16",
+  "type": "legislative_action",
+  "person": "person:ken-calvert",
+  "action": "sponsored",
+  "bill": "us-119-hr-4016",
+  "cycle": 2026,
+  "date": "2025-06-16",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-6df245dc2d",
+      "quote": "<sponsors> <item> <bioguideId>C000059</bioguideId> <fullName>Rep. Calvert, Ken [R-CA-41]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-6df245dc2d",
+      "quote": "<introducedDate>2025-06-16</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

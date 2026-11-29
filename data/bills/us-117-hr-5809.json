@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-5809",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-10-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-debf87d528",
+        "quote": "<latestAction> <actionDate>2022-10-11</actionDate> <text>Became Public Law No: 117-198.</text> </latestAction> </bill>",
+        "locator": "latestAction (bill)"
+      }
+    ]
+  },
+  "area": "government",
+  "title": {
+    "value": "To designate the facility of the United States Postal Service located at 1801 Town and Country Drive in Norco, California, as the \"Lance Corporal Kareem Nikoui Memorial Post Office Building\".",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-debf87d528",
+        "quote": "<titleType>Display Title</titleType> <title>To designate the facility of the United States Postal Service located at 1801 Town and Country Drive in Norco, California, as the \"Lance Corporal Kareem Nikoui Memorial Post Office Building\".</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

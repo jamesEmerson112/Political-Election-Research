@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-1663",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2026-01-26",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-78fd33f2cb",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H937-938)</text>",
+        "locator": "actions"
+      },
+      {
+        "source": "src:govinfo-gov-78fd33f2cb",
+        "quote": "<latestAction> <actionDate>2026-01-26</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "To amend title 38, United States Code, to establish in the Department of Veterans Affairs a Veterans Scam and Fraud Evasion Officer, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-78fd33f2cb",
+        "quote": "<title>To amend title 38, United States Code, to establish in the Department of Veterans Affairs a Veterans Scam and Fraud Evasion Officer, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "VSAFE Act of 2025",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-78fd33f2cb",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>VSAFE Act of 2025</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

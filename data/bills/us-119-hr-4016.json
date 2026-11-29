@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-119-hr-4016",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2025-12-08",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6df245dc2d",
+        "quote": "<text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 221 - 209 (Roll no. 212).</text>",
+        "locator": "actions, 2025-07-18"
+      },
+      {
+        "source": "src:govinfo-gov-6df245dc2d",
+        "quote": "<latestAction> <actionDate>2025-12-08</actionDate> <text>Motion to proceed to consideration of measure made in Senate. (CR S8522)</text> </latestAction> </bill>",
+        "locator": "latestAction (bill); the Defense appropriations for FY2026 were enacted instead in H.R. 7148, the Consolidated Appropriations Act, 2026 (Public Law 119-75)"
+      },
+      {
+        "source": "src:govinfo-gov-03ebadb7d4",
+        "quote": "Specifically, the bill includes 5 of the 12 regular FY2026 appropriations bills:</p><ul><li>the Department of Defense Appropriations Act, 2026;",
+        "locator": "H.R. 7148 summaries (CRS)"
+      },
+      {
+        "source": "src:govinfo-gov-03ebadb7d4",
+        "quote": "<latestAction> <actionDate>2026-02-03</actionDate> <text>Became Public Law No: 119-75.</text>",
+        "locator": "H.R. 7148 latestAction"
+      }
+    ]
+  },
+  "area": "government",
+  "summary": {
+    "value": "Making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6df245dc2d",
+        "quote": "<title>Making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Department of Defense Appropriations Act, 2026",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-6df245dc2d",
+        "quote": "<titleType>Display Title</titleType> <titleTypeCode>45</titleTypeCode> <title>Department of Defense Appropriations Act, 2026</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
