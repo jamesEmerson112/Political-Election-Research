@@ -23,6 +23,21 @@
           "locator": "Statement"
         }
       ]
+    },
+    "party_registration": {
+      "value": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Mike Cargile Republican",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 35"
+        },
+        {
+          "source": "src:dailybulletin-com-8af68dfed8",
+          "quote": "Political party affiliation: Republican",
+          "locator": "Questionnaire answers"
+        }
+      ]
     }
   },
   "ids": [
