@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-desmond--sdco-file-21-130--coauthored--2021-03-02",
+  "type": "legislative_action",
+  "person": "person:jim-desmond",
+  "action": "coauthored",
+  "bill": "sdco-file-21-130",
+  "cycle": 2021,
+  "date": "2021-03-02",
+  "citations": [
+    {
+      "source": "src:countynewscenter-com-d6648bb180",
+      "quote": "In their March 2 Board letter, Desmond and Anderson said"
+    },
+    {
+      "source": "src:webapi-legistar-com-e10eb4d2b0",
+      "quote": "ON MOTION of Supervisor Desmond, seconded by Supervisor Anderson, the Board of Supervisors took action as recommended, amending recommendation 3",
+      "locator": "MatterHistoryId 23731, action of 2021-03-02"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The County News Center describes the March 2, 2021 Board letter as Desmond's and Supervisor Joel Anderson's; the action history shows Desmond moved and Anderson seconded. Legistar lists no sponsors for the file."
+}

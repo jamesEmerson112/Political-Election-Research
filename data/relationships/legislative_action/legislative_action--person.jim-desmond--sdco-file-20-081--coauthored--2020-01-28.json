@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-desmond--sdco-file-20-081--coauthored--2020-01-28",
+  "type": "legislative_action",
+  "person": "person:jim-desmond",
+  "action": "coauthored",
+  "bill": "sdco-file-20-081",
+  "cycle": 2020,
+  "date": "2020-01-28",
+  "citations": [
+    {
+      "source": "src:countynewscenter-com-9f7110b0c5",
+      "quote": "The measures, brought forward by Supervisors Dianne Jacob and Jim Desmond,"
+    },
+    {
+      "source": "src:webapi-legistar-com-0b65314106",
+      "quote": "ON MOTION of Supervisor Jacob, seconded by Supervisor Desmond, the Board of Supervisors took action as recommended, and added direction to include areas in District 5",
+      "locator": "MatterHistoryId 21431, action of 2020-01-28"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The County News Center credits the measures to Supervisors Dianne Jacob and Desmond; the action history shows Jacob moved and Desmond seconded. Legistar lists no sponsors for the file."
+}

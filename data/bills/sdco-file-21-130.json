@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sdco-file-21-130",
+  "status": {
+    "value": "enacted",
+    "as_of": "2021-03-02",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-e10eb4d2b0",
+        "quote": "\"MatterHistoryActionDate\":\"2021-03-02T00:00:00\",\"MatterHistoryActionId\":363,\"MatterHistoryActionName\":\"adopted\"",
+        "locator": "MatterHistoryId 23731"
+      },
+      {
+        "source": "src:webapi-legistar-com-e10eb4d2b0",
+        "quote": "\"MatterHistoryPassedFlagName\":\"Pass\"",
+        "locator": "MatterHistoryId 23731"
+      }
+    ]
+  },
+  "area": "public_safety",
+  "title": {
+    "value": "Public Safety Power Shutoffs (PSPS): addressing gaps and improving coordination (San Diego County Board of Supervisors file 21-130)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-42ec57b835",
+        "quote": "\"MatterFile\":\"21-130\"",
+        "locator": "MatterFile"
+      },
+      {
+        "source": "src:webapi-legistar-com-42ec57b835",
+        "quote": "PUBLIC SAFETY POWER SHUTOFFS (PSPS): ADDRESSING GAPS AND IMPROVING COORDINATION",
+        "locator": "MatterTitle"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sdco-file-20-081",
+  "status": {
+    "value": "enacted",
+    "as_of": "2020-01-28",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-0b65314106",
+        "quote": "\"MatterHistoryActionDate\":\"2020-01-28T00:00:00\",\"MatterHistoryActionId\":386,\"MatterHistoryActionName\":\"adopted as amended\"",
+        "locator": "MatterHistoryId 21431"
+      },
+      {
+        "source": "src:webapi-legistar-com-0b65314106",
+        "quote": "\"MatterHistoryPassedFlagName\":\"Pass\"",
+        "locator": "MatterHistoryId 21431"
+      }
+    ]
+  },
+  "area": "housing",
+  "title": {
+    "value": "Addressing immediate and ongoing solutions for homelessness throughout unincorporated communities of San Diego County (San Diego County Board of Supervisors file 20-081)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-2bd2f0070e",
+        "quote": "\"MatterFile\":\"20-081\"",
+        "locator": "MatterFile"
+      },
+      {
+        "source": "src:webapi-legistar-com-2bd2f0070e",
+        "quote": "ADDRESSING IMMEDIATE AND ONGOING SOLUTIONS FOR HOMELESSNESS THROUGHOUT UNINCORPORATED COMMUNITIES OF SAN DIEGO COUNTY",
+        "locator": "MatterTitle"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

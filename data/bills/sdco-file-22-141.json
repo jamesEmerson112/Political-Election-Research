@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "sdco-file-22-141",
+  "status": {
+    "value": "enacted",
+    "as_of": "2022-03-15",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-6b9904ffeb",
+        "quote": "\"MatterHistoryActionDate\":\"2022-03-15T00:00:00\",\"MatterHistoryActionId\":363,\"MatterHistoryActionName\":\"adopted\"",
+        "locator": "MatterHistoryId 25960"
+      },
+      {
+        "source": "src:webapi-legistar-com-6b9904ffeb",
+        "quote": "\"MatterHistoryPassedFlagName\":\"Pass\"",
+        "locator": "MatterHistoryId 25960"
+      }
+    ]
+  },
+  "area": "other",
+  "title": {
+    "value": "Exploring the feasibility of establishing an Ag Pass program in the County of San Diego (San Diego County Board of Supervisors file 22-141)",
+    "citations": [
+      {
+        "source": "src:webapi-legistar-com-cf433d4c97",
+        "quote": "\"MatterFile\":\"22-141\"",
+        "locator": "MatterFile"
+      },
+      {
+        "source": "src:webapi-legistar-com-cf433d4c97",
+        "quote": "EXPLORING THE FEASIBILITY OF ESTABLISHING AN AG PASS PROGRAM IN THE COUNTY OF SAN DIEGO",
+        "locator": "MatterTitle"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

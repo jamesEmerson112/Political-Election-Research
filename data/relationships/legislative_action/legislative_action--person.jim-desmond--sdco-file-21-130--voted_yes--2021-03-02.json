@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-desmond--sdco-file-21-130--voted_yes--2021-03-02",
+  "type": "legislative_action",
+  "person": "person:jim-desmond",
+  "action": "voted_yes",
+  "bill": "sdco-file-21-130",
+  "cycle": 2021,
+  "date": "2021-03-02",
+  "citations": [
+    {
+      "source": "src:webapi-legistar-com-cadde721bd",
+      "quote": "\"VotePersonName\":\"Jim Desmond\",\"VoteValueId\":16,\"VoteValueName\":\"AYE\"",
+      "locator": "EventItemId 23731 (2021-03-02)"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

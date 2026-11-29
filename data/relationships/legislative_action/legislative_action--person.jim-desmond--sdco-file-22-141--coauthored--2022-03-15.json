@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.jim-desmond--sdco-file-22-141--coauthored--2022-03-15",
+  "type": "legislative_action",
+  "person": "person:jim-desmond",
+  "action": "coauthored",
+  "bill": "sdco-file-22-141",
+  "cycle": 2022,
+  "date": "2022-03-15",
+  "citations": [
+    {
+      "source": "src:countynewscenter-com-bbde221fda",
+      "quote": "Supervisor Jim Desmond, who brought the Ag Pass proposal to the Board along with Supervisor Joel Anderson,"
+    },
+    {
+      "source": "src:webapi-legistar-com-6b9904ffeb",
+      "quote": "ON MOTION of Supervisor Desmond, seconded by Supervisor Anderson, the Board of Supervisors took action as recommended.",
+      "locator": "MatterHistoryId 25960, action of 2022-03-15"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The County News Center credits the Ag Pass proposal to Desmond and Supervisor Joel Anderson; the Board's action history shows Desmond moved and Anderson seconded. Legistar lists no sponsors for the file."
+}
