@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:mark-takano",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues / platform / plan",
+        "where": "https://www.marktakano.com (campaign site home page): biography summary, donation and sign-up forms; no issues or platform page"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "will / plan / propose",
+        "where": "https://www.marktakano.com/about (campaign site Meet Mark page): biography only; no proposals for the coming term"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Takano Manos debate OR forum OR questionnaire 2026 39th district Riverside",
+        "where": "Web search for a 2026 debate, forum or candidate questionnaire in CA-39: none with Takano's statements found"
+      }
+    ]
+  }
+}
