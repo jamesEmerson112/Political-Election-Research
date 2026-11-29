@@ -29,6 +29,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Norma J. Torres Democratic\nU.S. Representative",
+          "locator": "PDF page 11 (list page 10 of 41), United States Representative District 35 (ballot designation, the candidate's self-description)"
+        },
+        {
+          "source": "src:clerk-house-gov-24c59a2c45",
+          "quote": "California (CA) – 35th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:dailybulletin-com-62711e85e2",
+          "quote": "Current job title: United States representative",
+          "locator": "Questionnaire answers"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
