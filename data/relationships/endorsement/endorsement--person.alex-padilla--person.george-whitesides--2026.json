@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.alex-padilla--person.george-whitesides--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:george-whitesides",
+  "endorser": "person:alex-padilla",
+  "citations": [
+    {
+      "source": "src:georgewhitesides-com-588c014479",
+      "quote": "Alex Padilla\nUNITED STATES SENATOR",
+      "locator": "FEDERAL ENDORSEMENTS"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

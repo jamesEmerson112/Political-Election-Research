@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.adam-schiff--person.george-whitesides--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:george-whitesides",
+  "endorser": "person:adam-schiff",
+  "citations": [
+    {
+      "source": "src:georgewhitesides-com-588c014479",
+      "quote": "Adam Schiff\nUNITED STATES SENATOR",
+      "locator": "FEDERAL ENDORSEMENTS"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
