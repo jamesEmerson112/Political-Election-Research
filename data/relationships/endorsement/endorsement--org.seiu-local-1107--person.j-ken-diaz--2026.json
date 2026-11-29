@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.seiu-local-1107--person.j-ken-diaz--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:j-ken-diaz",
+  "endorser": "org:seiu-local-1107",
+  "citations": [
+    {
+      "source": "src:seiunv-org-9a0084a439",
+      "quote": "Treasurer: J. \"Ken\" Diaz",
+      "locator": "SEIU 1107 Endorsements, Clark County list"
+    },
+    {
+      "source": "src:thenevadaindependent-com-b73a363833",
+      "quote": "He's been endorsed by Culinary Workers Union Local 226, Service Employees International Union (SEIU) Local 1107 and the Las Vegas Police Protective Association, among others.",
+      "locator": "Treasurer section"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
