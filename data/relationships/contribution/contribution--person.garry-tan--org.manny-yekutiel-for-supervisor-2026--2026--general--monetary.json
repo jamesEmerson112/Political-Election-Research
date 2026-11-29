@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "contribution--person.garry-tan--org.manny-yekutiel-for-supervisor-2026--2026--general--monetary",
+  "type": "contribution",
+  "cycle": 2026,
+  "donor": "person:garry-tan",
+  "election_designation": "general",
+  "form": "monetary",
+  "money": {
+    "amount_cents": 50000,
+    "basis": "itemized",
+    "period": {
+      "end": "2026-10-28",
+      "start": "2025-01-01"
+    }
+  },
+  "recipient": "org:manny-yekutiel-for-supervisor-2026",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-cb7b1c8f00",
+      "locator": "Form 460 Schedule A, transaction INC274 (2025-09-22, $500.00)"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "Donor listed as \"GARRY TAN\", occupation \"CHIEF EXECUTIVE OFFICER\", employer \"Y COMBINATOR\"."
+}
