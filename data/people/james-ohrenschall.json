@@ -170,6 +170,52 @@
           "locator": "Legislator information page, 83rd (2025) Session"
         }
       ]
+    },
+    "residence_city": {
+      "status": "not_found",
+      "as_of": "2026-11-28",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "residence, city",
+          "where": "Nevada Legislature member page, Senate 83rd (2025) Session, District 21: Las Vegas and Carson City office contacts only; no city of residence"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "James Ohrenschall biography",
+          "where": "Nevada Legislative Manual 2025, Chapter I, pp. 29-30 (Legislative Biography: born, educated, occupation, service; no city of residence) and its Senate contact list (Carson City phone and email only)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Ohrenschall, James address",
+          "where": "Nevada Legislative Manuals 2015, 2017 and 2019, Chapter I member lists: a P.O. Box mailing address in Las Vegas, NV 89193 (a mailing address, not stated as his residence)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "residence",
+          "where": "Campaign site jamesohrenschall.com home page (cached 2026-11-09; the site now fails with an expired SSL certificate): committee P.O. Box in Las Vegas only, no city of residence"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Ohrenschall, James",
+          "where": "Clark County Election Department 2026 candidate lists (All Contests and Candidates; Contests-Candidates-All-26): names, party and term only, no addresses"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "James Ohrenschall",
+          "where": "The Nevada Independent 2026 Clark State Senate voter guide; Nevada Current and KNPR site searches: no city of residence stated by the publisher in a page opened"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "declaration of candidacy (host blocked from the research environment)",
+          "where": "Nevada Secretary of State candidate filings (nvsos.gov)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "web search unavailable (session search budget used up)",
+          "where": "Web search"
+        }
+      ]
     }
   },
   "ids": [],
@@ -177,5 +223,5 @@
     "official_site": "https://www.leg.state.nv.us/App/Legislator/A/Senate/83rd2025/21"
   },
   "public_figure": true,
-  "last_verified": "2026-11-09"
+  "last_verified": "2026-11-29"
 }
