@@ -24,6 +24,62 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "A.B.",
+          "institution": "Harvard University",
+          "year": 2007,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "A.B., Harvard University, Cambridge, MA, 2007",
+              "locator": "PDF page 33 (directory page 22), California, Third District, Kevin Kiley biography"
+            },
+            {
+              "source": "src:kiley-house-gov-bf6c37a44e",
+              "quote": "Kevin holds a bachelor’s degree from Harvard",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "degree": "M.A.",
+          "institution": "Loyola Marymount University",
+          "year": 2009,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "M.A., Loyola Marymount University, Los Angeles, CA, 2009",
+              "locator": "PDF page 33 (directory page 22), California, Third District, Kevin Kiley biography"
+            },
+            {
+              "source": "src:kiley-house-gov-bf6c37a44e",
+              "quote": "a master’s in secondary education from Loyola Marymount",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "degree": "J.D.",
+          "institution": "Yale University",
+          "year": 2012,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "J.D., Yale University, New Haven,\nCT, 2012",
+              "locator": "PDF page 33 (directory page 22), California, Third District, Kevin Kiley biography"
+            },
+            {
+              "source": "src:kiley-house-gov-bf6c37a44e",
+              "quote": "a law degree from Yale",
+              "locator": "About page, Biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "United States Representative",
       "citations": [
