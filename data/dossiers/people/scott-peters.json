@@ -1,6 +1,123 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:scott-peters",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "build-more-homes-and-cut-red-tape",
+        "as_of": "2026-11-29",
+        "issue": "housing",
+        "summary": "His campaign's priorities page lists as next steps on affordability and housing: build more homes, get more people off the street and into housing, and cut the red tape that slows both down.",
+        "title": "Build more homes and cut the red tape that slows homebuilding and housing for homeless people",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "Build more homes, get more people off the street and into housing, and cut the red tape that slows both down.",
+            "locator": "01 · Affordability & Housing, Next up"
+          }
+        ]
+      },
+      {
+        "id": "lower-drug-prices-premiums-and-access-to-mental-health-care",
+        "as_of": "2026-11-29",
+        "issue": "healthcare",
+        "summary": "His campaign's priorities page lists as next steps on health care: bring lower drug prices to more families, keep premiums in check, and make mental health and addiction care easier to get in San Diego.",
+        "title": "Lower drug prices and premiums, and easier access to mental health and addiction care",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "Bring lower drug prices to more families, keep premiums in check, and make it easier to get mental health and addiction care in San Diego.",
+            "locator": "02 · Health Care, Next up"
+          }
+        ]
+      },
+      {
+        "id": "finish-the-south-bay-sewage-plant",
+        "as_of": "2026-11-29",
+        "summary": "His campaign's priorities page lists as next steps on the Tijuana River: finish the plant, keep the federal money coming, and get the state, cities and local partners to help run it over the long term.",
+        "title": "Finish the South Bay sewage treatment plant and keep federal funding for it",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "Finish the plant, keep the federal money coming, and get the state, our cities and local partners to help run it and keep it running for the long haul.",
+            "locator": "03 · The Tijuana River, Next up"
+          }
+        ]
+      },
+      {
+        "id": "speed-up-clean-energy-projects-and-plan-for-sea-level-rise",
+        "as_of": "2026-11-29",
+        "issue": "energy",
+        "summary": "His campaign's priorities page lists as next steps on clean energy and climate: speed up clean energy projects, prevent the next big wildfire, and plan for higher seas around San Diego Bay.",
+        "title": "Speed up clean energy projects, wildfire prevention and planning for higher seas",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "Speed up clean energy projects, prevent the next big wildfire, and plan now for higher seas around San Diego Bay.",
+            "locator": "04 · Clean Energy & Climate, Next up"
+          }
+        ]
+      },
+      {
+        "id": "faster-va-care-and-more-veteran-housing",
+        "as_of": "2026-11-29",
+        "summary": "His campaign's priorities page lists as next steps on defense and veterans: faster VA care, more veteran housing, and keeping San Diego's bases and shipyards strong.",
+        "title": "Faster VA care, more veteran housing and support for San Diego's bases and shipyards",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "Faster VA care, more veteran housing, and keeping San Diego's bases and shipyards strong.",
+            "locator": "05 · Defense & Veterans, Next up"
+          }
+        ]
+      },
+      {
+        "id": "more-research-funding-and-federal-dollars-for-local-projects",
+        "as_of": "2026-11-29",
+        "summary": "His campaign's priorities page lists as next steps on jobs and the economy: more research funding, a stronger ship-repair industry and more federal dollars for local projects.",
+        "title": "More research funding, ship-repair work and federal dollars for local projects",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "More research funding, a stronger ship-repair industry and more federal dollars for local projects.",
+            "locator": "06 · Jobs & the San Diego Economy, Next up"
+          }
+        ]
+      },
+      {
+        "id": "path-for-dreamers",
+        "as_of": "2026-11-29",
+        "issue": "immigration",
+        "summary": "His campaign's priorities page lists, under immigration, a secure border and a system that works, including a path for Dreamers and for the workers San Diego's economy depends on.",
+        "title": "A secure border and a path for Dreamers and workers",
+        "citations": [
+          {
+            "source": "src:scottpeters-com-cddd01cb0b",
+            "quote": "A border that's secure and a system that works, including a real path for Dreamers and the workers San Diego's economy depends on.",
+            "locator": "Also on Scott's agenda, Immigration"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Next up\" proposals per priority; general values (education, equal rights) not recorded",
+        "where": "scottpeters.com Priorities page (www.scottpeters.com/issues, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "proposals for the next term",
+        "where": "scottpeters.com home and Accomplishments pages (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Peters's stated plans (housing, Tijuana River, climate); covered by the campaign's own page",
+        "where": "The Coast News, 2026-10-28 race overview (opened)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
