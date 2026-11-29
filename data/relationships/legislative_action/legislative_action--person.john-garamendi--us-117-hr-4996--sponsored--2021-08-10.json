@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.john-garamendi--us-117-hr-4996--sponsored--2021-08-10",
+  "type": "legislative_action",
+  "person": "person:john-garamendi",
+  "action": "sponsored",
+  "bill": "us-117-hr-4996",
+  "cycle": 2026,
+  "date": "2021-08-10",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-648d63ccd9",
+      "quote": "<sponsors> <item> <bioguideId>G000559</bioguideId> <fullName>Rep. Garamendi, John [D-CA-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-648d63ccd9",
+      "quote": "<introducedDate>2021-08-10</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:garamendi-house-gov-1cadc23f6d",
+      "quote": "H.R.4996, Ocean Shipping Reform Act of 2021",
+      "locator": "Legislative Victories"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

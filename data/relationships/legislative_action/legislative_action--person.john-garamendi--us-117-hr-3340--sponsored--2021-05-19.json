@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.john-garamendi--us-117-hr-3340--sponsored--2021-05-19",
+  "type": "legislative_action",
+  "person": "person:john-garamendi",
+  "action": "sponsored",
+  "bill": "us-117-hr-3340",
+  "cycle": 2026,
+  "date": "2021-05-19",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-0121abac15",
+      "quote": "<sponsors> <item> <bioguideId>G000559</bioguideId> <fullName>Rep. Garamendi, John [D-CA-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-0121abac15",
+      "quote": "<introducedDate>2021-05-19</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:garamendi-house-gov-1cadc23f6d",
+      "quote": "H.R.3340, Transportation Infrastructure Finance and Innovation Act for Airports",
+      "locator": "Legislative Victories"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

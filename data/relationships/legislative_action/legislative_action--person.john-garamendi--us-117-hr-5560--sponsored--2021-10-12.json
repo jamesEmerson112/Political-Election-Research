@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.john-garamendi--us-117-hr-5560--sponsored--2021-10-12",
+  "type": "legislative_action",
+  "person": "person:john-garamendi",
+  "action": "sponsored",
+  "bill": "us-117-hr-5560",
+  "cycle": 2026,
+  "date": "2021-10-12",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-ee0fe73024",
+      "quote": "<sponsors> <item> <bioguideId>G000559</bioguideId> <fullName>Rep. Garamendi, John [D-CA-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-ee0fe73024",
+      "quote": "<introducedDate>2021-10-12</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:garamendi-house-gov-1cadc23f6d",
+      "quote": "H.R. 5560, Military Support for Fighting Wildfires Act",
+      "locator": "Legislative Victories"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

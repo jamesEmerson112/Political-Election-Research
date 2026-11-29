@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-116-hr-357",
+  "status": {
+    "value": "in_committee",
+    "as_of": "2019-02-05",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f43b57afd1",
+        "quote": "<actionDate>2019-02-05</actionDate> <text>Referred to the Subcommittee on National Parks, Forests, and Public Lands.</text>",
+        "locator": "latestAction"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "To establish the Sacramento-San Joaquin Delta National Heritage Area.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f43b57afd1",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To establish the Sacramento-San Joaquin Delta National Heritage Area.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Sacramento-San Joaquin Delta National Heritage Area Act",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-f43b57afd1",
+        "quote": "<titleType>Display Title</titleType> <title>Sacramento-San Joaquin Delta National Heritage Area Act</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

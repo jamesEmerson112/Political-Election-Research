@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-117-hr-4996",
+  "status": {
+    "value": "passed_one_chamber",
+    "as_of": "2021-12-09",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-648d63ccd9",
+        "quote": "<actionDate>2021-12-09</actionDate> <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>",
+        "locator": "latestAction"
+      },
+      {
+        "source": "src:govinfo-gov-648d63ccd9",
+        "quote": "<text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 364 - 60 (Roll no. 406).(text: CR H7473-7475)</text>",
+        "locator": "actions, 2021-12-08"
+      }
+    ]
+  },
+  "area": "transportation",
+  "summary": {
+    "value": "To amend title 46, United States Code, with respect to prohibited acts by ocean common carriers or marine terminal operators, and for other purposes.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-648d63ccd9",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend title 46, United States Code, with respect to prohibited acts by ocean common carriers or marine terminal operators, and for other purposes.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Ocean Shipping Reform Act of 2021",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-648d63ccd9",
+        "quote": "<titleType>Display Title</titleType> <title>Ocean Shipping Reform Act of 2021</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

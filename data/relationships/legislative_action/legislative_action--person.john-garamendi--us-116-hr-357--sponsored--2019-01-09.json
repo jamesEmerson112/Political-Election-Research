@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.john-garamendi--us-116-hr-357--sponsored--2019-01-09",
+  "type": "legislative_action",
+  "person": "person:john-garamendi",
+  "action": "sponsored",
+  "bill": "us-116-hr-357",
+  "cycle": 2026,
+  "date": "2019-01-09",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-f43b57afd1",
+      "quote": "<sponsors> <item> <bioguideId>G000559</bioguideId> <fullName>Rep. Garamendi, John [D-CA-3]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-f43b57afd1",
+      "quote": "<introducedDate>2019-01-09</introducedDate>",
+      "locator": "introducedDate"
+    },
+    {
+      "source": "src:garamendi-house-gov-1cadc23f6d",
+      "quote": "H.R.357, Sacramento-San Joaquin Delta National Heritage Area Act",
+      "locator": "Legislative Victories"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
