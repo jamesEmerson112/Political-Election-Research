@@ -4,6 +4,52 @@
   "name": "Larry Thompson",
   "aliases": [],
   "candidate_profile": {
+    "birth_date": {
+      "status": "not_found",
+      "as_of": "2026-11-29",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date / age",
+          "where": "Campaign site larrythompsonforcongress.com/about_larry (says only 'born, raised, and educated in Mississippi'; no date)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date / age",
+          "where": "Los Angeles Daily News candidate questionnaire, 2026-10-05 (prints 'Age: 82' only, no birth date)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "birth date",
+          "where": "California Secretary of State certified list of candidates, November 3, 2026 general election (name, party, ballot designation only)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date",
+          "where": "PR Newswire release 'California Republican Party Endorses Hollywood Talent Manager, Lawyer, and Film Producer, Larry Thompson' and Palisadian-Post paid content on the same endorsement (both say only 'born, raised and educated in Mississippi')"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "born / birth date / age",
+          "where": "TheWrap, 'Hollywood Vet Larry Thompson Launches CA Congressional Campaign'; Breitbart, 2025-08-28; Yahoo News Canada, 'Manager/Producer Larry Thompson Announces New Bid For Congress'; Yahoo Entertainment, 'Veteran Hollywood Manager/Producer Larry Thompson Throws Hat In The Ring' (gives only 'the 75-year old Thompson', no date)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "\"Larry Thompson\" talent manager born Mississippi 1944 Republican congress CA-32",
+          "where": "web search (news)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Larry A. Thompson Hollywood manager producer Clarksdale Mississippi birthday biography",
+          "where": "web search (news and biographies); results with a date were reference works (Wikipedia and mirrors, prabook), which are leads, not citations"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Larry Thompson",
+          "where": "movieguide.org (HTTP 403 bot check), prismnews.com (HTTP 503), ballotpedia.org (HTTP 403): not readable from this environment"
+        }
+      ]
+    },
     "birthplace": {
       "value": "Mississippi",
       "citations": [
