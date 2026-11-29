@@ -3,6 +3,18 @@
   "id": "george-whitesides",
   "name": "George Whitesides",
   "aliases": [],
+  "candidate_profile": {
+    "party_registration": {
+      "value": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "George Whitesides Democratic",
+          "locator": "PDF page 9 (Page 8 of 41), United States Representative District 27; party preference"
+        }
+      ]
+    }
+  },
   "ids": [
     {
       "id": "H4CA27111",
@@ -13,5 +25,5 @@
     "official_site": "https://whitesides.house.gov/"
   },
   "public_figure": true,
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-29"
 }
