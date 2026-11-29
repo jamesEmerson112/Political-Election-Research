@@ -33,6 +33,102 @@
         }
       ]
     },
+    "career": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "organization": "California Pacific Medical Center",
+          "role": "Resident in internal medicine, later chief resident",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "After graduating from medical school in 1991, he did his residency in internal medicine at California Pacific Medical Center, eventually becoming chief resident."
+            }
+          ]
+        },
+        {
+          "organization": "MedClinic Medical Group",
+          "role": "Physician in various leadership roles",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "He went on to practice medicine in the Sacramento area, serving in various leadership roles for MedClinic Medical Group."
+            }
+          ]
+        },
+        {
+          "organization": "Mercy Healthcare",
+          "role": "Medical director of care management",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "He then served as medical director of care management for Mercy Healthcare, where he developed and implemented a comprehensive care management strategy for the seven-hospital system."
+            },
+            {
+              "source": "src:govinfo-gov-a2a734fe29",
+              "quote": "He also served as the part-time medical director of care management\nfor a seven-hospital system in the Sacramento area in the late 1990s.",
+              "locator": "PDF page 1 (printed p. 540)"
+            }
+          ]
+        },
+        {
+          "end": "2004",
+          "organization": "Sacramento County",
+          "role": "Chief Medical Officer",
+          "start": "1999",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-a2a734fe29",
+              "quote": "Bera was\nthe chief medical officer for Sacramento County from 1999 to 2004.",
+              "locator": "PDF page 1 (printed p. 540)"
+            },
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "serving Sacramento County as Chief Medical Officer"
+            }
+          ]
+        },
+        {
+          "end": "2008",
+          "organization": "University of California, Davis",
+          "role": "Associate dean for admissions and outreach",
+          "start": "2004",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "He then moved into education, working as clinical professor of medicine and associate dean for admissions and outreach at University of California, Davis, where he taught the next generation of doctors."
+            },
+            {
+              "source": "src:govinfo-gov-a2a734fe29",
+              "quote": "He also\ntaught at the University of California, Davis, School of Medicine and served as\nassociate dean from 2004 to 2008.",
+              "locator": "PDF page 1 (printed p. 540)"
+            }
+          ]
+        },
+        {
+          "organization": "University of California, Davis",
+          "role": "Clinical professor of medicine",
+          "citations": [
+            {
+              "source": "src:bera-house-gov-011daa00fa",
+              "quote": "He then moved into education, working as clinical professor of medicine and associate dean for admissions and outreach at University of California, Davis, where he taught the next generation of doctors."
+            }
+          ]
+        }
+      ],
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "start and end years of the residency, MedClinic, Mercy Healthcare and clinical professor roles (not stated; the GPO profile gives only 'late 1990s' for Mercy)",
+          "where": "bera.house.gov/about; govinfo.gov Asian and Pacific Islander Americans in Congress profile (GPO-CDOC-108hdoc226)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Biographical Directory profile (returned an error page)",
+          "where": "history.house.gov/People/Detail/15032386873"
+        }
+      ]
+    },
     "education": {
       "as_of": "2026-11-29",
       "items": [
