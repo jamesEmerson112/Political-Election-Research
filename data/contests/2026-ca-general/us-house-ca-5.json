@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/contest.schema.json",
+  "id": "2026-ca-general/us-house-ca-5",
+  "kind": "office",
+  "election": "election:2026-ca-general",
+  "name": "United States Representative, District 5",
+  "office": "United States Representative",
+  "candidates": [
+    {
+      "person": "person:michael-masuda",
+      "ballot_designation": "Foreign Affairs Officer",
+      "incumbent": false,
+      "party": "Democratic",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 5\nMichael Masuda Democratic\nForeign Affairs Officer",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 5"
+        },
+        {
+          "source": "src:clerk-house-gov-173bd129a1",
+          "quote": "California (CA) – 5th, Republican",
+          "locator": "Member profile header: the current holder of California's 5th district seat is Tom McClintock, another person"
+        }
+      ]
+    },
+    {
+      "person": "person:tom-mcclintock",
+      "ballot_designation": "United States Representative",
+      "incumbent": true,
+      "party": "Republican",
+      "citations": [
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "United States Representative District 5\nMichael Masuda Democratic\nForeign Affairs Officer\nTom McClintock Republican\nUnited States Representative",
+          "locator": "PDF page 5 (list page 4 of 41), United States Representative District 5"
+        },
+        {
+          "source": "src:clerk-house-gov-173bd129a1",
+          "quote": "California (CA) – 5th, Republican",
+          "locator": "Member profile header for Tom McClintock"
+        }
+      ]
+    }
+  ],
+  "district": 5,
+  "level": "federal",
+  "office_ref": "office:us-representative-california",
+  "last_verified": "2026-11-28"
+}
