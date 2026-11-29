@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:michael-macdougall",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "nevadacurrent.com site search (all results; the WordPress API returns 403)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "thenevadaindependent.com site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Andy Matthews",
+        "where": "knpr.org site search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "MacDougall",
+        "where": "nevadacurrent.com, thenevadaindependent.com and knpr.org site searches (MacDougall searched the same way)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "controller race coverage",
+        "where": "The Nevada Independent, Oct. 2, 2026; Nevada Current, Apr. 23 and Sept. 25, 2026; Our Town Reno, May 20, 2026"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "blocked or unavailable",
+        "where": "reviewjournal.com (403), lasvegassun.com search (410/404), nvcourts.gov (403) and nvsos.gov (bot check) not reachable; no court or ethics-commission record checked"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [
