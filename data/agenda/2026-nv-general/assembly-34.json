@@ -12,6 +12,44 @@
       "name": "Hanadi Nadeem"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-28",
+      "task": "2026-nv-general/assembly-34|legislation|person:brandon-davis",
+      "search_log": [
+        {
+          "date": "2026-11-28",
+          "query": "Davis",
+          "where": "leg.state.nv.us Assembly History, 83rd (2025) Session, Final Volume: members list (Davis not a member) and every bill's sponsor line (no legislator named Davis; only staff)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Davis",
+          "where": "leg.state.nv.us 2025 Legislative Manual, Chapter I (members of the 2025 Legislature; Davis not listed)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "political offices held",
+          "where": "ivoterguide.com candidate 71807 (Political Offices Held: \"Candidate did not provide\"; offices sought: Nevada Assembly District 34, 2024-)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Brandon Davis",
+          "where": "thenevadaindependent.com 2026 general and primary legislative guides (not an incumbent; lost the 2024 race for this seat and previously ran for governor)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "Experience",
+          "where": "reviewjournal.com 2026 voter guide, Assembly District 34 (candidate lists business and community roles, no legislative office)"
+        },
+        {
+          "date": "2026-11-28",
+          "query": "legislative record",
+          "where": "electbrandondavis.com (only a post-election letter is served on every path)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "questions": [],
   "seeded": {
