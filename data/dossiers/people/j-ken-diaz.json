@@ -1,6 +1,42 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:j-ken-diaz",
+  "controversies": {
+    "as_of": "2026-11-28",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Ken%20Diaz / Ken+Diaz",
+        "where": "Nevada Current site search, nevadacurrent.com/?s= (opened): no article about this candidate"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken%20Diaz / Ken+Diaz",
+        "where": "Nevada Independent site search, thenevadaindependent.com/search (opened): no article about this candidate beyond race coverage"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken%20Diaz / Ken+Diaz",
+        "where": "KNPR site search, knpr.org/search (opened): no article about this candidate"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "criticism, investigation, lawsuit, ethics",
+        "where": "Nevada Independent 2026-09-19 Clark County offices article and 2026 voter guide; Las Vegas Weekly 2026-10-15 endorsements (opened): no documented controversy reported"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Ken%20Diaz / Ken+Diaz",
+        "where": "Las Vegas Sun site search (bot check, HTTP 410, not reached); Las Vegas Review-Journal (403, not reached)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "official records",
+        "where": "no court, ethics or audit record naming this candidate found in the sources above; nvsos.gov and silverstateelection.nv.gov (bot check) and nvcourts.gov (403) not reachable"
+      }
+    ]
+  },
   "promises": {
     "as_of": "2026-11-28",
     "items": [],
