@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:michael-masuda",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "Michael Masuda controversy OR criticism OR complaint OR ethics, 2025-2026",
+        "where": "web search (results used only as leads; each article opened before use)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Michael Masuda",
+        "where": "Turlock Journal, CBS Sacramento and myMotherLode.com articles found by that search (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "official records",
+        "where": "no court, ethics or agency finding found in the opened sources; congress.gov (403) and ballotpedia.org (403) blocked"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Masuda",
+        "where": "Turlock Journal 2025-08-20 interview, 2025-11-22 opinion piece, 2026-05-09 debate transcript; myMotherLode.com 2026-03-02 town hall report (no controversy reported)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
