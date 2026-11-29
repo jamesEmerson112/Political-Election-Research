@@ -44,6 +44,49 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 19th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 19th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 19th District for the 118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Nineteenth District, page 28 (PDF page 39)"
+            },
+            {
+              "source": "src:clerk-house-gov-ef7b93ee12",
+              "quote": "California (CA) – 19th, Democrat",
+              "locator": "Member profile header"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 20th Congressional District",
+          "current": false,
+          "first_elected": "2016-11-08",
+          "jurisdiction": "California's 20th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 20th District for the 115th Congress on November 8, 2016; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Nineteenth District, page 28 (PDF page 39)"
+            },
+            {
+              "source": "src:panetta-house-gov-45c478bfdb",
+              "quote": "First elected in 2016, he is serving his fifth term in Congress.",
+              "locator": "About page, first paragraph"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
