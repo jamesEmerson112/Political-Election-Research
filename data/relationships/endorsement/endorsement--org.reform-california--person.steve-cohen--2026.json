@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.reform-california--person.steve-cohen--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:steve-cohen",
+  "endorser": "org:reform-california",
+  "citations": [
+    {
+      "source": "src:reformcalifornia-org-3fe7a839f9",
+      "quote": "District 50: Steve Cohen",
+      "locator": "CA Statewide Voter Guide, U.S. Congress Races, U.S. House of Representatives"
+    },
+    {
+      "source": "src:timesofsandiego-com-437b6cbf97",
+      "quote": "Two endorsements from influential political organizations have given Cohen hope, he said: the California Republican Party and Reform California, a political organization founded by Carl DeMaio.",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

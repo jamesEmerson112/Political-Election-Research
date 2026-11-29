@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.republican-party-of-san-diego-county--person.steve-cohen--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:steve-cohen",
+  "endorser": "org:republican-party-of-san-diego-county",
+  "citations": [
+    {
+      "source": "src:sandiegorepublicans-org-e33b509c97",
+      "quote": "U.S. Congress Races\n\nDistrict 48: Jim Desmond\n\nDistrict 49: Armen Kurdian\n\nDistrict 50: Steve Cohen",
+      "locator": "San Diego County Voter Guide, U.S. Congress Races"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

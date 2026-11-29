@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-party--person.steve-cohen--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:steve-cohen",
+  "endorser": "org:california-republican-party",
+  "citations": [
+    {
+      "source": "src:cohenforcongressca50-com-505ff1c6cc",
+      "quote": "The California Republican Party has unanimously endorsed Steve Cohen as its candidate for the United States House of Representatives in California’s 50th Congressional District.",
+      "locator": "Release of May 11, 2026, first paragraph"
+    },
+    {
+      "source": "src:timesofsandiego-com-675a23c4d0",
+      "quote": "Last week, Cohen was endorsed by the California Republican Party.",
+      "locator": "Article body"
+    }
+  ],
+  "last_verified": "2026-11-29",
+  "notes": "The party's own 2026 endorsements page (cagop.org/endorsements, as read 2026-11-03) lists U.S. House endorsements but no entry for CD 50; the endorsement is cited to the campaign's release and to Times of San Diego."
+}
