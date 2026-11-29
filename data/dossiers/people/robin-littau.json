@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:robin-littau",
+  "controversies": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"Robin Littau\" ethics complaint OR investigation OR controversy OR lawsuit",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Littau: no article reporting an ethics, legal or conduct matter",
+        "where": "Shasta Scout site search (shastascout.org/?s=Littau, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Littau: the search page returned no result text",
+        "where": "CalMatters site search (calmatters.org/?s=Littau, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Littau: no controversy reported",
+        "where": "Shasta Scout 2026-04-03 forum report, ijpr.org 2026-04-03 debate report, localnewsmatters.org 2026-06-04 article (opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Littau: no censure, complaint or legal matter shown",
+        "where": "Enterprise Elementary School District Board of Education page and current board agenda (eesd.net, opened)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Littau: no controversy reported",
+        "where": "anewscafe.com 2024-10-03 school board Q&A (opened in profile research)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "not opened: host returns 403",
+        "where": "ballotpedia.org"
+      }
+    ]
+  }
+}
