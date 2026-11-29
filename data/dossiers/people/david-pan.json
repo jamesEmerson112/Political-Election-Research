@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/dossier.schema.json",
+  "actor": "person:david-pan",
+  "track_record": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "offices held, programs, outcomes (professor of German at UC Irvine; Commissioner on the State Department's Commission on Unalienable Rights 2019-2020; no elected office)",
+        "where": "Campaign site bio, davidpan4congress.com/about-david"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "public offices, government programs (academic career; McKinsey associate 2001-2003)",
+        "where": "UC Irvine Faculty Profile System, facultyId=5475"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "positions held",
+        "where": "House Clerk candidate financial disclosure report, Filing ID #10079847"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "campaign blog posts and news items (speeches, plans, endorsements; no enacted legislation, program or budget outcome)",
+        "where": "davidpan4congress.com/blog and davidpan4congress.com/news"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "David Pan",
+        "where": "Voice of OC article search (wp-json posts?search=David Pan): no article about him"
+      }
+    ]
+  }
+}
