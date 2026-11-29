@@ -1,6 +1,37 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:jacqui-irwin",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "issues or priorities page (site menu has Home, About, Endorsements, District 26 Map, Contact; no issues page)",
+        "where": "jacquiirwin.com"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "specific proposals for Congress (home page states general priorities only: public safety, affordability, the needs of Ventura and Los Angeles Counties)",
+        "where": "jacquiirwin.com home page and jacquiirwin.com/about-jacqui (Assembly record, no proposals for the House)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate questionnaire answers",
+        "where": "The Signal (signalscv.com) 2026 CA-26 primary preview (she did not submit answers)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Irwin statement on her endorsement (general values, no specific proposal)",
+        "where": "electdemocraticwomen.org endorsement release"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Jacqui Irwin congress 26th district plans priorities interview 2026",
+        "where": "web search"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [
