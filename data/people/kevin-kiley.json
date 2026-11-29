@@ -39,6 +39,55 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 3rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elected to the 118th Congress on November 8, 2022",
+              "locator": "PDF page 33 (directory page 22), California, Third District, Kevin Kiley biography"
+            },
+            {
+              "source": "src:clerk-house-gov-212948af42",
+              "quote": "California (CA) – 3rd, Independent",
+              "locator": "Member profile, header"
+            },
+            {
+              "source": "src:kiley-house-gov-bf6c37a44e",
+              "quote": "First elected in 2022, Congressman Kevin Kiley proudly serves the people of California’s 3rd District.",
+              "locator": "About page, Biography"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2022",
+          "first_elected": "2016",
+          "jurisdiction": "California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2016",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2016–22",
+              "locator": "PDF page 33 (directory page 22), California, Third District, Kevin Kiley biography"
+            },
+            {
+              "source": "src:kiley-house-gov-bf6c37a44e",
+              "quote": "Kevin was first elected to the California State Assembly in 2016, where he remained until being elected to Congress in 2022.",
+              "locator": "About page, Biography"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "No Party Preference",
       "citations": [
