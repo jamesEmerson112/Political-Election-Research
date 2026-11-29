@@ -46,6 +46,117 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "U.S. Representative, California's 36th Congressional District",
+          "current": true,
+          "first_elected": "2022-11-08",
+          "jurisdiction": "California's 36th Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "elect- ed to the 36th District for the 118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45); the printed line breaks \"elect-ed\""
+            },
+            {
+              "source": "src:clerk-house-gov-275c1a799f",
+              "quote": "California (CA) – 36th, Democrat",
+              "locator": "Member profile header for Ted Lieu"
+            }
+          ]
+        },
+        {
+          "office": "U.S. Representative, California's 33rd Congressional District",
+          "current": false,
+          "first_elected": "2014-11-04",
+          "jurisdiction": "California's 33rd Congressional District",
+          "office_ref": "office:us-representative-california",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "election history: elected to the 33d Dis- trict for the 114th Congress on November 4, 2014; reelected to each succeeding Congress;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45); the printed line breaks \"Dis-trict\""
+            },
+            {
+              "source": "src:clerk-house-gov-275c1a799f",
+              "quote": "California (CA) – 36th, Democrat",
+              "locator": "Member profile header: he now represents the 36th District"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Senate",
+          "end": "2014",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-state-senator",
+          "start": "2011",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Senate, 2011–14;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted served as a California State Senator from 2011 to 2014, and before that, as a State Assemblyman from 2005 to 2010.",
+              "locator": "Meet Ted, paragraph on state legislative service"
+            }
+          ]
+        },
+        {
+          "office": "Member, California State Assembly",
+          "end": "2010",
+          "jurisdiction": "State of California",
+          "office_ref": "office:california-assembly-member",
+          "start": "2005",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, California State Assembly, 2005–10;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted served as a California State Senator from 2011 to 2014, and before that, as a State Assemblyman from 2005 to 2010.",
+              "locator": "Meet Ted, paragraph on state legislative service"
+            }
+          ]
+        },
+        {
+          "office": "Member, Torrance City Council",
+          "end": "2005",
+          "jurisdiction": "City of Torrance",
+          "start": "2002",
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "member, Torrance City Council, 2002–05;",
+              "locator": "California, Representatives, Thirty-Sixth District, page 34 (PDF page 45)"
+            },
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Ted started his elected service as a Member of the Torrance City Council in 2002.",
+              "locator": "Meet Ted, paragraph on local service"
+            }
+          ]
+        },
+        {
+          "office": "Torrance Environmental Quality Commissioner",
+          "current": false,
+          "jurisdiction": "City of Torrance",
+          "citations": [
+            {
+              "source": "src:lieu-house-gov-654afa063e",
+              "quote": "Prior to serving on the Council, Ted was a Torrance Environmental Quality Commissioner.",
+              "locator": "Meet Ted, paragraph on local service"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
