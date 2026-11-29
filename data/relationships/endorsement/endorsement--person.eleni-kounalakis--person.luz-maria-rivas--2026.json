@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--person.eleni-kounalakis--person.luz-maria-rivas--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:luz-maria-rivas",
+  "endorser": "person:eleni-kounalakis",
+  "citations": [
+    {
+      "source": "src:luzforcongress-com-e65b814aa4",
+      "quote": "Eleni Kounalakis\nLIEUTENANT GOVERNOR",
+      "locator": "Featured endorsements"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
