@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "committee_role--org.stephen-sherrill-for-supervisor-2026-general--person.stephen-sherrill--ca_controlled--2026",
+  "type": "committee_role",
+  "contest": "contest:2026-ca-general/sf-supervisor-district-2",
+  "subject": "person:stephen-sherrill",
+  "committee": "org:stephen-sherrill-for-supervisor-2026-general",
+  "cycle": 2026,
+  "role": "ca_controlled",
+  "citations": [
+    {
+      "source": "src:data-sf-gov-0d39eacd54",
+      "quote": "\"fppc_id\":\"1482285\",\"filer_name\":\"Stephen Sherrill for Supervisor 2026 General\",\"filer_type\":\"Candidate or Officeholder\",\"status\":\"ACTIVE\",\"is_terminated\":false,\"city\":\"SF\",\"state\":\"CA\",\"zip\":\"94118\",\"candidate_name\":\"Sherrill, Stephen\"",
+      "locator": "Campaign Finance - Filers dataset (4c8t-ngau), record fppc_id 1482285"
+    }
+  ],
+  "last_verified": "2026-11-28",
+  "notes": "The committee's registered name names the general election. The same filer list shows a second Sherrill committee, 'Stephen Sherrill for Supervisor 2026' (FPPC 1479700, Candidate or Officeholder, ACTIVE); District 2 also held a special election on June 2, 2026. DataSF does not state which election each committee was formed for, so only the committee whose name names the general election is linked to this contest."
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "data-sf-gov-0d39eacd54",
+  "kind": "government_record",
+  "accessed": "2026-11-28",
+  "publisher": "San Francisco Ethics Commission (via DataSF)",
+  "title": "Campaign Finance - Filers (DataSF dataset 4c8t-ngau, San Francisco Ethics Commission), search 'Sherrill'",
+  "url": "https://data.sf.gov/resource/4c8t-ngau.json?$q=Sherrill&$limit=50",
+  "notes": "API query of the Ethics Commission filer list; records carry data_loaded_at 2026-11-28."
+}
