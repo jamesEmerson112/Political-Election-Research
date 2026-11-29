@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "api-open-fec-gov-b85237a2e5",
+  "kind": "government_record",
+  "accessed": "2026-11-29",
+  "publisher": "Federal Election Commission",
+  "title": "OpenFEC API candidate record H0CA17193 (TANDON, RITESH)",
+  "url": "https://api.open.fec.gov/v1/candidate/H0CA17193/?api_key=DEMO_KEY",
+  "notes": "Candidate record from the FEC's public API (public DEMO_KEY), opened via tools/research/fetch-text.mjs on 2026-11-29; it gives the address on the candidate's latest Statement of Candidacy (last_f2_date 2026-11-20). Only the city is used; the street address is not recorded. Not archived."
+}

@@ -31,6 +31,20 @@
           "quote": "CANDIDATE FOR HOUSE CALIFORNIA - 17 ID: H0CA17193 REPUBLICAN PARTY"
         }
       ]
+    },
+    "residence_city": {
+      "value": "San Jose",
+      "citations": [
+        {
+          "source": "src:api-open-fec-gov-b85237a2e5",
+          "quote": "\"address_city\":\"SAN JOSE\",\"address_state\":\"CA\"",
+          "locator": "results[0].address_city (address of the latest Statement of Candidacy, last_f2_date 2026-11-20; street address not recorded)"
+        },
+        {
+          "source": "src:milpitasbeat-com-f5ea1726e2",
+          "quote": "Ritesh Tandon, an Indian-American engineer and entrepreneur based in San Jose, is running for Congress as a Republican in South Bay District 17"
+        }
+      ]
     }
   },
   "ids": [
