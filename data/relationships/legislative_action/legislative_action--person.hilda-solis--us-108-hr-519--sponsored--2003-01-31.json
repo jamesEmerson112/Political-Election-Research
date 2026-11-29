@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "legislative_action--person.hilda-solis--us-108-hr-519--sponsored--2003-01-31",
+  "type": "legislative_action",
+  "person": "person:hilda-solis",
+  "action": "sponsored",
+  "bill": "us-108-hr-519",
+  "cycle": 2004,
+  "date": "2003-01-31",
+  "citations": [
+    {
+      "source": "src:govinfo-gov-9f08a26d0c",
+      "quote": "<sponsors> <item> <bioguideId>S001153</bioguideId> <fullName>Rep. Solis, Hilda L. [D-CA-32]</fullName>",
+      "locator": "sponsors"
+    },
+    {
+      "source": "src:govinfo-gov-9f08a26d0c",
+      "quote": "<introducedDate>2003-01-31</introducedDate>",
+      "locator": "bill"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}

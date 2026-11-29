@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/source.schema.json",
+  "id": "govinfo-gov-9f08a26d0c",
+  "kind": "legislative_record",
+  "accessed": "2026-11-29",
+  "publisher": "U.S. Government Publishing Office (govinfo bulk data; bill status from the Library of Congress)",
+  "title": "Bill status XML, H.R. 519, 108th Congress (San Gabriel River Watershed Study Act)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/108/hr/BILLSTATUS-108hr519.xml",
+  "notes": "Official bill status data (sponsor, actions, titles) as served on 2026-11-29 through tools/research/fetch-text.mjs; quotes are verbatim element text. Not archived: web.archive.org was unreachable from the research environment."
+}

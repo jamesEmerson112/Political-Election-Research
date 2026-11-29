@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "us-110-hr-2847",
+  "status": {
+    "value": "stalled",
+    "as_of": "2007-09-11",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ab74982e44",
+        "quote": "<text>Placed on the Union Calendar, Calendar No. 167.</text>",
+        "locator": "actions, 2007-07-27"
+      },
+      {
+        "source": "src:govinfo-gov-ab74982e44",
+        "quote": "<latestAction> <actionDate>2007-09-11</actionDate> <text>Referred to the Subcommittee on Higher Education, Lifelong Learning, and Competitiveness.</text> </latestAction> </bill>",
+        "locator": "latestAction (no later action in the 110th Congress)"
+      },
+      {
+        "source": "src:govinfo-gov-ab74982e44",
+        "quote": "This bill text was generally incorporated in H.R. 3221, Division A, the New Direction for Energy Independence, National Security, and Consumer Protection Act.",
+        "locator": "notes"
+      }
+    ]
+  },
+  "area": "economy",
+  "summary": {
+    "value": "To amend the Workforce Investment Act of 1998 to establish an energy efficiency and renewable energy worker training program.",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ab74982e44",
+        "quote": "<titleType>Official Title as Introduced</titleType> <title>To amend the Workforce Investment Act of 1998 to establish an energy efficiency and renewable energy worker training program.</title>",
+        "locator": "titles (official title as introduced)"
+      }
+    ]
+  },
+  "title": {
+    "value": "Green Jobs Act of 2007",
+    "citations": [
+      {
+        "source": "src:govinfo-gov-ab74982e44",
+        "quote": "<titleType>Display Title</titleType> <title>Green Jobs Act of 2007</title>",
+        "locator": "titles"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}

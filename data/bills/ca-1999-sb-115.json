@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/bill.schema.json",
+  "id": "ca-1999-sb-115",
+  "status": {
+    "value": "enacted",
+    "as_of": "1999-10-06",
+    "citations": [
+      {
+        "source": "src:leginfo-ca-gov-95299c6164",
+        "quote": "CHAPTER   690",
+        "locator": "Chaptered bill header"
+      },
+      {
+        "source": "src:leginfo-ca-gov-95299c6164",
+        "quote": "APPROVED BY GOVERNOR   OCTOBER 6, 1999",
+        "locator": "Chaptered bill header"
+      }
+    ]
+  },
+  "area": "energy_environment",
+  "summary": {
+    "value": "An act to add Section 65040.12 to the Government Code, and to add Part 3 (commencing with Section 72000) to Division 34 of the Public Resources Code, relating to environmental quality.",
+    "citations": [
+      {
+        "source": "src:leginfo-ca-gov-95299c6164",
+        "quote": "An act to add Section 65040.12 to the Government Code, and to add\nPart 3 (commencing with Section 72000) to Division 34 of the Public\nResources Code, relating to environmental quality.",
+        "locator": "Chaptered bill, title"
+      }
+    ]
+  },
+  "title": {
+    "value": "Environmental justice",
+    "citations": [
+      {
+        "source": "src:leginfo-ca-gov-95299c6164",
+        "quote": "SB 115, Solis.  Environmental justice.",
+        "locator": "Legislative Counsel's Digest"
+      }
+    ]
+  },
+  "last_verified": "2026-11-29"
+}
