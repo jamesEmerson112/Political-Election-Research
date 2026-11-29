@@ -1,6 +1,85 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:moises-mo-denis",
+  "promises": {
+    "as_of": "2026-11-28",
+    "items": [
+      {
+        "id": "pursue-savings-and-other-revenue-before-raising-tuition",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "In The Nevada Independent's 2026 candidate survey, Denis said that as regent he would pursue efficiencies, savings and alternative revenue sources before placing another burden on students; Nevada Current reported he would draw on his legislative budget experience to find savings so as not to raise tuition.",
+        "title": "Pursue efficiencies, savings and other revenue before raising tuition",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "As Regent, I would pursue efficiencies, savings and alternative revenue sources before placing another burden on students.",
+            "locator": "\"On tuition increase.\" Denis response"
+          },
+          {
+            "source": "src:nevadacurrent-com-4d04b79ccd",
+            "quote": "Denis said he would draw on his legislative budget experience to find ways to save money in order to not raise tuition on students, and find alternate revenue sources.",
+            "locator": "Moises 'Mo' Denis section"
+          }
+        ]
+      },
+      {
+        "id": "evaluate-diversity-programs-and-keep-the-committee",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Asked whether the Board should eliminate its Inclusion, Diversity, Equity and Access committee, Denis told The Nevada Independent the Board should evaluate whether programs are effective and producing results, and that eliminating the committee would not address the barriers some students face.",
+        "title": "Evaluate diversity and inclusion programs' results rather than eliminate the committee",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "The Board should evaluate whether programs are effective and producing results, but eliminating the committee would not address the barriers preventing some students from succeeding.",
+            "locator": "\"On diversity committee.\" Denis response"
+          }
+        ]
+      },
+      {
+        "id": "examine-alternatives-to-the-state-employee-health-plan",
+        "as_of": "2026-11-28",
+        "issue": "education",
+        "summary": "Denis told The Nevada Independent that if the state plan continues to raise costs or reduce benefits for NSHE faculty and staff, he would support examining alternatives, evaluated on cost, coverage, provider access and long-term sustainability.",
+        "title": "Examine alternatives to the state employee health plan if costs keep rising",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-d452a8bb05",
+            "quote": "If the state plan continues to raise costs or reduce benefits, I would support examining alternatives. Any proposal should be evaluated carefully based on cost, coverage, provider access and long-term sustainability for employees and NSHE.",
+            "locator": "\"On healthcare benefits.\" Denis response"
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-28",
+        "query": "Denis proposals as regent",
+        "where": "The Nevada Independent, 2026-09-22, 'Here's where Board of Regents candidates stand on issues facing Nevada's higher education' (survey answers)"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Denis plans, would, proposals",
+        "where": "Nevada Current, 2026-04-10 District 5 primary preview and 2026-09-25 District 5 race article"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Denis campaign website platform",
+        "where": "The Nevada Independent 2026 voter guide, Board of Regents (general and primary pages): links a campaign website, but no campaign site URL could be found by web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Mo Denis Board of Regents District 5 campaign website 2026; \"Denis for Regent\" OR \"modenis\" Nevada regent district 5",
+        "where": "web search"
+      },
+      {
+        "date": "2026-11-28",
+        "query": "Denis questionnaire answers",
+        "where": "Nevada Faculty Alliance 2026 Board of Regents Elections page (lists District 5 questionnaires; the responses themselves were not reachable as text)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [
