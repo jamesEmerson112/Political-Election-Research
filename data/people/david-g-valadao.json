@@ -39,6 +39,43 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "High school diploma",
+          "institution": "Hanford High School",
+          "year": 1995,
+          "citations": [
+            {
+              "source": "src:history-house-gov-a18e46ea31",
+              "quote": "graduated from Hanford High School, Hanford, Calif., 1995",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:valadao-house-gov-783ce952b9",
+              "quote": "graduating from Hanford High School in 1995 and later attended the College of the Sequoias in Visalia",
+              "locator": "Biography page"
+            }
+          ]
+        },
+        {
+          "institution": "College of the Sequoias",
+          "citations": [
+            {
+              "source": "src:history-house-gov-a18e46ea31",
+              "quote": "attended College of the Sequoias, Visalia, Calif., 1996-1998",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: attended College of the Sequoias, Visalia, CA, 1996–98",
+              "locator": "PDF page 40 (directory page 29), California, Twenty-Second District, David G. Valadao biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative; dairy farmer",
       "citations": [
