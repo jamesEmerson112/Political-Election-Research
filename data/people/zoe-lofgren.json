@@ -29,6 +29,26 @@
         }
       ]
     },
+    "occupation": {
+      "value": "U.S. Representative",
+      "citations": [
+        {
+          "source": "src:clerk-house-gov-31e5346f82",
+          "quote": "California (CA) – 18th, Democrat",
+          "locator": "Member profile header"
+        },
+        {
+          "source": "src:govinfo-gov-dac293b761",
+          "quote": "elected to the 18th District for the\n118th Congress on November 8, 2022; reelected to the 119th Congress on November 5, 2024.",
+          "locator": "California, Representatives, Eighteenth District, page 27 (PDF page 38)"
+        },
+        {
+          "source": "src:elections-cdn-sos-ca-gov-ca15f305b3",
+          "quote": "Zoe Lofgren Democratic\nCongresswoman",
+          "locator": "PDF page 7 (list page 6 of 41), United States Representative District 18; ballot designation, the candidate's self-description"
+        }
+      ]
+    },
     "party_registration": {
       "value": "Democratic",
       "citations": [
