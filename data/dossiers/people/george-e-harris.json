@@ -42,6 +42,122 @@
       }
     ]
   },
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [
+      {
+        "id": "build-a-new-fuel-pipeline-from-utah",
+        "as_of": "2026-09-24",
+        "issue": "energy",
+        "summary": "The Nevada Independent (2026-09-24) reported that Harris told the Las Vegas Review-Journal during the primary that one of his top three issues was building a new fuel pipeline from Utah for Nevada's energy independence.",
+        "title": "Build a new fuel pipeline from Utah",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "Harris told the Las Vegas Review-Journal during the primary that his top three issues were boosting Nevada's energy independence by building a new fuel pipeline from Utah, preventing another push for the film tax credits expansion in 2027 and banning female transgender athletes from participating in women's sports.",
+            "locator": "Section \"Harris' libertarian instincts\""
+          }
+        ]
+      },
+      {
+        "id": "prevent-a-film-tax-credit-expansion-in-2027",
+        "as_of": "2026-09-24",
+        "issue": "taxes",
+        "summary": "The Nevada Independent (2026-09-24) reported that Harris named preventing another push for the film tax credits expansion in 2027 as one of his top three issues.",
+        "title": "Prevent a film tax credit expansion in 2027",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "Harris told the Las Vegas Review-Journal during the primary that his top three issues were boosting Nevada's energy independence by building a new fuel pipeline from Utah, preventing another push for the film tax credits expansion in 2027 and banning female transgender athletes from participating in women's sports.",
+            "locator": "Section \"Harris' libertarian instincts\""
+          }
+        ]
+      },
+      {
+        "id": "bar-transgender-female-athletes-from-womens-sports",
+        "as_of": "2026-09-24",
+        "issue": "civil-rights",
+        "summary": "The Nevada Independent (2026-09-24) reported that Harris named banning female transgender athletes from participating in women's sports as one of his top three issues, and that his website lists \"no boys in girls sports\" among his top issues.",
+        "title": "Bar transgender female athletes from women's sports",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "Harris told the Las Vegas Review-Journal during the primary that his top three issues were boosting Nevada's energy independence by building a new fuel pipeline from Utah, preventing another push for the film tax credits expansion in 2027 and banning female transgender athletes from participating in women's sports.",
+            "locator": "Section \"Harris' libertarian instincts\""
+          },
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "His website lists his top issues as \"school choice, more cops, no boys in girls sports.\"",
+            "locator": "Introduction"
+          }
+        ]
+      },
+      {
+        "id": "open-a-new-police-substation-in-summerlin",
+        "as_of": "2026-09-24",
+        "issue": "public-safety",
+        "summary": "The Nevada Independent (2026-09-24) reported that videos on Harris's website discuss preventing property crimes by opening a new police substation in Summerlin.",
+        "title": "Open a new police substation in Summerlin",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "Other videos posted to Harris' website feature him discussing the need to strengthen animal protection laws and prevent property crimes by opening up a new police substation in Summerlin.",
+            "locator": "Section \"Harris' libertarian instincts\""
+          }
+        ]
+      },
+      {
+        "id": "abolish-property-taxes",
+        "as_of": "2026-09-24",
+        "issue": "taxes",
+        "summary": "The Nevada Independent (2026-09-24) reported that Harris favors cutting taxes in general, including abolishing all property taxes, and has opposed special tax breaks for companies.",
+        "title": "Abolish property taxes",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "He favors cutting taxes in general (including abolishing all property taxes) but has long opposed the state's granting of special tax breaks to companies",
+            "locator": "Section \"Harris' libertarian instincts\""
+          }
+        ]
+      },
+      {
+        "id": "no-legislation-to-regulate-data-centers",
+        "as_of": "2026-09-24",
+        "issue": "ai",
+        "summary": "The Nevada Independent (2026-09-24) reported that Harris said in a July Nevada Newsmakers interview that he would not support legislation to regulate data centers.",
+        "title": "No legislation to regulate data centers",
+        "citations": [
+          {
+            "source": "src:thenevadaindependent-com-9921436b2e",
+            "quote": "In a July Nevada Newsmakers interview, Harris said he wouldn't support legislation to regulate data centers",
+            "locator": "Section \"Dondero's focus on education\""
+          }
+        ]
+      }
+    ],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "SD8 race preview, policy positions",
+        "where": "The Nevada Independent, 'Can a GOP agitator flip the purple Las Vegas seat held by a top Democratic lawmaker?' (2026-09-24); its candidate survey was not answered by either candidate; the report that his website videos discuss 'the need to strengthen animal protection laws' names no law or change, so it is not recorded as a promise"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate questionnaire",
+        "where": "Las Vegas Review-Journal 2026 voter guide, State Senate District 8 (experience statements only; profile pages not reachable)"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate summary and issues",
+        "where": "The Nevada Independent 2026 Clark State Senate voter guide"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "issues, platform",
+        "where": "Campaign website: guessed domains (georgeharrisnv.com, georgeharris4nevada.com, electgeorgeharris.com, georgeharrisfornv.com and others) did not resolve; web search unavailable in this session (search budget used up)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-28",
     "items": [],
