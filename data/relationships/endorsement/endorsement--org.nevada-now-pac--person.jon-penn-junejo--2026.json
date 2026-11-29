@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.nevada-now-pac--person.jon-penn-junejo--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:jon-penn-junejo",
+  "endorser": "org:nevada-now-pac",
+  "citations": [
+    {
+      "source": "src:nevadanowpac-org-53bee9311b",
+      "quote": "State Offices",
+      "locator": "2026 Endorsements page, state section heading"
+    },
+    {
+      "source": "src:nevadanowpac-org-53bee9311b",
+      "quote": "Jon Penn Junejo\n\nAssembly District 36",
+      "locator": "2026 Endorsements page, Nevada State Assembly"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
