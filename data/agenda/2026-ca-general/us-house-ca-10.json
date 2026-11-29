@@ -12,6 +12,44 @@
       "name": "Jeff Frese"
     }
   ],
+  "exhausted": [
+    {
+      "date": "2026-11-29",
+      "task": "2026-ca-general/us-house-ca-10|legislation|person:jeff-frese",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "offices held, legislative record (page says \"I'm not a politician.\")",
+          "where": "Campaign site https://freseforcongress.com/ (home page, A DIFFERENT FOCUS section; opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Frese: not listed",
+          "where": "Office of the Clerk, U.S. House, current Member List (clerk.house.gov/Members/ViewMemberList, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Frese: no bill authorship or coauthorship (also covers Senate authors named on Assembly bills)",
+          "where": "Assembly Weekly Histories of Nov. 30, 2014, 2016, 2018 and 2020 and Assembly Final History 2017-18 vols. 1-2 (clerk.assembly.ca.gov PDFs, opened)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "ballot designation and candidacy",
+          "where": "California SOS certified list of candidates, 2026 general (designation \"Small Business Owner\"; no incumbent office)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Frese, Jeffrey candidate filings",
+          "where": "FEC candidate H6CA10187 and Form 2 statement of candidacy (docquery.fec.gov)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Jeff Frese",
+          "where": "congress.gov and bioguide.congress.gov (blocked, 403); leginfo.legislature.ca.gov (blocked, 403); ballotpedia.org (blocked, 403)"
+        }
+      ]
+    }
+  ],
   "measures": [],
   "office_ref": "office:us-representative-california",
   "questions": [],
