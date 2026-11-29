@@ -55,6 +55,52 @@
         }
       ]
     },
+    "offices_held": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "office": "Member, Santa Clarita City Council",
+          "current": true,
+          "first_elected": "2020",
+          "jurisdiction": "City of Santa Clarita",
+          "start": "2020-12",
+          "citations": [
+            {
+              "source": "src:santaclarita-gov-848c442759",
+              "quote": "Year Elected: 2020",
+              "locator": "Official city council biography"
+            },
+            {
+              "source": "src:santaclarita-gov-848c442759",
+              "quote": "Jason Gibbs joined the City of Santa Clarita as a first time Councilmember in December 2020.",
+              "locator": "Official city council biography"
+            },
+            {
+              "source": "src:signalscv-com-e716b005f4",
+              "quote": "Gibbs was appointed to a second term on the City Council in 2024 after no candidates filed to run against him in District 3, which is generally on the northwest side of the city and includes portions of Saugus and Valencia. His term is scheduled to expire in 2028.",
+              "locator": "Article body"
+            }
+          ]
+        },
+        {
+          "office": "Mayor of Santa Clarita (mayoral term: 2023)",
+          "current": false,
+          "jurisdiction": "City of Santa Clarita",
+          "citations": [
+            {
+              "source": "src:santaclarita-gov-848c442759",
+              "quote": "Mayoral Terms: 1 (2023)",
+              "locator": "Official city council biography"
+            },
+            {
+              "source": "src:signalscv-com-e716b005f4",
+              "quote": "Elected to the Santa Clarita City Council in 2020 and selected as mayor in 2023",
+              "locator": "Article body"
+            }
+          ]
+        }
+      ]
+    },
     "party_registration": {
       "value": "Republican",
       "citations": [
