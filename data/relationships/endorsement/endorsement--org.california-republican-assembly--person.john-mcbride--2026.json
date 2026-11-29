@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/relationship.schema.json",
+  "id": "endorsement--org.california-republican-assembly--person.john-mcbride--2026",
+  "type": "endorsement",
+  "cycle": 2026,
+  "endorsee": "person:john-mcbride",
+  "endorser": "org:california-republican-assembly",
+  "citations": [
+    {
+      "source": "src:cragop-org-8c8d0e895c",
+      "quote": "November 2026 General Election\nEndorsements",
+      "locator": "page heading"
+    },
+    {
+      "source": "src:cragop-org-8c8d0e895c",
+      "quote": "John McBride\nDistrict 9 Candidate",
+      "locator": "U.S. House of Representatives, Candidates"
+    }
+  ],
+  "last_verified": "2026-11-29"
+}
