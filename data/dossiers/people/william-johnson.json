@@ -1,6 +1,32 @@
 {
   "$schema": "../../../schemas/dossier.schema.json",
   "actor": "person:william-johnson",
+  "promises": {
+    "as_of": "2026-11-29",
+    "items": [],
+    "search_log": [
+      {
+        "date": "2026-11-29",
+        "query": "\"William Johnson\"",
+        "where": "The Nevada Independent article search (wp-json API): no article on this candidate; its 2026-09-08 NV-4 issues survey covers only Horsford and Whipple"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "\"William Johnson\" Congress",
+        "where": "Nevada Current site search: no results; KNPR site search: no results"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "Nevada 2026 House candidates",
+        "where": "FEC House candidate list for Nevada, 2026: not listed, no committee or website found"
+      },
+      {
+        "date": "2026-11-29",
+        "query": "candidate profile",
+        "where": "Las Vegas Review-Journal 2026 voter guide profile: www.reviewjournal.com blocked (HTTP 403)"
+      }
+    ]
+  },
   "track_record": {
     "as_of": "2026-11-29",
     "items": [],
