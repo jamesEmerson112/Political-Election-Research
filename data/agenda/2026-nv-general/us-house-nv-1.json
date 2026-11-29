@@ -154,6 +154,32 @@
           "where": "blocked hosts"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "task": "2026-nv-general/us-house-nv-1|independent_expenditures|person:afzal-bobby-khan",
+      "search_log": [
+        {
+          "date": "2026-11-29",
+          "query": "independent expenditures 2025-2026 supporting or opposing KHAN, AFZAL: \"We don't have independent expenditures for 2025–2026.\"",
+          "where": "FEC candidate profile H6NV01315, Spending by others to support or oppose tab (https://www.fec.gov/data/candidate/H6NV01315/?cycle=2026&election_full=true&tab=other-spending)"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "Schedule E rows naming the candidate: none (0 entries)",
+          "where": "FEC processed independent expenditures (Schedule E), candidate_id=H6NV01315, 01/01/2025-12/31/2026"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "candidate name search 'KHAN' with state NV, district 01: 0 entries",
+          "where": "FEC raw electronic independent expenditures (24/48-hour and Schedule E e-filings), candidate office NV-01"
+        },
+        {
+          "date": "2026-11-29",
+          "query": "independent expenditures table: 8 spender rows, all naming BUCK, CARRIE or TITUS, DINA; none naming KHAN, AFZAL",
+          "where": "FEC election page, Nevada House District 01, 2026 (https://www.fec.gov/data/elections/house/NV/01/2026/)"
+        }
+      ]
     }
   ],
   "measures": [],
