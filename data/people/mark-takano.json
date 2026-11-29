@@ -44,6 +44,50 @@
         }
       ]
     },
+    "education": {
+      "as_of": "2026-11-29",
+      "items": [
+        {
+          "degree": "B.A., government",
+          "institution": "Harvard College",
+          "year": 1983,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., government, Harvard College, Cambridge, MA, 1983; M.A., fine arts, Univer-\nsity of California Riverside, Riverside, CA, 2010;",
+              "locator": "PDF page 46 (directory page 35), California, Thirty-Ninth District, Mark Takano biography"
+            },
+            {
+              "source": "src:history-house-gov-1110ca4f2f",
+              "quote": "A.B., Harvard University, Cambridge, Mass., 1983",
+              "locator": "Concise Biography"
+            },
+            {
+              "source": "src:takano-house-gov-a019bff294",
+              "quote": "Mark attended Harvard College and received his bachelor’s degree in Government in 1983.",
+              "locator": "About Mark biography"
+            }
+          ]
+        },
+        {
+          "degree": "Master's degree, fine arts (M.A., fine arts per the Congressional Directory; M.F.A. per the House Historian)",
+          "institution": "University of California, Riverside",
+          "year": 2010,
+          "citations": [
+            {
+              "source": "src:govinfo-gov-dac293b761",
+              "quote": "education: B.A., government, Harvard College, Cambridge, MA, 1983; M.A., fine arts, Univer-\nsity of California Riverside, Riverside, CA, 2010;",
+              "locator": "PDF page 46 (directory page 35), California, Thirty-Ninth District, Mark Takano biography"
+            },
+            {
+              "source": "src:history-house-gov-1110ca4f2f",
+              "quote": "M.F.A., University of California, Riverside, Calif., 2010",
+              "locator": "Concise Biography"
+            }
+          ]
+        }
+      ]
+    },
     "occupation": {
       "value": "U.S. Representative (ballot designation: U.S. Congressman)",
       "citations": [
