@@ -10,3 +10,7 @@ coverage/
 
 # Research agents' private data copies (tools/research/run.mts)
 /.rd-*
+
+# The demo video: render outputs and Python caches (sources are committed, see video/README.md)
+video/out/
+video/__pycache__/
