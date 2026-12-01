@@ -2,6 +2,8 @@
 
 A silent, about two-minute animated explainer of the project's AI research pipeline, made with [Manim Community](https://www.manim.community/) in the style of math-explainer videos: a near-black canvas, Computer Modern type, shapes that morph, numbers that count up. It ends on a screen recording of the live site. Talking points for presenting it are in [TALK-TRACK.md](TALK-TRACK.md).
 
+A second video, in three parts (the product, the UI and the stack, the AI agents), is in [v2/](v2/README.md).
+
 | File | What it is |
 |---|---|
 | `scenes.py` | The scenes, one per storyboard beat: `Hook`, `Rule`, `Determinism`, `FanOut`, `Deadline`, `Results`, `SiteFrame`, `Close` |

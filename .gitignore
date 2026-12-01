@@ -13,4 +13,5 @@ coverage/
 
 # The demo video: render outputs and Python caches (sources are committed, see video/README.md)
 video/out/
-video/__pycache__/
+video/**/__pycache__/
+video/v2/out/

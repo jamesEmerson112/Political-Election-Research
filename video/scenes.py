@@ -194,8 +194,11 @@ class Determinism(Scene):
 
 # 4. Fan-out: private copies, quote check, judges, integrator -------------------------------------------------------
 class FanOut(Scene):
+    HEAD_MAX = 12.4  # the heading's widest; video 2 narrows it for its wider type
+
     def construct(self):
-        head = heading("Fan out to hundreds of agents. Verify everything before it lands.", buff=0.45).shift(LEFT * 0.7)
+        head = fit(T("Fan out to hundreds of agents. Verify everything before it lands.", 30), self.HEAD_MAX)
+        head.to_edge(UP, buff=0.45).shift(LEFT * 0.7)
         self.play(FadeIn(head, shift=DOWN * 0.15), run_time=0.8)
 
         # x of the packages (before and after they slide left to make room for the gates), the gates, and main.
@@ -222,7 +225,7 @@ class FanOut(Scene):
 
         def gate(x, w, label, sub=None):
             g = card(w, 4.36).move_to([x, 0.42, 0])
-            t = T(label, 22, INK).move_to(g.get_top() + DOWN * 0.42)
+            t = fit(T(label, 22, INK), w - 0.12).move_to(g.get_top() + DOWN * 0.42)
             grp = VGroup(g, t)
             if sub is not None:
                 sub.move_to(g.get_bottom() + UP * (sub.height / 2 + 0.25))
